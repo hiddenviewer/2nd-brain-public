@@ -6205,6 +6205,35 @@
     ]
   },
   {
+    "title": "국민성장펀드, 현대차 AI·대한항공 무인기 등에 4.3조원 지원",
+    "url": "https://naver.me/FbVTHyDK",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "pending",
+    "updated": "2026-11-29",
+    "sourceNote": "2026-11-29-ai-4-3",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "국민성장펀드가 현대차그룹의 새만금 AI 인프라 GPU 도입사업에 약 2조2000억원을 지원한다. 기사 제목은 대한항공 무인기 등을 포함한 전체 지원 규모를 4.3조원으로 제시한다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ],
+    "captureRepair": {}
+  },
+  {
     "title": "국민참여성장펀드 2차 판매 예고",
     "url": "https://www.hankyung.com/article/2026090820631",
     "category": "investing",
