@@ -4915,6 +4915,38 @@
     "captureRepair": {}
   },
   {
+    "title": "엔지니어링 리더의 하루는 보이지 않는 조율의 연속",
+    "url": "https://news.hada.io/topic?id=32376",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-12-engineering-leadership",
+    "tags": [
+      "engineering-leadership",
+      "decision-making",
+      "coordination"
+    ],
+    "description": "James Samuel이 정보 수집, 맥락 공유, 의사결정, 팀 간 조율, 실행, 계획이라는 여섯 활동으로 엔지니어링 관리자의 일상을 설명한다.",
+    "companies": []
+  },
+  {
+    "title": "엔지니어링 리더의 하루는 보이지 않는 조율의 연속",
+    "url": "https://softwareleads.substack.com/p/engineering-leaders-day-to-day-activities",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-12-engineering-leadership",
+    "tags": [
+      "engineering-leadership",
+      "decision-making",
+      "coordination"
+    ],
+    "description": "James Samuel이 정보 수집, 맥락 공유, 의사결정, 팀 간 조율, 실행, 계획이라는 여섯 활동으로 엔지니어링 관리자의 일상을 설명한다.",
+    "companies": []
+  },
+  {
     "title": "원유 공급 회복에도 정제 병목…디젤 부족 장기화 전망",
     "url": "http://m.g-enews.com/article/Global-Biz/2026/11/2026110416011918050c8c1c064d_1",
     "category": "general",
@@ -8740,22 +8772,6 @@
       "article"
     ],
     "description": "엔비디아가 AI 클라우드 고객사에 대규모 투자와 보증을 제공해 판매 기반을 확대하지만, 자금 회수 불확실성이 우려로 제기된다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "엔지니어링 리더의 하루는 보이지 않는 조율의 연속",
-    "url": "https://news.hada.io/topic?id=32376",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-08-11",
-    "sourceNote": "2026-08-12-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "엔지니어링 리더의 핵심 업무는 코드 산출물이 아니라 정보 수집, 맥락 공유, 의사결정, 영향력 행사, 실행 주도, 계획 수립을 통해 팀과 조직을 원하는 방향으로 움직이는 것이다.",
     "companies": [],
     "captureRepair": {}
   },
