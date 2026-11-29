@@ -1006,29 +1006,6 @@
     "companies": []
   },
   {
-    "title": "조선업 새 먹거리로 떠오른 부유식 데이터센터",
-    "url": "https://v.daum.net/v/20260809070140991",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-08-09",
-    "sourceNote": "2026-08-09-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "AI 전력 수요와 데이터센터 공급난 속에서 FDC가 조선업계의 신사업으로 부상했고, 삼성중공업에 이어 HD현대도 수주 가능성을 검토하며 본격 진입하고 있다.",
-    "companies": [
-      {
-        "id": "samsung-heavy-industries",
-        "label": "삼성중공업",
-        "ticker": "010140",
-        "sector": "shipbuilding"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "취향(taste)을 갖춘 30배 AI 엔지니어가 되는 법",
     "url": "https://news.hada.io/topic?id=30338",
     "category": "ai",
@@ -7796,6 +7773,49 @@
     ],
     "description": "2026년 6월 3일 조선비즈 기사는 삼성중공업이 AI 데이터센터 수요 증가에 맞춰 부유식 데이터센터(FDC, Floating Data Center) 사업화를 검토하며 그리스 선주사 캐피탈, 영국 로이드선급(LR), 로이드 어드바이서리, 미국 수퍼마이크로와 협력 체계를 만들었다고 전한다.",
     "companies": [
+      {
+        "id": "samsung-heavy-industries",
+        "label": "삼성중공업",
+        "ticker": "010140",
+        "sector": "shipbuilding"
+      }
+    ]
+  },
+  {
+    "title": "삼성중공업·HD현대의 부유식 데이터센터 사업 진전",
+    "url": "https://v.daum.net/v/20260809070140991",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-09-floating-data-centers",
+    "tags": [
+      "kr-stocks",
+      "shipbuilding",
+      "offshore",
+      "data-center",
+      "ai-infrastructure"
+    ],
+    "description": "헤럴드경제 박혜원 기자의 2026년 8월 9일 보도다. 삼성중공업의 미국 FDC 설계 계약과 HD현대 계열사의 사업 검토를 다룬다.",
+    "companies": [
+      {
+        "id": "hd-hyundai-marine-solution",
+        "label": "HD현대마린솔루션",
+        "ticker": "443060",
+        "sector": "marine-services"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hd-korea-shipbuilding-offshore-engineering",
+        "label": "HD한국조선해양",
+        "ticker": "009540",
+        "sector": "shipbuilding"
+      },
       {
         "id": "samsung-heavy-industries",
         "label": "삼성중공업",
