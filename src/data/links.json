@@ -6021,6 +6021,41 @@
     "captureRepair": {}
   },
   {
+    "title": "3차 ESS 시장 확대, 삼성SDI·SK온 물량 증가",
+    "url": "https://naver.me/FhuOTcWj",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "pending",
+    "updated": "2026-11-29",
+    "sourceNote": "2026-11-29-3-ess-sdi-sk",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "제공된 제목은 3차 ESS 시장 확대에 따른 삼성SDI의 수혜와 SK온의 물량 증가를 강조한다. 본문에 접근하지 못해 구체적인 규모와 배경은 확인하지 못했다.",
+    "companies": [
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ],
+    "captureRepair": {}
+  },
+  {
     "title": "계절근로자와 호르무즈·대만 리스크를 다룬 더 보다 108회",
     "url": "https://youtu.be/43YZuth7Gn8?si=vK2jumaWwlsJd5K0",
     "category": "investing",
