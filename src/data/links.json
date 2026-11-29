@@ -1486,16 +1486,34 @@
     "url": "https://news.hada.io/topic?id=32441",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-08-14",
+    "status": "public",
+    "updated": "2026-11-30",
     "sourceNote": "2026-08-14-ai",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "code-review",
+      "maintainability",
+      "engineering-judgment"
     ],
-    "description": "AI로 인해 코드 구현 속도가 폭증하면서 단순 코딩 인력은 조직의 부채나 리스크로 전락하는 반면, 시스템 복잡성을 통제하고 AI 결과물을 검증할 수 있는 소수 핵심 엔지니어에게 가치와 보상이 집중되어 엔지니어링 직군의 양극화와 중산층 소멸이 가속화되고 있다는 분석입니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 2026-08-14에 수집한 한국어 요약과 토론. [GeekNews](https://news.hada.io/topic?id=32441) - Florian Herrengt가 2026-08-11에 발행한 개인 블로그 논평. [영어 원문](https://blog.florianherrengt.com/ai-removing-middle-class-software-engineering.html)",
+    "companies": []
+  },
+  {
+    "title": "AI가 소프트웨어 엔지니어링의 중산층을 없애고 있음",
+    "url": "https://blog.florianherrengt.com/ai-removing-middle-class-software-engineering.html",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-14-ai",
+    "tags": [
+      "ai-agents",
+      "code-review",
+      "maintainability",
+      "engineering-judgment"
+    ],
+    "description": "- 2026-08-14에 수집한 한국어 요약과 토론. [GeekNews](https://news.hada.io/topic?id=32441) - Florian Herrengt가 2026-08-11에 발행한 개인 블로그 논평. [영어 원문](https://blog.florianherrengt.com/ai-removing-middle-class-software-engineering.html)",
+    "companies": []
   },
   {
     "title": "AI는 개발자의 역할을 어떻게 바꾸고 있나",
