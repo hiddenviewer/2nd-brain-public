@@ -936,16 +936,17 @@
     "url": "https://yozm.wishket.com/magazine/detail/3874/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-08-02",
+    "status": "public",
+    "updated": "2026-11-30",
     "sourceNote": "2026-08-02-claude-md-agents-md",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "claude-code",
+      "agents-md",
+      "harness"
     ],
-    "description": "CLAUDE.md에서 개방형 표준인 AGENTS.md로 마이그레이션 시 우회 로드(import 또는 심볼릭 링크)로 인한 오버헤드가 발생하는지 5개 모델 210회 실측으로 검증한 결과, 속도 저하나 토큰 비용 증가 없이 동일하게 작동함을 확인하고 전환 가이드를 제공한다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "요즘IT가 Claude Code에서 동일한 프로젝트 지침을 직접 작성, import, 심볼릭 링크로 불러올 때 실행 시간과 토큰 사용량이 달라지는지 비교한 글이다.",
+    "companies": []
   },
   {
     "title": "웹 개발자를 위한 Safari MCP 서버",
