@@ -3656,6 +3656,74 @@
     "companies": []
   },
   {
+    "title": "Warp Agent CLI: 다양한 터미널 환경을 지원하는 독립형 AI 코딩 에이전트",
+    "url": "https://news.hada.io/topic?id=32177",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-09-warp-agent-cli-ai",
+    "tags": [
+      "ai-agents",
+      "warp",
+      "terminal-tools",
+      "cli"
+    ],
+    "description": "2026-08-09에 수집한 GeekNews 요약을 Warp의 2026-08-04 출시 발표와 CLI 문서에 대조했다. [GeekNews 요약](https://news.hada.io/topic?id=32177) · [Warp 출시 발표](https://www.warp.dev/blog/introducing-the-warp-agent-cli-coding-agent) · [Warp CLI 문서](",
+    "companies": []
+  },
+  {
+    "title": "Warp Agent CLI: 다양한 터미널 환경을 지원하는 독립형 AI 코딩 에이전트",
+    "url": "https://www.warp.dev/blog/introducing-the-warp-agent-cli-coding-agent",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-09-warp-agent-cli-ai",
+    "tags": [
+      "ai-agents",
+      "warp",
+      "terminal-tools",
+      "cli"
+    ],
+    "description": "2026-08-09에 수집한 GeekNews 요약을 Warp의 2026-08-04 출시 발표와 CLI 문서에 대조했다. [GeekNews 요약](https://news.hada.io/topic?id=32177) · [Warp 출시 발표](https://www.warp.dev/blog/introducing-the-warp-agent-cli-coding-agent) · [Warp CLI 문서](",
+    "companies": []
+  },
+  {
+    "title": "Warp Agent CLI: 다양한 터미널 환경을 지원하는 독립형 AI 코딩 에이전트",
+    "url": "https://docs.warp.dev/agents/cli/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-09-warp-agent-cli-ai",
+    "tags": [
+      "ai-agents",
+      "warp",
+      "terminal-tools",
+      "cli"
+    ],
+    "description": "2026-08-09에 수집한 GeekNews 요약을 Warp의 2026-08-04 출시 발표와 CLI 문서에 대조했다. [GeekNews 요약](https://news.hada.io/topic?id=32177) · [Warp 출시 발표](https://www.warp.dev/blog/introducing-the-warp-agent-cli-coding-agent) · [Warp CLI 문서](",
+    "companies": []
+  },
+  {
+    "title": "Warp Agent CLI: 다양한 터미널 환경을 지원하는 독립형 AI 코딩 에이전트",
+    "url": "https://docs.warp.dev/agents/cli/quickstart/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-09-warp-agent-cli-ai",
+    "tags": [
+      "ai-agents",
+      "warp",
+      "terminal-tools",
+      "cli"
+    ],
+    "description": "2026-08-09에 수집한 GeekNews 요약을 Warp의 2026-08-04 출시 발표와 CLI 문서에 대조했다. [GeekNews 요약](https://news.hada.io/topic?id=32177) · [Warp 출시 발표](https://www.warp.dev/blog/introducing-the-warp-agent-cli-coding-agent) · [Warp CLI 문서](",
+    "companies": []
+  },
+  {
     "title": "Warp, 오픈소스로 전환하며 agent-first 개발 모델 공개",
     "url": "https://news.hada.io/topic?id=29020",
     "category": "ai",
@@ -4116,22 +4184,6 @@
       "article"
     ],
     "description": "Python 3.15.0 안정판이 정식 출시되어 UTF-8 기본 인코딩, 모듈 로딩을 늦춰 시작 시간을 줄이는 지연 임포트(Lazy Import), 내장 frozendict 및 sentinel 타입, 컴프리헨션 언패킹 등이 도입되었으며, 벤치마크 기준 7~12% 성능 향상과 자유 스레딩용 abi3t ABI가 추가되었습니다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "Warp Agent CLI: 다양한 터미널 환경을 지원하는 독립형 AI 코딩 에이전트",
-    "url": "https://news.hada.io/topic?id=32177",
-    "category": "apple",
-    "categoryLabel": "Apple",
-    "status": "pending",
-    "updated": "2026-08-09",
-    "sourceNote": "2026-08-09-warp-agent-cli-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Warp Terminal의 내장 다중 모델 코딩 에이전트가 Ghostty, iTerm 2, VS Code 등 사용자가 선호하는 다양한 터미널에서 실행할 수 있는 독립형 CLI로 출시되었습니다. tmux 스타일의 PTY 멀티플렉싱 구조를 적용해 터미널 상태 변화에 유연하게 대응하고 원격 실행 및 대화형 앱 제어를 지원합니다.",
     "companies": [],
     "captureRepair": {}
   },
