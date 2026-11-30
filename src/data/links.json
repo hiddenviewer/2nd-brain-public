@@ -6872,6 +6872,68 @@
     ]
   },
   {
+    "title": "대한항공·아시아나 12월 통합 후 노선·마일리지 운영 변화",
+    "url": "https://news.koreanair.com/대한항공-아시아나항공-합병-이사회·주주총회-결의/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-16-korean-air-asiana-route-mileage-integration",
+    "tags": [
+      "kr-stocks",
+      "korean-air",
+      "asiana",
+      "airlines",
+      "merger"
+    ],
+    "description": "- 2026-08-16 한인포스트의 연합뉴스 협약 기사다. 원본 캡처와 수집 메타데이터는 01-raw/articles/2026-08-16-12.md와 01-raw/articles/2026-08-16-12.metadata.json에 보관했다. [한인포스트 기사](https://haninpost.com/archives/130723)",
+    "companies": [
+      {
+        "id": "asiana-airlines",
+        "label": "아시아나항공",
+        "ticker": "020560",
+        "sector": "airline"
+      },
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ]
+  },
+  {
+    "title": "대한항공·아시아나 12월 통합 후 노선·마일리지 운영 변화",
+    "url": "https://eiec.kdi.re.kr/policy/materialView.do?code=D0500&depth1=D0000&depth2=&device=mob&num=286857&pg=&pp=&search_txt=&topic=&type=J",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-16-korean-air-asiana-route-mileage-integration",
+    "tags": [
+      "kr-stocks",
+      "korean-air",
+      "asiana",
+      "airlines",
+      "merger"
+    ],
+    "description": "- 2026-08-16 한인포스트의 연합뉴스 협약 기사다. 원본 캡처와 수집 메타데이터는 01-raw/articles/2026-08-16-12.md와 01-raw/articles/2026-08-16-12.metadata.json에 보관했다. [한인포스트 기사](https://haninpost.com/archives/130723)",
+    "companies": [
+      {
+        "id": "asiana-airlines",
+        "label": "아시아나항공",
+        "ticker": "020560",
+        "sector": "airline"
+      },
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ]
+  },
+  {
     "title": "동해 GS AI데이터센터, 이르면 이달 말 착공 전망",
     "url": "https://n.news.naver.com/mnews/article/087/0001228646?sid=100",
     "category": "investing",
@@ -12559,16 +12621,19 @@
   {
     "title": "대한항공·아시아나 12월 통합 후 노선·마일리지 운영 변화",
     "url": "https://haninpost.com/archives/130723",
-    "category": "travel",
-    "categoryLabel": "여행",
-    "status": "pending",
-    "updated": "2026-08-16",
-    "sourceNote": "2026-08-16-12",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-16-korean-air-asiana-route-mileage-integration",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "korean-air",
+      "asiana",
+      "airlines",
+      "merger"
     ],
-    "description": "대한항공과 아시아나항공 통합 법인이 12월 17일 출범하며, 중복 시간대 조정·노선 증편·신규 취항을 추진한다.",
+    "description": "- 2026-08-16 한인포스트의 연합뉴스 협약 기사다. 원본 캡처와 수집 메타데이터는 01-raw/articles/2026-08-16-12.md와 01-raw/articles/2026-08-16-12.metadata.json에 보관했다. [한인포스트 기사](https://haninpost.com/archives/130723)",
     "companies": [
       {
         "id": "asiana-airlines",
@@ -12582,8 +12647,7 @@
         "ticker": "003490",
         "sector": "airline"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "대한항공·아시아나항공 통합 앞두고 여객·화물 연계 강화",
