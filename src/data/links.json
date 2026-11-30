@@ -550,6 +550,156 @@
     "captureRepair": {}
   },
   {
+    "title": "앤트로픽 2026년 2분기 잠정 실적과 IPO 추진 보도",
+    "url": "https://www.mk.co.kr/news/it/12128846",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-16-anthropic-q2-earnings-ipo",
+    "tags": [
+      "anthropic",
+      "claude",
+      "earnings",
+      "ipo"
+    ],
+    "description": "- 원호섭 기자의 2026-08-16 보도. Bloomberg의 투자자 설명 자료 인용과 Reuters의 실적 전망 및 IPO 취재를 요약했다. [매일경제 원문](https://www.mk.co.kr/news/it/12128846) - 같은 날 수집한 [캡처 메타데이터](../../01-raw/articles/2026-08-16-2-115-ipo.metadata.json).",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      }
+    ]
+  },
+  {
+    "title": "앤트로픽 2026년 2분기 잠정 실적과 IPO 추진 보도",
+    "url": "https://www.anthropic.com/news/confidential-draft-s1-sec",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-16-anthropic-q2-earnings-ipo",
+    "tags": [
+      "anthropic",
+      "claude",
+      "earnings",
+      "ipo"
+    ],
+    "description": "- 원호섭 기자의 2026-08-16 보도. Bloomberg의 투자자 설명 자료 인용과 Reuters의 실적 전망 및 IPO 취재를 요약했다. [매일경제 원문](https://www.mk.co.kr/news/it/12128846) - 같은 날 수집한 [캡처 메타데이터](../../01-raw/articles/2026-08-16-2-115-ipo.metadata.json).",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      }
+    ]
+  },
+  {
+    "title": "앤트로픽 2026년 2분기 잠정 실적과 IPO 추진 보도",
+    "url": "https://www.anthropic.com/news/series-h",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-16-anthropic-q2-earnings-ipo",
+    "tags": [
+      "anthropic",
+      "claude",
+      "earnings",
+      "ipo"
+    ],
+    "description": "- 원호섭 기자의 2026-08-16 보도. Bloomberg의 투자자 설명 자료 인용과 Reuters의 실적 전망 및 IPO 취재를 요약했다. [매일경제 원문](https://www.mk.co.kr/news/it/12128846) - 같은 날 수집한 [캡처 메타데이터](../../01-raw/articles/2026-08-16-2-115-ipo.metadata.json).",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      }
+    ]
+  },
+  {
+    "title": "앤트로픽 2026년 2분기 잠정 실적과 IPO 추진 보도",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-16-anthropic-q2-earnings-ipo",
+    "tags": [
+      "anthropic",
+      "claude",
+      "earnings",
+      "ipo"
+    ],
+    "description": "- 원호섭 기자의 2026-08-16 보도. Bloomberg의 투자자 설명 자료 인용과 Reuters의 실적 전망 및 IPO 취재를 요약했다. [매일경제 원문](https://www.mk.co.kr/news/it/12128846) - 같은 날 수집한 [캡처 메타데이터](../../01-raw/articles/2026-08-16-2-115-ipo.metadata.json).",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      }
+    ]
+  },
+  {
+    "title": "앤트로픽 2026년 2분기 잠정 실적과 IPO 추진 보도",
+    "url": "https://www.anthropic.com/news/ipo-close",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-16-anthropic-q2-earnings-ipo",
+    "tags": [
+      "anthropic",
+      "claude",
+      "earnings",
+      "ipo"
+    ],
+    "description": "- 원호섭 기자의 2026-08-16 보도. Bloomberg의 투자자 설명 자료 인용과 Reuters의 실적 전망 및 IPO 취재를 요약했다. [매일경제 원문](https://www.mk.co.kr/news/it/12128846) - 같은 날 수집한 [캡처 메타데이터](../../01-raw/articles/2026-08-16-2-115-ipo.metadata.json).",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      }
+    ]
+  },
+  {
     "title": "앤트로픽, 장기 개발 관리 에이전트 Claude Code Projects 공개",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=215430",
     "category": "ai",
@@ -8651,29 +8801,6 @@
     ],
     "description": "제공된 추출문에는 기사 본문이 거의 없어, 앤트로픽 IPO가 어떤 종목의 하락 위험으로 연결되는지 판단할 수 없습니다.",
     "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "앤트로픽, 2분기 매출 115억달러 돌파 및 첫 흑자전환…올가을 IPO 본격 추진",
-    "url": "https://www.mk.co.kr/news/it/12128846",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-08-16",
-    "sourceNote": "2026-08-16-2-115-ipo",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "앤트로픽이 2분기 매출 115억달러를 달성하며 전년 동기 대비 14배 이상 성장하고 첫 조정 영업이익 흑자를 기록한 가운데, 2028년 매출 2000억달러 전망을 바탕으로 올가을 조기 IPO를 추진하고 있습니다.",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      }
-    ],
     "captureRepair": {}
   },
   {
