@@ -3949,16 +3949,48 @@
     "url": "https://yozm.wishket.com/magazine/detail/3903/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-08-22",
+    "status": "public",
+    "updated": "2027-02-01",
     "sourceNote": "2026-08-22-orca-vs-paseo-vs",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "orchestration",
+      "worktrees"
     ],
-    "description": "코딩 에이전트 활용의 병목이 모델 선택에서 여러 세션을 감독하는 사람의 관리 능력으로 옮겨가며, Orca·Paseo·순정 터미널 방식의 적합한 사용 맥락을 비교한 글이다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 2026-08-22에 수집한 요즘IT 기사 캡처다. 기사 전문과 발행일은 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3903/) · [캡처 메타데이터](../../01-raw/articles/2026-08-22-orca-vs-paseo-vs.metadata.json)",
+    "companies": []
+  },
+  {
+    "title": "Orca vs. Paseo vs. 순정: 에이전트 관리 도구 비교",
+    "url": "https://orca.dev/docs",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2027-02-01",
+    "sourceNote": "2026-08-22-orca-vs-paseo-vs",
+    "tags": [
+      "ai-agents",
+      "orchestration",
+      "worktrees"
+    ],
+    "description": "- 2026-08-22에 수집한 요즘IT 기사 캡처다. 기사 전문과 발행일은 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3903/) · [캡처 메타데이터](../../01-raw/articles/2026-08-22-orca-vs-paseo-vs.metadata.json)",
+    "companies": []
+  },
+  {
+    "title": "Orca vs. Paseo vs. 순정: 에이전트 관리 도구 비교",
+    "url": "https://github.com/getpaseo/paseo",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2027-02-01",
+    "sourceNote": "2026-08-22-orca-vs-paseo-vs",
+    "tags": [
+      "ai-agents",
+      "orchestration",
+      "worktrees"
+    ],
+    "description": "- 2026-08-22에 수집한 요즘IT 기사 캡처다. 기사 전문과 발행일은 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3903/) · [캡처 메타데이터](../../01-raw/articles/2026-08-22-orca-vs-paseo-vs.metadata.json)",
+    "companies": []
   },
   {
     "title": "Pencil 제작기: 디자인 시스템을 넘어 기획·디자인·리뷰를 연결하기",
