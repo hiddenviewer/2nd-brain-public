@@ -518,20 +518,72 @@
     "captureRepair": {}
   },
   {
-    "title": "실전 루프 엔지니어링 요약",
+    "title": "실전 루프 엔지니어링",
     "url": "https://news.hada.io/topic?id=32519",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-08-16",
-    "sourceNote": "2026-08-16-untitled",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-16-practical-loop-engineering",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "claude-code",
+      "loop-engineering",
+      "harness"
     ],
-    "description": "AI 에이전트 반복 작업은 자율성보다 측정 가능한 완료 조건, 명확한 제약, 인간의 최종 판단 분리가 핵심이다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- neo가 2026-08-15에 발행한 한국어 요약을 2026-08-16에 수집했다. [GeekNews](https://news.hada.io/topic?id=32519) - Addy Osmani가 2026-08-14에 발행한 영어 실무 기고를 대조했다. [Practical Loop Engineering](https://addyo.substack.com/p/practical-loop-eng",
+    "companies": []
+  },
+  {
+    "title": "실전 루프 엔지니어링",
+    "url": "https://addyo.substack.com/p/practical-loop-engineering",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-16-practical-loop-engineering",
+    "tags": [
+      "ai-agents",
+      "claude-code",
+      "loop-engineering",
+      "harness"
+    ],
+    "description": "- neo가 2026-08-15에 발행한 한국어 요약을 2026-08-16에 수집했다. [GeekNews](https://news.hada.io/topic?id=32519) - Addy Osmani가 2026-08-14에 발행한 영어 실무 기고를 대조했다. [Practical Loop Engineering](https://addyo.substack.com/p/practical-loop-eng",
+    "companies": []
+  },
+  {
+    "title": "실전 루프 엔지니어링",
+    "url": "https://code.claude.com/docs/en/goal",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-16-practical-loop-engineering",
+    "tags": [
+      "ai-agents",
+      "claude-code",
+      "loop-engineering",
+      "harness"
+    ],
+    "description": "- neo가 2026-08-15에 발행한 한국어 요약을 2026-08-16에 수집했다. [GeekNews](https://news.hada.io/topic?id=32519) - Addy Osmani가 2026-08-14에 발행한 영어 실무 기고를 대조했다. [Practical Loop Engineering](https://addyo.substack.com/p/practical-loop-eng",
+    "companies": []
+  },
+  {
+    "title": "실전 루프 엔지니어링",
+    "url": "https://code.claude.com/docs/en/scheduled-tasks",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-16-practical-loop-engineering",
+    "tags": [
+      "ai-agents",
+      "claude-code",
+      "loop-engineering",
+      "harness"
+    ],
+    "description": "- neo가 2026-08-15에 발행한 한국어 요약을 2026-08-16에 수집했다. [GeekNews](https://news.hada.io/topic?id=32519) - Addy Osmani가 2026-08-14에 발행한 영어 실무 기고를 대조했다. [Practical Loop Engineering](https://addyo.substack.com/p/practical-loop-eng",
+    "companies": []
   },
   {
     "title": "알렉산더 왕이 Muse를 만드는 이유: 바람을 실행으로 연결하는 개인 AI",
