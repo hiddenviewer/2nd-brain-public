@@ -4851,29 +4851,6 @@
     "captureRepair": {}
   },
   {
-    "title": "네이버 상반기 해외 매출 첫 1조원 돌파",
-    "url": "https://biz.chosun.com/it-science/ict/2026/08/20/7S23NQSBLZCLDNNLEJYUENKZOY/",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-08-22",
-    "sourceNote": "2026-08-22-1",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "네이버의 2026년 상반기 해외 매출이 처음으로 1조원을 넘었고, Poshmark 성장과 Wallapop 편입이 지역 매출 확대를 이끈 것으로 보인다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "네이버, 11월 말 멤버십 전용 N배송 새벽배송 전환",
     "url": "https://www.etnews.com/20260904000138",
     "category": "general",
@@ -6889,6 +6866,78 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "네이버 2026년 상반기 해외 매출 첫 1조원 돌파",
+    "url": "https://biz.chosun.com/it-science/ict/2026/08/20/7S23NQSBLZCLDNNLEJYUENKZOY/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-22-naver-overseas-revenue",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "global-commerce",
+      "c2c"
+    ],
+    "description": "- 조선비즈 심민관 기자가 2026-08-20 발행한 기사다. 2026-08-22 수집본과 메타데이터를 01-raw/articles/에 보존했다. 수집 당시에는 발췌문만 확보했고, 이번에는 AMP 본문과 공시를 대조했다. [조선비즈 AMP 본문](https://biz.chosun.com/it-science/ict/2026/08/20/7S23NQSBLZCLDNNLEJYUENKZOY/?outpu",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 2026년 상반기 해외 매출 첫 1조원 돌파",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002266",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-22-naver-overseas-revenue",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "global-commerce",
+      "c2c"
+    ],
+    "description": "- 조선비즈 심민관 기자가 2026-08-20 발행한 기사다. 2026-08-22 수집본과 메타데이터를 01-raw/articles/에 보존했다. 수집 당시에는 발췌문만 확보했고, 이번에는 AMP 본문과 공시를 대조했다. [조선비즈 AMP 본문](https://biz.chosun.com/it-science/ict/2026/08/20/7S23NQSBLZCLDNNLEJYUENKZOY/?outpu",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 2026년 상반기 해외 매출 첫 1조원 돌파",
+    "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034577",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-22-naver-overseas-revenue",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "global-commerce",
+      "c2c"
+    ],
+    "description": "- 조선비즈 심민관 기자가 2026-08-20 발행한 기사다. 2026-08-22 수집본과 메타데이터를 01-raw/articles/에 보존했다. 수집 당시에는 발췌문만 확보했고, 이번에는 AMP 본문과 공시를 대조했다. [조선비즈 AMP 본문](https://biz.chosun.com/it-science/ict/2026/08/20/7S23NQSBLZCLDNNLEJYUENKZOY/?outpu",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
   },
   {
     "title": "네이버-브룩필드, 1GW급 AI 팩토리 후속 논의",
