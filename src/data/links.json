@@ -6925,6 +6925,30 @@
   },
   {
     "title": "네이버 2026년 상반기 해외 매출 첫 1조원 돌파",
+    "url": "https://biz.chosun.com/it-science/ict/2026/08/20/7S23NQSBLZCLDNNLEJYUENKZOY/?outputType=amp",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-22-naver-overseas-revenue",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "global-commerce",
+      "c2c"
+    ],
+    "description": "- 조선비즈 심민관 기자가 2026-08-20 발행한 기사다. 2026-08-22 수집본과 메타데이터를 01-raw/articles/에 보존했다. 수집 당시에는 발췌문만 확보했고, 이번에는 AMP 본문과 공시를 대조했다. [조선비즈 AMP 본문](https://biz.chosun.com/it-science/ict/2026/08/20/7S23NQSBLZCLDNNLEJYUENKZOY/?outpu",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 2026년 상반기 해외 매출 첫 1조원 돌파",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002266",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -8818,6 +8842,254 @@
     ]
   },
   {
+    "title": "삼성SDI, 제네시스 GV90에 각형 배터리 공급",
+    "url": "https://v.daum.net/v/5agOzfmjaH?f=p",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-22-sdi-gv90",
+    "tags": [
+      "kr-stocks",
+      "samsung-sdi",
+      "hyundai-motor",
+      "batteries",
+      "robotics"
+    ],
+    "description": "- 조선비즈 정미하 기자의 2026-08-20 기사. 원문과 메타데이터를 2026-08-22에 수집했다. [조선비즈 기사](https://v.daum.net/v/5agOzfmjaH?f=p) - 메타데이터는 01-raw/articles/2026-08-22-sdi-gv90.metadata.json에 보관했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "삼성SDI, 제네시스 GV90에 각형 배터리 공급",
+    "url": "https://www.genesis.com/kr/ko/support/notice/detail/0000000547.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-22-sdi-gv90",
+    "tags": [
+      "kr-stocks",
+      "samsung-sdi",
+      "hyundai-motor",
+      "batteries",
+      "robotics"
+    ],
+    "description": "- 조선비즈 정미하 기자의 2026-08-20 기사. 원문과 메타데이터를 2026-08-22에 수집했다. [조선비즈 기사](https://v.daum.net/v/5agOzfmjaH?f=p) - 메타데이터는 01-raw/articles/2026-08-22-sdi-gv90.metadata.json에 보관했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "삼성SDI, 제네시스 GV90에 각형 배터리 공급",
+    "url": "https://www.hyundaimotorgroup.com/ko/news/genesis-gv90-neolun-gv90-launch",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-22-sdi-gv90",
+    "tags": [
+      "kr-stocks",
+      "samsung-sdi",
+      "hyundai-motor",
+      "batteries",
+      "robotics"
+    ],
+    "description": "- 조선비즈 정미하 기자의 2026-08-20 기사. 원문과 메타데이터를 2026-08-22에 수집했다. [조선비즈 기사](https://v.daum.net/v/5agOzfmjaH?f=p) - 메타데이터는 01-raw/articles/2026-08-22-sdi-gv90.metadata.json에 보관했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "삼성SDI, 제네시스 GV90에 각형 배터리 공급",
+    "url": "https://news.samsungsdi.com/ko/articleView?seq=31",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-22-sdi-gv90",
+    "tags": [
+      "kr-stocks",
+      "samsung-sdi",
+      "hyundai-motor",
+      "batteries",
+      "robotics"
+    ],
+    "description": "- 조선비즈 정미하 기자의 2026-08-20 기사. 원문과 메타데이터를 2026-08-22에 수집했다. [조선비즈 기사](https://v.daum.net/v/5agOzfmjaH?f=p) - 메타데이터는 01-raw/articles/2026-08-22-sdi-gv90.metadata.json에 보관했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "삼성SDI, 제네시스 GV90에 각형 배터리 공급",
+    "url": "https://news.samsungsdi.com/ko/articleView?seq=271",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-22-sdi-gv90",
+    "tags": [
+      "kr-stocks",
+      "samsung-sdi",
+      "hyundai-motor",
+      "batteries",
+      "robotics"
+    ],
+    "description": "- 조선비즈 정미하 기자의 2026-08-20 기사. 원문과 메타데이터를 2026-08-22에 수집했다. [조선비즈 기사](https://v.daum.net/v/5agOzfmjaH?f=p) - 메타데이터는 01-raw/articles/2026-08-22-sdi-gv90.metadata.json에 보관했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "삼성SDI, 제네시스 GV90에 각형 배터리 공급",
+    "url": "https://www.samsungsdi.co.kr/sdi-now/sdi-news/5065.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-22-sdi-gv90",
+    "tags": [
+      "kr-stocks",
+      "samsung-sdi",
+      "hyundai-motor",
+      "batteries",
+      "robotics"
+    ],
+    "description": "- 조선비즈 정미하 기자의 2026-08-20 기사. 원문과 메타데이터를 2026-08-22에 수집했다. [조선비즈 기사](https://v.daum.net/v/5agOzfmjaH?f=p) - 메타데이터는 01-raw/articles/2026-08-22-sdi-gv90.metadata.json에 보관했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "삼성SDI, 제네시스 GV90에 각형 배터리 공급",
+    "url": "https://www.hyundaimotorgroup.com/ko/news/human-centric-ai-robotics-ecosystem-strategy",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-22-sdi-gv90",
+    "tags": [
+      "kr-stocks",
+      "samsung-sdi",
+      "hyundai-motor",
+      "batteries",
+      "robotics"
+    ],
+    "description": "- 조선비즈 정미하 기자의 2026-08-20 기사. 원문과 메타데이터를 2026-08-22에 수집했다. [조선비즈 기사](https://v.daum.net/v/5agOzfmjaH?f=p) - 메타데이터는 01-raw/articles/2026-08-22-sdi-gv90.metadata.json에 보관했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "삼성SDI, 제네시스 GV90에 각형 배터리 공급",
+    "url": "https://www.hyundaimotorgroup.com/ko/news/genesis-gv90-neolun-first-reveal",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-22-sdi-gv90",
+    "tags": [
+      "kr-stocks",
+      "samsung-sdi",
+      "hyundai-motor",
+      "batteries",
+      "robotics"
+    ],
+    "description": "- 조선비즈 정미하 기자의 2026-08-20 기사. 원문과 메타데이터를 2026-08-22에 수집했다. [조선비즈 기사](https://v.daum.net/v/5agOzfmjaH?f=p) - 메타데이터는 01-raw/articles/2026-08-22-sdi-gv90.metadata.json에 보관했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
     "title": "삼성SDI, 주피터파워에 ESS용 LFP 배터리 16GWh 공급",
     "url": "https://www.thelec.kr/news/articleView.html?idxno=65454",
     "category": "investing",
@@ -9755,41 +10027,6 @@
         "sector": "semiconductors"
       }
     ]
-  },
-  {
-    "title": "이재용·정의선 협력 본격화… 삼성SDI 배터리, “GV90부터 로봇까지”",
-    "url": "https://v.daum.net/v/5agOzfmjaH?f=p",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-08-22",
-    "sourceNote": "2026-08-22-sdi-gv90",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "현대차그룹과 삼성SDI의 배터리 협력이 본격화되어 제네시스 플래그십 전기 SUV 'GV90'에 삼성SDI 각형 배터리가 탑재되었으며, 향후 보스턴다이내믹스 휴머노이드 로봇 등을 위한 전고체 배터리 개발로 협력 범위가 확대되고 있습니다.",
-    "companies": [
-      {
-        "id": "hyundai-motor",
-        "label": "현대차",
-        "ticker": "005380",
-        "sector": "automotive"
-      },
-      {
-        "id": "kia",
-        "label": "기아",
-        "ticker": "000270",
-        "sector": "automotive"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "전고체 배터리 경쟁, 성능보다 양산 역량으로 이동",
@@ -12844,6 +13081,12 @@
     "description": "- 2026-08-16 수집한 기사 캡처다. 수집본에는 제목과 소개글이 남아 있으며, 단축 URL에서 기사 전문과 발행처를 확인하기 어려웠다. 원본과 메타데이터는 각각 01-raw/articles/2026-08-16-lg.md, 01-raw/articles/2026-08-16-lg.metadata.json에 보존했다. [수집 기사 링크](https://naver.me/xTy5QkqP)",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-electronics",
         "label": "LG전자",
         "ticker": "066570",
@@ -12868,6 +13111,12 @@
     ],
     "description": "- 2026-08-16 수집한 기사 캡처다. 수집본에는 제목과 소개글이 남아 있으며, 단축 URL에서 기사 전문과 발행처를 확인하기 어려웠다. 원본과 메타데이터는 각각 01-raw/articles/2026-08-16-lg.md, 01-raw/articles/2026-08-16-lg.metadata.json에 보존했다. [수집 기사 링크](https://naver.me/xTy5QkqP)",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-electronics",
         "label": "LG전자",
@@ -12894,6 +13143,12 @@
     "description": "- 2026-08-16 수집한 기사 캡처다. 수집본에는 제목과 소개글이 남아 있으며, 단축 URL에서 기사 전문과 발행처를 확인하기 어려웠다. 원본과 메타데이터는 각각 01-raw/articles/2026-08-16-lg.md, 01-raw/articles/2026-08-16-lg.metadata.json에 보존했다. [수집 기사 링크](https://naver.me/xTy5QkqP)",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-electronics",
         "label": "LG전자",
         "ticker": "066570",
@@ -12918,6 +13173,12 @@
     ],
     "description": "- 2026-08-16 수집한 기사 캡처다. 수집본에는 제목과 소개글이 남아 있으며, 단축 URL에서 기사 전문과 발행처를 확인하기 어려웠다. 원본과 메타데이터는 각각 01-raw/articles/2026-08-16-lg.md, 01-raw/articles/2026-08-16-lg.metadata.json에 보존했다. [수집 기사 링크](https://naver.me/xTy5QkqP)",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-electronics",
         "label": "LG전자",
