@@ -12679,12 +12679,6 @@
     "description": "- 2026-08-16 수집한 기사 캡처다. 수집본에는 제목과 소개글이 남아 있으며, 단축 URL에서 기사 전문과 발행처를 확인하기 어려웠다. 원본과 메타데이터는 각각 01-raw/articles/2026-08-16-lg.md, 01-raw/articles/2026-08-16-lg.metadata.json에 보존했다. [수집 기사 링크](https://naver.me/xTy5QkqP)",
     "companies": [
       {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
         "id": "lg-electronics",
         "label": "LG전자",
         "ticker": "066570",
@@ -12709,12 +12703,6 @@
     ],
     "description": "- 2026-08-16 수집한 기사 캡처다. 수집본에는 제목과 소개글이 남아 있으며, 단축 URL에서 기사 전문과 발행처를 확인하기 어려웠다. 원본과 메타데이터는 각각 01-raw/articles/2026-08-16-lg.md, 01-raw/articles/2026-08-16-lg.metadata.json에 보존했다. [수집 기사 링크](https://naver.me/xTy5QkqP)",
     "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
       {
         "id": "lg-electronics",
         "label": "LG전자",
@@ -12741,12 +12729,6 @@
     "description": "- 2026-08-16 수집한 기사 캡처다. 수집본에는 제목과 소개글이 남아 있으며, 단축 URL에서 기사 전문과 발행처를 확인하기 어려웠다. 원본과 메타데이터는 각각 01-raw/articles/2026-08-16-lg.md, 01-raw/articles/2026-08-16-lg.metadata.json에 보존했다. [수집 기사 링크](https://naver.me/xTy5QkqP)",
     "companies": [
       {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
         "id": "lg-electronics",
         "label": "LG전자",
         "ticker": "066570",
@@ -12771,12 +12753,6 @@
     ],
     "description": "- 2026-08-16 수집한 기사 캡처다. 수집본에는 제목과 소개글이 남아 있으며, 단축 URL에서 기사 전문과 발행처를 확인하기 어려웠다. 원본과 메타데이터는 각각 01-raw/articles/2026-08-16-lg.md, 01-raw/articles/2026-08-16-lg.metadata.json에 보존했다. [수집 기사 링크](https://naver.me/xTy5QkqP)",
     "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
       {
         "id": "lg-electronics",
         "label": "LG전자",
