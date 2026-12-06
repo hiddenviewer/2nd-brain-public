@@ -4451,22 +4451,6 @@
     "captureRepair": {}
   },
   {
-    "title": "아이패드OS 27, 활성 앱 표시·상시 메뉴바 도입으로 Mac형 사용성 강화",
-    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=694780",
-    "category": "apple",
-    "categoryLabel": "Apple",
-    "status": "pending",
-    "updated": "2026-08-23",
-    "sourceNote": "2026-08-23-os-27-mac",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "애플이 iPadOS 27에서 상태바 활성 앱 표시, 상시 메뉴바 설정, 파일 전송 및 시스템 반응 속도 대폭 개선(최대 5배)을 적용해 Mac과 유사한 데스크톱급 생산성 및 멀티태스킹 사용성을 강화했습니다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "애플 M6 MacBook Pro 올가을 출시…주목할 업그레이드 3가지",
     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=697938",
     "category": "apple",
@@ -4697,6 +4681,125 @@
     "description": "Homebrew v7은 지원 macOS 범위를 조정하고 Intel Mac 지원을 단계적으로 축소하며, 공식 GUI 앱과 취약점 검사 기능을 추가할 예정입니다.",
     "companies": [],
     "captureRepair": {}
+  },
+  {
+    "title": "iPadOS 27의 활성 앱 표시와 상시 메뉴 막대",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=694780",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-os-27-mac",
+    "tags": [
+      "apple",
+      "ipados",
+      "multitasking",
+      "keyboard"
+    ],
+    "description": "- 2026-08-23에 수집한 디지털투데이 기사 캡처다. 기사 원문에 직접 접근할 수 없어 발행일은 확인하지 못했다. 캡처가 인용한 Ryan Christoffel의 2026-08-21 iPadOS 27 베타 사용기와 Apple 공식 문서를 대조했다. [디지털투데이 기사](https://www.digitaltoday.co.kr/news/articleView.html?idxno=694780),",
+    "companies": []
+  },
+  {
+    "title": "iPadOS 27의 활성 앱 표시와 상시 메뉴 막대",
+    "url": "https://9to5mac.com/2026/08/21/ipados-27-adds-three-features-to-make-ipad-more-like-the-mac/",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-os-27-mac",
+    "tags": [
+      "apple",
+      "ipados",
+      "multitasking",
+      "keyboard"
+    ],
+    "description": "- 2026-08-23에 수집한 디지털투데이 기사 캡처다. 기사 원문에 직접 접근할 수 없어 발행일은 확인하지 못했다. 캡처가 인용한 Ryan Christoffel의 2026-08-21 iPadOS 27 베타 사용기와 Apple 공식 문서를 대조했다. [디지털투데이 기사](https://www.digitaltoday.co.kr/news/articleView.html?idxno=694780),",
+    "companies": []
+  },
+  {
+    "title": "iPadOS 27의 활성 앱 표시와 상시 메뉴 막대",
+    "url": "https://support.apple.com/en-am/102393",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-os-27-mac",
+    "tags": [
+      "apple",
+      "ipados",
+      "multitasking",
+      "keyboard"
+    ],
+    "description": "- 2026-08-23에 수집한 디지털투데이 기사 캡처다. 기사 원문에 직접 접근할 수 없어 발행일은 확인하지 못했다. 캡처가 인용한 Ryan Christoffel의 2026-08-21 iPadOS 27 베타 사용기와 Apple 공식 문서를 대조했다. [디지털투데이 기사](https://www.digitaltoday.co.kr/news/articleView.html?idxno=694780),",
+    "companies": []
+  },
+  {
+    "title": "iPadOS 27의 활성 앱 표시와 상시 메뉴 막대",
+    "url": "https://support.apple.com/en-euro/guide/ipad/ipadb4ede9db/26/ipados/26",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-os-27-mac",
+    "tags": [
+      "apple",
+      "ipados",
+      "multitasking",
+      "keyboard"
+    ],
+    "description": "- 2026-08-23에 수집한 디지털투데이 기사 캡처다. 기사 원문에 직접 접근할 수 없어 발행일은 확인하지 못했다. 캡처가 인용한 Ryan Christoffel의 2026-08-21 iPadOS 27 베타 사용기와 Apple 공식 문서를 대조했다. [디지털투데이 기사](https://www.digitaltoday.co.kr/news/articleView.html?idxno=694780),",
+    "companies": []
+  },
+  {
+    "title": "iPadOS 27의 활성 앱 표시와 상시 메뉴 막대",
+    "url": "https://support.apple.com/en-euro/guide/ipad/ipadb4ede9db/27/ipados/27",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-os-27-mac",
+    "tags": [
+      "apple",
+      "ipados",
+      "multitasking",
+      "keyboard"
+    ],
+    "description": "- 2026-08-23에 수집한 디지털투데이 기사 캡처다. 기사 원문에 직접 접근할 수 없어 발행일은 확인하지 못했다. 캡처가 인용한 Ryan Christoffel의 2026-08-21 iPadOS 27 베타 사용기와 Apple 공식 문서를 대조했다. [디지털투데이 기사](https://www.digitaltoday.co.kr/news/articleView.html?idxno=694780),",
+    "companies": []
+  },
+  {
+    "title": "iPadOS 27의 활성 앱 표시와 상시 메뉴 막대",
+    "url": "https://www.apple.com/os/ipados/",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-os-27-mac",
+    "tags": [
+      "apple",
+      "ipados",
+      "multitasking",
+      "keyboard"
+    ],
+    "description": "- 2026-08-23에 수집한 디지털투데이 기사 캡처다. 기사 원문에 직접 접근할 수 없어 발행일은 확인하지 못했다. 캡처가 인용한 Ryan Christoffel의 2026-08-21 iPadOS 27 베타 사용기와 Apple 공식 문서를 대조했다. [디지털투데이 기사](https://www.digitaltoday.co.kr/news/articleView.html?idxno=694780),",
+    "companies": []
+  },
+  {
+    "title": "iPadOS 27의 활성 앱 표시와 상시 메뉴 막대",
+    "url": "https://support.apple.com/en-us/100100",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-os-27-mac",
+    "tags": [
+      "apple",
+      "ipados",
+      "multitasking",
+      "keyboard"
+    ],
+    "description": "- 2026-08-23에 수집한 디지털투데이 기사 캡처다. 기사 원문에 직접 접근할 수 없어 발행일은 확인하지 못했다. 캡처가 인용한 Ryan Christoffel의 2026-08-21 iPadOS 27 베타 사용기와 Apple 공식 문서를 대조했다. [디지털투데이 기사](https://www.digitaltoday.co.kr/news/articleView.html?idxno=694780),",
+    "companies": []
   },
   {
     "title": "LG에너지솔루션, 북미 리튬 조달과 ESS 생산망 강화",
