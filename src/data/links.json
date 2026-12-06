@@ -12683,14 +12683,15 @@
     "url": "https://biz.chosun.com/industry/company/2026/08/21/TJ7ODBTVXVHK5CGFUCHML7CV7M/",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-08-23",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-08-23-lg",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "lg-energy-solution",
+      "batteries"
     ],
-    "description": "LG에너지솔루션이 미국 정부와 주요 방위산업체로부터 무인 무기 체계용 배터리 공급 요청을 받고 검토 중인 것으로 전해졌다.",
+    "description": "- 조선비즈 정미하 기자의 2026-08-21 기사다. 2026-08-23 캡처와 메타데이터를 보관했다. [조선비즈 기사](https://biz.chosun.com/industry/company/2026/08/21/TJ7ODBTVXVHK5CGFUCHML7CV7M/)",
     "companies": [
       {
         "id": "lg-corp",
@@ -12704,8 +12705,36 @@
         "ticker": "373220",
         "sector": "batteries"
       }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션, 미국 방산 배터리 공급 제안 검토",
+    "url": "https://bloomberg.com/news/articles/2026-08-18/south-korea-s-lg-energy-in-talks-with-us-for-drone-batteries",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-lg",
+    "tags": [
+      "kr-stocks",
+      "lg-energy-solution",
+      "batteries"
     ],
-    "captureRepair": {}
+    "description": "- 조선비즈 정미하 기자의 2026-08-21 기사다. 2026-08-23 캡처와 메타데이터를 보관했다. [조선비즈 기사](https://biz.chosun.com/industry/company/2026/08/21/TJ7ODBTVXVHK5CGFUCHML7CV7M/)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "LG에너지솔루션, 벤츠용 46100 원통형 배터리 공급 추진",
