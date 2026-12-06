@@ -712,7 +712,14 @@
       "article"
     ],
     "description": "Anthropic이 여러 AI 작업 세션을 병렬 조율하고 프로젝트 맥락을 장기 기억하는 Claude Code Projects를 베타로 공개했다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ],
     "captureRepair": {}
   },
   {
@@ -729,6 +736,12 @@
     ],
     "description": "앤트로픽이 전작 대비 API 가격을 최대 90% 낮추고 컨텍스트 창을 100만 토큰으로 확대한 경량 고성능 모델 'Claude Haiku 5.5'를 출시했습니다.",
     "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
       {
         "id": "goldman-sachs",
         "label": "Goldman Sachs",
@@ -751,7 +764,14 @@
       "article"
     ],
     "description": "Claude Code의 실험 기능 Code Mode는 여러 도구를 JavaScript로 연결하고 중간 결과를 내부 처리해 모델 호출과 토큰 사용을 줄이는 방식이다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ],
     "captureRepair": {}
   },
   {
@@ -767,7 +787,14 @@
       "article"
     ],
     "description": "앤트로픽이 계약 검토·법률 조사·규제 추적을 지원하는 Artifacts 갤러리를 공개했다. 법무팀의 초기 검토와 협업을 돕고 최종 판단은 변호사가 맡는다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ],
     "captureRepair": {}
   },
   {
@@ -784,6 +811,12 @@
     ],
     "description": "앤트로픽이 MCP를 통해 업무 절차와 조직별 지침을 제공하는 Skills 기능을 공개 베타로 출시했다고 AI타임스가 보도했다. 장시간 작업 위임과 사용자 정보·승인 요청 기능도 함께 확장했다.",
     "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
       {
         "id": "sk-inc",
         "label": "SK",
@@ -847,7 +880,14 @@
       "article"
     ],
     "description": "Anthropic이 Claude를 활용해 AI 에이전트가 다음 세션을 위해 무엇을 기억하고, 누적된 기억을 어떻게 정리 및 교정할지 실험한 내용을 다룬 GeekNews 아티클입니다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ],
     "captureRepair": {}
   },
   {
@@ -863,7 +903,14 @@
       "article"
     ],
     "description": "구글이 일상적인 코딩과 에이전틱 워크플로우의 신속한 실행에 최적화된 빠르고 비용 효율적인 모델인 Gemini 4 Hydrogen을 출시했습니다. 단독 활용은 물론 Google Antigravity의 Orchestrator를 통해 Gemini 4 Carbon 및 Argon과 결합한 멀티 모델 협업 환경에서도 고효율 실행 엔진 역할을 수행합니다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ],
     "captureRepair": {}
   },
   {
@@ -995,6 +1042,12 @@
     ],
     "description": "오픈AI의 최신 모델 'GPT-6 Astra (Max)'가 대표적인 블라인드 벤치마크 '코드 아레나: 웹개발' 부문에서 1797점을 기록하며 앤트로픽의 'Claude Fable 5.1'을 제치고 사상 처음으로 코딩 전문 분야 정상에 올랐습니다.",
     "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
       {
         "id": "astk",
         "label": "아스트",
@@ -1312,7 +1365,14 @@
       "article"
     ],
     "description": "앤트로픽이 공개한 클로드 페이블 5.1은 기본 API 단가는 유지하되 캐시 읽기 비용을 75% 인하하여 에이전트 총비용을 최대 45% 절감하고, 불필요한 Opus 폴백 완화, 고객 클라우드 저장 기반 EFS 도입, 간결해진 글쓰기 스타일 등 실무 에이전트 워크플로 개선에 집중했습니다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ],
     "captureRepair": {}
   },
   {
@@ -1535,7 +1595,14 @@
       "article"
     ],
     "description": "a16z의 AI 앱 매출 순위를 통해 업무 자동화·제작 도구 중심의 실제 결제 트렌드를 분석하고, 앤트로픽의 초저비용 경량 모델 Claude Haiku 5.5 출시 및 OpenAI의 자율 에이전트 'dots' 전략과 제품 메이커를 위한 인사이트를 정리한 글입니다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ],
     "captureRepair": {}
   },
   {
@@ -1763,7 +1830,14 @@
       "prototyping"
     ],
     "description": "Anthropic Labs의 Claude Design 공식 발표 메모다. 2차 기사 해석이 아니라 1차 출처 기준으로, 이 도구가 research preview 단계의 시각 제작 표면이며 Claude Code handoff와 팀 디자인 시스템 반영을 제품 메시지의 핵심으로 둔다는 점을 확인할 수 있다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Anthropic, Claude Code 장애 원인 3건과 재발 방지책 공개",
@@ -1780,7 +1854,14 @@
       "reliability"
     ],
     "description": "News.Hada 요약 메모다. Anthropic이 최근 Claude Code 품질 저하를 일으킨 세 가지 운영 변경을 설명하고, 2026년 4월 20일까지 모두 수정했다고 밝힌 사건 정리다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Anthropic, Claude Code에 Artifacts 베타 도입",
@@ -1797,7 +1878,14 @@
       "collaboration"
     ],
     "description": "AI타임스의 Anthropic Claude Code Artifacts 베타 도입 기사 메모다. Claude Code 세션의 작업 상태와 산출물을 실시간 웹 페이지로 만들고, 같은 링크에서 팀원이 최신 상태를 확인할 수 있다는 협업 기능 신호를 담고 있다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Anthropic, Claude Cowork 모바일 및 웹 베타 출시",
@@ -1815,7 +1903,14 @@
       "automation"
     ],
     "description": "AI타임스의 Anthropic Claude Cowork 모바일 및 웹 베타 출시 기사 요약 메모다. 핵심은 Cowork가 데스크톱 전용 실행면에서 모바일·웹 제어면과 서버 기반 백그라운드 실행으로 넓어졌다는 점이다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Anthropic, Claude Opus 5 출시 및 주요 포지셔닝",
@@ -1833,7 +1928,14 @@
       "model-routing"
     ],
     "description": "GeekNews에 공유된 Anthropic Claude Opus 5 출시 메모다. 본문은 2026년 7월 24일 공개된 Opus 티어 모델을 Fable 5급 지능에 근접하면서 더 낮은 가격과 완화된 데이터 보관 조건을 제공하는 선택지로 정리한다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Anthropic, Slack 협업 에이전트 'Claude Tag' 공개",
@@ -1851,7 +1953,14 @@
       "collaboration"
     ],
     "description": "GeekNews의 Anthropic Claude Tag 공개 메모를 정리한 source다. 핵심은 Claude가 Slack 채널에서 @Claude 태그로 호출되는 협업형 에이전트가 되고, 채널 맥락, 공유 메모리, 도구 권한을 기반으로 백그라운드 작업을 수행한다는 점이다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Anthropic의 신뢰할 수 있는 AI 에이전트 설계 원칙",
@@ -1868,7 +1977,14 @@
       "anthropic"
     ],
     "description": "Anthropic의 에이전트 신뢰성 원칙을 요약한 2차 메모다. 에이전트 위험을 모델 자체보다 Model, Harness, Tools, Environment를 함께 설계해야 다룰 수 있다는 관점을 정리한다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Anthropic의 Claude Fable 5 프롬프팅 가이드",
@@ -1886,7 +2002,14 @@
       "harness"
     ],
     "description": "Anthropic이 Claude Fable 5 출시와 함께 공개한 프롬프팅 가이드를 한국어로 정리한 article 캡처다. 핵심은 더 강한 장기 자율 모델에는 이전 모델용 장황한 가드레일을 그대로 이식하지 말고, 프롬프트와 실행 하네스를 함께 재설계해야 한다는 주장이다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Anthropic의 Claude Opus 4.7 정식 출시 메모",
@@ -1905,7 +2028,14 @@
       "agents"
     ],
     "description": "AI타임스의 Claude Opus 4.7 출시 기사 요약 메모다. Anthropic이 기업용 코딩과 에이전트 작업을 겨냥해 새 플래그십 모델을 내놓았다는 점, 그리고 성능뿐 아니라 effort, task budgets, 자체 검증, 비용 통제 같은 운영 기능을 함께 강조했다는 점이 핵심이다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "API 예산별 LLM 성능·가격 비교 도구",
@@ -2086,6 +2216,12 @@
     "description": "Anthropic 지원 센터의 기능과 기술 컬렉션을 정리한 source다. 개별 기능 설명보다, Claude의 제품 표면이 Skills, Cowork, Office 연동, Claude Design까지 하나의 작업 환경으로 묶여 제시된다는 점이 중요하다.",
     "companies": [
       {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
         "id": "sk-inc",
         "label": "SK",
         "ticker": "034730",
@@ -2108,7 +2244,14 @@
       "orchestration"
     ],
     "description": "Anthropic의 Advisor Strategy를 정리한 2차 메모다. 저비용 executor가 실제 작업과 tool 사용을 계속 담당하고, 고성능 Opus 계열 advisor는 복잡한 판단이 필요한 순간에만 짧게 개입하는 비대칭 실행 패턴을 설명한다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Claude Code 개발자 Boris Cherny, \"프롬프트 대신 루프를 작성한다\"는 X 메모",
@@ -2438,7 +2581,14 @@
       "prototyping"
     ],
     "description": "AI타임스의 Claude Design 공개 기사 요약 메모다. 같은 이벤트의 1차 출처는 [[2026-04-18-anthropic-labs-claude-design|Anthropic Labs Claude Design 연구 프리뷰 원문 메모]]이며, 이 문서는 2차 기사 해석과 시장 반응을 함께 담은 보조 맥락으로 본다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Claude Design이 제기한 디자인 도구의 방향 전환",
@@ -2473,7 +2623,14 @@
       "safety"
     ],
     "description": "Anthropic이 일반 사용자용 Claude Fable 5와 사이버 방어·인프라 제공업체용 Claude Mythos 5를 출시했다는 기사 메모다. 본문은 두 모델을 같은 Mythos급 기반 모델로 설명하면서, 일반 공개 모델에는 보수적 안전장치와 일부 요청의 Claude Opus 4.8 우회 응답을 적용한다고 정리한다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Claude Fable 5 출시 및 주요 특징 분석",
@@ -2491,7 +2648,14 @@
       "safety"
     ],
     "description": "Tistory 글이 Claude Fable 5를 일반 공개된 Mythos-class 모델로 소개하며, 코딩 성능, 긴 컨텍스트, 상시 적응형 추론, 가격, 안전 필터와 데이터 보관 조건을 정리한 2차 기사 메모다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Claude Opus 4.7 출시 임박 보도와 AI 디자인 도구 관측",
@@ -2508,7 +2672,14 @@
       "design-tools"
     ],
     "description": "Superseded in part by [[2026-04-17-anthropic-claude-opus-4-7|Anthropic의 Claude Opus 4.7 정식 출시 메모]] and [[2026-04-18-claude-design|Claude Design 연구 프리뷰 공개 메모]]. 이 문서는 출시 전 관측과 시장 기대를 기록한 메모로 남겨 둔다. AI타임스 보도를 요약한 링크 메모다. A",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Claude Opus 5.5 vs GPT-6 Luna 비교: 벤치마크, 가격, 속도 분석",
@@ -2720,6 +2891,22 @@
     ]
   },
   {
+    "title": "Example Domain의 용도",
+    "url": "https://example.com/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "pending",
+    "updated": "2026-12-06",
+    "sourceNote": "2026-12-06-example-domain",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "Example Domain은 별도 허가 없이 문서 예시에 사용할 수 있는 도메인이다.",
+    "companies": [],
+    "captureRepair": {}
+  },
+  {
     "title": "Figma 디자인 에이전트 공개",
     "url": "https://news.hada.io/topic?id=29906",
     "category": "ai",
@@ -2878,7 +3065,14 @@
       "article"
     ],
     "description": "Google이 에이전트 기반 개발 플랫폼 Antigravity 2.29 버전을 배포하며 개편된 UI, Gemini Live 기반 음성 대화 기능, 그리고 Google AI Pro 및 Ultra 구독자용 클라우드 기반 원격 에이전트 기능을 도입했다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ],
     "captureRepair": {}
   },
   {
@@ -2898,7 +3092,14 @@
       "agents"
     ],
     "description": "News.Hada에 올라온 Google I/O 2026 키노트 요약 메모다. Gemini Omni, Gemini 3.5 Flash, Google Search의 에이전트형 UI, 개인 브리핑·백그라운드 에이전트, 스마트 안경, SynthID, Gemini for Science 등을 12개 발표로 정리한다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Google Labs의 AI 기반 UI 디자인 도구 Google Stitch 및 SDK/MCP 출시 분석",
@@ -3020,6 +3221,12 @@
     ],
     "description": "외부 프레임워크나 SDK 없이 순수 Python 약 300줄로 AI 코딩 에이전트(하네스)를 바닥부터 구현하며 작동 원리를 배우는 16장 구성의 입문서 및 이에 대한 커뮤니티 논의 요약.",
     "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
       {
         "id": "sk-inc",
         "label": "SK",
@@ -3321,35 +3528,6 @@
       "article"
     ],
     "description": "LG전자가 에어컨트롤콘셉트와 장기 공급 본계약을 체결하고 미국·캐나다 AI 데이터센터에 칠러 등 냉각 솔루션을 순차 공급한다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-electronics",
-        "label": "LG전자",
-        "ticker": "066570",
-        "sector": "electronics"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
-    "title": "LG전자, 브라질 新공장 가동…글로벌사우스 공략 강화",
-    "url": "https://naver.me/xTy5QkqP",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-08-16",
-    "sourceNote": "2026-08-16-lg",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "LG전자가 중남미 최대 내수 시장인 브라질에 AI·로봇·디지털트윈 기반의 신규 가전 공장을 가동하며 글로벌 사우스 시장 공략을 본격화합니다.",
     "companies": [
       {
         "id": "lg-corp",
@@ -3673,7 +3851,14 @@
       "coding-agents"
     ],
     "description": "Yozm IT의 Anthropic Opus 4.8 출시와 Claude Code workflow 업데이트 분석 메모다. 모델 성능 자체보다 Honesty 개선, 코딩·에이전트 벤치마크, Claude Code의 Dynamic Workflows가 GPT-5.5·Codex와의 경쟁 구도에 어떤 의미를 갖는지를 다룬다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Orca vs. Paseo vs. 순정: 에이전트 관리 도구 비교",
@@ -3753,7 +3938,14 @@
       "codemode"
     ],
     "description": "PyTorchKR 포럼에 공유된 Pydantic AI Harness 소개 메모다. Pydantic AI Harness는 Pydantic AI 에이전트에 재사용 가능한 기능 블록을 붙이기 위한 공식 capability 라이브러리로 소개되며, 현재 핵심 예시는 CodeMode다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "REA·Open WebUI와 AI 활용 경험의 격차",
@@ -4454,6 +4646,18 @@
         "label": "HD현대마린엔진",
         "ticker": "071970",
         "sector": "ship-engine"
+      },
+      {
+        "id": "hd-hyundai-marine-solution",
+        "label": "HD현대마린솔루션",
+        "ticker": "443060",
+        "sector": "marine-services"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
       }
     ],
     "captureRepair": {}
@@ -5674,6 +5878,12 @@
     "description": "SK이노베이션 E&S가 호주 바로사 가스전과 다윈 액화 터미널을 연결해 호르무즈 해협을 거치지 않는 연간 130만 톤 규모의 LNG 공급망을 본격 가동하며 중동 리스크 회피와 국내 자원안보 강화에 나섰습니다.",
     "companies": [
       {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
         "id": "sk-inc",
         "label": "SK",
         "ticker": "034730",
@@ -5802,6 +6012,12 @@
         "label": "HD현대일렉트릭",
         "ticker": "267260",
         "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
       }
     ],
     "captureRepair": {}
@@ -6444,7 +6660,14 @@
       "article"
     ],
     "description": "구글이 AI 디자인 도구 Stitch를 확장해, 소프트웨어 출시 이후에도 운영 데이터를 분석하며 보안·성능·UX 개선을 반복 수행하는 장기 실행형 에이전트 Stitch Loop를 공개했다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ],
     "captureRepair": {}
   },
   {
@@ -7028,6 +7251,37 @@
         "label": "Goldman Sachs",
         "ticker": "GS",
         "sector": "global investment banking"
+      },
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ]
+  },
+  {
+    "title": "대한항공·아시아나 12월 통합 후 노선·마일리지 운영 변화",
+    "url": "https://haninpost.com/archives/130723",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-11-30",
+    "sourceNote": "2026-08-16-korean-air-asiana-route-mileage-integration",
+    "tags": [
+      "kr-stocks",
+      "korean-air",
+      "asiana",
+      "airlines",
+      "merger"
+    ],
+    "description": "- 2026-08-16 한인포스트의 연합뉴스 협약 기사다. 원본 캡처와 수집 메타데이터는 01-raw/articles/2026-08-16-12.md와 01-raw/articles/2026-08-16-12.metadata.json에 보관했다. [한인포스트 기사](https://haninpost.com/archives/130723)",
+    "companies": [
+      {
+        "id": "asiana-airlines",
+        "label": "아시아나항공",
+        "ticker": "020560",
+        "sector": "airline"
       },
       {
         "id": "korean-air",
@@ -8944,7 +9198,14 @@
       "article"
     ],
     "description": "제공된 추출문에는 기사 본문이 거의 없어, 앤트로픽 IPO가 어떤 종목의 하락 위험으로 연결되는지 판단할 수 없습니다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ],
     "captureRepair": {}
   },
   {
@@ -10579,6 +10840,12 @@
         "sector": "ship-engine"
       },
       {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
         "id": "samsung-heavy-industries",
         "label": "삼성중공업",
         "ticker": "010140",
@@ -11130,6 +11397,12 @@
         "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
       },
       {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
         "id": "hyosung-heavy-industries",
         "label": "효성중공업",
         "ticker": "298040",
@@ -11501,6 +11774,18 @@
     "description": "HD현대마린솔루션이 약 3315억원에 골텐스 지분 100%를 인수하는 계약을 체결했다. 글로벌 정비망과 멀티 브랜드 엔진 정비 역량을 확보해 애프터마켓과 육상 발전사업을 강화할 계획이다.",
     "companies": [
       {
+        "id": "hd-hyundai-marine-solution",
+        "label": "HD현대마린솔루션",
+        "ticker": "443060",
+        "sector": "marine-services"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
         "id": "hims",
         "label": "힘스",
         "ticker": "238490",
@@ -11528,6 +11813,12 @@
         "label": "한화엔진",
         "ticker": "082740",
         "sector": "ship-engine"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
       },
       {
         "id": "hims",
@@ -12371,6 +12662,130 @@
     "captureRepair": {}
   },
   {
+    "title": "LG전자 브라질 파라나 냉장고 공장 가동",
+    "url": "https://naver.me/xTy5QkqP",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-16-lg",
+    "tags": [
+      "kr-stocks",
+      "lg-electronics",
+      "home-appliances",
+      "brazil",
+      "smart-factory"
+    ],
+    "description": "- 2026-08-16 수집한 기사 캡처다. 수집본에는 제목과 소개글이 남아 있으며, 단축 URL에서 기사 전문과 발행처를 확인하기 어려웠다. 원본과 메타데이터는 각각 01-raw/articles/2026-08-16-lg.md, 01-raw/articles/2026-08-16-lg.metadata.json에 보존했다. [수집 기사 링크](https://naver.me/xTy5QkqP)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 브라질 파라나 냉장고 공장 가동",
+    "url": "https://lg.co.kr/media/release/30454",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-16-lg",
+    "tags": [
+      "kr-stocks",
+      "lg-electronics",
+      "home-appliances",
+      "brazil",
+      "smart-factory"
+    ],
+    "description": "- 2026-08-16 수집한 기사 캡처다. 수집본에는 제목과 소개글이 남아 있으며, 단축 URL에서 기사 전문과 발행처를 확인하기 어려웠다. 원본과 메타데이터는 각각 01-raw/articles/2026-08-16-lg.md, 01-raw/articles/2026-08-16-lg.metadata.json에 보존했다. [수집 기사 링크](https://naver.me/xTy5QkqP)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 브라질 파라나 냉장고 공장 가동",
+    "url": "https://www.parana.pr.gov.br/aen/Noticia/LG-inaugura-fabrica-bilionaria-de-geladeiras-em-Fazenda-Rio-Grande",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-16-lg",
+    "tags": [
+      "kr-stocks",
+      "lg-electronics",
+      "home-appliances",
+      "brazil",
+      "smart-factory"
+    ],
+    "description": "- 2026-08-16 수집한 기사 캡처다. 수집본에는 제목과 소개글이 남아 있으며, 단축 URL에서 기사 전문과 발행처를 확인하기 어려웠다. 원본과 메타데이터는 각각 01-raw/articles/2026-08-16-lg.md, 01-raw/articles/2026-08-16-lg.metadata.json에 보존했다. [수집 기사 링크](https://naver.me/xTy5QkqP)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 브라질 파라나 냉장고 공장 가동",
+    "url": "https://www.lg.com/br/sobre-a-lg/press-media/lg-inaugura-fabrica-de-geladeiras-no-parana/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-16-lg",
+    "tags": [
+      "kr-stocks",
+      "lg-electronics",
+      "home-appliances",
+      "brazil",
+      "smart-factory"
+    ],
+    "description": "- 2026-08-16 수집한 기사 캡처다. 수집본에는 제목과 소개글이 남아 있으며, 단축 URL에서 기사 전문과 발행처를 확인하기 어려웠다. 원본과 메타데이터는 각각 01-raw/articles/2026-08-16-lg.md, 01-raw/articles/2026-08-16-lg.metadata.json에 보존했다. [수집 기사 링크](https://naver.me/xTy5QkqP)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
     "title": "LG전자 차량 통신제어 모듈, ASIL D 인증 획득",
     "url": "https://www.ajunews.com/view/20261108095944166",
     "category": "investing",
@@ -12888,37 +13303,6 @@
       }
     ],
     "captureRepair": {}
-  },
-  {
-    "title": "대한항공·아시아나 12월 통합 후 노선·마일리지 운영 변화",
-    "url": "https://haninpost.com/archives/130723",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-11-30",
-    "sourceNote": "2026-08-16-korean-air-asiana-route-mileage-integration",
-    "tags": [
-      "kr-stocks",
-      "korean-air",
-      "asiana",
-      "airlines",
-      "merger"
-    ],
-    "description": "- 2026-08-16 한인포스트의 연합뉴스 협약 기사다. 원본 캡처와 수집 메타데이터는 01-raw/articles/2026-08-16-12.md와 01-raw/articles/2026-08-16-12.metadata.json에 보관했다. [한인포스트 기사](https://haninpost.com/archives/130723)",
-    "companies": [
-      {
-        "id": "asiana-airlines",
-        "label": "아시아나항공",
-        "ticker": "020560",
-        "sector": "airline"
-      },
-      {
-        "id": "korean-air",
-        "label": "대한항공",
-        "ticker": "003490",
-        "sector": "airline"
-      }
-    ]
   },
   {
     "title": "대한항공·아시아나항공 통합 앞두고 여객·화물 연계 강화",
