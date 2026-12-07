@@ -23952,47 +23952,6 @@
     ]
   },
   {
-    "title": "포스코홀딩스, 지분 유동화 재원 중 약 2,500억원 연내 자사주 매입·소각 계획",
-    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442583",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-02",
-    "sourceNote": "2026-11-03-2-500",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "포스코홀딩스는 계열사 지분 유동화로 확보한 약 2조5천억원의 10%를 연내 자사주 매입·소각에 활용하고, 나머지는 리튬 사업 투자 등에 배분할 계획이다.",
-    "companies": [
-      {
-        "id": "posco-future-m",
-        "label": "포스코퓨처엠",
-        "ticker": "003670",
-        "sector": "이차전지 양·음극재 및 내화물 제조"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco-international",
-        "label": "포스코인터내셔널",
-        "ticker": "047050",
-        "sector": "상품 중개업 · 종합상사 및 에너지"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "포스코홀딩스, 철강 판매 감소 대응과 2027년 리튬 수익성 개선 추진",
     "url": "http://www.popcornnews.net/news/articleView.html?idxno=138377",
     "category": "investing",
@@ -24020,6 +23979,186 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "포스코홀딩스의 지분 유동화 재원과 2,500억원 자사주 취득 결정",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442583",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-2-500",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "shareholder-returns",
+      "lithium"
+    ],
+    "description": "- 연합인포맥스 주동일 기자가 2026년 11월 2일 3분기 실적 콘퍼런스콜을 보도했다. 기사는 11월 3일 수정됐다. [연합인포맥스 원문](https://news.einfomax.co.kr/news/articleView.html?idxno=4442583)",
+    "companies": [
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스의 지분 유동화 재원과 2,500억원 자사주 취득 결정",
+    "url": "https://newsroom.posco.com/kr/%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%99%80%EB%94%A9%EC%8A%A4-2500%EC%96%B5-%EC%9B%90-%EA%B7%9C%EB%AA%A8-%EC%9E%90%EA%B8%B0%EC%A3%BC%EC%8B%9D-%EC%B7%A8%EB%93%9D-%EA%B2%B0%EC%A0%95%EC%A3%BC/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-2-500",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "shareholder-returns",
+      "lithium"
+    ],
+    "description": "- 연합인포맥스 주동일 기자가 2026년 11월 2일 3분기 실적 콘퍼런스콜을 보도했다. 기사는 11월 3일 수정됐다. [연합인포맥스 원문](https://news.einfomax.co.kr/news/articleView.html?idxno=4442583)",
+    "companies": [
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스의 지분 유동화 재원과 2,500억원 자사주 취득 결정",
+    "url": "https://gongsihub.com/c/dart-20261201000223",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-2-500",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "shareholder-returns",
+      "lithium"
+    ],
+    "description": "- 연합인포맥스 주동일 기자가 2026년 11월 2일 3분기 실적 콘퍼런스콜을 보도했다. 기사는 11월 3일 수정됐다. [연합인포맥스 원문](https://news.einfomax.co.kr/news/articleView.html?idxno=4442583)",
+    "companies": [
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스의 지분 유동화 재원과 2,500억원 자사주 취득 결정",
+    "url": "https://newsroom.posco.com/en/posco-holdings-secures-stake-in-top-tier-australian-lithium-mine-strengthening-competitiveness-in-rechargeable-battery-lithium-supply-chain/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-2-500",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "shareholder-returns",
+      "lithium"
+    ],
+    "description": "- 연합인포맥스 주동일 기자가 2026년 11월 2일 3분기 실적 콘퍼런스콜을 보도했다. 기사는 11월 3일 수정됐다. [연합인포맥스 원문](https://news.einfomax.co.kr/news/articleView.html?idxno=4442583)",
+    "companies": [
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스의 지분 유동화 재원과 2,500억원 자사주 취득 결정",
+    "url": "https://clients3.weblink.com.au/pdf/MIN/03151908.pdf#page=2",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-2-500",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "shareholder-returns",
+      "lithium"
+    ],
+    "description": "- 연합인포맥스 주동일 기자가 2026년 11월 2일 3분기 실적 콘퍼런스콜을 보도했다. 기사는 11월 3일 수정됐다. [연합인포맥스 원문](https://news.einfomax.co.kr/news/articleView.html?idxno=4442583)",
+    "companies": [
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      }
+    ]
   },
   {
     "title": "폴스타 4 출고 대기 장기화…2027년 물량 조기 도입 검토",
