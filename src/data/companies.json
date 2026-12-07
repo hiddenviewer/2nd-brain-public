@@ -43919,7 +43919,7 @@
     "label": "한국전력공사",
     "ticker": "015760",
     "sector": "전기 판매, 송배전 및 발전",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "medium",
     "dartCorpCode": "00159193",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=015760",
@@ -43927,7 +43927,8 @@
       "2026-09-19-70",
       "2026-09-26-offshore-wind-grid-planning",
       "2026-10-09-k-gx-100gw",
-      "2026-10-10-lng"
+      "2026-10-10-lng",
+      "2026-11-15-pf"
     ],
     "aliases": [
       "korea-electric-power-corporation",
