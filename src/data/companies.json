@@ -19024,12 +19024,13 @@
     "label": "㈜GS",
     "ticker": "078930",
     "sector": "지주회사, 에너지·발전, 유통",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "high",
     "dartCorpCode": "00500254",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=078930",
     "sources": [
-      "2026-10-06-gs-100mw-ai"
+      "2026-10-06-gs-100mw-ai",
+      "2026-11-06-gs-ai"
     ],
     "aliases": [
       "gs-holdings",
