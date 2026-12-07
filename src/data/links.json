@@ -10826,18 +10826,21 @@
     "companies": []
   },
   {
-    "title": "기아, EU 규제 대응해 유럽 판매 전기차 현지생산 대폭 확대 추진",
+    "title": "기아의 유럽 판매 전기차 현지생산 확대 검토와 EU 산업가속화법",
     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452419",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-20",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-20-eu",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "kia",
+      "ev",
+      "europe",
+      "industrial-policy"
     ],
-    "description": "기아가 유럽연합(EU)의 산업가속화법(IAA) 등 역내 생산·조달 규제 강화에 대응하기 위해 슬로바키아 공장을 중심으로 유럽 판매용 전기차(EV)의 현지 생산을 대폭 확대하는 전략을 추진하고 있다.",
+    "description": "비즈니스포스트 윤인선 기자의 2026-11-19 기사다. 11월 20일 수집 당시에는 기사 본문이 빠졌고, 발행일과 주요 문단은 발행사 모바일 페이지의 검색 색인에서 확인했다. [발행사 모바일 기사](https://admin.businesspost.co.kr/BP?command=mobile_view&num=452419) · [수집 메타데이터](../../01-raw/articles/2026-",
     "companies": [
       {
         "id": "kia",
@@ -10845,8 +10848,132 @@
         "ticker": "000270",
         "sector": "automotive"
       }
+    ]
+  },
+  {
+    "title": "기아의 유럽 판매 전기차 현지생산 확대 검토와 EU 산업가속화법",
+    "url": "https://admin.businesspost.co.kr/BP?command=mobile_view&num=452419",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-20-eu",
+    "tags": [
+      "kr-stocks",
+      "kia",
+      "ev",
+      "europe",
+      "industrial-policy"
     ],
-    "captureRepair": {}
+    "description": "비즈니스포스트 윤인선 기자의 2026-11-19 기사다. 11월 20일 수집 당시에는 기사 본문이 빠졌고, 발행일과 주요 문단은 발행사 모바일 페이지의 검색 색인에서 확인했다. [발행사 모바일 기사](https://admin.businesspost.co.kr/BP?command=mobile_view&num=452419) · [수집 메타데이터](../../01-raw/articles/2026-",
+    "companies": [
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "기아의 유럽 판매 전기차 현지생산 확대 검토와 EU 산업가속화법",
+    "url": "https://www.kia.com/ie/about-kia/news-and-events/kia-starts-ev2-production-in-slovakia/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-20-eu",
+    "tags": [
+      "kr-stocks",
+      "kia",
+      "ev",
+      "europe",
+      "industrial-policy"
+    ],
+    "description": "비즈니스포스트 윤인선 기자의 2026-11-19 기사다. 11월 20일 수집 당시에는 기사 본문이 빠졌고, 발행일과 주요 문단은 발행사 모바일 페이지의 검색 색인에서 확인했다. [발행사 모바일 기사](https://admin.businesspost.co.kr/BP?command=mobile_view&num=452419) · [수집 메타데이터](../../01-raw/articles/2026-",
+    "companies": [
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "기아의 유럽 판매 전기차 현지생산 확대 검토와 EU 산업가속화법",
+    "url": "https://worldwide.kia.com/en/newsroom/view?id=161982",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-20-eu",
+    "tags": [
+      "kr-stocks",
+      "kia",
+      "ev",
+      "europe",
+      "industrial-policy"
+    ],
+    "description": "비즈니스포스트 윤인선 기자의 2026-11-19 기사다. 11월 20일 수집 당시에는 기사 본문이 빠졌고, 발행일과 주요 문단은 발행사 모바일 페이지의 검색 색인에서 확인했다. [발행사 모바일 기사](https://admin.businesspost.co.kr/BP?command=mobile_view&num=452419) · [수집 메타데이터](../../01-raw/articles/2026-",
+    "companies": [
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "기아의 유럽 판매 전기차 현지생산 확대 검토와 EU 산업가속화법",
+    "url": "https://eur-lex.europa.eu/procedure/EN/2026_68",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-20-eu",
+    "tags": [
+      "kr-stocks",
+      "kia",
+      "ev",
+      "europe",
+      "industrial-policy"
+    ],
+    "description": "비즈니스포스트 윤인선 기자의 2026-11-19 기사다. 11월 20일 수집 당시에는 기사 본문이 빠졌고, 발행일과 주요 문단은 발행사 모바일 페이지의 검색 색인에서 확인했다. [발행사 모바일 기사](https://admin.businesspost.co.kr/BP?command=mobile_view&num=452419) · [수집 메타데이터](../../01-raw/articles/2026-",
+    "companies": [
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "기아의 유럽 판매 전기차 현지생산 확대 검토와 EU 산업가속화법",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-14387-2026-INIT/en/pdf#page=115",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-20-eu",
+    "tags": [
+      "kr-stocks",
+      "kia",
+      "ev",
+      "europe",
+      "industrial-policy"
+    ],
+    "description": "비즈니스포스트 윤인선 기자의 2026-11-19 기사다. 11월 20일 수집 당시에는 기사 본문이 빠졌고, 발행일과 주요 문단은 발행사 모바일 페이지의 검색 색인에서 확인했다. [발행사 모바일 기사](https://admin.businesspost.co.kr/BP?command=mobile_view&num=452419) · [수집 메타데이터](../../01-raw/articles/2026-",
+    "companies": [
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      }
+    ]
   },
   {
     "title": "낙월해상풍력 364.8MW의 준공 과정과 장기 판매 계약",
