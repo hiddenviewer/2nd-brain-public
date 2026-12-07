@@ -8475,33 +8475,129 @@
     ]
   },
   {
-    "title": "대미투자 1호 이르면 이번 주 공개…텍사스 엔시날 발전소·원전 8기·알래스카 LNG 주목",
+    "title": "대미 전략투자 첫 사업과 원전·알래스카 LNG 후속 논의",
     "url": "https://v.daum.net/v/20260913070205410",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-13",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-13-1-8-lng",
     "tags": [
-      "inbox",
-      "article"
+      "us-investment",
+      "power-infrastructure",
+      "gas-power",
+      "nuclear",
+      "lng"
     ],
-    "description": "한국 정부의 2000억 달러 규모 대미 전략투자 첫 사업인 텍사스 엔시날 LNG 복합화력발전소 건설 계획이 이르면 이번 주 공개될 예정이며, 후속 후보로 미국 내 대형 원전 최대 8기 건설과 알래스카 LNG 프로젝트가 함께 거론되고 있습니다.",
+    "description": "2026년 9월 13일 뉴스1은 텍사스 엔시날 가스복합발전소를 대미 전략투자 1호 유력 후보로 보도했다. 10월 1일 한미 양국은 엔시날 사업 추진, 미국 원전 협력 합의, 알래스카 LNG 검토 착수를 발표했다.",
     "companies": [
       {
-        "id": "apr",
-        "label": "에이피알",
-        "ticker": "278470",
-        "sector": "cosmetics-beauty-devices"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
       }
+    ]
+  },
+  {
+    "title": "대미 전략투자 첫 사업과 원전·알래스카 LNG 후속 논의",
+    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172253/view",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-1-8-lng",
+    "tags": [
+      "us-investment",
+      "power-infrastructure",
+      "gas-power",
+      "nuclear",
+      "lng"
     ],
-    "captureRepair": {}
+    "description": "2026년 9월 13일 뉴스1은 텍사스 엔시날 가스복합발전소를 대미 전략투자 1호 유력 후보로 보도했다. 10월 1일 한미 양국은 엔시날 사업 추진, 미국 원전 협력 합의, 알래스카 LNG 검토 착수를 발표했다.",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "대미 전략투자 첫 사업과 원전·알래스카 LNG 후속 논의",
+    "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2026/09-30-2026-231920318",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-1-8-lng",
+    "tags": [
+      "us-investment",
+      "power-infrastructure",
+      "gas-power",
+      "nuclear",
+      "lng"
+    ],
+    "description": "2026년 9월 13일 뉴스1은 텍사스 엔시날 가스복합발전소를 대미 전략투자 1호 유력 후보로 보도했다. 10월 1일 한미 양국은 엔시날 사업 추진, 미국 원전 협력 합의, 알래스카 LNG 검토 착수를 발표했다.",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "대미 전략투자 첫 사업과 원전·알래스카 LNG 후속 논의",
+    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/171196/view",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-1-8-lng",
+    "tags": [
+      "us-investment",
+      "power-infrastructure",
+      "gas-power",
+      "nuclear",
+      "lng"
+    ],
+    "description": "2026년 9월 13일 뉴스1은 텍사스 엔시날 가스복합발전소를 대미 전략투자 1호 유력 후보로 보도했다. 10월 1일 한미 양국은 엔시날 사업 추진, 미국 원전 협력 합의, 알래스카 LNG 검토 착수를 발표했다.",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "대미 전략투자 첫 사업과 원전·알래스카 LNG 후속 논의",
+    "url": "https://info.westinghousenuclear.com/news/u.s.-korea-framework-advances-deployment-of-westinghouse-nuclear-technology-in-the-united-states",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-1-8-lng",
+    "tags": [
+      "us-investment",
+      "power-infrastructure",
+      "gas-power",
+      "nuclear",
+      "lng"
+    ],
+    "description": "2026년 9월 13일 뉴스1은 텍사스 엔시날 가스복합발전소를 대미 전략투자 1호 유력 후보로 보도했다. 10월 1일 한미 양국은 엔시날 사업 추진, 미국 원전 협력 합의, 알래스카 LNG 검토 착수를 발표했다.",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      }
+    ]
   },
   {
     "title": "대한전선, 구리값 상승 속 원재료 매입용 공모채 추진",
