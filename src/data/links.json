@@ -5061,20 +5061,124 @@
     "companies": []
   },
   {
-    "title": "Whiteboard: AI가 만든 코드를 이해하고 검토하는 오픈소스 캔버스",
+    "title": "Whiteboard로 AI가 만든 코드의 구조와 변경 이유 검토하기",
     "url": "https://news.hada.io/topic?id=34245",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-25",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-26-whiteboard-ai",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "code-review",
+      "semantic-diff",
+      "decision-trace"
     ],
-    "description": "Whiteboard는 Claude Code·Codex의 코드 변경을 다이어그램, 의미 기반 diff, 실행 기록으로 살펴보는 데스크톱 앱이다. 코드 작성 이후 사람이 구조와 설계 판단을 이해하고 검토하는 데 집중한다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- GeekNews의 neo가 2026년 9월 25일에 발행한 프로젝트 소개다. 기능과 제약은 2026년 12월 7일 프로젝트 README와 대조했다. [GeekNews 소개](https://news.hada.io/topic?id=34245) · [Whiteboard 저장소](https://github.com/devdotfast/whiteboard#readme)",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Whiteboard로 AI가 만든 코드의 구조와 변경 이유 검토하기",
+    "url": "https://github.com/devdotfast/whiteboard#readme",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-whiteboard-ai",
+    "tags": [
+      "ai-agents",
+      "code-review",
+      "semantic-diff",
+      "decision-trace"
+    ],
+    "description": "- GeekNews의 neo가 2026년 9월 25일에 발행한 프로젝트 소개다. 기능과 제약은 2026년 12월 7일 프로젝트 README와 대조했다. [GeekNews 소개](https://news.hada.io/topic?id=34245) · [Whiteboard 저장소](https://github.com/devdotfast/whiteboard#readme)",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Whiteboard로 AI가 만든 코드의 구조와 변경 이유 검토하기",
+    "url": "https://github.com/devdotfast/whiteboard#diagrams-that-lead-to-code",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-whiteboard-ai",
+    "tags": [
+      "ai-agents",
+      "code-review",
+      "semantic-diff",
+      "decision-trace"
+    ],
+    "description": "- GeekNews의 neo가 2026년 9월 25일에 발행한 프로젝트 소개다. 기능과 제약은 2026년 12월 7일 프로젝트 README와 대조했다. [GeekNews 소개](https://news.hada.io/topic?id=34245) · [Whiteboard 저장소](https://github.com/devdotfast/whiteboard#readme)",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Whiteboard로 AI가 만든 코드의 구조와 변경 이유 검토하기",
+    "url": "https://github.com/devdotfast/whiteboard#semantic-diff-viewer",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-whiteboard-ai",
+    "tags": [
+      "ai-agents",
+      "code-review",
+      "semantic-diff",
+      "decision-trace"
+    ],
+    "description": "- GeekNews의 neo가 2026년 9월 25일에 발행한 프로젝트 소개다. 기능과 제약은 2026년 12월 7일 프로젝트 README와 대조했다. [GeekNews 소개](https://news.hada.io/topic?id=34245) · [Whiteboard 저장소](https://github.com/devdotfast/whiteboard#readme)",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Whiteboard로 AI가 만든 코드의 구조와 변경 이유 검토하기",
+    "url": "https://github.com/devdotfast/whiteboard#known-limitations",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-whiteboard-ai",
+    "tags": [
+      "ai-agents",
+      "code-review",
+      "semantic-diff",
+      "decision-trace"
+    ],
+    "description": "- GeekNews의 neo가 2026년 9월 25일에 발행한 프로젝트 소개다. 기능과 제약은 2026년 12월 7일 프로젝트 README와 대조했다. [GeekNews 소개](https://news.hada.io/topic?id=34245) · [Whiteboard 저장소](https://github.com/devdotfast/whiteboard#readme)",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "Zed 1.0 릴리즈",
