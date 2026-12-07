@@ -1323,6 +1323,43 @@
     ]
   },
   {
+    "title": "GS그룹 동해 AI 데이터센터 첫 100MW 건축허가",
+    "url": "https://n.news.naver.com/article/056/0012267265",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-06-gs-100mw-ai",
+    "tags": [
+      "gs-holdings",
+      "donghae-ai-campus-no-3",
+      "gs-engineering-construction",
+      "ai-infrastructure",
+      "data-center"
+    ],
+    "description": "- 2026-10-06에 수집한 KBS 보도 발췌와 메타데이터를 동해시 발표 전재본 및 GS그룹의 착공 발표와 대조했다. KBS 기사 발행일은 확인이 필요하다. [KBS 기사](https://n.news.naver.com/article/056/0012267265)",
+    "companies": [
+      {
+        "id": "donghae-ai-campus-no-3",
+        "label": "동해에이아이제3캠퍼스",
+        "ticker": "",
+        "sector": "자료 처리업, AI 데이터센터 개발"
+      },
+      {
+        "id": "gs-engineering-construction",
+        "label": "GS건설",
+        "ticker": "006360",
+        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
+      },
+      {
+        "id": "gs-holdings",
+        "label": "㈜GS",
+        "ticker": "078930",
+        "sector": "지주회사, 에너지·발전, 유통"
+      }
+    ]
+  },
+  {
     "title": "LG에너지솔루션·인디고테크, 전기 상용차용 46시리즈 공급 협의",
     "url": "https://v.daum.net/v/20261001093257144?f=p",
     "category": "investing",
@@ -10714,35 +10751,6 @@
         "label": "Goldman Sachs",
         "ticker": "GS",
         "sector": "global investment banking"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
-    "title": "동해시, GS그룹 첫 100MW급 AI데이터센터 건축허가 완료",
-    "url": "https://n.news.naver.com/article/056/0012267265",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-06",
-    "sourceNote": "2026-10-06-gs-100mw-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "동해시가 GS그룹 AI데이터센터 캠퍼스의 1단계 시설 건축을 허가했다. 시는 주요 절차를 거쳐 기사 기준 올해 안에 착공할 것으로 전망했다.",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "korea-electric-power-corporation",
-        "label": "한국전력공사",
-        "ticker": "015760",
-        "sector": "전기 판매, 송배전 및 발전"
       }
     ],
     "captureRepair": {}
