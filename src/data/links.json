@@ -10232,14 +10232,16 @@
     "url": "https://www.newsway.co.kr/news/view?ud=2026082109541599674",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-08-23",
-    "sourceNote": "2026-08-23-untitled",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-factorial-solid-state-battery-manufacturing",
     "tags": [
-      "inbox",
-      "article"
+      "automotive",
+      "batteries",
+      "solid-state",
+      "manufacturing"
     ],
-    "description": "현대차·기아와 SK온의 Factorial 협력은 전고체 배터리 기술 확보를 넘어 기존 생산 인프라를 활용한 대량생산 생태계 선점 전략으로 해석된다.",
+    "description": "- 뉴스웨이 신지훈 기자의 산업 기사. 기사 등록일은 2026-08-22, 봇 캡처일은 2026-08-23이다. [기사 원문](https://www.newsway.co.kr/news/view?ud=2026082109541599674) - 봇 캡처와 동명 메타데이터를 함께 보존했다. 2026-12-07에 기사 원문, SEC 계약서와 Factorial 발표를 대조했다.",
     "companies": [
       {
         "id": "hyundai-motor",
@@ -10254,10 +10256,40 @@
         "sector": "automotive"
       },
       {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "전고체 배터리 경쟁, 성능보다 양산 역량으로 이동",
+    "url": "https://www.sec.gov/Archives/edgar/data/2049662/000110465926042746/tmb-20260413xex10d27.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-factorial-solid-state-battery-manufacturing",
+    "tags": [
+      "automotive",
+      "batteries",
+      "solid-state",
+      "manufacturing"
+    ],
+    "description": "- 뉴스웨이 신지훈 기자의 산업 기사. 기사 등록일은 2026-08-22, 봇 캡처일은 2026-08-23이다. [기사 원문](https://www.newsway.co.kr/news/view?ud=2026082109541599674) - 봇 캡처와 동명 메타데이터를 함께 보존했다. 2026-12-07에 기사 원문, SEC 계약서와 Factorial 발표를 대조했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
       },
       {
         "id": "sk-on",
@@ -10265,8 +10297,187 @@
         "ticker": "비상장",
         "sector": "batteries"
       }
+    ]
+  },
+  {
+    "title": "전고체 배터리 경쟁, 성능보다 양산 역량으로 이동",
+    "url": "https://www.sec.gov/Archives/edgar/data/2049662/000110465926079324/tmb-20260331xs1.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-factorial-solid-state-battery-manufacturing",
+    "tags": [
+      "automotive",
+      "batteries",
+      "solid-state",
+      "manufacturing"
     ],
-    "captureRepair": {}
+    "description": "- 뉴스웨이 신지훈 기자의 산업 기사. 기사 등록일은 2026-08-22, 봇 캡처일은 2026-08-23이다. [기사 원문](https://www.newsway.co.kr/news/view?ud=2026082109541599674) - 봇 캡처와 동명 메타데이터를 함께 보존했다. 2026-12-07에 기사 원문, SEC 계약서와 Factorial 발표를 대조했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "전고체 배터리 경쟁, 성능보다 양산 역량으로 이동",
+    "url": "https://ir.factorialenergy.com/news-releases/news-release-details/factorial-and-sk-sign-mou-explore-solid-state-battery",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-factorial-solid-state-battery-manufacturing",
+    "tags": [
+      "automotive",
+      "batteries",
+      "solid-state",
+      "manufacturing"
+    ],
+    "description": "- 뉴스웨이 신지훈 기자의 산업 기사. 기사 등록일은 2026-08-22, 봇 캡처일은 2026-08-23이다. [기사 원문](https://www.newsway.co.kr/news/view?ud=2026082109541599674) - 봇 캡처와 동명 메타데이터를 함께 보존했다. 2026-12-07에 기사 원문, SEC 계약서와 Factorial 발표를 대조했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "전고체 배터리 경쟁, 성능보다 양산 역량으로 이동",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003521",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-factorial-solid-state-battery-manufacturing",
+    "tags": [
+      "automotive",
+      "batteries",
+      "solid-state",
+      "manufacturing"
+    ],
+    "description": "- 뉴스웨이 신지훈 기자의 산업 기사. 기사 등록일은 2026-08-22, 봇 캡처일은 2026-08-23이다. [기사 원문](https://www.newsway.co.kr/news/view?ud=2026082109541599674) - 봇 캡처와 동명 메타데이터를 함께 보존했다. 2026-12-07에 기사 원문, SEC 계약서와 Factorial 발표를 대조했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "전고체 배터리 경쟁, 성능보다 양산 역량으로 이동",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260916000427",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-factorial-solid-state-battery-manufacturing",
+    "tags": [
+      "automotive",
+      "batteries",
+      "solid-state",
+      "manufacturing"
+    ],
+    "description": "- 뉴스웨이 신지훈 기자의 산업 기사. 기사 등록일은 2026-08-22, 봇 캡처일은 2026-08-23이다. [기사 원문](https://www.newsway.co.kr/news/view?ud=2026082109541599674) - 봇 캡처와 동명 메타데이터를 함께 보존했다. 2026-12-07에 기사 원문, SEC 계약서와 Factorial 발표를 대조했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "전고체 배터리 경쟁, 성능보다 양산 역량으로 이동",
+    "url": "https://www.sec.gov/Archives/edgar/data/2049662/000110465926070968/tm2616972d1_8k.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-23-factorial-solid-state-battery-manufacturing",
+    "tags": [
+      "automotive",
+      "batteries",
+      "solid-state",
+      "manufacturing"
+    ],
+    "description": "- 뉴스웨이 신지훈 기자의 산업 기사. 기사 등록일은 2026-08-22, 봇 캡처일은 2026-08-23이다. [기사 원문](https://www.newsway.co.kr/news/view?ud=2026082109541599674) - 봇 캡처와 동명 메타데이터를 함께 보존했다. 2026-12-07에 기사 원문, SEC 계약서와 Factorial 발표를 대조했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "전기차보다 ESS, K배터리 전략 전환 보도",
