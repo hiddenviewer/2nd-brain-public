@@ -15394,18 +15394,21 @@
     "captureRepair": {}
   },
   {
-    "title": "삼성SDI, AI 서버용 원통형 LFP 배터리 생산 확대 추진",
+    "title": "삼성SDI의 AI 서버용 원통형 LFP 배터리와 말레이시아 극판 생산 계획",
     "url": "https://biz.heraldcorp.com/article/10900502",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-14",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-10-15-sdi-ai-lfp",
     "tags": [
-      "inbox",
-      "article"
+      "samsung-sdi",
+      "batteries",
+      "lfp",
+      "bbu",
+      "ai-infrastructure"
     ],
-    "description": "삼성SDI가 AI 데이터센터 BBU 수요 증가에 대응해 말레이시아 제2공장에 LFP 생산설비를 추가하고, 이르면 2027년 6월 양극 극판 양산을 목표로 한다.",
+    "description": "헤럴드경제 정경수 기자는 2026년 10월 13일 삼성SDI가 말레이시아 제2공장에서 서버 BBU용 LFP 양극 극판의 2027년 6월 양산을 추진한다고 보도했다. 삼성SDI는 2026년 9월 원통형 LFP 셀 공개를 발표했다.",
     "companies": [
       {
         "id": "samsung-sdi",
@@ -15413,8 +15416,32 @@
         "ticker": "006400",
         "sector": "batteries"
       }
+    ]
+  },
+  {
+    "title": "삼성SDI의 AI 서버용 원통형 LFP 배터리와 말레이시아 극판 생산 계획",
+    "url": "https://www.samsungsdi.co.kr/sdi-now/sdi-news/5021.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-sdi-ai-lfp",
+    "tags": [
+      "samsung-sdi",
+      "batteries",
+      "lfp",
+      "bbu",
+      "ai-infrastructure"
     ],
-    "captureRepair": {}
+    "description": "헤럴드경제 정경수 기자는 2026년 10월 13일 삼성SDI가 말레이시아 제2공장에서 서버 BBU용 LFP 양극 극판의 2027년 6월 양산을 추진한다고 보도했다. 삼성SDI는 2026년 9월 원통형 LFP 셀 공개를 발표했다.",
+    "companies": [
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "삼성SDI, AI 활용 배전망 ESS 배터리 첫 수주전서 완승",
