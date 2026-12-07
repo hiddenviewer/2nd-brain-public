@@ -6566,22 +6566,6 @@
     "captureRepair": {}
   },
   {
-    "title": "정부 용적률 완화·서울시 그린벨트 해제로 주택 공급 확대 모색",
-    "url": "https://www.hankyung.com/article/2026100663691",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-06",
-    "sourceNote": "2026-10-07-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "정부와 서울시가 용적률 완화와 그린벨트 해제를 통해 주택 공급 확대를 모색한다는 기사다. 본문이 없어 세부 내용은 확인되지 않았다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "정부, 국산 전기차 250만원 세제 지원안 예고",
     "url": "https://www.hankyung.com/article/2026112007481",
     "category": "general",
@@ -13790,6 +13774,23 @@
         "sector": "internet-platform"
       }
     ]
+  },
+  {
+    "title": "서울 주택 공급 협의와 민간 정비사업 용적률 완화안",
+    "url": "https://www.hankyung.com/article/2026100663691",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-07-seoul-housing-supply",
+    "tags": [
+      "kr-stocks",
+      "housing-supply",
+      "redevelopment",
+      "seoul"
+    ],
+    "description": "- 한국경제 이유정 기자의 2026-10-06 기사다. 수집 당시에는 제목과 설명만 확보됐고, ingest 시 발행처의 2026-10-12 수정본 본문을 확인했다. [한국경제 원문](https://www.hankyung.com/article/2026100663691)",
+    "companies": []
   },
   {
     "title": "선박 엔진 공급 부족과 중국 조선소의 한국산 엔진 수요",
