@@ -12050,20 +12050,21 @@
     ]
   },
   {
-    "title": "뱅크오브아메리카, 4분기 AI 반도체 추천주 5종 제시",
+    "title": "뱅크오브아메리카의 2026년 4분기 미국 반도체 5종과 AI 데이터센터 전망",
     "url": "https://kr.investing.com/news/stock-market-news/article-2113164",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-01",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-10-02-4-ai-5",
     "tags": [
-      "inbox",
-      "article"
+      "semiconductors",
+      "ai-data-centers",
+      "cloud-capex",
+      "equity-research"
     ],
-    "description": "뱅크오브아메리카는 계절적 강세와 AI 인프라 투자 확대를 근거로 NVDA·INTC·MU·MRVL·LRCX를 추천하고, 2030년 AI 데이터센터 시장 전망을 2조 2천억 달러로 높였다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- Sam Boughedda가 2026년 10월 1일 Investing.com에서 BofA 리서치 노트를 인용해 보도했다. 기사 본문을 확인했으며 은행 노트의 분석 방법과 시장 범위는 확인이 필요하다. [Investing.com 기사](https://kr.investing.com/news/stock-market-news/article-2113164)",
+    "companies": []
   },
   {
     "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
