@@ -7177,29 +7177,6 @@
     ]
   },
   {
-    "title": "네이버-브룩필드, 1GW급 AI 팩토리 후속 논의",
-    "url": "https://n.news.naver.com/mnews/article/293/0000090050",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-05",
-    "sourceNote": "2026-09-06-1gw-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "이해진 네이버 이사회 의장이 브루스 플랫 Brookfield 회장과 만나 1GW급 AI 팩토리 사업 진행 상황과 후속 협력 방안을 논의했다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "네이버, 1784 모델 일본 대형 복합빌딩에 첫 상용 적용",
     "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=43740",
     "category": "investing",
@@ -7626,6 +7603,222 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "네이버·브룩필드 1GW급 AI 팩토리 후속 논의와 200MW 조달 구조",
+    "url": "https://n.news.naver.com/mnews/article/293/0000090050",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-1gw-ai",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "ai-infrastructure",
+      "data-center"
+    ],
+    "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버·브룩필드 1GW급 AI 팩토리 후속 논의와 200MW 조달 구조",
+    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034634",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-1gw-ai",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "ai-infrastructure",
+      "data-center"
+    ],
+    "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버·브룩필드 1GW급 AI 팩토리 후속 논의와 200MW 조달 구조",
+    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034517",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-1gw-ai",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "ai-infrastructure",
+      "data-center"
+    ],
+    "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버·브룩필드 1GW급 AI 팩토리 후속 논의와 200MW 조달 구조",
+    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034795",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-1gw-ai",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "ai-infrastructure",
+      "data-center"
+    ],
+    "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버·브룩필드 1GW급 AI 팩토리 후속 논의와 200MW 조달 구조",
+    "url": "https://samara.kr/disclosure/20261103800603",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-1gw-ai",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "ai-infrastructure",
+      "data-center"
+    ],
+    "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버·브룩필드 1GW급 AI 팩토리 후속 논의와 200MW 조달 구조",
+    "url": "https://www.navercorp.com/investment/disclosure?page=16",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-1gw-ai",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "ai-infrastructure",
+      "data-center"
+    ],
+    "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버·브룩필드 1GW급 AI 팩토리 후속 논의와 200MW 조달 구조",
+    "url": "https://www.yna.co.kr/view/AKR20261106136800017",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-1gw-ai",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "ai-infrastructure",
+      "data-center"
+    ],
+    "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버·브룩필드 1GW급 AI 팩토리 후속 논의와 200MW 조달 구조",
+    "url": "https://www.navercorp.com/api/article/read/0cdefb0e-a7c5-4a8b-b785-9e026da9c305/3Q26_Naver_Earnings_ENG_vF.pdf#page=6",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-1gw-ai",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "ai-infrastructure",
+      "data-center"
+    ],
+    "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버·브룩필드 1GW급 AI 팩토리 후속 논의와 200MW 조달 구조",
+    "url": "https://www.yna.co.kr/amp/view/AKR20261112073100017",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-1gw-ai",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "ai-infrastructure",
+      "data-center"
+    ],
+    "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
   },
   {
     "title": "네이버·LG, 사이버보안 특화 AI 파운데이션 모델 개발",
