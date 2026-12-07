@@ -6125,6 +6125,40 @@
     "companies": []
   },
   {
+    "title": "Stitch Loop의 출시 후 제품 개선과 운영 지표 관찰",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217564",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-stitch-loop",
+    "tags": [
+      "stitch-loop",
+      "product-operations",
+      "feedback-loops",
+      "human-review"
+    ],
+    "description": "AI타임스 박찬 기자가 운영 데이터로 개선 기회를 찾고, 사람이 검토할 수정 PR을 제안하며, 출시 후 지표를 관찰하는 Google Labs의 실험 도구 Stitch Loop를 소개했다.",
+    "companies": []
+  },
+  {
+    "title": "Stitch Loop의 출시 후 제품 개선과 운영 지표 관찰",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-stitch-loop",
+    "tags": [
+      "stitch-loop",
+      "product-operations",
+      "feedback-loops",
+      "human-review"
+    ],
+    "description": "AI타임스 박찬 기자가 운영 데이터로 개선 기회를 찾고, 사람이 검토할 수정 PR을 제안하며, 출시 후 지표를 관찰하는 Google Labs의 실험 도구 Stitch Loop를 소개했다.",
+    "companies": []
+  },
+  {
     "title": "SumUp의 여러 팀에 걸친 시스템 조사와 조직 지식 갱신",
     "url": "https://news.hada.io/topic?id=34920",
     "category": "ai",
@@ -9922,29 +9956,6 @@
         "sector": "semiconductors"
       }
     ]
-  },
-  {
-    "title": "구글, 출시 후 소프트웨어 지속 개선 에이전트 'Stitch Loop' 공개",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217564",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-20",
-    "sourceNote": "2026-11-21-stitch-loop",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "구글이 AI 디자인 도구 Stitch를 확장해, 소프트웨어 출시 이후에도 운영 데이터를 분석하며 보안·성능·UX 개선을 반복 수행하는 장기 실행형 에이전트 Stitch Loop를 공개했다.",
-    "companies": [
-      {
-        "id": "anthropic",
-        "label": "앤트로픽",
-        "ticker": "ANT",
-        "sector": "생성형 AI 모델 및 서비스"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "구글의 한국 정밀지도 국외반출 보안조건 이행 점검",
