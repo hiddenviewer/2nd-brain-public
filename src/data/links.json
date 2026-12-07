@@ -18053,18 +18053,20 @@
     "captureRepair": {}
   },
   {
-    "title": "HD현대의 독자 엔진이 AI 데이터센터 시장 선점의 무기가 됐다",
+    "title": "HD현대중공업 힘센엔진의 미국 AI 데이터센터 발전설비 수주",
     "url": "https://news.bizwatch.co.kr/article/industry/2026/09/18/0013",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-20",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-20-hd-ai",
     "tags": [
-      "inbox",
-      "article"
+      "shipbuilding",
+      "engines",
+      "ai-data-centers",
+      "onsite-power"
     ],
-    "description": "AI 데이터센터 전력 수요가 커지며 조선 3사의 엔진 사업 격차가 부각되고 있다.",
+    "description": "비즈워치 안준형 기자가 2026-09-18 보도한 「HD현대엔 있고 한화·삼성에 없는 '독자 엔진'」을 2026-09-20 수집했다. [기사 원문](https://news.bizwatch.co.kr/article/industry/2026/09/18/0013)",
     "companies": [
       {
         "id": "hanwha-engine",
@@ -18073,16 +18075,22 @@
         "sector": "ship-engine"
       },
       {
+        "id": "hd-hyundai-heavy-industries",
+        "label": "HD현대중공업",
+        "ticker": "329180",
+        "sector": "shipbuilding"
+      },
+      {
         "id": "hd-hyundai",
         "label": "HD현대",
         "ticker": "267250",
         "sector": "holding-company"
       },
       {
-        "id": "hims",
-        "label": "힘스",
-        "ticker": "238490",
-        "sector": "display-equipment"
+        "id": "hd-korea-shipbuilding-offshore-engineering",
+        "label": "HD한국조선해양",
+        "ticker": "009540",
+        "sector": "shipbuilding"
       },
       {
         "id": "samsung-heavy-industries",
@@ -18090,8 +18098,343 @@
         "ticker": "010140",
         "sector": "shipbuilding"
       }
+    ]
+  },
+  {
+    "title": "HD현대중공업 힘센엔진의 미국 AI 데이터센터 발전설비 수주",
+    "url": "https://esg.hd.com/upload/admin/report/1719541324280/%28KOR%29%202023_HDKSOE_Integrated%20Report.pdf#page=7",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-hd-ai",
+    "tags": [
+      "shipbuilding",
+      "engines",
+      "ai-data-centers",
+      "onsite-power"
     ],
-    "captureRepair": {}
+    "description": "비즈워치 안준형 기자가 2026-09-18 보도한 「HD현대엔 있고 한화·삼성에 없는 '독자 엔진'」을 2026-09-20 수집했다. [기사 원문](https://news.bizwatch.co.kr/article/industry/2026/09/18/0013)",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hd-hyundai-heavy-industries",
+        "label": "HD현대중공업",
+        "ticker": "329180",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hd-korea-shipbuilding-offshore-engineering",
+        "label": "HD한국조선해양",
+        "ticker": "009540",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "samsung-heavy-industries",
+        "label": "삼성중공업",
+        "ticker": "010140",
+        "sector": "shipbuilding"
+      }
+    ]
+  },
+  {
+    "title": "HD현대중공업 힘센엔진의 미국 AI 데이터센터 발전설비 수주",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260422800175",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-hd-ai",
+    "tags": [
+      "shipbuilding",
+      "engines",
+      "ai-data-centers",
+      "onsite-power"
+    ],
+    "description": "비즈워치 안준형 기자가 2026-09-18 보도한 「HD현대엔 있고 한화·삼성에 없는 '독자 엔진'」을 2026-09-20 수집했다. [기사 원문](https://news.bizwatch.co.kr/article/industry/2026/09/18/0013)",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hd-hyundai-heavy-industries",
+        "label": "HD현대중공업",
+        "ticker": "329180",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hd-korea-shipbuilding-offshore-engineering",
+        "label": "HD한국조선해양",
+        "ticker": "009540",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "samsung-heavy-industries",
+        "label": "삼성중공업",
+        "ticker": "010140",
+        "sector": "shipbuilding"
+      }
+    ]
+  },
+  {
+    "title": "HD현대중공업 힘센엔진의 미국 AI 데이터센터 발전설비 수주",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810800144",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-hd-ai",
+    "tags": [
+      "shipbuilding",
+      "engines",
+      "ai-data-centers",
+      "onsite-power"
+    ],
+    "description": "비즈워치 안준형 기자가 2026-09-18 보도한 「HD현대엔 있고 한화·삼성에 없는 '독자 엔진'」을 2026-09-20 수집했다. [기사 원문](https://news.bizwatch.co.kr/article/industry/2026/09/18/0013)",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hd-hyundai-heavy-industries",
+        "label": "HD현대중공업",
+        "ticker": "329180",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hd-korea-shipbuilding-offshore-engineering",
+        "label": "HD한국조선해양",
+        "ticker": "009540",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "samsung-heavy-industries",
+        "label": "삼성중공업",
+        "ticker": "010140",
+        "sector": "shipbuilding"
+      }
+    ]
+  },
+  {
+    "title": "HD현대중공업 힘센엔진의 미국 AI 데이터센터 발전설비 수주",
+    "url": "https://www.newswire.co.kr/newsRead.php?no=1040241",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-hd-ai",
+    "tags": [
+      "shipbuilding",
+      "engines",
+      "ai-data-centers",
+      "onsite-power"
+    ],
+    "description": "비즈워치 안준형 기자가 2026-09-18 보도한 「HD현대엔 있고 한화·삼성에 없는 '독자 엔진'」을 2026-09-20 수집했다. [기사 원문](https://news.bizwatch.co.kr/article/industry/2026/09/18/0013)",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hd-hyundai-heavy-industries",
+        "label": "HD현대중공업",
+        "ticker": "329180",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hd-korea-shipbuilding-offshore-engineering",
+        "label": "HD한국조선해양",
+        "ticker": "009540",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "samsung-heavy-industries",
+        "label": "삼성중공업",
+        "ticker": "010140",
+        "sector": "shipbuilding"
+      }
+    ]
+  },
+  {
+    "title": "HD현대중공업 힘센엔진의 미국 AI 데이터센터 발전설비 수주",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260910800161",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-hd-ai",
+    "tags": [
+      "shipbuilding",
+      "engines",
+      "ai-data-centers",
+      "onsite-power"
+    ],
+    "description": "비즈워치 안준형 기자가 2026-09-18 보도한 「HD현대엔 있고 한화·삼성에 없는 '독자 엔진'」을 2026-09-20 수집했다. [기사 원문](https://news.bizwatch.co.kr/article/industry/2026/09/18/0013)",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hd-hyundai-heavy-industries",
+        "label": "HD현대중공업",
+        "ticker": "329180",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hd-korea-shipbuilding-offshore-engineering",
+        "label": "HD한국조선해양",
+        "ticker": "009540",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "samsung-heavy-industries",
+        "label": "삼성중공업",
+        "ticker": "010140",
+        "sector": "shipbuilding"
+      }
+    ]
+  },
+  {
+    "title": "HD현대중공업 힘센엔진의 미국 AI 데이터센터 발전설비 수주",
+    "url": "https://www.hanwha.co.kr/newsroom/media_center/digital_library/view.do?board=PRESS&seq=16107",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-hd-ai",
+    "tags": [
+      "shipbuilding",
+      "engines",
+      "ai-data-centers",
+      "onsite-power"
+    ],
+    "description": "비즈워치 안준형 기자가 2026-09-18 보도한 「HD현대엔 있고 한화·삼성에 없는 '독자 엔진'」을 2026-09-20 수집했다. [기사 원문](https://news.bizwatch.co.kr/article/industry/2026/09/18/0013)",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hd-hyundai-heavy-industries",
+        "label": "HD현대중공업",
+        "ticker": "329180",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hd-korea-shipbuilding-offshore-engineering",
+        "label": "HD한국조선해양",
+        "ticker": "009540",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "samsung-heavy-industries",
+        "label": "삼성중공업",
+        "ticker": "010140",
+        "sector": "shipbuilding"
+      }
+    ]
+  },
+  {
+    "title": "HD현대중공업 힘센엔진의 미국 AI 데이터센터 발전설비 수주",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000737",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-hd-ai",
+    "tags": [
+      "shipbuilding",
+      "engines",
+      "ai-data-centers",
+      "onsite-power"
+    ],
+    "description": "비즈워치 안준형 기자가 2026-09-18 보도한 「HD현대엔 있고 한화·삼성에 없는 '독자 엔진'」을 2026-09-20 수집했다. [기사 원문](https://news.bizwatch.co.kr/article/industry/2026/09/18/0013)",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hd-hyundai-heavy-industries",
+        "label": "HD현대중공업",
+        "ticker": "329180",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hd-korea-shipbuilding-offshore-engineering",
+        "label": "HD한국조선해양",
+        "ticker": "009540",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "samsung-heavy-industries",
+        "label": "삼성중공업",
+        "ticker": "010140",
+        "sector": "shipbuilding"
+      }
+    ]
   },
   {
     "title": "JP모건, 코스닥 소부장 4개사 지분 5% 이상 확보",
