@@ -4605,6 +4605,102 @@
     "companies": []
   },
   {
+    "title": "14인치 M6 MacBook Pro의 출시 전망과 공식 사양",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=697938",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-m6-macbook-pro-3",
+    "tags": [
+      "apple",
+      "macbook-pro",
+      "apple-silicon",
+      "on-device-ai"
+    ],
+    "description": "- 홍진주 기자가 9to5Mac을 인용해 작성한 2026-09-03 기사다. 2026-09-06에 수집했다. [디지털투데이](https://www.digitaltoday.co.kr/news/articleView.html?idxno=697938)",
+    "companies": [
+      {
+        "id": "device",
+        "label": "디바이스",
+        "ticker": "187870",
+        "sector": "display-semiconductor-equipment"
+      }
+    ]
+  },
+  {
+    "title": "14인치 M6 MacBook Pro의 출시 전망과 공식 사양",
+    "url": "https://www.apple.com/newsroom/2026/08/apple-introduces-m6-and-m5-ultra-for-a-big-leap-in-performance-and-ai-compute/",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-m6-macbook-pro-3",
+    "tags": [
+      "apple",
+      "macbook-pro",
+      "apple-silicon",
+      "on-device-ai"
+    ],
+    "description": "- 홍진주 기자가 9to5Mac을 인용해 작성한 2026-09-03 기사다. 2026-09-06에 수집했다. [디지털투데이](https://www.digitaltoday.co.kr/news/articleView.html?idxno=697938)",
+    "companies": [
+      {
+        "id": "device",
+        "label": "디바이스",
+        "ticker": "187870",
+        "sector": "display-semiconductor-equipment"
+      }
+    ]
+  },
+  {
+    "title": "14인치 M6 MacBook Pro의 출시 전망과 공식 사양",
+    "url": "https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-m6-macbook-pro-3",
+    "tags": [
+      "apple",
+      "macbook-pro",
+      "apple-silicon",
+      "on-device-ai"
+    ],
+    "description": "- 홍진주 기자가 9to5Mac을 인용해 작성한 2026-09-03 기사다. 2026-09-06에 수집했다. [디지털투데이](https://www.digitaltoday.co.kr/news/articleView.html?idxno=697938)",
+    "companies": [
+      {
+        "id": "device",
+        "label": "디바이스",
+        "ticker": "187870",
+        "sector": "display-semiconductor-equipment"
+      }
+    ]
+  },
+  {
+    "title": "14인치 M6 MacBook Pro의 출시 전망과 공식 사양",
+    "url": "https://support.apple.com/en-us/148300",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-m6-macbook-pro-3",
+    "tags": [
+      "apple",
+      "macbook-pro",
+      "apple-silicon",
+      "on-device-ai"
+    ],
+    "description": "- 홍진주 기자가 9to5Mac을 인용해 작성한 2026-09-03 기사다. 2026-09-06에 수집했다. [디지털투데이](https://www.digitaltoday.co.kr/news/articleView.html?idxno=697938)",
+    "companies": [
+      {
+        "id": "device",
+        "label": "디바이스",
+        "ticker": "187870",
+        "sector": "display-semiconductor-equipment"
+      }
+    ]
+  },
+  {
     "title": "1980년대부터 현재까지 UI 디자인 가이드 69종 아카이브",
     "url": "https://news.hada.io/topic?id=37889",
     "category": "apple",
@@ -4725,29 +4821,6 @@
     ],
     "description": "신형 Polestar 4 SUV의 뒷유리·적재 공간 변화와 경쟁 모델 비교를 다루는 기사이나, 본문을 확보하지 못해 구체적인 내용은 확인할 수 없습니다.",
     "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "애플 M6 MacBook Pro 올가을 출시…주목할 업그레이드 3가지",
-    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=697938",
-    "category": "apple",
-    "categoryLabel": "Apple",
-    "status": "pending",
-    "updated": "2026-09-06",
-    "sourceNote": "2026-09-06-m6-macbook-pro-3",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "애플이 올가을 M6 칩을 탑재한 14인치 MacBook Pro를 출시할 전망입니다. 현행 외형 디자인을 유지하는 대신 듀얼 16코어 Neural Engine 탑재, 12코어 CPU·GPU 및 3종 코어 구조 도입, 2나노 공정 기반의 전력효율 개선 등 칩 아키텍처 재편에 초점을 맞췄습니다.",
-    "companies": [
-      {
-        "id": "device",
-        "label": "디바이스",
-        "ticker": "187870",
-        "sector": "display-semiconductor-equipment"
-      }
-    ],
     "captureRepair": {}
   },
   {
