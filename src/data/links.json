@@ -25034,7 +25034,14 @@
       "korea-auto-sales"
     ],
     "description": "뉴시스 남주현 기자가 2026-11-05 16:29 KST에 보도한 기사다. 원문에서 회사 설명과 한국수입자동차협회(KAIDA) 등록 통계 인용을 확인했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261105_0003856770)",
-    "companies": []
+    "companies": [
+      {
+        "id": "polestar-automotive-korea",
+        "label": "폴스타오토모티브코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      }
+    ]
   },
   {
     "title": "폴스타 4 쿠페 출고 대기와 2027년 배정 물량 조기 도입 검토",
@@ -25050,7 +25057,14 @@
       "korea-auto-sales"
     ],
     "description": "뉴시스 남주현 기자가 2026-11-05 16:29 KST에 보도한 기사다. 원문에서 회사 설명과 한국수입자동차협회(KAIDA) 등록 통계 인용을 확인했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261105_0003856770)",
-    "companies": []
+    "companies": [
+      {
+        "id": "polestar-automotive-korea",
+        "label": "폴스타오토모티브코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      }
+    ]
   },
   {
     "title": "폴스타 4 쿠페 출고 대기와 2027년 배정 물량 조기 도입 검토",
@@ -25066,7 +25080,14 @@
       "korea-auto-sales"
     ],
     "description": "뉴시스 남주현 기자가 2026-11-05 16:29 KST에 보도한 기사다. 원문에서 회사 설명과 한국수입자동차협회(KAIDA) 등록 통계 인용을 확인했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261105_0003856770)",
-    "companies": []
+    "companies": [
+      {
+        "id": "polestar-automotive-korea",
+        "label": "폴스타오토모티브코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      }
+    ]
   },
   {
     "title": "폴스타 4 쿠페 출고 대기와 2027년 배정 물량 조기 도입 검토",
@@ -25082,7 +25103,14 @@
       "korea-auto-sales"
     ],
     "description": "뉴시스 남주현 기자가 2026-11-05 16:29 KST에 보도한 기사다. 원문에서 회사 설명과 한국수입자동차협회(KAIDA) 등록 통계 인용을 확인했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261105_0003856770)",
-    "companies": []
+    "companies": [
+      {
+        "id": "polestar-automotive-korea",
+        "label": "폴스타오토모티브코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      }
+    ]
   },
   {
     "title": "폴스타 4 SUV의 뒷유리·적재 공간과 르노코리아 부산 생산",
@@ -25100,6 +25128,12 @@
     ],
     "description": "KB차차차 매거진 기사 링크를 2026-10-21 02:45 KST에 수집했다. 기사 본문은 열리지 않아 발행일과 작성자는 미확인이다. 제목과 설명은 뒷유리·적재 공간과 마칸·모델 Y 비교를 예고한다. 차체별 적재 용량과 르노코리아 부산 생산은 폴스타 공식 자료에서 확인했다.",
     "companies": [
+      {
+        "id": "polestar-automotive-korea",
+        "label": "폴스타오토모티브코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      },
       {
         "id": "renault-korea",
         "label": "르노코리아",
@@ -25125,6 +25159,12 @@
     "description": "KB차차차 매거진 기사 링크를 2026-10-21 02:45 KST에 수집했다. 기사 본문은 열리지 않아 발행일과 작성자는 미확인이다. 제목과 설명은 뒷유리·적재 공간과 마칸·모델 Y 비교를 예고한다. 차체별 적재 용량과 르노코리아 부산 생산은 폴스타 공식 자료에서 확인했다.",
     "companies": [
       {
+        "id": "polestar-automotive-korea",
+        "label": "폴스타오토모티브코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      },
+      {
         "id": "renault-korea",
         "label": "르노코리아",
         "ticker": "",
@@ -25149,6 +25189,12 @@
     "description": "KB차차차 매거진 기사 링크를 2026-10-21 02:45 KST에 수집했다. 기사 본문은 열리지 않아 발행일과 작성자는 미확인이다. 제목과 설명은 뒷유리·적재 공간과 마칸·모델 Y 비교를 예고한다. 차체별 적재 용량과 르노코리아 부산 생산은 폴스타 공식 자료에서 확인했다.",
     "companies": [
       {
+        "id": "polestar-automotive-korea",
+        "label": "폴스타오토모티브코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      },
+      {
         "id": "renault-korea",
         "label": "르노코리아",
         "ticker": "",
@@ -25172,6 +25218,12 @@
     ],
     "description": "KB차차차 매거진 기사 링크를 2026-10-21 02:45 KST에 수집했다. 기사 본문은 열리지 않아 발행일과 작성자는 미확인이다. 제목과 설명은 뒷유리·적재 공간과 마칸·모델 Y 비교를 예고한다. 차체별 적재 용량과 르노코리아 부산 생산은 폴스타 공식 자료에서 확인했다.",
     "companies": [
+      {
+        "id": "polestar-automotive-korea",
+        "label": "폴스타오토모티브코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      },
       {
         "id": "renault-korea",
         "label": "르노코리아",
