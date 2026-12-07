@@ -8557,35 +8557,6 @@
     "companies": []
   },
   {
-    "title": "‘화장품 TSMC’로 부상한 한국 ODM 기업들",
-    "url": "https://www.chosun.com/economy/market_trend/2026/11/14/BE363JOXXJBM7J3677YZ5766EM/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-15",
-    "sourceNote": "2026-11-15-tsmc-odm",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "코스맥스와 한국콜마가 빠른 개발 속도와 R&D 역량을 바탕으로 글로벌 뷰티 브랜드의 핵심 제조 파트너로 성장하고 있다는 내용이다.",
-    "companies": [
-      {
-        "id": "cosmax",
-        "label": "코스맥스",
-        "ticker": "192820",
-        "sector": "cosmetics-odm"
-      },
-      {
-        "id": "kolmar-korea",
-        "label": "한국콜마",
-        "ticker": "161890",
-        "sector": "cosmetics-odm"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "1400조 메가프로젝트 수주전과 건설사 경쟁 본격화 전망",
     "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/07/12/KEPMXI4OWRHB7AW4VS4G7UZSWM/",
     "category": "investing",
@@ -24661,6 +24632,130 @@
         "label": "한국캐피탈",
         "ticker": "023760",
         "sector": "finance-leasing"
+      }
+    ]
+  },
+  {
+    "title": "코스맥스·한국콜마의 화장품 ODM 개발 경쟁력",
+    "url": "https://www.chosun.com/economy/market_trend/2026/11/14/BE363JOXXJBM7J3677YZ5766EM/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-tsmc-odm",
+    "tags": [
+      "kr-stocks",
+      "cosmetics",
+      "odm",
+      "cosmax",
+      "kolmar-korea"
+    ],
+    "description": "- 2026년 11월 14일 조선일보 기사로, 11월 15일 수집됐다. 기사 페이지에서 제목을 확인했다. 기사 본문은 열람할 수 없어 보도 내용은 제목과 수집 메타데이터에 한정한다. [조선일보 기사](https://www.chosun.com/economy/market_trend/2026/11/14/BE363JOXXJBM7J3677YZ5766EM/) · [수집 메타데이터](../../01-ra",
+    "companies": [
+      {
+        "id": "cosmax",
+        "label": "코스맥스",
+        "ticker": "192820",
+        "sector": "cosmetics-odm"
+      },
+      {
+        "id": "kolmar-korea",
+        "label": "한국콜마",
+        "ticker": "161890",
+        "sector": "cosmetics-odm"
+      }
+    ]
+  },
+  {
+    "title": "코스맥스·한국콜마의 화장품 ODM 개발 경쟁력",
+    "url": "https://www.cosmax.com/new/download/2024_COSMAX_Sustainability_Report_KR.pdf#page=12",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-tsmc-odm",
+    "tags": [
+      "kr-stocks",
+      "cosmetics",
+      "odm",
+      "cosmax",
+      "kolmar-korea"
+    ],
+    "description": "- 2026년 11월 14일 조선일보 기사로, 11월 15일 수집됐다. 기사 페이지에서 제목을 확인했다. 기사 본문은 열람할 수 없어 보도 내용은 제목과 수집 메타데이터에 한정한다. [조선일보 기사](https://www.chosun.com/economy/market_trend/2026/11/14/BE363JOXXJBM7J3677YZ5766EM/) · [수집 메타데이터](../../01-ra",
+    "companies": [
+      {
+        "id": "cosmax",
+        "label": "코스맥스",
+        "ticker": "192820",
+        "sector": "cosmetics-odm"
+      },
+      {
+        "id": "kolmar-korea",
+        "label": "한국콜마",
+        "ticker": "161890",
+        "sector": "cosmetics-odm"
+      }
+    ]
+  },
+  {
+    "title": "코스맥스·한국콜마의 화장품 ODM 개발 경쟁력",
+    "url": "https://www.kolmar.co.kr/businessguide/odm.php",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-tsmc-odm",
+    "tags": [
+      "kr-stocks",
+      "cosmetics",
+      "odm",
+      "cosmax",
+      "kolmar-korea"
+    ],
+    "description": "- 2026년 11월 14일 조선일보 기사로, 11월 15일 수집됐다. 기사 페이지에서 제목을 확인했다. 기사 본문은 열람할 수 없어 보도 내용은 제목과 수집 메타데이터에 한정한다. [조선일보 기사](https://www.chosun.com/economy/market_trend/2026/11/14/BE363JOXXJBM7J3677YZ5766EM/) · [수집 메타데이터](../../01-ra",
+    "companies": [
+      {
+        "id": "cosmax",
+        "label": "코스맥스",
+        "ticker": "192820",
+        "sector": "cosmetics-odm"
+      },
+      {
+        "id": "kolmar-korea",
+        "label": "한국콜마",
+        "ticker": "161890",
+        "sector": "cosmetics-odm"
+      }
+    ]
+  },
+  {
+    "title": "코스맥스·한국콜마의 화장품 ODM 개발 경쟁력",
+    "url": "https://www.kolmar.co.kr/rd/total.php",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-tsmc-odm",
+    "tags": [
+      "kr-stocks",
+      "cosmetics",
+      "odm",
+      "cosmax",
+      "kolmar-korea"
+    ],
+    "description": "- 2026년 11월 14일 조선일보 기사로, 11월 15일 수집됐다. 기사 페이지에서 제목을 확인했다. 기사 본문은 열람할 수 없어 보도 내용은 제목과 수집 메타데이터에 한정한다. [조선일보 기사](https://www.chosun.com/economy/market_trend/2026/11/14/BE363JOXXJBM7J3677YZ5766EM/) · [수집 메타데이터](../../01-ra",
+    "companies": [
+      {
+        "id": "cosmax",
+        "label": "코스맥스",
+        "ticker": "192820",
+        "sector": "cosmetics-odm"
+      },
+      {
+        "id": "kolmar-korea",
+        "label": "한국콜마",
+        "ticker": "161890",
+        "sector": "cosmetics-odm"
       }
     ]
   },
