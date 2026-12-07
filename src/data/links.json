@@ -17238,18 +17238,21 @@
     ]
   },
   {
-    "title": "삼성전자, 미국 냉각업체 Modine 인수 추진",
+    "title": "삼성전자의 Modine 인수 협상 보도와 데이터센터 냉각 사업",
     "url": "https://www.hankyung.com/article/2026111358131",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-15",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-15-modine",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "samsung-electronics",
+      "data-center-cooling",
+      "hvac",
+      "m-and-a"
     ],
-    "description": "한국경제는 삼성전자가 AI 데이터센터 공조 사업 확대를 위해 Modine 인수를 협상 중이라고 보도했다. 계약 체결은 확정되지 않았다.",
+    "description": "- 한국경제 노유정 기자의 2026년 11월 13일 기사다. 수집 메타데이터에 기록된 수정일은 11월 14일이며, 재열람한 기사에는 11월 16일 수정으로 표시된다. 당시 협상 보도는 Bloomberg의 취재를 인용했다. [한국경제 원문](https://www.hankyung.com/article/2026111358131) · [Bloomberg 11월 보도](https://news.bloo",
     "companies": [
       {
         "id": "samsung-electronics",
@@ -17257,8 +17260,182 @@
         "ticker": "005930",
         "sector": "semiconductors"
       }
+    ]
+  },
+  {
+    "title": "삼성전자의 Modine 인수 협상 보도와 데이터센터 냉각 사업",
+    "url": "https://news.bloomberglaw.com/ip-law/samsung-said-in-talks-to-acquire-data-center-cooling-firm-modine",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-modine",
+    "tags": [
+      "kr-stocks",
+      "samsung-electronics",
+      "data-center-cooling",
+      "hvac",
+      "m-and-a"
     ],
-    "captureRepair": {}
+    "description": "- 한국경제 노유정 기자의 2026년 11월 13일 기사다. 수집 메타데이터에 기록된 수정일은 11월 14일이며, 재열람한 기사에는 11월 16일 수정으로 표시된다. 당시 협상 보도는 Bloomberg의 취재를 인용했다. [한국경제 원문](https://www.hankyung.com/article/2026111358131) · [Bloomberg 11월 보도](https://news.bloo",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "삼성전자의 Modine 인수 협상 보도와 데이터센터 냉각 사업",
+    "url": "https://investors.modine.com/news/news-details/2026/Modine-Reports-First-Quarter-Fiscal-2027-Results/default.aspx",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-modine",
+    "tags": [
+      "kr-stocks",
+      "samsung-electronics",
+      "data-center-cooling",
+      "hvac",
+      "m-and-a"
+    ],
+    "description": "- 한국경제 노유정 기자의 2026년 11월 13일 기사다. 수집 메타데이터에 기록된 수정일은 11월 14일이며, 재열람한 기사에는 11월 16일 수정으로 표시된다. 당시 협상 보도는 Bloomberg의 취재를 인용했다. [한국경제 원문](https://www.hankyung.com/article/2026111358131) · [Bloomberg 11월 보도](https://news.bloo",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "삼성전자의 Modine 인수 협상 보도와 데이터센터 냉각 사업",
+    "url": "https://investors.modine.com/news/news-details/2026/Modine-Reports-Second-Quarter-Fiscal-2027-Results/default.aspx",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-modine",
+    "tags": [
+      "kr-stocks",
+      "samsung-electronics",
+      "data-center-cooling",
+      "hvac",
+      "m-and-a"
+    ],
+    "description": "- 한국경제 노유정 기자의 2026년 11월 13일 기사다. 수집 메타데이터에 기록된 수정일은 11월 14일이며, 재열람한 기사에는 11월 16일 수정으로 표시된다. 당시 협상 보도는 Bloomberg의 취재를 인용했다. [한국경제 원문](https://www.hankyung.com/article/2026111358131) · [Bloomberg 11월 보도](https://news.bloo",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "삼성전자의 Modine 인수 협상 보도와 데이터센터 냉각 사업",
+    "url": "https://news.samsung.com/global/samsung-electronics-completes-acquisition-of-hvac-company-flaktgroup",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-modine",
+    "tags": [
+      "kr-stocks",
+      "samsung-electronics",
+      "data-center-cooling",
+      "hvac",
+      "m-and-a"
+    ],
+    "description": "- 한국경제 노유정 기자의 2026년 11월 13일 기사다. 수집 메타데이터에 기록된 수정일은 11월 14일이며, 재열람한 기사에는 11월 16일 수정으로 표시된다. 당시 협상 보도는 Bloomberg의 취재를 인용했다. [한국경제 원문](https://www.hankyung.com/article/2026111358131) · [Bloomberg 11월 보도](https://news.bloo",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "삼성전자의 Modine 인수 협상 보도와 데이터센터 냉각 사업",
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926128553/tm2629849d1_ex99-1.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-modine",
+    "tags": [
+      "kr-stocks",
+      "samsung-electronics",
+      "data-center-cooling",
+      "hvac",
+      "m-and-a"
+    ],
+    "description": "- 한국경제 노유정 기자의 2026년 11월 13일 기사다. 수집 메타데이터에 기록된 수정일은 11월 14일이며, 재열람한 기사에는 11월 16일 수정으로 표시된다. 당시 협상 보도는 Bloomberg의 취재를 인용했다. [한국경제 원문](https://www.hankyung.com/article/2026111358131) · [Bloomberg 11월 보도](https://news.bloo",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "삼성전자의 Modine 인수 협상 보도와 데이터센터 냉각 사업",
+    "url": "https://news.bloomberglaw.com/securities-law/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-modine",
+    "tags": [
+      "kr-stocks",
+      "samsung-electronics",
+      "data-center-cooling",
+      "hvac",
+      "m-and-a"
+    ],
+    "description": "- 한국경제 노유정 기자의 2026년 11월 13일 기사다. 수집 메타데이터에 기록된 수정일은 11월 14일이며, 재열람한 기사에는 11월 16일 수정으로 표시된다. 당시 협상 보도는 Bloomberg의 취재를 인용했다. [한국경제 원문](https://www.hankyung.com/article/2026111358131) · [Bloomberg 11월 보도](https://news.bloo",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "삼성전자의 Modine 인수 협상 보도와 데이터센터 냉각 사업",
+    "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG1813Ga:0-reg-samsung-electronics-samsung-elec-smsd-response-to-inquiry-disclosure-request-undetermi/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-modine",
+    "tags": [
+      "kr-stocks",
+      "samsung-electronics",
+      "data-center-cooling",
+      "hvac",
+      "m-and-a"
+    ],
+    "description": "- 한국경제 노유정 기자의 2026년 11월 13일 기사다. 수집 메타데이터에 기록된 수정일은 11월 14일이며, 재열람한 기사에는 11월 16일 수정으로 표시된다. 당시 협상 보도는 Bloomberg의 취재를 인용했다. [한국경제 원문](https://www.hankyung.com/article/2026111358131) · [Bloomberg 11월 보도](https://news.bloo",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      }
+    ]
   },
   {
     "title": "삼성중공업, 부유식 데이터센터 시장 공략 협력",
