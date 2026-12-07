@@ -4174,16 +4174,34 @@
     "url": "https://news.hada.io/topic?id=33887",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-19",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-19-llm-geeknews",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "writing",
+      "copyediting",
+      "evaluation"
     ],
-    "description": "LLM을 대필 작가가 아닌 교정 편집자로 활용하여, 글 작성과 표현 선택은 인간이 직접 수행하고 LLM에는 문단 배치, 불필요한 부사 및 반복 어휘 등 기계적이고 지루한 결함 점검만 위임해야 한다는 글쓰기 원칙과 실천법을 다룹니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "필자가 직접 쓴 초안에서 반복 표현과 문단 배치 문제를 모델로 찾고, 직접 수정한 뒤 편집 이력을 모르는 세션에서 두 버전을 비교하는 글쓰기 사례다.",
+    "companies": []
+  },
+  {
+    "title": "LLM과 함께 글 쓰는 법 (GeekNews)",
+    "url": "https://sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-llm-geeknews",
+    "tags": [
+      "ai-agents",
+      "writing",
+      "copyediting",
+      "evaluation"
+    ],
+    "description": "필자가 직접 쓴 초안에서 반복 표현과 문단 배치 문제를 모델로 찾고, 직접 수정한 뒤 편집 이력을 모르는 세션에서 두 버전을 비교하는 글쓰기 사례다.",
+    "companies": []
   },
   {
     "title": "LLM위키 완벽 가이드",
