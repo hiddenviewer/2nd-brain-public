@@ -522,6 +522,23 @@
     "companies": []
   },
   {
+    "title": "소프트웨어 개발자들은 괜찮지 않다",
+    "url": "https://www.baldurbjarnason.com/2026/05-software-developers-are-not-okay/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-software-developers-are-not-okay",
+    "tags": [
+      "ai-agents",
+      "coding-agents",
+      "developer-experience",
+      "human-review"
+    ],
+    "description": "GeekNews가 2026년 10월 8일 소개한 Baldur Bjarnason의 에세이다. 저자는 AI에 구현을 위임한 뒤 개발자가 맡게 되는 오류 수습과 품질 유지 부담을 논한다.",
+    "companies": []
+  },
+  {
     "title": "소프트웨어 엔지니어링은 어떻게 달라지고 있나: 두 시대의 이야기 | GeekNews",
     "url": "https://news.hada.io/topic?id=36685",
     "category": "ai",
@@ -3300,6 +3317,78 @@
     ]
   },
   {
+    "title": "Claude Haiku 5.5의 구간별 API 요금과 서브에이전트 비용",
+    "url": "https://www.anthropic.com/claude-haiku-5-5",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-api-90-claude-haiku-5-5",
+    "tags": [
+      "anthropic",
+      "claude-haiku",
+      "api-pricing",
+      "agent-cost"
+    ],
+    "description": "- 2026년 10월 8일 한국시간에 수집한 AI타임스 임대준 기자의 기사다. 수집본과 검색 발췌를 읽고, 가격과 평가 수치를 Anthropic 발표 및 Artificial Analysis의 측정과 대조했다.",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Claude Haiku 5.5의 구간별 API 요금과 서브에이전트 비용",
+    "url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-api-90-claude-haiku-5-5",
+    "tags": [
+      "anthropic",
+      "claude-haiku",
+      "api-pricing",
+      "agent-cost"
+    ],
+    "description": "- 2026년 10월 8일 한국시간에 수집한 AI타임스 임대준 기자의 기사다. 수집본과 검색 발췌를 읽고, 가격과 평가 수치를 Anthropic 발표 및 Artificial Analysis의 측정과 대조했다.",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Claude Haiku 5.5의 구간별 API 요금과 서브에이전트 비용",
+    "url": "https://artificialanalysis.ai/articles/claude-haiku-5-5",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-api-90-claude-haiku-5-5",
+    "tags": [
+      "anthropic",
+      "claude-haiku",
+      "api-pricing",
+      "agent-cost"
+    ],
+    "description": "- 2026년 10월 8일 한국시간에 수집한 AI타임스 임대준 기자의 기사다. 수집본과 검색 발췌를 읽고, 가격과 평가 수치를 Anthropic 발표 및 Artificial Analysis의 측정과 대조했다.",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
     "title": "Claude Opus 4.7 출시 임박 보도와 AI 디자인 도구 관측",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=209260",
     "category": "ai",
@@ -4001,6 +4090,24 @@
     "companies": []
   },
   {
+    "title": "GPT-6와 Intelligent UI의 ChatGPT 순차 제공",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-gpt-6-intelligent-ui-chatgpt",
+    "tags": [
+      "openai",
+      "chatgpt",
+      "gpt-6",
+      "intelligent-ui",
+      "streaming"
+    ],
+    "description": "- OpenAI의 제품 발표를 2026년 10월 9일에 수집했다. 수집본에서 확인하지 못했던 발표일과 배포 시작일은 원문과 릴리스 노트로 확인했다. [OpenAI 제품 발표](https://openai.com/ko-KR/index/gpt-6-for-everyone/), [ChatGPT 릴리스 노트](https://help.openai.com/en/articles/6825453-chatgpt-",
+    "companies": []
+  },
+  {
     "title": "Harness Engineering",
     "url": "https://youtu.be/5buNm0pA1mg?si=UGge7fBDEYt00iHj",
     "category": "ai",
@@ -4512,6 +4619,78 @@
     "companies": []
   },
   {
+    "title": "Meta Muse의 iPad 지원과 업무·쇼핑 커넥터 확대",
+    "url": "https://apps.apple.com/us/app/muse-from-meta/id6760173601?platform=ipad",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-ai",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "connectors",
+      "agentic-commerce"
+    ],
+    "description": "2026년 10월 9일에 수집한 AI타임스 기사 요약과 동명 메타데이터다. 기사 원문은 열리지 않아 발행일과 작성자 확인을 보류했다. iPad 지원과 주요 발표는 App Store 변경 이력과 Meta 발표에서 확인했다.",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse의 iPad 지원과 업무·쇼핑 커넥터 확대",
+    "url": "https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-ai",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "connectors",
+      "agentic-commerce"
+    ],
+    "description": "2026년 10월 9일에 수집한 AI타임스 기사 요약과 동명 메타데이터다. 기사 원문은 열리지 않아 발행일과 작성자 확인을 보류했다. iPad 지원과 주요 발표는 App Store 변경 이력과 Meta 발표에서 확인했다.",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse의 iPad 지원과 업무·쇼핑 커넥터 확대",
+    "url": "https://www.facebook.com/business/news/a-new-way-for-businesses-and-personal-agents-to-work-together",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-ai",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "connectors",
+      "agentic-commerce"
+    ],
+    "description": "2026년 10월 9일에 수집한 AI타임스 기사 요약과 동명 메타데이터다. 기사 원문은 열리지 않아 발행일과 작성자 확인을 보류했다. iPad 지원과 주요 발표는 App Store 변경 이력과 Meta 발표에서 확인했다.",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse의 iPad 지원과 업무·쇼핑 커넥터 확대",
+    "url": "https://techcrunch.com/2026/10/07/metas-muse-launches-on-ipad-just-a-month-after-its-mobile-debut/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-ai",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "connectors",
+      "agentic-commerce"
+    ],
+    "description": "2026년 10월 9일에 수집한 AI타임스 기사 요약과 동명 메타데이터다. 기사 원문은 열리지 않아 발행일과 작성자 확인을 보류했다. iPad 지원과 주요 발표는 App Store 변경 이력과 Meta 발표에서 확인했다.",
+    "companies": []
+  },
+  {
     "title": "MIT 테크놀로지 리뷰 코리아 Vol.28: AI 연구개발 자동화와 인간 연구자의 역할",
     "url": "https://www.technologyreview.kr/special/vol28/",
     "category": "ai",
@@ -4981,6 +5160,23 @@
   {
     "title": "SumUp의 여러 팀에 걸친 시스템 조사와 조직 지식 갱신",
     "url": "https://news.hada.io/topic?id=34920",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-sumup-cross-domain-agents",
+    "tags": [
+      "ai-agents",
+      "multi-agent",
+      "context-engineering",
+      "organizational-knowledge"
+    ],
+    "description": "- 2026년 10월 7일 GeekNews에 게시된 한국어 요약을 10월 8일에 수집했다. [GeekNews 게시물](https://news.hada.io/topic?id=34920) - SumUp에서 이 시스템을 구축한 Candost의 글로 구현 범위와 검토 절차를 대조했다. [작성자 원문](https://candost.blog/surfacing-org-knowledge-with-ai-ag",
+    "companies": []
+  },
+  {
+    "title": "SumUp의 여러 팀에 걸친 시스템 조사와 조직 지식 갱신",
+    "url": "https://candost.blog/surfacing-org-knowledge-with-ai-agents/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
     "status": "public",
@@ -9471,6 +9667,114 @@
     ]
   },
   {
+    "title": "네이버파이낸셜·두나무 주식교환 2027년 3월로 재연기",
+    "url": "https://kind.krx.co.kr/external/2026/10/07/000306/20260929000011/91766.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-naver-financial-dunamu-stock-swap",
+    "tags": [
+      "kr-stocks",
+      "fintech",
+      "digital-assets",
+      "stock-swap"
+    ],
+    "description": "조선일보는 2026년 10월 7일 두 회사가 관계 당국의 심사 등 거래 종결에 필요한 절차를 고려해 세 번째로 일정을 미뤘다고 보도했다.",
+    "companies": [
+      {
+        "id": "dunamu",
+        "label": "두나무",
+        "ticker": "확인 필요",
+        "sector": "fintech-digital-assets"
+      },
+      {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버파이낸셜·두나무 주식교환 2027년 3월로 재연기",
+    "url": "https://kind.krx.co.kr/external/2025/11/27/000001/20251126002132/91766.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-naver-financial-dunamu-stock-swap",
+    "tags": [
+      "kr-stocks",
+      "fintech",
+      "digital-assets",
+      "stock-swap"
+    ],
+    "description": "조선일보는 2026년 10월 7일 두 회사가 관계 당국의 심사 등 거래 종결에 필요한 절차를 고려해 세 번째로 일정을 미뤘다고 보도했다.",
+    "companies": [
+      {
+        "id": "dunamu",
+        "label": "두나무",
+        "ticker": "확인 필요",
+        "sector": "fintech-digital-assets"
+      },
+      {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버파이낸셜·두나무 주식교환 2027년 3월로 재연기",
+    "url": "https://kind.krx.co.kr/external/2026/07/06/000561/20260617000253/91766.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-naver-financial-dunamu-stock-swap",
+    "tags": [
+      "kr-stocks",
+      "fintech",
+      "digital-assets",
+      "stock-swap"
+    ],
+    "description": "조선일보는 2026년 10월 7일 두 회사가 관계 당국의 심사 등 거래 종결에 필요한 절차를 고려해 세 번째로 일정을 미뤘다고 보도했다.",
+    "companies": [
+      {
+        "id": "dunamu",
+        "label": "두나무",
+        "ticker": "확인 필요",
+        "sector": "fintech-digital-assets"
+      },
+      {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
     "title": "네이버페이, 2026년 2분기 결제 취급액에서 롯데카드 추월",
     "url": "https://www.hankyung.com/article/2026092190421",
     "category": "investing",
@@ -10884,6 +11188,12 @@
     ],
     "description": "2026년 1분기 국내 디스플레이 장비기업 27곳의 실적을 정리하면서, 중국 패널사 투자 재개와 수주 효과가 장비사 실적 개선으로 연결됐다는 디일렉 기사다. 특히 [[device|디바이스]]는 BOE향 고수익 장비 매출 반영으로 업계 최고 수준의 영업이익률을 기록한 사례로 제시된다.",
     "companies": [
+      {
+        "id": "boe-technology-group",
+        "label": "BOE(징둥팡)",
+        "ticker": "000725",
+        "sector": "디스플레이 패널 및 IoT 솔루션"
+      },
       {
         "id": "device",
         "label": "디바이스",
@@ -12497,6 +12807,12 @@
         "sector": ""
       },
       {
+        "id": "boe-technology-group",
+        "label": "BOE(징둥팡)",
+        "ticker": "000725",
+        "sector": "디스플레이 패널 및 IoT 솔루션"
+      },
+      {
         "id": "samsung-display",
         "label": "삼성디스플레이",
         "ticker": "비상장",
@@ -13036,6 +13352,36 @@
   },
   {
     "title": "삼성증권의 LG전자 목표주가 25만원과 AI 냉각 매출 가정",
+    "url": "https://www.lge.co.kr/story/newsroom/236225",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-lg-ai",
+    "tags": [
+      "lg-electronics",
+      "valuation",
+      "aidc",
+      "cooling"
+    ],
+    "description": "글로벌이코노믹 김은진 기자가 2026년 10월 8일 삼성증권의 LG전자 목표주가 변경과 AI 데이터센터 냉각 매출 성장 가정을 보도했다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "삼성증권의 LG전자 목표주가 25만원과 AI 냉각 매출 가정",
     "url": "https://www.g-enews.com/article/Securities/2026/10/20261008084929713044093b5d4e_1",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -13050,6 +13396,42 @@
     ],
     "description": "글로벌이코노믹 김은진 기자가 2026년 10월 8일 삼성증권의 LG전자 목표주가 변경과 AI 데이터센터 냉각 매출 성장 가정을 보도했다.",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "삼성증권의 LG전자 목표주가 25만원과 AI 냉각 매출 가정",
+    "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=2010%2F2026102808085824K_02_03.pdf&inlineYn=Y&saveKey=research.pdf#page=3",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-lg-ai",
+    "tags": [
+      "lg-electronics",
+      "valuation",
+      "aidc",
+      "cooling"
+    ],
+    "description": "글로벌이코노믹 김은진 기자가 2026년 10월 8일 삼성증권의 LG전자 목표주가 변경과 AI 데이터센터 냉각 매출 성장 가정을 보도했다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-electronics",
         "label": "LG전자",
@@ -13689,6 +14071,40 @@
     "companies": []
   },
   {
+    "title": "서울 주택 공급 협의와 민간 정비사업 용적률 완화안",
+    "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=463653",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-07-seoul-housing-supply",
+    "tags": [
+      "kr-stocks",
+      "housing-supply",
+      "redevelopment",
+      "seoul"
+    ],
+    "description": "- 한국경제 이유정 기자의 2026-10-06 기사다. 수집 당시에는 제목과 설명만 확보됐고, ingest 시 발행처의 2026-10-12 수정본 본문을 확인했다. [한국경제 원문](https://www.hankyung.com/article/2026100663691)",
+    "companies": []
+  },
+  {
+    "title": "서울 주택 공급 협의와 민간 정비사업 용적률 완화안",
+    "url": "https://www.seoul.co.kr/news/newsView.php?id=20261109031006",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-07-seoul-housing-supply",
+    "tags": [
+      "kr-stocks",
+      "housing-supply",
+      "redevelopment",
+      "seoul"
+    ],
+    "description": "- 한국경제 이유정 기자의 2026-10-06 기사다. 수집 당시에는 제목과 설명만 확보됐고, ingest 시 발행처의 2026-10-12 수정본 본문을 확인했다. [한국경제 원문](https://www.hankyung.com/article/2026100663691)",
+    "companies": []
+  },
+  {
     "title": "선박 엔진 공급 부족과 중국 조선소의 한국산 엔진 수요",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260910800161",
     "category": "investing",
@@ -13895,30 +14311,6 @@
   {
     "title": "신규 태양광·풍력 발전사업의 계통 접속 조건과 호남권 병목",
     "url": "https://www.mcee.go.kr/home/web/board/read.do?boardId=1864660&boardMasterId=939&menuId=10598",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-19-70",
-    "tags": [
-      "renewable-energy",
-      "power-grid",
-      "offshore-wind",
-      "energy-policy"
-    ],
-    "description": "- 서울경제 이정훈 기자의 2026-09-17 기사를 2026-09-19에 수집했다. 전재본에서 수치와 집계 범위를 대조했다. 전기위원회 제319~328차 전체 안건은 별도 대조가 필요하다. [서울경제 기사](https://v.daum.net/v/uxrx1d8BvU)",
-    "companies": [
-      {
-        "id": "korea-electric-power-corporation",
-        "label": "한국전력공사",
-        "ticker": "015760",
-        "sector": "전기 판매, 송배전 및 발전"
-      }
-    ]
-  },
-  {
-    "title": "신규 태양광·풍력 발전사업의 계통 접속 조건과 호남권 병목",
-    "url": "https://www.mcee.go.kr/home/web/board/read.do?boardId=1894910&boardMasterId=939&menuId=10598",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -15018,6 +15410,150 @@
     "captureRepair": {}
   },
   {
+    "title": "에코프로비엠 유상증자와 BNSI 투자·단기채무 부담",
+    "url": "https://www.ecopro.co.kr/sub0401/view/page/1/view/id/1370/sub020104/id/2221",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-9000",
+    "tags": [
+      "kr-stocks",
+      "ecopro-bm",
+      "nickel",
+      "liquidity"
+    ],
+    "description": "굿모닝경제는 에코프로비엠의 인도네시아 니켈 제련소 투자와 단기채무 부담을 짚었다. 2026년 10월 23일 증권발행실적보고서에 따르면 회사는 8,861억원을 조달해 7,650억원을 BNSI 투자에 배정했다.",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠 유상증자와 BNSI 투자·단기채무 부담",
+    "url": "https://www.goodkyung.com/news/articleView.html?idxno=292138",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-9000",
+    "tags": [
+      "kr-stocks",
+      "ecopro-bm",
+      "nickel",
+      "liquidity"
+    ],
+    "description": "굿모닝경제는 에코프로비엠의 인도네시아 니켈 제련소 투자와 단기채무 부담을 짚었다. 2026년 10월 23일 증권발행실적보고서에 따르면 회사는 8,861억원을 조달해 7,650억원을 BNSI 투자에 배정했다.",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠 유상증자와 BNSI 투자·단기채무 부담",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261023000367",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-9000",
+    "tags": [
+      "kr-stocks",
+      "ecopro-bm",
+      "nickel",
+      "liquidity"
+    ],
+    "description": "굿모닝경제는 에코프로비엠의 인도네시아 니켈 제련소 투자와 단기채무 부담을 짚었다. 2026년 10월 23일 증권발행실적보고서에 따르면 회사는 8,861억원을 조달해 7,650억원을 BNSI 투자에 배정했다.",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠 유상증자와 BNSI 투자·단기채무 부담",
+    "url": "https://samara.kr/disclosure/20261023000367",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-9000",
+    "tags": [
+      "kr-stocks",
+      "ecopro-bm",
+      "nickel",
+      "liquidity"
+    ],
+    "description": "굿모닝경제는 에코프로비엠의 인도네시아 니켈 제련소 투자와 단기채무 부담을 짚었다. 2026년 10월 23일 증권발행실적보고서에 따르면 회사는 8,861억원을 조달해 7,650억원을 BNSI 투자에 배정했다.",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠 유상증자와 BNSI 투자·단기채무 부담",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900843",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-9000",
+    "tags": [
+      "kr-stocks",
+      "ecopro-bm",
+      "nickel",
+      "liquidity"
+    ],
+    "description": "굿모닝경제는 에코프로비엠의 인도네시아 니켈 제련소 투자와 단기채무 부담을 짚었다. 2026년 10월 23일 증권발행실적보고서에 따르면 회사는 8,861억원을 조달해 7,650억원을 BNSI 투자에 배정했다.",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠 유상증자와 BNSI 투자·단기채무 부담",
+    "url": "https://samara.kr/disclosure/20261110900843",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-9000",
+    "tags": [
+      "kr-stocks",
+      "ecopro-bm",
+      "nickel",
+      "liquidity"
+    ],
+    "description": "굿모닝경제는 에코프로비엠의 인도네시아 니켈 제련소 투자와 단기채무 부담을 짚었다. 2026년 10월 23일 증권발행실적보고서에 따르면 회사는 8,861억원을 조달해 7,650억원을 BNSI 투자에 배정했다.",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
+  },
+  {
     "title": "에코프로비엠 헝가리 NCA 제조동 가동정지와 시정 조치",
     "url": "https://m.g-enews.com/article/Global-Biz/2026/09/2026091217344412fbbec65dfb_1",
     "category": "investing",
@@ -15070,32 +15606,101 @@
     ]
   },
   {
-    "title": "에코프로비엠 유상증자와 BNSI 투자·단기채무 부담",
-    "url": "https://www.goodkyung.com/news/articleView.html?idxno=292138",
+    "title": "에코프로비엠·삼성SDI의 전고체 배터리 소재 공동개발과 2027년 상용화 목표",
+    "url": "https://news.samsungsdi.com/global/press/view?seq=470",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
     "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-9000",
+    "sourceNote": "2026-10-08-sdi-2027",
     "tags": [
       "kr-stocks",
-      "ecopro-bm",
-      "nickel",
-      "liquidity"
+      "batteries",
+      "solid-state-batteries",
+      "cathode",
+      "solid-electrolyte"
     ],
-    "description": "굿모닝경제는 에코프로비엠의 인도네시아 니켈 제련소 투자와 단기채무 부담을 짚었다. 2026년 10월 23일 증권발행실적보고서에 따르면 회사는 8,861억원을 조달해 7,650억원을 BNSI 투자에 배정했다.",
+    "description": "- 2026-10-06 디지털데일리 기사는 양사의 전고체 배터리 소재 공동개발과 2027년 상용화 목표를 다뤘다. - 기사 페이지에 직접 접근할 수 없어, 10월 6일의 업무협약 발표를 담은 에코프로의 10월 7일 게시물로 핵심 내용을 확인했다. [디지털데일리 기사](https://www.ddaily.co.kr/page/view/2026100610221788926) · [수집 메타데이터](.",
     "companies": [
       {
         "id": "ecopro-bm",
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
       }
     ]
   },
   {
     "title": "에코프로비엠·삼성SDI의 전고체 배터리 소재 공동개발과 2027년 상용화 목표",
     "url": "https://www.ddaily.co.kr/page/view/2026100610221788926",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-sdi-2027",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "solid-state-batteries",
+      "cathode",
+      "solid-electrolyte"
+    ],
+    "description": "- 2026-10-06 디지털데일리 기사는 양사의 전고체 배터리 소재 공동개발과 2027년 상용화 목표를 다뤘다. - 기사 페이지에 직접 접근할 수 없어, 10월 6일의 업무협약 발표를 담은 에코프로의 10월 7일 게시물로 핵심 내용을 확인했다. [디지털데일리 기사](https://www.ddaily.co.kr/page/view/2026100610221788926) · [수집 메타데이터](.",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠·삼성SDI의 전고체 배터리 소재 공동개발과 2027년 상용화 목표",
+    "url": "https://www.ecopro.co.kr/sub0401/view/id/2198",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-sdi-2027",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "solid-state-batteries",
+      "cathode",
+      "solid-electrolyte"
+    ],
+    "description": "- 2026-10-06 디지털데일리 기사는 양사의 전고체 배터리 소재 공동개발과 2027년 상용화 목표를 다뤘다. - 기사 페이지에 직접 접근할 수 없어, 10월 6일의 업무협약 발표를 담은 에코프로의 10월 7일 게시물로 핵심 내용을 확인했다. [디지털데일리 기사](https://www.ddaily.co.kr/page/view/2026100610221788926) · [수집 메타데이터](.",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠·삼성SDI의 전고체 배터리 소재 공동개발과 2027년 상용화 목표",
+    "url": "https://news.samsungsdi.com/ko/articleView?seq=471",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -15241,31 +15846,6 @@
         "label": "삼성SDI",
         "ticker": "006400",
         "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "에코프로비엠의 CATL 양극재 공급 협상 보도",
-    "url": "https://www.ecopro.co.kr/sub0401/view/page/1/view/id/1370/sub020104/id/2221",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-19-catl",
-    "tags": [
-      "kr-stocks",
-      "ecopro-bm",
-      "catl",
-      "cathode",
-      "hungary"
-    ],
-    "description": "- 디일렉의 2026-09-18 보도를 2026-09-19 한국시간에 수집했다. 원문 페이지는 직접 열리지 않아 검색 색인에서 확인한 기사 내용과 보존 수집본을 함께 사용했다. [기사 원문](https://www.thelec.kr/news/articleView.html?idxno=62506) · [수집 메타데이터](../../01-raw/articles/2026-09-19-catl.metad",
-    "companies": [
-      {
-        "id": "ecopro-bm",
-        "label": "에코프로비엠",
-        "ticker": "247540",
-        "sector": "battery materials"
       }
     ]
   },
@@ -15597,7 +16177,82 @@
   },
   {
     "title": "유니슨의 K-GX 해상풍력 공급망 참여와 국산 대형터빈 실증 요청",
+    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172270/view",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-k-gx",
+    "tags": [
+      "kr-stocks",
+      "k-gx",
+      "unison",
+      "offshore-wind",
+      "wind-turbine"
+    ],
+    "description": "- 전기신문 김진후 기자의 2026년 10월 8일 보도다. 10월 7일 K-GX 전략 국민보고회에서 유니슨이 제시한 풍력터빈 실증 및 공급망 구상을 다뤘다. 10월 9일은 수집일이다. 기사 주소 직접 열람이 제한되어 검색에 표시된 본문과 수집본을 대조했다. [전기신문 기사](https://www.electimes.com/news/articleView.html?idxno=373224)",
+    "companies": [
+      {
+        "id": "unison",
+        "label": "유니슨",
+        "ticker": "018000",
+        "sector": "풍력발전기, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "유니슨의 K-GX 해상풍력 공급망 참여와 국산 대형터빈 실증 요청",
     "url": "https://www.electimes.com/news/articleView.html?idxno=373224",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-k-gx",
+    "tags": [
+      "kr-stocks",
+      "k-gx",
+      "unison",
+      "offshore-wind",
+      "wind-turbine"
+    ],
+    "description": "- 전기신문 김진후 기자의 2026년 10월 8일 보도다. 10월 7일 K-GX 전략 국민보고회에서 유니슨이 제시한 풍력터빈 실증 및 공급망 구상을 다뤘다. 10월 9일은 수집일이다. 기사 주소 직접 열람이 제한되어 검색에 표시된 본문과 수집본을 대조했다. [전기신문 기사](https://www.electimes.com/news/articleView.html?idxno=373224)",
+    "companies": [
+      {
+        "id": "unison",
+        "label": "유니슨",
+        "ticker": "018000",
+        "sector": "풍력발전기, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "유니슨의 K-GX 해상풍력 공급망 참여와 국산 대형터빈 실증 요청",
+    "url": "https://www.unison.co.kr/product/Offshore_Platform_U210",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-k-gx",
+    "tags": [
+      "kr-stocks",
+      "k-gx",
+      "unison",
+      "offshore-wind",
+      "wind-turbine"
+    ],
+    "description": "- 전기신문 김진후 기자의 2026년 10월 8일 보도다. 10월 7일 K-GX 전략 국민보고회에서 유니슨이 제시한 풍력터빈 실증 및 공급망 구상을 다뤘다. 10월 9일은 수집일이다. 기사 주소 직접 열람이 제한되어 검색에 표시된 본문과 수집본을 대조했다. [전기신문 기사](https://www.electimes.com/news/articleView.html?idxno=373224)",
+    "companies": [
+      {
+        "id": "unison",
+        "label": "유니슨",
+        "ticker": "018000",
+        "sector": "풍력발전기, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "유니슨의 K-GX 해상풍력 공급망 참여와 국산 대형터빈 실증 요청",
+    "url": "https://www.hjsc.co.kr/mobile/pcenter/press_release.asp?idx=2042&mode=view&search=3&searchStr=",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -16998,6 +17653,12 @@
         "label": "Apple Inc.",
         "ticker": "",
         "sector": ""
+      },
+      {
+        "id": "boe-technology-group",
+        "label": "BOE(징둥팡)",
+        "ticker": "000725",
+        "sector": "디스플레이 패널 및 IoT 솔루션"
       }
     ]
   },
@@ -17018,6 +17679,12 @@
     ],
     "description": "- 디일렉 김건 기자의 2026-09-26 산업 기사다. 2026-09-27 한국시간에 수집했다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=62732)",
     "companies": [
+      {
+        "id": "boe-technology-group",
+        "label": "BOE(징둥팡)",
+        "ticker": "000725",
+        "sector": "디스플레이 패널 및 IoT 솔루션"
+      },
       {
         "id": "samsung-display",
         "label": "삼성디스플레이",
@@ -18608,8 +19275,20 @@
       "posco-argentina",
       "lithium"
     ],
-    "description": "포스코아르헨티나는 2026년 10월 6일 염수리튬 2공장 상공정을 준공했다. 현지 1·2공장 합산 설비능력은 연 4만 8,000톤이다. 수산화리튬 연 5만 톤 체제는 율촌 하공정 가동을 전제로 한다.",
+    "description": "- 2026년 10월 7일자 조선일보 기사를 10월 8일 한국 시간에 수집했다. 기사 전문은 열람 환경에서 확인되지 않아 수집본의 준공 범위와 수치는 포스코그룹의 10월 7일 발표와 대조했다. [조선일보 기사](https://www.chosun.com/economy/industry-company/2026/10/07/LDOUPGGVNFDTDLTFZHW4N3LLHM/) · [포스코그룹 준공 발표",
     "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
       {
         "id": "posco-argentina",
         "label": "포스코아르헨티나",
@@ -18621,12 +19300,207 @@
         "label": "포스코홀딩스",
         "ticker": "005490",
         "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코아르헨티나 리튬 2공장 상공정 준공과 율촌 정제 계획",
+    "url": "https://newsroom.posco.com/kr/포스코홀딩스-아르헨티나-염수리튬-2공장-상공정-준/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-posco-argentina-lithium-plant",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "posco-argentina",
+      "lithium"
+    ],
+    "description": "- 2026년 10월 7일자 조선일보 기사를 10월 8일 한국 시간에 수집했다. 기사 전문은 열람 환경에서 확인되지 않아 수집본의 준공 범위와 수치는 포스코그룹의 10월 7일 발표와 대조했다. [조선일보 기사](https://www.chosun.com/economy/industry-company/2026/10/07/LDOUPGGVNFDTDLTFZHW4N3LLHM/) · [포스코그룹 준공 발표",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코아르헨티나 리튬 2공장 상공정 준공과 율촌 정제 계획",
+    "url": "https://www.posco-inc.com/hs91a1-front/app/company/lithium.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-posco-argentina-lithium-plant",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "posco-argentina",
+      "lithium"
+    ],
+    "description": "- 2026년 10월 7일자 조선일보 기사를 10월 8일 한국 시간에 수집했다. 기사 전문은 열람 환경에서 확인되지 않아 수집본의 준공 범위와 수치는 포스코그룹의 10월 7일 발표와 대조했다. [조선일보 기사](https://www.chosun.com/economy/industry-company/2026/10/07/LDOUPGGVNFDTDLTFZHW4N3LLHM/) · [포스코그룹 준공 발표",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
   {
     "title": "포스코의 K-GX 참여와 포항 HyREX 실증 계획",
     "url": "https://m.ekn.kr/view.php?key=20261008022213629",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-k-gx",
+    "tags": [
+      "kr-stocks",
+      "posco",
+      "steel",
+      "hyrex",
+      "k-gx"
+    ],
+    "description": "- 에너지경제신문 전지성 기자의 2026년 10월 8일 보도다. 포스코그룹이 K-GX 전략 행사에서 공개한 포항 HyREX 실증 일정과 청정에너지·저탄소 강재 시장 조성 제안을 다뤘다. 행사 날짜와 발표 내용을 포스코그룹 보도자료에서 대조했다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코의 K-GX 참여와 포항 HyREX 실증 계획",
+    "url": "https://www.posco.co.kr/homepage/docs/kor7/jsp/prcenter/press/s91c600110v.jsp?idx=3658&onPage=1",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-k-gx",
+    "tags": [
+      "kr-stocks",
+      "posco",
+      "steel",
+      "hyrex",
+      "k-gx"
+    ],
+    "description": "- 에너지경제신문 전지성 기자의 2026년 10월 8일 보도다. 포스코그룹이 K-GX 전략 행사에서 공개한 포항 HyREX 실증 일정과 청정에너지·저탄소 강재 시장 조성 제안을 다뤘다. 행사 날짜와 발표 내용을 포스코그룹 보도자료에서 대조했다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코의 K-GX 참여와 포항 HyREX 실증 계획",
+    "url": "https://newsroom.posco.com/kr/포스코-꿈의-기술-실현을-위한-수소환원제철-개발센/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-k-gx",
+    "tags": [
+      "kr-stocks",
+      "posco",
+      "steel",
+      "hyrex",
+      "k-gx"
+    ],
+    "description": "- 에너지경제신문 전지성 기자의 2026년 10월 8일 보도다. 포스코그룹이 K-GX 전략 행사에서 공개한 포항 HyREX 실증 일정과 청정에너지·저탄소 강재 시장 조성 제안을 다뤘다. 행사 날짜와 발표 내용을 포스코그룹 보도자료에서 대조했다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코의 K-GX 참여와 포항 HyREX 실증 계획",
+    "url": "https://sustainability.posco.co.kr/S91/S91F10/kor/cmspage.do?mmcd=2648825310001950",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -19703,7 +20577,79 @@
   },
   {
     "title": "한화엔진 2026년 3분기 비용 부담과 2027년 엔진 출하 전망",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000737",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-3-2027",
+    "tags": [
+      "kr-stocks",
+      "hanwha-engine",
+      "ship-engine",
+      "quarterly-results"
+    ],
+    "description": "- 디지털포스트 이백현 기자의 2026년 10월 8일 기사다. 같은 날 나온 한국투자증권 강경태 연구원의 한화엔진 보고서를 인용한다. [디지털포스트 기사](https://www.ilovepc.co.kr/news/articleView.html?idxno=60897) · [한국투자증권 보고서](https://advisor.koreainvestment.com/main/research/researc",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      }
+    ]
+  },
+  {
+    "title": "한화엔진 2026년 3분기 비용 부담과 2027년 엔진 출하 전망",
     "url": "https://www.ilovepc.co.kr/news/articleView.html?idxno=60897",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-3-2027",
+    "tags": [
+      "kr-stocks",
+      "hanwha-engine",
+      "ship-engine",
+      "quarterly-results"
+    ],
+    "description": "- 디지털포스트 이백현 기자의 2026년 10월 8일 기사다. 같은 날 나온 한국투자증권 강경태 연구원의 한화엔진 보고서를 인용한다. [디지털포스트 기사](https://www.ilovepc.co.kr/news/articleView.html?idxno=60897) · [한국투자증권 보고서](https://advisor.koreainvestment.com/main/research/researc",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      }
+    ]
+  },
+  {
+    "title": "한화엔진 2026년 3분기 비용 부담과 2027년 엔진 출하 전망",
+    "url": "https://advisor.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=159982&jkGubun=6",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-3-2027",
+    "tags": [
+      "kr-stocks",
+      "hanwha-engine",
+      "ship-engine",
+      "quarterly-results"
+    ],
+    "description": "- 디지털포스트 이백현 기자의 2026년 10월 8일 기사다. 같은 날 나온 한국투자증권 강경태 연구원의 한화엔진 보고서를 인용한다. [디지털포스트 기사](https://www.ilovepc.co.kr/news/articleView.html?idxno=60897) · [한국투자증권 보고서](https://advisor.koreainvestment.com/main/research/researc",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      }
+    ]
+  },
+  {
+    "title": "한화엔진 2026년 3분기 비용 부담과 2027년 엔진 출하 전망",
+    "url": "https://www.hanwha-engine.com/attach/download/04c509d8-5e09-440f-b001-5a6c60602c9d#page=4",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -21813,6 +22759,162 @@
     "description": "매일경제 원호섭·이덕주 기자는 2026년 10월 7일 Apple의 홈 허브 공개 계획과 LG전자와의 스마트홈 협력을 보도했다.",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "Apple HomeView와 LG전자의 스마트홈 기기 공동개발",
+    "url": "https://www.apple.com/newsroom/2026/10/meet-apple-homeview-a-new-way-to-enjoy-entertainment-and-manage-the-home/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-apple-lg-smart-home",
+    "tags": [
+      "lg-electronics",
+      "apple",
+      "smart-home",
+      "thinq"
+    ],
+    "description": "매일경제 원호섭·이덕주 기자는 2026년 10월 7일 Apple의 홈 허브 공개 계획과 LG전자와의 스마트홈 협력을 보도했다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "Apple HomeView와 LG전자의 스마트홈 기기 공동개발",
+    "url": "https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-apple-lg-smart-home",
+    "tags": [
+      "lg-electronics",
+      "apple",
+      "smart-home",
+      "thinq"
+    ],
+    "description": "매일경제 원호섭·이덕주 기자는 2026년 10월 7일 Apple의 홈 허브 공개 계획과 LG전자와의 스마트홈 협력을 보도했다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "Apple HomeView와 LG전자의 스마트홈 기기 공동개발",
+    "url": "https://lgcorp.com/media/release/30675",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-apple-lg-smart-home",
+    "tags": [
+      "lg-electronics",
+      "apple",
+      "smart-home",
+      "thinq"
+    ],
+    "description": "매일경제 원호섭·이덕주 기자는 2026년 10월 7일 Apple의 홈 허브 공개 계획과 LG전자와의 스마트홈 협력을 보도했다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "Apple HomeView와 LG전자의 스마트홈 기기 공동개발",
+    "url": "https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-apple-lg-smart-home",
+    "tags": [
+      "lg-electronics",
+      "apple",
+      "smart-home",
+      "thinq"
+    ],
+    "description": "매일경제 원호섭·이덕주 기자는 2026년 10월 7일 Apple의 홈 허브 공개 계획과 LG전자와의 스마트홈 협력을 보도했다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "Apple HomeView와 LG전자의 스마트홈 기기 공동개발",
+    "url": "https://www.lg.co.kr/media/release/30672",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-apple-lg-smart-home",
+    "tags": [
+      "lg-electronics",
+      "apple",
+      "smart-home",
+      "thinq"
+    ],
+    "description": "매일경제 원호섭·이덕주 기자는 2026년 10월 7일 Apple의 홈 허브 공개 계획과 LG전자와의 스마트홈 협력을 보도했다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-electronics",
         "label": "LG전자",
         "ticker": "066570",
@@ -21881,6 +22983,12 @@
         "sector": ""
       },
       {
+        "id": "boe-technology-group",
+        "label": "BOE(징둥팡)",
+        "ticker": "000725",
+        "sector": "디스플레이 패널 및 IoT 솔루션"
+      },
+      {
         "id": "samsung-display",
         "label": "삼성디스플레이",
         "ticker": "비상장",
@@ -21897,6 +23005,30 @@
   {
     "title": "BOE의 디스플레이 기반 IoT 다각화와 매출 구성",
     "url": "https://www.newspim.com/news/view/20261008001092",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-boe-iot",
+    "tags": [
+      "kr-stocks",
+      "display",
+      "boe",
+      "iot"
+    ],
+    "description": "뉴스핌 배상희 기자가 BOE의 디스플레이 기반 IoT 다각화와 사업별 매출 구성을 다뤘다. 중국 공급망 연재 2편으로, GAM에 2026년 10월 8일 먼저 출고됐고 10월 9일 공개됐다.",
+    "companies": [
+      {
+        "id": "boe-technology-group",
+        "label": "BOE(징둥팡)",
+        "ticker": "000725",
+        "sector": "디스플레이 패널 및 IoT 솔루션"
+      }
+    ]
+  },
+  {
+    "title": "BOE의 디스플레이 기반 IoT 다각화와 매출 구성",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225526262.PDF",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -22772,41 +23904,6 @@
     ]
   },
   {
-    "title": "HD현대마린솔루션, 골텐스 인수 계약으로 엔진 정비·발전사업 강화",
-    "url": "https://www.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-10",
-    "sourceNote": "2026-10-10-hd",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "HD현대마린솔루션이 약 3315억원에 골텐스 지분 100%를 인수하는 계약을 체결했다. 글로벌 정비망과 멀티 브랜드 엔진 정비 역량을 확보해 애프터마켓과 육상 발전사업을 강화할 계획이다.",
-    "companies": [
-      {
-        "id": "hd-hyundai-marine-solution",
-        "label": "HD현대마린솔루션",
-        "ticker": "443060",
-        "sector": "marine-services"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      },
-      {
-        "id": "hims",
-        "label": "힘스",
-        "ticker": "238490",
-        "sector": "display-equipment"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "HD현대일렉트릭의 폴란드 Baltica 2 해상풍력 전력기기 공급",
     "url": "https://m.ekn.kr/view.php?key=20260918022556556",
     "category": "investing",
@@ -23215,54 +24312,6 @@
     ]
   },
   {
-    "title": "HD현대중공업 힘센엔진의 미국 AI 데이터센터 발전설비 수주",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000737",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-20-hd-ai",
-    "tags": [
-      "shipbuilding",
-      "engines",
-      "ai-data-centers",
-      "onsite-power"
-    ],
-    "description": "비즈워치 안준형 기자가 2026-09-18 보도한 「HD현대엔 있고 한화·삼성에 없는 '독자 엔진'」을 2026-09-20 수집했다. [기사 원문](https://news.bizwatch.co.kr/article/industry/2026/09/18/0013)",
-    "companies": [
-      {
-        "id": "hanwha-engine",
-        "label": "한화엔진",
-        "ticker": "082740",
-        "sector": "ship-engine"
-      },
-      {
-        "id": "hd-hyundai-heavy-industries",
-        "label": "HD현대중공업",
-        "ticker": "329180",
-        "sector": "shipbuilding"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      },
-      {
-        "id": "hd-korea-shipbuilding-offshore-engineering",
-        "label": "HD한국조선해양",
-        "ticker": "009540",
-        "sector": "shipbuilding"
-      },
-      {
-        "id": "samsung-heavy-industries",
-        "label": "삼성중공업",
-        "ticker": "010140",
-        "sector": "shipbuilding"
-      }
-    ]
-  },
-  {
     "title": "JP모건, 코스닥 소부장 4개사 지분 5% 이상 확보",
     "url": "https://www.sedaily.com/article/20066723",
     "category": "investing",
@@ -23371,7 +24420,106 @@
   },
   {
     "title": "K-GX의 재생에너지 100GW 목표와 에너지 공급망 육성",
+    "url": "https://www.mcee.go.kr/home/web/board/read.do?boardId=1894910&boardMasterId=939&menuId=10598",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-k-gx-100gw",
+    "tags": [
+      "kr-stocks",
+      "k-gx",
+      "renewable-energy",
+      "power-grid",
+      "hvdc",
+      "ess",
+      "smr"
+    ],
+    "description": "- 전기신문 김부미 기자의 2026년 10월 7일 보도다. K-GX 전략 중 재생에너지 보급, 전력시장 개편, 송배전망 보강과 국내 제조 기반 육성을 다뤘다. - 발행일과 작성자는 기사 검색 발췌에서 확인했다. 10월 9일은 수집일이다. 기사 본문 직접 열람이 제한되어 일부 세부 수치는 수집본에 근거한다. [기사 원문](https://www.electimes.com/news/articleVi",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "K-GX의 재생에너지 100GW 목표와 에너지 공급망 육성",
     "url": "https://www.electimes.com/news/articleView.html?idxno=373158",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-k-gx-100gw",
+    "tags": [
+      "kr-stocks",
+      "k-gx",
+      "renewable-energy",
+      "power-grid",
+      "hvdc",
+      "ess",
+      "smr"
+    ],
+    "description": "- 전기신문 김부미 기자의 2026년 10월 7일 보도다. K-GX 전략 중 재생에너지 보급, 전력시장 개편, 송배전망 보강과 국내 제조 기반 육성을 다뤘다. - 발행일과 작성자는 기사 검색 발췌에서 확인했다. 10월 9일은 수집일이다. 기사 본문 직접 열람이 제한되어 일부 세부 수치는 수집본에 근거한다. [기사 원문](https://www.electimes.com/news/articleVi",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "K-GX의 재생에너지 100GW 목표와 에너지 공급망 육성",
+    "url": "https://www.electimes.com/news/articleView.html?idxno=374080",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-k-gx-100gw",
+    "tags": [
+      "kr-stocks",
+      "k-gx",
+      "renewable-energy",
+      "power-grid",
+      "hvdc",
+      "ess",
+      "smr"
+    ],
+    "description": "- 전기신문 김부미 기자의 2026년 10월 7일 보도다. K-GX 전략 중 재생에너지 보급, 전력시장 개편, 송배전망 보강과 국내 제조 기반 육성을 다뤘다. - 발행일과 작성자는 기사 검색 발췌에서 확인했다. 10월 9일은 수집일이다. 기사 본문 직접 열람이 제한되어 일부 세부 수치는 수집본에 근거한다. [기사 원문](https://www.electimes.com/news/articleVi",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "K-GX의 재생에너지 100GW 목표와 에너지 공급망 육성",
+    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000832",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -25225,46 +26373,6 @@
   },
   {
     "title": "LG에너지솔루션과 삼성SDI의 AI 데이터센터·ESS 경쟁",
-    "url": "https://news.samsungsdi.com/global/press/view?seq=470",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-13-lg-vs-sdi-ai-ess",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "ess",
-      "lfp",
-      "ups",
-      "ai-infrastructure",
-      "lg-energy-solution",
-      "samsung-sdi"
-    ],
-    "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "LG에너지솔루션과 삼성SDI의 AI 데이터센터·ESS 경쟁",
     "url": "https://www.lgensol.com/en/company/newsroom-detail?seq=8779",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -26243,37 +27351,6 @@
   },
   {
     "title": "LG전자 목표주가 29만원의 가정과 AI 냉각·로봇 사업화",
-    "url": "https://www.lge.co.kr/story/newsroom/236225",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-03-lg-29-ai",
-    "tags": [
-      "lg-electronics",
-      "valuation",
-      "aidc",
-      "cooling",
-      "robotics"
-    ],
-    "description": "- 2026년 10월 2일 신한투자증권 오강호 연구위원은 AI 냉각과 로봇 사업화 기대를 반영해 LG전자 목표주가를 18만원에서 29만원으로 올렸다. - 한국경제 한경우 기자의 10월 2일 기사다. 10월 3일 수집본에는 제목과 설명만 있었으며, 위키 작성 시 기사 본문과 보고서를 확인했다. [한국경제 기사](https://www.hankyung.com/article/2026100291756",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-electronics",
-        "label": "LG전자",
-        "ticker": "066570",
-        "sector": "electronics"
-      }
-    ]
-  },
-  {
-    "title": "LG전자 목표주가 29만원의 가정과 AI 냉각·로봇 사업화",
     "url": "https://www.hankyung.com/article/2026100291756",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -26350,6 +27427,102 @@
     ],
     "description": "- LG전자 미국법인이 미국·캐나다 AI 데이터센터에 칠러를 공급하는 다년 계약을 체결했다는 디일렉 보도다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=63272) - 볼트 수집일은 2026-10-07 KST다. 기사 원문은 열리지 않아 발행일을 확인하지 못했다. 계약 내용은 AIR의 10월 5일 발표와 LG전자의 10월 6일 국",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 북미 5GW급 AI 데이터센터 칠러 장기 공급 계약",
+    "url": "https://www.aircontrolconcepts.com/news/air-and-lg-supply-agreement-aims-to-advance-ai-data-center-cooling-business-in-north-america",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-07-lg-5gw-ai",
+    "tags": [
+      "lg-electronics",
+      "aidc",
+      "cooling",
+      "chiller"
+    ],
+    "description": "- LG전자 미국법인이 미국·캐나다 AI 데이터센터에 칠러를 공급하는 다년 계약을 체결했다는 디일렉 보도다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=63272) - 볼트 수집일은 2026-10-07 KST다. 기사 원문은 열리지 않아 발행일을 확인하지 못했다. 계약 내용은 AIR의 10월 5일 발표와 LG전자의 10월 6일 국",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 북미 5GW급 AI 데이터센터 칠러 장기 공급 계약",
+    "url": "https://www.lge.co.kr/story/newsroom/236201",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-07-lg-5gw-ai",
+    "tags": [
+      "lg-electronics",
+      "aidc",
+      "cooling",
+      "chiller"
+    ],
+    "description": "- LG전자 미국법인이 미국·캐나다 AI 데이터센터에 칠러를 공급하는 다년 계약을 체결했다는 디일렉 보도다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=63272) - 볼트 수집일은 2026-10-07 KST다. 기사 원문은 열리지 않아 발행일을 확인하지 못했다. 계약 내용은 AIR의 10월 5일 발표와 LG전자의 10월 6일 국",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 북미 5GW급 AI 데이터센터 칠러 장기 공급 계약",
+    "url": "https://www.lgcorp.com/media/release/30644",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-07-lg-5gw-ai",
+    "tags": [
+      "lg-electronics",
+      "aidc",
+      "cooling",
+      "chiller"
+    ],
+    "description": "- LG전자 미국법인이 미국·캐나다 AI 데이터센터에 칠러를 공급하는 다년 계약을 체결했다는 디일렉 보도다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=63272) - 볼트 수집일은 2026-10-07 KST다. 기사 원문은 열리지 않아 발행일을 확인하지 못했다. 계약 내용은 AIR의 10월 5일 발표와 LG전자의 10월 6일 국",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-electronics",
         "label": "LG전자",
@@ -27873,6 +29046,126 @@
     "description": "- 머니투데이 김나경 기자의 2026년 10월 8일 기사다. 신한투자증권 이진명·김명주 연구원의 다윈 LNG 탐방 보고서를 인용했다. 10월 9일 수집본을 기사 본문과 증권사 공개 요약으로 대조했다. [머니투데이 기사](https://www.mt.co.kr/stock/2026/10/08/2026100808574781118) · [신한투자증권 10월 8일 공개 요약](https://t.me/s",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션 바로사 LNG 이익 전망과 신한투자증권의 목표주가 수정",
+    "url": "https://t.me/s/shinhanresearch/53009",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-sk-lng-20",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "lng",
+      "earnings"
+    ],
+    "description": "- 머니투데이 김나경 기자의 2026년 10월 8일 기사다. 신한투자증권 이진명·김명주 연구원의 다윈 LNG 탐방 보고서를 인용했다. 10월 9일 수집본을 기사 본문과 증권사 공개 요약으로 대조했다. [머니투데이 기사](https://www.mt.co.kr/stock/2026/10/08/2026100808574781118) · [신한투자증권 10월 8일 공개 요약](https://t.me/s",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션 바로사 LNG 이익 전망과 신한투자증권의 목표주가 수정",
+    "url": "https://www.skinnovation.com/ir/earning/279?fileType=callFile#page=5",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-sk-lng-20",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "lng",
+      "earnings"
+    ],
+    "description": "- 머니투데이 김나경 기자의 2026년 10월 8일 기사다. 신한투자증권 이진명·김명주 연구원의 다윈 LNG 탐방 보고서를 인용했다. 10월 9일 수집본을 기사 본문과 증권사 공개 요약으로 대조했다. [머니투데이 기사](https://www.mt.co.kr/stock/2026/10/08/2026100808574781118) · [신한투자증권 10월 8일 공개 요약](https://t.me/s",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션 바로사 LNG 이익 전망과 신한투자증권의 목표주가 수정",
+    "url": "https://tgchannels.org/channel/shinhanresearch?first=50991&lang=all&size=30&start=53352",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-sk-lng-20",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "lng",
+      "earnings"
+    ],
+    "description": "- 머니투데이 김나경 기자의 2026년 10월 8일 기사다. 신한투자증권 이진명·김명주 연구원의 다윈 LNG 탐방 보고서를 인용했다. 10월 9일 수집본을 기사 본문과 증권사 공개 요약으로 대조했다. [머니투데이 기사](https://www.mt.co.kr/stock/2026/10/08/2026100808574781118) · [신한투자증권 10월 8일 공개 요약](https://t.me/s",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-innovation",
         "label": "SK이노베이션",
         "ticker": "096770",
@@ -27898,6 +29191,92 @@
     "description": "아시아경제 김영원 기자가 2026년 10월 6일 황성현 유진투자증권 연구원의 실적 전망과 목표주가 변경을 보도했다. 아래 증권사 전망은 기사 본문에서 확인했다.",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션 제품 마진 강세와 2026년 3분기 전망·실적",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000957",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-sk",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "refining",
+      "base-oil",
+      "earnings"
+    ],
+    "description": "아시아경제 김영원 기자가 2026년 10월 6일 황성현 유진투자증권 연구원의 실적 전망과 목표주가 변경을 보도했다. 아래 증권사 전망은 기사 본문에서 확인했다.",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션 제품 마진 강세와 2026년 3분기 전망·실적",
+    "url": "https://www.skinnovation.com/ir/earning/278?fileType=callFile",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-sk",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "refining",
+      "base-oil",
+      "earnings"
+    ],
+    "description": "아시아경제 김영원 기자가 2026년 10월 6일 황성현 유진투자증권 연구원의 실적 전망과 목표주가 변경을 보도했다. 아래 증권사 전망은 기사 본문에서 확인했다.",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-innovation",
         "label": "SK이노베이션",
         "ticker": "096770",
@@ -27908,6 +29287,66 @@
   {
     "title": "SK이노베이션 E&S의 아이파킹 지분 매각 추진",
     "url": "https://www.hankyung.com/article/2026100817641",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-sk-e-s",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "iparking",
+      "portfolio-rebalancing"
+    ],
+    "description": "한국경제 송은경 기자는 2026년 10월 8일 SK이노베이션 E&S의 아이파킹 지분 44.4% 매각 추진을 보도했다. 지분 100% 기준 논의 가격은 3,000억~4,000억원대였다. SK이노베이션은 10월 29일 보유 지분 전량을 1,530억원에 매각하는 계약을 체결했다. 수집본에는 제목과 설명이 남아 있었으며, 기사 원문에서 지분율과 논의 가격의 기준을 확인했다.",
+    "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션 E&S의 아이파킹 지분 매각 추진",
+    "url": "https://www.sk-inc.com/_upload/ACTL/8f049c76-3e74-4935-bd2e-1603f9c2d511.pdf#page=118",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-sk-e-s",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "iparking",
+      "portfolio-rebalancing"
+    ],
+    "description": "한국경제 송은경 기자는 2026년 10월 8일 SK이노베이션 E&S의 아이파킹 지분 44.4% 매각 추진을 보도했다. 지분 100% 기준 논의 가격은 3,000억~4,000억원대였다. SK이노베이션은 10월 29일 보유 지분 전량을 1,530억원에 매각하는 계약을 체결했다. 수집본에는 제목과 설명이 남아 있었으며, 기사 원문에서 지분율과 논의 가격의 기준을 확인했다.",
+    "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션 E&S의 아이파킹 지분 매각 추진",
+    "url": "https://www.hankyung.com/article/202610294461r",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
