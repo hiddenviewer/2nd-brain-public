@@ -9151,48 +9151,6 @@
   },
   {
     "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
-    "url": "https://www.energy.gov/ceser/declaring-national-emergency-secure-united-states-bulk-power-system-executive-order",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-08-30-us-grid-supply-chain",
-    "tags": [
-      "power-equipment",
-      "us-grid",
-      "supply-chain",
-      "ai-data-center"
-    ],
-    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      },
-      {
-        "id": "hyosung-heavy-industries",
-        "label": "효성중공업",
-        "ticker": "298040",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "ls-electric",
-        "label": "LS일렉트릭",
-        "ticker": "010120",
-        "sector": "전기회로 개폐·보호장치 제조업"
-      }
-    ]
-  },
-  {
-    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
     "url": "https://www.hd-hyundaielectric.com/elect/ko/PR/newsView.jsp?commBoardSeq=6165",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -9780,91 +9738,7 @@
   },
   {
     "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
-    "url": "https://www.sec.gov/Archives/edgar/data/1748137/000168316826008619/neovolta_ex9901.htm",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-05-lfp-sdi-sk",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "lfp",
-      "ess"
-    ],
-    "description": "- 디지털데일리 고성현 기자가 2026-09-04 발행했다. 2026-09-05 KST에 수집한 캡처와 메타데이터를 기사 전재본과 대조했다. [디지털데일리 기사](https://v.daum.net/v/20260904171809792)",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
     "url": "https://news.samsungsdi.com/global/press/view?seq=470",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-05-lfp-sdi-sk",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "lfp",
-      "ess"
-    ],
-    "description": "- 디지털데일리 고성현 기자가 2026-09-04 발행했다. 2026-09-05 KST에 수집한 캡처와 메타데이터를 기사 전재본과 대조했다. [디지털데일리 기사](https://v.daum.net/v/20260904171809792)",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
-    "url": "https://www.samsungsdi.com/sdi-now/sdi-news/5149.html",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -15205,67 +15079,6 @@
   },
   {
     "title": "ESS 수주 확대가 국내 LFP 양극재 수요로 확산",
-    "url": "https://www.irs.gov/pub/irs-drop/n-26-15.pdf",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-05-ess-lfp",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "lfp",
-      "ess",
-      "cathode-materials"
-    ],
-    "description": "- [시사저널e 기사](https://www.sisajournal-e.com/news/articleView.html?idxno=423467)를 2026-09-05 KST에 수집했다. 원문 접속이 되지 않아 작성자와 발행일은 확인 필요다. 요약은 캡처와 동명 메타데이터를 사용했다.",
-    "companies": [
-      {
-        "id": "fino",
-        "label": "피노",
-        "ticker": "033790",
-        "sector": "이차전지 소재·통신장비"
-      },
-      {
-        "id": "l-and-f",
-        "label": "엘앤에프",
-        "ticker": "066970",
-        "sector": "이차전지 양극활물질 제조"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "posco-future-m",
-        "label": "포스코퓨처엠",
-        "ticker": "003670",
-        "sector": "이차전지 양·음극재 및 내화물 제조"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "ESS 수주 확대가 국내 LFP 양극재 수요로 확산",
     "url": "https://www.poscofuturem.com/pr/view.do?num=1049",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -15795,25 +15608,22 @@
     "captureRepair": {}
   },
   {
-    "title": "K배터리 3사, 미국 ESS 시장에서 새 성장축 확보",
-    "url": "https://v.daum.net/v/20260906060212878",
+    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
+    "url": "https://www.energy.gov/ceser/declaring-national-emergency-secure-united-states-bulk-power-system-executive-order",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-06",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-06-k-3-ess",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess",
+      "us"
     ],
-    "description": "전기차 수요 둔화 속 SK온·LG에너지솔루션·삼성SDI가 미국 ESS 시장 확대와 공급망 규제 강화를 기회로 삼고 있다.",
+    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
     "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
       {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
@@ -15827,10 +15637,41 @@
         "sector": "batteries"
       },
       {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
+    "url": "https://www.irs.gov/pub/irs-drop/n-26-15.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-k-3-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess",
+      "us"
+    ],
+    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
       },
       {
         "id": "sk-on",
@@ -15838,8 +15679,377 @@
         "ticker": "비상장",
         "sector": "batteries"
       }
+    ]
+  },
+  {
+    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
+    "url": "https://www.sec.gov/Archives/edgar/data/1748137/000168316826008619/neovolta_ex9901.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-k-3-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess",
+      "us"
     ],
-    "captureRepair": {}
+    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
+    "url": "https://www.samsungsdi.com/sdi-now/sdi-news/5149.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-k-3-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess",
+      "us"
+    ],
+    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
+    "url": "https://v.daum.net/v/20260906060212878",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-k-3-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess",
+      "us"
+    ],
+    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67925",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-k-3-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess",
+      "us"
+    ],
+    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
+    "url": "https://neovolta.com/blog/neovolta-announces-strategic-u-s-battery-cell-supply-and-bess-manufacturing-coll",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-k-3-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess",
+      "us"
+    ],
+    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
+    "url": "https://www.lgensol.com/upload/file/irEvent/26_3Q_LGES_business_performance_F_EN.pdf#page=11",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-k-3-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess",
+      "us"
+    ],
+    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
+    "url": "https://news.lgensol.com/company-news/press-releases/3450/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-k-3-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess",
+      "us"
+    ],
+    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
+    "url": "https://news.lgensol.com/company-news/press-releases/4563/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-k-3-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess",
+      "us"
+    ],
+    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-31/pdf/2026-17843.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-k-3-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess",
+      "us"
+    ],
+    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
+    "url": "https://ustr.gov/sites/default/files/89%20FR%2076581%20%28September%2018%2C%202024%29_2.pdf#page=11",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-k-3-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess",
+      "us"
+    ],
+    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "K배터리 ESS 생산 지연의 후공정 병목",
