@@ -51,22 +51,6 @@
     "companies": []
   },
   {
-    "title": "게임 국가전략자산화 특별법 2건 발의…범부처 지원체계 추진",
-    "url": "https://n.news.naver.com/article/031/0001078369?sid=105",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-26",
-    "sourceNote": "2026-11-27-2",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "김성회 의원이 게임을 국가전략콘텐츠자산으로 육성하기 위한 특별법안 2건을 대표발의했다. 총리 소속 조정기구와 세제·금융·AI 지원을 통해 부처별로 분산된 지원체계를 통합하려는 취지다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "공유 코드베이스에서 유닛 테스트가 변경을 지키는 방식",
     "url": "https://news.hada.io/topic?id=33940",
     "category": "ai",
@@ -9891,6 +9875,91 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "게임산업 국가전략콘텐츠자산 지정과 범부처 지원 특별법안",
+    "url": "https://n.news.naver.com/article/031/0001078369?sid=105",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-27-korean-game-industry-strategic-asset-bills",
+    "tags": [
+      "kr-stocks",
+      "gaming",
+      "industrial-policy",
+      "legislation"
+    ],
+    "description": "아이뉴스24 문영수 기자의 2026년 11월 25일 기사다. 게임산업 육성 특별법안 두 건의 내용과 국회 정책토론회에서 제기된 범부처 조정, 제작비 세액공제, 민간 자율성 논의를 다뤘다. [아이뉴스24 원문](https://www.inews24.com/view/2030274) · [수집 메타데이터](../../01-raw/articles/2026-11-27-2.metadata.json)",
+    "companies": []
+  },
+  {
+    "title": "게임산업 국가전략콘텐츠자산 지정과 범부처 지원 특별법안",
+    "url": "https://www.inews24.com/view/2030274",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-27-korean-game-industry-strategic-asset-bills",
+    "tags": [
+      "kr-stocks",
+      "gaming",
+      "industrial-policy",
+      "legislation"
+    ],
+    "description": "아이뉴스24 문영수 기자의 2026년 11월 25일 기사다. 게임산업 육성 특별법안 두 건의 내용과 국회 정책토론회에서 제기된 범부처 조정, 제작비 세액공제, 민간 자율성 논의를 다뤘다. [아이뉴스24 원문](https://www.inews24.com/view/2030274) · [수집 메타데이터](../../01-raw/articles/2026-11-27-2.metadata.json)",
+    "companies": []
+  },
+  {
+    "title": "게임산업 국가전략콘텐츠자산 지정과 범부처 지원 특별법안",
+    "url": "https://headnote.kr/bills/22-2223176",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-27-korean-game-industry-strategic-asset-bills",
+    "tags": [
+      "kr-stocks",
+      "gaming",
+      "industrial-policy",
+      "legislation"
+    ],
+    "description": "아이뉴스24 문영수 기자의 2026년 11월 25일 기사다. 게임산업 육성 특별법안 두 건의 내용과 국회 정책토론회에서 제기된 범부처 조정, 제작비 세액공제, 민간 자율성 논의를 다뤘다. [아이뉴스24 원문](https://www.inews24.com/view/2030274) · [수집 메타데이터](../../01-raw/articles/2026-11-27-2.metadata.json)",
+    "companies": []
+  },
+  {
+    "title": "게임산업 국가전략콘텐츠자산 지정과 범부처 지원 특별법안",
+    "url": "https://headnote.kr/bills/22-2223174",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-27-korean-game-industry-strategic-asset-bills",
+    "tags": [
+      "kr-stocks",
+      "gaming",
+      "industrial-policy",
+      "legislation"
+    ],
+    "description": "아이뉴스24 문영수 기자의 2026년 11월 25일 기사다. 게임산업 육성 특별법안 두 건의 내용과 국회 정책토론회에서 제기된 범부처 조정, 제작비 세액공제, 민간 자율성 논의를 다뤘다. [아이뉴스24 원문](https://www.inews24.com/view/2030274) · [수집 메타데이터](../../01-raw/articles/2026-11-27-2.metadata.json)",
+    "companies": []
+  },
+  {
+    "title": "게임산업 국가전략콘텐츠자산 지정과 범부처 지원 특별법안",
+    "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_DE47D0EBC57D4BDC9DD776BC635F36",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-27-korean-game-industry-strategic-asset-bills",
+    "tags": [
+      "kr-stocks",
+      "gaming",
+      "industrial-policy",
+      "legislation"
+    ],
+    "description": "아이뉴스24 문영수 기자의 2026년 11월 25일 기사다. 게임산업 육성 특별법안 두 건의 내용과 국회 정책토론회에서 제기된 범부처 조정, 제작비 세액공제, 민간 자율성 논의를 다뤘다. [아이뉴스24 원문](https://www.inews24.com/view/2030274) · [수집 메타데이터](../../01-raw/articles/2026-11-27-2.metadata.json)",
+    "companies": []
   },
   {
     "title": "계절근로자와 호르무즈·대만 리스크를 다룬 더 보다 108회",
