@@ -356,96 +356,6 @@
     "companies": []
   },
   {
-    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
-    "url": "https://www.aitimes.kr/news/articleView.html?idxno=42272",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
-    "tags": [
-      "meta",
-      "muse",
-      "personal-agents",
-      "memory",
-      "agent-evaluation"
-    ],
-    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
-    "companies": []
-  },
-  {
-    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
-    "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
-    "tags": [
-      "meta",
-      "muse",
-      "personal-agents",
-      "memory",
-      "agent-evaluation"
-    ],
-    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
-    "companies": []
-  },
-  {
-    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
-    "url": "https://research.meta.ai/static/muse-wonder-model-card",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
-    "tags": [
-      "meta",
-      "muse",
-      "personal-agents",
-      "memory",
-      "agent-evaluation"
-    ],
-    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
-    "companies": []
-  },
-  {
-    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
-    "url": "https://research.meta.ai/blog/muse-wonder",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
-    "tags": [
-      "meta",
-      "muse",
-      "personal-agents",
-      "memory",
-      "agent-evaluation"
-    ],
-    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
-    "companies": []
-  },
-  {
-    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
-    "url": "https://research.meta.ai/blog/specialized-models-for-muse-and-metaai",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
-    "tags": [
-      "meta",
-      "muse",
-      "personal-agents",
-      "memory",
-      "agent-evaluation"
-    ],
-    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
-    "companies": []
-  },
-  {
     "title": "모델보다 팀 문서가 중요했다: Third Brain 구축 경험",
     "url": "https://d2.naver.com/helloworld/2622882",
     "category": "ai",
@@ -4727,6 +4637,96 @@
       "retrospection"
     ],
     "description": "Memradar를 소개하는 2차 메모다. Claude Code와 Codex의 로컬 세션 로그를 읽어 작업 유형, 시간 사용 패턴, 토큰·비용 통계, 회고용 이미지 리포트를 브라우저 대시보드로 보여 주는 개인용 분석 도구로 설명한다.",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
+    "url": "https://www.aitimes.kr/news/articleView.html?idxno=42272",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "memory",
+      "agent-evaluation"
+    ],
+    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
+    "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "memory",
+      "agent-evaluation"
+    ],
+    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
+    "url": "https://research.meta.ai/static/muse-wonder-model-card",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "memory",
+      "agent-evaluation"
+    ],
+    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
+    "url": "https://research.meta.ai/blog/muse-wonder",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "memory",
+      "agent-evaluation"
+    ],
+    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
+    "url": "https://research.meta.ai/blog/specialized-models-for-muse-and-metaai",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "memory",
+      "agent-evaluation"
+    ],
+    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
     "companies": []
   },
   {
@@ -13408,48 +13408,6 @@
   },
   {
     "title": "미국 ESS 출하와 K-배터리 2026년 3분기 실적 전망",
-    "url": "https://www.samsungsdi.co.kr/sdi-now/sdi-news/5065.html",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-30-ess-k-3",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "ess",
-      "earnings"
-    ],
-    "description": "- 뉴스1 박종홍 기자의 2026-09-29 기사다. 2026-09-30 수집본에서 불명확했던 발행 연도와 전망 대상 분기를 원문에서 확인했다. [뉴스1 원문](https://www.news1.kr/industry/general-industry/6303870) · [다음 게재본](https://v.daum.net/v/UlqA2RYCYc) · [수집 메타데이터](../../01-raw/arti",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "미국 ESS 출하와 K-배터리 2026년 3분기 실적 전망",
     "url": "https://news.samsungsdi.com/global/press/view?seq=390",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -15426,56 +15384,6 @@
     "captureRepair": {}
   },
   {
-    "title": "삼성SDI의 AI 서버용 원통형 LFP 배터리와 말레이시아 극판 생산 계획",
-    "url": "https://biz.heraldcorp.com/article/10900502",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-15-sdi-ai-lfp",
-    "tags": [
-      "samsung-sdi",
-      "batteries",
-      "lfp",
-      "bbu",
-      "ai-infrastructure"
-    ],
-    "description": "헤럴드경제 정경수 기자는 2026년 10월 13일 삼성SDI가 말레이시아 제2공장에서 서버 BBU용 LFP 양극 극판의 2027년 6월 양산을 추진한다고 보도했다. 삼성SDI는 2026년 9월 원통형 LFP 셀 공개를 발표했다.",
-    "companies": [
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "삼성SDI의 AI 서버용 원통형 LFP 배터리와 말레이시아 극판 생산 계획",
-    "url": "https://www.samsungsdi.co.kr/sdi-now/sdi-news/5021.html",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-15-sdi-ai-lfp",
-    "tags": [
-      "samsung-sdi",
-      "batteries",
-      "lfp",
-      "bbu",
-      "ai-infrastructure"
-    ],
-    "description": "헤럴드경제 정경수 기자는 2026년 10월 13일 삼성SDI가 말레이시아 제2공장에서 서버 BBU용 LFP 양극 극판의 2027년 6월 양산을 추진한다고 보도했다. 삼성SDI는 2026년 9월 원통형 LFP 셀 공개를 발표했다.",
-    "companies": [
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
     "title": "삼성SDI, AI 활용 배전망 ESS 배터리 첫 수주전서 완승",
     "url": "https://www.electimes.com/news/articleView.html?idxno=370186",
     "category": "investing",
@@ -15583,6 +15491,81 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "삼성SDI의 AI 서버용 원통형 LFP 배터리와 말레이시아 극판 생산 계획",
+    "url": "https://www.samsungsdi.co.kr/sdi-now/sdi-news/5065.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-sdi-ai-lfp",
+    "tags": [
+      "samsung-sdi",
+      "batteries",
+      "lfp",
+      "bbu",
+      "ai-infrastructure"
+    ],
+    "description": "헤럴드경제 정경수 기자는 2026년 10월 13일 삼성SDI가 말레이시아 제2공장에서 서버 BBU용 LFP 양극 극판의 2027년 6월 양산을 추진한다고 보도했다. 삼성SDI는 2026년 9월 원통형 LFP 셀 공개를 발표했다.",
+    "companies": [
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "삼성SDI의 AI 서버용 원통형 LFP 배터리와 말레이시아 극판 생산 계획",
+    "url": "https://biz.heraldcorp.com/article/10900502",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-sdi-ai-lfp",
+    "tags": [
+      "samsung-sdi",
+      "batteries",
+      "lfp",
+      "bbu",
+      "ai-infrastructure"
+    ],
+    "description": "헤럴드경제 정경수 기자는 2026년 10월 13일 삼성SDI가 말레이시아 제2공장에서 서버 BBU용 LFP 양극 극판의 2027년 6월 양산을 추진한다고 보도했다. 삼성SDI는 2026년 9월 원통형 LFP 셀 공개를 발표했다.",
+    "companies": [
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "삼성SDI의 AI 서버용 원통형 LFP 배터리와 말레이시아 극판 생산 계획",
+    "url": "https://www.samsungsdi.co.kr/sdi-now/sdi-news/5021.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-sdi-ai-lfp",
+    "tags": [
+      "samsung-sdi",
+      "batteries",
+      "lfp",
+      "bbu",
+      "ai-infrastructure"
+    ],
+    "description": "헤럴드경제 정경수 기자는 2026년 10월 13일 삼성SDI가 말레이시아 제2공장에서 서버 BBU용 LFP 양극 극판의 2027년 6월 양산을 추진한다고 보도했다. 삼성SDI는 2026년 9월 원통형 LFP 셀 공개를 발표했다.",
+    "companies": [
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "삼성SDS·네이버클라우드·엘리스그룹, 2조원 정부 GPU 사업 우선협상대상자 선정",
@@ -19037,6 +19020,195 @@
         "sector": "steel"
       },
       {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "solus-advanced-materials",
+        "label": "솔루스첨단소재",
+        "ticker": "336370",
+        "sector": "그 외 기타 전자부품 제조업"
+      }
+    ]
+  },
+  {
+    "title": "중국 셀 업체의 한국 배터리 소재 조달과 계약 단계",
+    "url": "https://newsroom.posco.com/kr/%ED%8F%AC%EC%8A%A4%EC%BD%94%EA%B7%B8%EB%A3%B9-%EC%84%B8%EA%B3%84-%EC%B5%9C%EB%8C%80-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EA%B8%B0%EC%97%85-catl%EA%B3%BC-%EB%A6%AC%ED%8A%AC-%EA%B3%B5%EA%B8%89-%ED%98%91/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-chinese-battery-material-sourcing",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "catl",
+      "battery-materials",
+      "supply-chain"
+    ],
+    "description": "- 한국경제 안시욱·송준영 기자의 2026-10-13 기사다. 10월 19일 수정본을 열람했다. 10월 14일 한국시간에 저장된 수집본은 제목과 소개문을 중심으로 작성됐다. [기사 원문](https://www.hankyung.com/article/2026101395421) · [수집 메타데이터](../../01-raw/articles/2026-10-14-untitled.metadata.jso",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      },
+      {
+        "id": "enchem",
+        "label": "엔켐",
+        "ticker": "348370",
+        "sector": "기타 기초 유기화학 물질 제조업"
+      },
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "solus-advanced-materials",
+        "label": "솔루스첨단소재",
+        "ticker": "336370",
+        "sector": "그 외 기타 전자부품 제조업"
+      }
+    ]
+  },
+  {
+    "title": "중국 셀 업체의 한국 배터리 소재 조달과 계약 단계",
+    "url": "https://enchem.net/home/sub.php?kwd=2025&menukey=478&mod=view&no=500&scode=00000002",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-chinese-battery-material-sourcing",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "catl",
+      "battery-materials",
+      "supply-chain"
+    ],
+    "description": "- 한국경제 안시욱·송준영 기자의 2026-10-13 기사다. 10월 19일 수정본을 열람했다. 10월 14일 한국시간에 저장된 수집본은 제목과 소개문을 중심으로 작성됐다. [기사 원문](https://www.hankyung.com/article/2026101395421) · [수집 메타데이터](../../01-raw/articles/2026-10-14-untitled.metadata.jso",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      },
+      {
+        "id": "enchem",
+        "label": "엔켐",
+        "ticker": "348370",
+        "sector": "기타 기초 유기화학 물질 제조업"
+      },
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "solus-advanced-materials",
+        "label": "솔루스첨단소재",
+        "ticker": "336370",
+        "sector": "그 외 기타 전자부품 제조업"
+      }
+    ]
+  },
+  {
+    "title": "중국 셀 업체의 한국 배터리 소재 조달과 계약 단계",
+    "url": "https://www.solusadvancedmaterials.com/kr/media/newsDetail?id=114",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-chinese-battery-material-sourcing",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "catl",
+      "battery-materials",
+      "supply-chain"
+    ],
+    "description": "- 한국경제 안시욱·송준영 기자의 2026-10-13 기사다. 10월 19일 수정본을 열람했다. 10월 14일 한국시간에 저장된 수집본은 제목과 소개문을 중심으로 작성됐다. [기사 원문](https://www.hankyung.com/article/2026101395421) · [수집 메타데이터](../../01-raw/articles/2026-10-14-untitled.metadata.jso",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      },
+      {
+        "id": "enchem",
+        "label": "엔켐",
+        "ticker": "348370",
+        "sector": "기타 기초 유기화학 물질 제조업"
+      },
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
         "id": "solus-advanced-materials",
         "label": "솔루스첨단소재",
         "ticker": "336370",
@@ -21799,6 +21971,221 @@
     ]
   },
   {
+    "title": "포스코홀딩스 2026년 3분기 증권사 10곳 전망과 실제 실적",
+    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526442812/d191175d6k.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-posco-holdings-q3-consensus",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "steel",
+      "energy",
+      "earnings"
+    ],
+    "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스 2026년 3분기 증권사 10곳 전망과 실제 실적",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4439123",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-posco-holdings-q3-consensus",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "steel",
+      "energy",
+      "earnings"
+    ],
+    "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스 2026년 3분기 증권사 10곳 전망과 실제 실적",
+    "url": "https://www.yna.co.kr/view/AKR20261102112251003?section=market-plus%2Fdisclosure",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-posco-holdings-q3-consensus",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "steel",
+      "energy",
+      "earnings"
+    ],
+    "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스 2026년 3분기 증권사 10곳 전망과 실제 실적",
+    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526480734/d166728dex991.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-posco-holdings-q3-consensus",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "steel",
+      "energy",
+      "earnings"
+    ],
+    "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스 2026년 3분기 증권사 10곳 전망과 실제 실적",
+    "url": "https://www.poscointl.com/upload/file/202611/20261102b88064aece5948819890bc0d4455e1b1nKEDYo12l.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-posco-holdings-q3-consensus",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "steel",
+      "energy",
+      "earnings"
+    ],
+    "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
     "title": "포스코홀딩스 아르헨티나 리튬 사업의 7억 달러 차입한도",
     "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202608281238486910711",
     "category": "investing",
@@ -22024,35 +22411,6 @@
       "article"
     ],
     "description": "포스코홀딩스는 설비 정비로 2027년 1분기까지 철강 판매 감소를 예상하며, 리튬 공장 가동률 확대와 원가 절감으로 수익성 개선을 추진한다.",
-    "companies": [
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
-    "title": "포스코홀딩스, 철강·에너지 호조로 3분기 영업이익 27% 증가 전망",
-    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4439123",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-15",
-    "sourceNote": "2026-10-16-3-27",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "증권사 10곳의 전망을 집계한 결과 포스코홀딩스의 3분기 영업이익은 8,128억원으로 예상됐다. 철강 판매 확대와 가격 인상, 에너지 사업 호조가 주요 동력이다.",
     "companies": [
       {
         "id": "posco-holdings",
@@ -23317,6 +23675,12 @@
     "description": "- 한겨레의 2026년 10월 14일 기사다. 원문 직접 열람이 제한돼 검색본과 10월 15일 한국시간 수집본을 현대차 및 인도법인 발표와 대조했다. [한겨레 기사](https://www.hani.co.kr/arti/economy/marketing/1282434.html) · [현대차 준공 발표](https://www.hyundai.com/worldwide/en/newsroom/detail/",
     "companies": [
       {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
         "id": "hyundai-motor",
         "label": "현대차",
         "ticker": "005380",
@@ -23341,6 +23705,12 @@
     ],
     "description": "- 한겨레의 2026년 10월 14일 기사다. 원문 직접 열람이 제한돼 검색본과 10월 15일 한국시간 수집본을 현대차 및 인도법인 발표와 대조했다. [한겨레 기사](https://www.hani.co.kr/arti/economy/marketing/1282434.html) · [현대차 준공 발표](https://www.hyundai.com/worldwide/en/newsroom/detail/",
     "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
       {
         "id": "hyundai-motor",
         "label": "현대차",
@@ -23367,6 +23737,12 @@
     "description": "- 한겨레의 2026년 10월 14일 기사다. 원문 직접 열람이 제한돼 검색본과 10월 15일 한국시간 수집본을 현대차 및 인도법인 발표와 대조했다. [한겨레 기사](https://www.hani.co.kr/arti/economy/marketing/1282434.html) · [현대차 준공 발표](https://www.hyundai.com/worldwide/en/newsroom/detail/",
     "companies": [
       {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
         "id": "hyundai-motor",
         "label": "현대차",
         "ticker": "005380",
@@ -23391,6 +23767,12 @@
     ],
     "description": "- 한겨레의 2026년 10월 14일 기사다. 원문 직접 열람이 제한돼 검색본과 10월 15일 한국시간 수집본을 현대차 및 인도법인 발표와 대조했다. [한겨레 기사](https://www.hani.co.kr/arti/economy/marketing/1282434.html) · [현대차 준공 발표](https://www.hyundai.com/worldwide/en/newsroom/detail/",
     "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
       {
         "id": "hyundai-motor",
         "label": "현대차",
@@ -23417,6 +23799,12 @@
     "description": "- 한겨레의 2026년 10월 14일 기사다. 원문 직접 열람이 제한돼 검색본과 10월 15일 한국시간 수집본을 현대차 및 인도법인 발표와 대조했다. [한겨레 기사](https://www.hani.co.kr/arti/economy/marketing/1282434.html) · [현대차 준공 발표](https://www.hyundai.com/worldwide/en/newsroom/detail/",
     "companies": [
       {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
         "id": "hyundai-motor",
         "label": "현대차",
         "ticker": "005380",
@@ -23442,6 +23830,12 @@
     "description": "- 한겨레의 2026년 10월 14일 기사다. 원문 직접 열람이 제한돼 검색본과 10월 15일 한국시간 수집본을 현대차 및 인도법인 발표와 대조했다. [한겨레 기사](https://www.hani.co.kr/arti/economy/marketing/1282434.html) · [현대차 준공 발표](https://www.hyundai.com/worldwide/en/newsroom/detail/",
     "companies": [
       {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
         "id": "hyundai-motor",
         "label": "현대차",
         "ticker": "005380",
@@ -23466,6 +23860,12 @@
     ],
     "description": "- 한겨레의 2026년 10월 14일 기사다. 원문 직접 열람이 제한돼 검색본과 10월 15일 한국시간 수집본을 현대차 및 인도법인 발표와 대조했다. [한겨레 기사](https://www.hani.co.kr/arti/economy/marketing/1282434.html) · [현대차 준공 발표](https://www.hyundai.com/worldwide/en/newsroom/detail/",
     "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
       {
         "id": "hyundai-motor",
         "label": "현대차",
@@ -31623,48 +32023,6 @@
   },
   {
     "title": "POSCO홀딩스 2026년 3분기 철강 수익성 전망과 실제 실적",
-    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526442812/d191175d6k.htm",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-02-posco",
-    "tags": [
-      "posco-holdings",
-      "steel",
-      "lithium",
-      "earnings"
-    ],
-    "description": "- 한국증권신문 김연수 인턴기자가 신한투자증권 박광래 연구원의 보고서를 인용한 기사다. 기사 원문은 접속이 제한되어 수집본과 메타데이터를 사용했다. 기사 발행일은 확인하지 못했으며, 수집일은 2026년 10월 2일 KST다. [한국증권신문 기사](http://www.ksdaily.co.kr/news/articleView.html?idxno=110984) - 신한 리서치가 배포한 요약으로 보고",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "posco-argentina",
-        "label": "포스코아르헨티나",
-        "ticker": "null",
-        "sector": "lithium"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "POSCO홀딩스 2026년 3분기 철강 수익성 전망과 실제 실적",
     "url": "http://www.ksdaily.co.kr/news/articleView.html?idxno=110984",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -32823,80 +33181,5 @@
       }
     ],
     "captureRepair": {}
-  },
-  {
-    "title": "중국 셀 업체의 한국 배터리 소재 조달과 계약 단계",
-    "url": "https://newsroom.posco.com/kr/%ED%8F%AC%EC%8A%A4%EC%BD%94%EA%B7%B8%EB%A3%B9-%EC%84%B8%EA%B3%84-%EC%B5%9C%EB%8C%80-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EA%B8%B0%EC%97%85-catl%EA%B3%BC-%EB%A6%AC%ED%8A%AC-%EA%B3%B5%EA%B8%89-%ED%98%91/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-14-chinese-battery-material-sourcing",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "catl",
-      "battery-materials",
-      "supply-chain"
-    ],
-    "description": "- 한국경제 안시욱·송준영 기자의 2026-10-13 기사다. 10월 19일 수정본을 열람했다. 10월 14일 한국시간에 저장된 수집본은 제목과 소개문을 중심으로 작성됐다. [기사 원문](https://www.hankyung.com/article/2026101395421) · [수집 메타데이터](../../01-raw/articles/2026-10-14-untitled.metadata.jso",
-    "companies": [
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "중국 셀 업체의 한국 배터리 소재 조달과 계약 단계",
-    "url": "https://enchem.net/home/sub.php?kwd=2025&menukey=478&mod=view&no=500&scode=00000002",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-14-chinese-battery-material-sourcing",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "catl",
-      "battery-materials",
-      "supply-chain"
-    ],
-    "description": "- 한국경제 안시욱·송준영 기자의 2026-10-13 기사다. 10월 19일 수정본을 열람했다. 10월 14일 한국시간에 저장된 수집본은 제목과 소개문을 중심으로 작성됐다. [기사 원문](https://www.hankyung.com/article/2026101395421) · [수집 메타데이터](../../01-raw/articles/2026-10-14-untitled.metadata.jso",
-    "companies": [
-      {
-        "id": "enchem",
-        "label": "엔켐",
-        "ticker": "348370",
-        "sector": "기타 기초 유기화학 물질 제조업"
-      }
-    ]
-  },
-  {
-    "title": "중국 셀 업체의 한국 배터리 소재 조달과 계약 단계",
-    "url": "https://www.solusadvancedmaterials.com/kr/media/newsDetail?id=114",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-14-chinese-battery-material-sourcing",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "catl",
-      "battery-materials",
-      "supply-chain"
-    ],
-    "description": "- 한국경제 안시욱·송준영 기자의 2026-10-13 기사다. 10월 19일 수정본을 열람했다. 10월 14일 한국시간에 저장된 수집본은 제목과 소개문을 중심으로 작성됐다. [기사 원문](https://www.hankyung.com/article/2026101395421) · [수집 메타데이터](../../01-raw/articles/2026-10-14-untitled.metadata.jso",
-    "companies": [
-      {
-        "id": "solus-advanced-materials",
-        "label": "솔루스첨단소재",
-        "ticker": "336370",
-        "sector": "그 외 기타 전자부품 제조업"
-      }
-    ]
   }
 ]
