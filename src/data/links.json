@@ -16039,20 +16039,94 @@
     ]
   },
   {
-    "title": "ESS 확산의 숨은 병목, MLCC 품귀",
+    "title": "ESS 확산이 드러낸 MLCC 수급 병목",
     "url": "https://www.hankyung.com/article/2026091074141",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-10",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-11-ess-mlcc",
     "tags": [
-      "inbox",
-      "article"
+      "ess",
+      "mlcc",
+      "electronic-components",
+      "supply-chain"
     ],
-    "description": "ESS 수출 급증으로 배터리 전력 제어에 필수인 MLCC 수급 병목이 심화되고, 납품 가격 상승과 타 산업 연쇄 충격 가능성이 제기됐다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 한국경제 성상훈·임다연 기자의 산업 기사. 2026-09-10 게재, 2026-09-11 수정. 12월 7일 기사 본문을 확인했다. 동명 메타데이터에는 수집 시점의 부분 캡처와 한계가 남아 있다. [한국경제 기사](https://www.hankyung.com/article/2026091074141)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
+  },
+  {
+    "title": "ESS 확산이 드러낸 MLCC 수급 병목",
+    "url": "https://www.lgensol.com/mobile/kr/company/newsroom-detail?seq=8776",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-11-ess-mlcc",
+    "tags": [
+      "ess",
+      "mlcc",
+      "electronic-components",
+      "supply-chain"
+    ],
+    "description": "- 한국경제 성상훈·임다연 기자의 산업 기사. 2026-09-10 게재, 2026-09-11 수정. 12월 7일 기사 본문을 확인했다. 동명 메타데이터에는 수집 시점의 부분 캡처와 한계가 남아 있다. [한국경제 기사](https://www.hankyung.com/article/2026091074141)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
+  },
+  {
+    "title": "ESS 확산이 드러낸 MLCC 수급 병목",
+    "url": "https://www.sem.samsung.com/kr/newsroom/news/view.do?id=10501",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-11-ess-mlcc",
+    "tags": [
+      "ess",
+      "mlcc",
+      "electronic-components",
+      "supply-chain"
+    ],
+    "description": "- 한국경제 성상훈·임다연 기자의 산업 기사. 2026-09-10 게재, 2026-09-11 수정. 12월 7일 기사 본문을 확인했다. 동명 메타데이터에는 수집 시점의 부분 캡처와 한계가 남아 있다. [한국경제 기사](https://www.hankyung.com/article/2026091074141)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
   },
   {
     "title": "EU 배터리 지원책에 에코프로비엠 유럽 공략 탄력",
