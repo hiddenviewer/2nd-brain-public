@@ -10444,20 +10444,184 @@
     "captureRepair": {}
   },
   {
-    "title": "유안타증권, 순익 4배에도 4000원대…모회사 닷새째 '매집'",
-    "url": "https://naver.me/xCjdsLhe",
+    "title": "유안타증권 2026년 상반기 순이익과 최대주주 장내매수",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=672088",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-08-30",
-    "sourceNote": "2026-08-30-4-4000",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-yuanta-securities-earnings-stake-purchases",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "securities",
+      "earnings",
+      "ownership"
     ],
-    "description": "유안타증권의 반기 당기순이익이 전년 대비 약 4배(297.8%) 급증했음에도 주가가 4,000원대 중반에 머무르자, 최대주주(모회사)가 5일 연속 장내 지분 매수에 나섰습니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 블로터 조윤호 기자의 2026년 8월 29일 기사다. 8월 30일 부분 캡처를 수집했으며, 기사 전문은 네이트 전재본에서 확인했다. [블로터 기사](https://www.bloter.net/news/articleView.html?idxno=672088) · [네이트 전재본](https://news.nate.com/view/20260829n07126)",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      }
+    ]
+  },
+  {
+    "title": "유안타증권 2026년 상반기 순이익과 최대주주 장내매수",
+    "url": "https://news.nate.com/view/20260829n07126",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-yuanta-securities-earnings-stake-purchases",
+    "tags": [
+      "kr-stocks",
+      "securities",
+      "earnings",
+      "ownership"
+    ],
+    "description": "- 블로터 조윤호 기자의 2026년 8월 29일 기사다. 8월 30일 부분 캡처를 수집했으며, 기사 전문은 네이트 전재본에서 확인했다. [블로터 기사](https://www.bloter.net/news/articleView.html?idxno=672088) · [네이트 전재본](https://news.nate.com/view/20260829n07126)",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      }
+    ]
+  },
+  {
+    "title": "유안타증권 2026년 상반기 순이익과 최대주주 장내매수",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002465",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-yuanta-securities-earnings-stake-purchases",
+    "tags": [
+      "kr-stocks",
+      "securities",
+      "earnings",
+      "ownership"
+    ],
+    "description": "- 블로터 조윤호 기자의 2026년 8월 29일 기사다. 8월 30일 부분 캡처를 수집했으며, 기사 전문은 네이트 전재본에서 확인했다. [블로터 기사](https://www.bloter.net/news/articleView.html?idxno=672088) · [네이트 전재본](https://news.nate.com/view/20260829n07126)",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      }
+    ]
+  },
+  {
+    "title": "유안타증권 2026년 상반기 순이익과 최대주주 장내매수",
+    "url": "https://www.yuantakorea.com/ir/ko_summary_02.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-yuanta-securities-earnings-stake-purchases",
+    "tags": [
+      "kr-stocks",
+      "securities",
+      "earnings",
+      "ownership"
+    ],
+    "description": "- 블로터 조윤호 기자의 2026년 8월 29일 기사다. 8월 30일 부분 캡처를 수집했으며, 기사 전문은 네이트 전재본에서 확인했다. [블로터 기사](https://www.bloter.net/news/articleView.html?idxno=672088) · [네이트 전재본](https://news.nate.com/view/20260829n07126)",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      }
+    ]
+  },
+  {
+    "title": "유안타증권 2026년 상반기 순이익과 최대주주 장내매수",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260825000407",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-yuanta-securities-earnings-stake-purchases",
+    "tags": [
+      "kr-stocks",
+      "securities",
+      "earnings",
+      "ownership"
+    ],
+    "description": "- 블로터 조윤호 기자의 2026년 8월 29일 기사다. 8월 30일 부분 캡처를 수집했으며, 기사 전문은 네이트 전재본에서 확인했다. [블로터 기사](https://www.bloter.net/news/articleView.html?idxno=672088) · [네이트 전재본](https://news.nate.com/view/20260829n07126)",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      }
+    ]
+  },
+  {
+    "title": "유안타증권 2026년 상반기 순이익과 최대주주 장내매수",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260825800549",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-yuanta-securities-earnings-stake-purchases",
+    "tags": [
+      "kr-stocks",
+      "securities",
+      "earnings",
+      "ownership"
+    ],
+    "description": "- 블로터 조윤호 기자의 2026년 8월 29일 기사다. 8월 30일 부분 캡처를 수집했으며, 기사 전문은 네이트 전재본에서 확인했다. [블로터 기사](https://www.bloter.net/news/articleView.html?idxno=672088) · [네이트 전재본](https://news.nate.com/view/20260829n07126)",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      }
+    ]
   },
   {
     "title": "유진투자증권, 파두 목표가 11만원으로 상향",
