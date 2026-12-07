@@ -1088,22 +1088,6 @@
     "companies": []
   },
   {
-    "title": "오픈AI, Images 2.6 공개…ChatGPT에서 GIF 생성·편집 지원",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217038",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-07",
-    "sourceNote": "2026-11-07-ai-images-2-6-chatgpt-gif",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "기사에 따르면 OpenAI는 GIF 생성·편집과 이미지 생성 속도 개선을 담은 Images 2.6을 공개하고, 개발자용 Flare·Sunburst 모델을 제공한다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "요즘 클로드가 한국어를 어색하게 쓴다고 느꼈다면",
     "url": "https://github.com/snflkd/fluent-korean/blob/main/README.md",
     "category": "ai",
@@ -5317,6 +5301,91 @@
       "agent-harness"
     ],
     "description": "- 발행처: AI타임스 - 원문: [오픈AI, GPT-5.6 가격 인하의 비결은 '컴퓨트 멀티플라이어'](https://www.aitimes.com/news/articleView.html?idxno=213385) - 작성자·발행일: 확인 필요. 파일명 날짜는 수집일이며 발행일로 확정하지 않는다. - 수집 시각: 2026-08-02T01:05:24.250000+00:00 - 형식: 기사 자동 ",
+    "companies": []
+  },
+  {
+    "title": "OpenAI Images 2.6의 ChatGPT GIF 편집과 Flare·Sunburst API",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217038",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-ai-images-2-6-chatgpt-gif",
+    "tags": [
+      "openai",
+      "chatgpt",
+      "image-generation",
+      "gif"
+    ],
+    "description": "- 2026년 11월 7일 수집한 AI타임스 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 제품 발표일은 OpenAI 자료로 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=217038), [OpenAI 제품 발표](https://openai.com/index/introducing-images-2-6/)",
+    "companies": []
+  },
+  {
+    "title": "OpenAI Images 2.6의 ChatGPT GIF 편집과 Flare·Sunburst API",
+    "url": "https://openai.com/index/introducing-images-2-6/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-ai-images-2-6-chatgpt-gif",
+    "tags": [
+      "openai",
+      "chatgpt",
+      "image-generation",
+      "gif"
+    ],
+    "description": "- 2026년 11월 7일 수집한 AI타임스 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 제품 발표일은 OpenAI 자료로 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=217038), [OpenAI 제품 발표](https://openai.com/index/introducing-images-2-6/)",
+    "companies": []
+  },
+  {
+    "title": "OpenAI Images 2.6의 ChatGPT GIF 편집과 Flare·Sunburst API",
+    "url": "https://community.openai.com/t/images-upgraded-introducing-chatgpt-images-2-6/1412901/1",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-ai-images-2-6-chatgpt-gif",
+    "tags": [
+      "openai",
+      "chatgpt",
+      "image-generation",
+      "gif"
+    ],
+    "description": "- 2026년 11월 7일 수집한 AI타임스 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 제품 발표일은 OpenAI 자료로 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=217038), [OpenAI 제품 발표](https://openai.com/index/introducing-images-2-6/)",
+    "companies": []
+  },
+  {
+    "title": "OpenAI Images 2.6의 ChatGPT GIF 편집과 Flare·Sunburst API",
+    "url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-ai-images-2-6-chatgpt-gif",
+    "tags": [
+      "openai",
+      "chatgpt",
+      "image-generation",
+      "gif"
+    ],
+    "description": "- 2026년 11월 7일 수집한 AI타임스 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 제품 발표일은 OpenAI 자료로 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=217038), [OpenAI 제품 발표](https://openai.com/index/introducing-images-2-6/)",
+    "companies": []
+  },
+  {
+    "title": "OpenAI Images 2.6의 ChatGPT GIF 편집과 Flare·Sunburst API",
+    "url": "https://developers.openai.com/api/docs/guides/image-generation",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-ai-images-2-6-chatgpt-gif",
+    "tags": [
+      "openai",
+      "chatgpt",
+      "image-generation",
+      "gif"
+    ],
+    "description": "- 2026년 11월 7일 수집한 AI타임스 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 제품 발표일은 OpenAI 자료로 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=217038), [OpenAI 제품 발표](https://openai.com/index/introducing-images-2-6/)",
     "companies": []
   },
   {
