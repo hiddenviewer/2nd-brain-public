@@ -12563,13 +12563,14 @@
     "label": "두나무",
     "ticker": "확인 필요",
     "sector": "fintech-digital-assets",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "medium",
     "dartCorpCode": "01310241",
     "naverFinanceUrl": "확인 필요",
     "sources": [
       "2026-07-02-dunamu-naver-global-expansion",
-      "2026-10-09-naver-financial-dunamu-stock-swap"
+      "2026-10-09-naver-financial-dunamu-stock-swap",
+      "2026-11-12-naver-financial-dunamu-merger-review"
     ],
     "aliases": [
       "dunamu",
@@ -59148,13 +59149,14 @@
     "label": "네이버파이낸셜",
     "ticker": "",
     "sector": "금융 지원 서비스업",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "medium",
     "dartCorpCode": "01421750",
     "naverFinanceUrl": "",
     "sources": [
       "2026-09-23-naver-pay-lotte-card-payment-volume",
-      "2026-10-09-naver-financial-dunamu-stock-swap"
+      "2026-10-09-naver-financial-dunamu-stock-swap",
+      "2026-11-12-naver-financial-dunamu-merger-review"
     ],
     "aliases": [
       "naver-financial",
@@ -59361,7 +59363,8 @@
       "2026-10-12-n-fbn",
       "2026-10-13-446",
       "2026-11-05-2028-200mw-ai",
-      "2026-11-11-naver-membership-rebrand"
+      "2026-11-11-naver-membership-rebrand",
+      "2026-11-12-naver-financial-dunamu-merger-review"
     ],
     "aliases": [
       "naver",
