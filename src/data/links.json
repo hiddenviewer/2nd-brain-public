@@ -4232,22 +4232,6 @@
     "captureRepair": {}
   },
   {
-    "title": "K-GX, 재생에너지 100GW 확대와 에너지 공급망 육성 추진",
-    "url": "https://www.electimes.com/news/articleView.html?idxno=373158",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-09",
-    "sourceNote": "2026-10-09-k-gx-100gw",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "정부는 K-GX 전략으로 2030년 재생에너지 100GW를 목표로 전력시장·전력망을 개편하고 태양광·풍력·SMR·HVDC·ESS 산업의 국내 생산과 수출 기반을 확대할 계획이다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "Karpathy 관찰을 바탕으로 Claude Code의 동작을 개선하는 단일 CLAUDE.md 가이드 소개",
     "url": "https://discuss.pytorch.kr/t/karpathy-inspired-claude-code-guidelines-andrej-karpathy-llm-claude-code/9912",
     "category": "ai",
@@ -23400,6 +23384,39 @@
     "description": "기니스 앳킨슨이 한국 뷰티·에스테틱 기업 25곳에 투자하는 KBTY를 뉴욕증시에 상장했다. 의료 미용 수요 확대에 주목하지만 장기 생존에는 실적과 자금 유입이 관건이다.",
     "companies": [],
     "captureRepair": {}
+  },
+  {
+    "title": "K-GX의 재생에너지 100GW 목표와 에너지 공급망 육성",
+    "url": "https://www.electimes.com/news/articleView.html?idxno=373158",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-k-gx-100gw",
+    "tags": [
+      "kr-stocks",
+      "k-gx",
+      "renewable-energy",
+      "power-grid",
+      "hvdc",
+      "ess",
+      "smr"
+    ],
+    "description": "- 전기신문 김부미 기자의 2026년 10월 7일 보도다. K-GX 전략 중 재생에너지 보급, 전력시장 개편, 송배전망 보강과 국내 제조 기반 육성을 다뤘다. - 발행일과 작성자는 기사 검색 발췌에서 확인했다. 10월 9일은 수집일이다. 기사 본문 직접 열람이 제한되어 일부 세부 수치는 수집본에 근거한다. [기사 원문](https://www.electimes.com/news/articleVi",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
   },
   {
     "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
