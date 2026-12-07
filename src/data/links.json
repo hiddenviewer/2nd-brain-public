@@ -8123,35 +8123,6 @@
     ]
   },
   {
-    "title": "LG에너지솔루션 ‘AA’ 신용등급에 대한 의구심 확대",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=01767926645647032&mediaCodeNo=257",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-11-18",
-    "sourceNote": "2026-11-18-lg-aa",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "이데일리는 LG에너지솔루션의 ‘AA’ 신용등급에 대한 의구심이 커졌으며, 워스트로 지목한 응답자 10명 중 8명이 등급 하향 의견을 냈다고 보도했다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "Meta VR Glasses의 100g 안경과 외부 연산 본체",
     "url": "https://aimatters.co.kr/news-report/53142/",
     "category": "general",
@@ -36326,6 +36297,68 @@
       "china"
     ],
     "description": "- 2026-09-28 뉴시스 박현준 기자 기사다. 다음 유통본으로 수집한 내용을 뉴시스 원문과 대조했다. [뉴시스 원문](https://www.newsis.com/view/NISX20260928_0003805075)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션의 AA 신용등급 재평가 의견과 차입 부담",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=01767926645647032&mediaCodeNo=257",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-18-lg-aa",
+    "tags": [
+      "batteries",
+      "credit-rating",
+      "leverage",
+      "cash-flow",
+      "lg-energy-solution"
+    ],
+    "description": "이데일리 마켓in 이건엄 기자의 2026-11-18 기사다. 수집 당시에는 제목과 기사 설명을 확보했고, 위키 작성 시 원문에서 설문 집계, 신용평가 기준에 대한 보도, 회사 답변을 확인했다. [이데일리 원문](https://www.edaily.co.kr/News/Read?newsId=01767926645647032&mediaCodeNo=257) · [수집 메타데이터](../../01-raw",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션의 AA 신용등급 재평가 의견과 차입 부담",
+    "url": "https://www.lgensol.com/kr/investors/electronic-disclosure",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-18-lg-aa",
+    "tags": [
+      "batteries",
+      "credit-rating",
+      "leverage",
+      "cash-flow",
+      "lg-energy-solution"
+    ],
+    "description": "이데일리 마켓in 이건엄 기자의 2026-11-18 기사다. 수집 당시에는 제목과 기사 설명을 확보했고, 위키 작성 시 원문에서 설문 집계, 신용평가 기준에 대한 보도, 회사 답변을 확인했다. [이데일리 원문](https://www.edaily.co.kr/News/Read?newsId=01767926645647032&mediaCodeNo=257) · [수집 메타데이터](../../01-raw",
     "companies": [
       {
         "id": "lg-corp",
