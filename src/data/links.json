@@ -18857,18 +18857,21 @@
     ]
   },
   {
-    "title": "중국 배터리 기업, 한국산 핵심 소재 도입 검토",
+    "title": "중국 셀 업체의 한국 배터리 소재 조달과 계약 단계",
     "url": "https://www.hankyung.com/article/2026101395421",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-13",
-    "sourceNote": "2026-10-14-untitled",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-chinese-battery-material-sourcing",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "batteries",
+      "catl",
+      "battery-materials",
+      "supply-chain"
     ],
-    "description": "한국경제는 미국·EU 공급망 규제에 대응하려는 중국 배터리 기업들이 한국 소재사에 공급을 요청하고 있다고 보도했다. 제공된 정보만으로 계약 확정 여부는 확인할 수 없다.",
+    "description": "- 한국경제 안시욱·송준영 기자의 2026-10-13 기사다. 10월 19일 수정본을 열람했다. 10월 14일 한국시간에 저장된 수집본은 제목과 소개문을 중심으로 작성됐다. [기사 원문](https://www.hankyung.com/article/2026101395421) · [수집 메타데이터](../../01-raw/articles/2026-10-14-untitled.metadata.jso",
     "companies": [
       {
         "id": "ecopro-bm",
@@ -18877,19 +18880,36 @@
         "sector": "battery materials"
       },
       {
+        "id": "enchem",
+        "label": "엔켐",
+        "ticker": "348370",
+        "sector": "기타 기초 유기화학 물질 제조업"
+      },
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
         "id": "posco-future-m",
         "label": "포스코퓨처엠",
         "ticker": "003670",
         "sector": "이차전지 양·음극재 및 내화물 제조"
       },
       {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
         "sector": "steel"
+      },
+      {
+        "id": "solus-advanced-materials",
+        "label": "솔루스첨단소재",
+        "ticker": "336370",
+        "sector": "그 외 기타 전자부품 제조업"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "중국 제외 전기차 시장 30.5% 성장과 현대차그룹 4위",
@@ -32534,5 +32554,80 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "중국 셀 업체의 한국 배터리 소재 조달과 계약 단계",
+    "url": "https://newsroom.posco.com/kr/%ED%8F%AC%EC%8A%A4%EC%BD%94%EA%B7%B8%EB%A3%B9-%EC%84%B8%EA%B3%84-%EC%B5%9C%EB%8C%80-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EA%B8%B0%EC%97%85-catl%EA%B3%BC-%EB%A6%AC%ED%8A%AC-%EA%B3%B5%EA%B8%89-%ED%98%91/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-chinese-battery-material-sourcing",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "catl",
+      "battery-materials",
+      "supply-chain"
+    ],
+    "description": "- 한국경제 안시욱·송준영 기자의 2026-10-13 기사다. 10월 19일 수정본을 열람했다. 10월 14일 한국시간에 저장된 수집본은 제목과 소개문을 중심으로 작성됐다. [기사 원문](https://www.hankyung.com/article/2026101395421) · [수집 메타데이터](../../01-raw/articles/2026-10-14-untitled.metadata.jso",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "중국 셀 업체의 한국 배터리 소재 조달과 계약 단계",
+    "url": "https://enchem.net/home/sub.php?kwd=2025&menukey=478&mod=view&no=500&scode=00000002",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-chinese-battery-material-sourcing",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "catl",
+      "battery-materials",
+      "supply-chain"
+    ],
+    "description": "- 한국경제 안시욱·송준영 기자의 2026-10-13 기사다. 10월 19일 수정본을 열람했다. 10월 14일 한국시간에 저장된 수집본은 제목과 소개문을 중심으로 작성됐다. [기사 원문](https://www.hankyung.com/article/2026101395421) · [수집 메타데이터](../../01-raw/articles/2026-10-14-untitled.metadata.jso",
+    "companies": [
+      {
+        "id": "enchem",
+        "label": "엔켐",
+        "ticker": "348370",
+        "sector": "기타 기초 유기화학 물질 제조업"
+      }
+    ]
+  },
+  {
+    "title": "중국 셀 업체의 한국 배터리 소재 조달과 계약 단계",
+    "url": "https://www.solusadvancedmaterials.com/kr/media/newsDetail?id=114",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-chinese-battery-material-sourcing",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "catl",
+      "battery-materials",
+      "supply-chain"
+    ],
+    "description": "- 한국경제 안시욱·송준영 기자의 2026-10-13 기사다. 10월 19일 수정본을 열람했다. 10월 14일 한국시간에 저장된 수집본은 제목과 소개문을 중심으로 작성됐다. [기사 원문](https://www.hankyung.com/article/2026101395421) · [수집 메타데이터](../../01-raw/articles/2026-10-14-untitled.metadata.jso",
+    "companies": [
+      {
+        "id": "solus-advanced-materials",
+        "label": "솔루스첨단소재",
+        "ticker": "336370",
+        "sector": "그 외 기타 전자부품 제조업"
+      }
+    ]
   }
 ]
