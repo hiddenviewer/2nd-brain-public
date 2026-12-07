@@ -7998,35 +7998,6 @@
     ]
   },
   {
-    "title": "네이버·LG, 사이버보안 특화 AI 파운데이션 모델 개발",
-    "url": "https://v.daum.net/v/20260903114149662?f=p",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-05",
-    "sourceNote": "2026-09-06-lg-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "네이버클라우드 컨소시엄이 정부의 사이버보안 특화 AI 파운데이션 모델 개발 사업자로 선정돼 HyperCLOVA X 기반 방어 모델과 EXAONE 기반 공격 모델을 병렬 개발한다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "넷마블 나 혼자만 레벨업 어라이즈, 중국 외자판호 획득",
     "url": "https://naver.me/GlR0g2jH",
     "category": "investing",
