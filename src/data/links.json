@@ -8864,33 +8864,28 @@
     ]
   },
   {
-    "title": "네이버, 매출 성장에도 비용 증가로 상반기 영업이익률 하락",
+    "title": "네이버 2026년 상반기 영업이익률 하락과 인프라 투자",
     "url": "https://v.daum.net/v/20260930060030628",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-01",
-    "sourceNote": "2026-10-02-untitled",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-naver-h1-margin",
     "tags": [
-      "inbox",
-      "article"
+      "naver",
+      "earnings",
+      "operating-margin",
+      "capex"
     ],
-    "description": "네이버의 2026년 상반기 매출은 16.3% 증가했지만 영업비용이 더 빠르게 늘면서 영업이익률은 18.0%에서 16.0%로 낮아졌다. 인프라 투자와 사업결합에 따른 현금 유출도 확대됐다.",
+    "description": "네이버의 2026년 상반기 연결 매출은 16.3%, 영업비용은 19.1% 늘어 영업이익률이 18.0%에서 16.0%로 하락했다. 서버·장비 중심의 설비투자와 사업결합 관련 지출도 확대됐다.",
     "companies": [
-      {
-        "id": "naver-financial",
-        "label": "네이버파이낸셜",
-        "ticker": "",
-        "sector": "금융 지원 서비스업"
-      },
       {
         "id": "naver",
         "label": "네이버",
         "ticker": "035420",
         "sector": "internet-platform"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "네이버, 사우디서 MOU 8건으로 지도 기반 슈퍼앱 확장",
