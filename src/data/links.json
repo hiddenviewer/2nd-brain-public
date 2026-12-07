@@ -5243,19 +5243,88 @@
   },
   {
     "title": "REA·Open WebUI와 AI 활용 경험의 격차",
-    "url": "https://share.google/flAgp2GQyNMJE0iAH",
+    "url": "https://yozm.wishket.com/magazine/detail/3992",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-17",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-10-18-rea-open-webui-ai",
     "tags": [
-      "inbox",
-      "article"
+      "rea",
+      "open-webui",
+      "model-evaluation",
+      "self-hosting"
     ],
-    "description": "앱 분석 에이전트 REA, 자체 서버에 설치하는 Open WebUI, 그리고 AI 능력에 대한 체감 차이를 다룬 요즘IT 기사다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "요즘IT의 요즘 프로덕트 메이커 뉴스레터 수집본이다. 앱 분석 도구 REA, Open WebUI의 로컬·외부 모델 연결, 과제와 모델에 따른 AI 활용 경험의 차이를 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "REA·Open WebUI와 AI 활용 경험의 격차",
+    "url": "https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-18-rea-open-webui-ai",
+    "tags": [
+      "rea",
+      "open-webui",
+      "model-evaluation",
+      "self-hosting"
+    ],
+    "description": "요즘IT의 요즘 프로덕트 메이커 뉴스레터 수집본이다. 앱 분석 도구 REA, Open WebUI의 로컬·외부 모델 연결, 과제와 모델에 따른 AI 활용 경험의 차이를 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "REA·Open WebUI와 AI 활용 경험의 격차",
+    "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-18-rea-open-webui-ai",
+    "tags": [
+      "rea",
+      "open-webui",
+      "model-evaluation",
+      "self-hosting"
+    ],
+    "description": "요즘IT의 요즘 프로덕트 메이커 뉴스레터 수집본이다. 앱 분석 도구 REA, Open WebUI의 로컬·외부 모델 연결, 과제와 모델에 따른 AI 활용 경험의 차이를 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "REA·Open WebUI와 AI 활용 경험의 격차",
+    "url": "https://github.com/open-webui/open-webui/releases/tag/v0.12.0",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-18-rea-open-webui-ai",
+    "tags": [
+      "rea",
+      "open-webui",
+      "model-evaluation",
+      "self-hosting"
+    ],
+    "description": "요즘IT의 요즘 프로덕트 메이커 뉴스레터 수집본이다. 앱 분석 도구 REA, Open WebUI의 로컬·외부 모델 연결, 과제와 모델에 따른 AI 활용 경험의 차이를 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "REA·Open WebUI와 AI 활용 경험의 격차",
+    "url": "https://docs.openwebui.com/license/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-18-rea-open-webui-ai",
+    "tags": [
+      "rea",
+      "open-webui",
+      "model-evaluation",
+      "self-hosting"
+    ],
+    "description": "요즘IT의 요즘 프로덕트 메이커 뉴스레터 수집본이다. 앱 분석 도구 REA, Open WebUI의 로컬·외부 모델 연결, 과제와 모델에 따른 AI 활용 경험의 차이를 다룬다.",
+    "companies": []
   },
   {
     "title": "Stanford AI Index 2026 공식 중국어판 공개와 한국어판 파트너 물색",
