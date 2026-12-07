@@ -31169,12 +31169,6 @@
         "label": "포스코홀딩스",
         "ticker": "005490",
         "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
       }
     ]
   },
@@ -31198,12 +31192,6 @@
         "id": "posco-holdings",
         "label": "포스코홀딩스",
         "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
         "sector": "steel"
       }
     ]
