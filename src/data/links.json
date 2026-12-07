@@ -5951,22 +5951,6 @@
     "captureRepair": {}
   },
   {
-    "title": "신규 재생에너지 발전소 70% 이상, 송전망 부족 조건부 허가",
-    "url": "https://v.daum.net/v/uxrx1d8BvU",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-19",
-    "sourceNote": "2026-09-19-70",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "올해 전기위원회를 통과한 신규 태양광·풍력 사업 43건 중 31건에 전력망 보강 또는 출력제어 조건이 붙어, 재생에너지 확대 속도에 송전망 구축이 따라가지 못하는 병목이 드러났다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "심근경색 후 LDL 콜레스테롤 감소와 5년 예후",
     "url": "https://naver.me/Ghw4CIZP",
     "category": "general",
@@ -8811,6 +8795,12 @@
     "description": "- 블로터, 2026-09-11. 9월 12일에 수집한 기사 요약과 동명 메타데이터를 사용했다. 기사 원문은 재접속이 되지 않아 회사 신고서의 열람본과 반기보고서로 주요 수치를 대조했다. [기사](https://www.bloter.net/news/articleView.html?idxno=673354).",
     "companies": [
       {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
         "id": "taihan-cable-and-solution",
         "label": "대한전선",
         "ticker": "001440",
@@ -8834,6 +8824,12 @@
     ],
     "description": "- 블로터, 2026-09-11. 9월 12일에 수집한 기사 요약과 동명 메타데이터를 사용했다. 기사 원문은 재접속이 되지 않아 회사 신고서의 열람본과 반기보고서로 주요 수치를 대조했다. [기사](https://www.bloter.net/news/articleView.html?idxno=673354).",
     "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
       {
         "id": "taihan-cable-and-solution",
         "label": "대한전선",
@@ -8859,6 +8855,12 @@
     "description": "- 블로터, 2026-09-11. 9월 12일에 수집한 기사 요약과 동명 메타데이터를 사용했다. 기사 원문은 재접속이 되지 않아 회사 신고서의 열람본과 반기보고서로 주요 수치를 대조했다. [기사](https://www.bloter.net/news/articleView.html?idxno=673354).",
     "companies": [
       {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
         "id": "taihan-cable-and-solution",
         "label": "대한전선",
         "ticker": "001440",
@@ -8882,6 +8884,12 @@
     ],
     "description": "- 블로터, 2026-09-11. 9월 12일에 수집한 기사 요약과 동명 메타데이터를 사용했다. 기사 원문은 재접속이 되지 않아 회사 신고서의 열람본과 반기보고서로 주요 수치를 대조했다. [기사](https://www.bloter.net/news/articleView.html?idxno=673354).",
     "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
       {
         "id": "taihan-cable-and-solution",
         "label": "대한전선",
@@ -8907,6 +8915,12 @@
     "description": "- 블로터, 2026-09-11. 9월 12일에 수집한 기사 요약과 동명 메타데이터를 사용했다. 기사 원문은 재접속이 되지 않아 회사 신고서의 열람본과 반기보고서로 주요 수치를 대조했다. [기사](https://www.bloter.net/news/articleView.html?idxno=673354).",
     "companies": [
       {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
         "id": "taihan-cable-and-solution",
         "label": "대한전선",
         "ticker": "001440",
@@ -8931,6 +8945,12 @@
     "description": "- 블로터, 2026-09-11. 9월 12일에 수집한 기사 요약과 동명 메타데이터를 사용했다. 기사 원문은 재접속이 되지 않아 회사 신고서의 열람본과 반기보고서로 주요 수치를 대조했다. [기사](https://www.bloter.net/news/articleView.html?idxno=673354).",
     "companies": [
       {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
         "id": "taihan-cable-and-solution",
         "label": "대한전선",
         "ticker": "001440",
@@ -8952,6 +8972,12 @@
     ],
     "description": "AI 데이터센터와 재생에너지 확산에 따른 전력 인프라 투자 확대 속에서 대한전선이 창사 이래 처음 수주잔고 4조원을 넘기고 분기 최대 실적을 기록했다.",
     "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
       {
         "id": "taihan-cable-and-solution",
         "label": "대한전선",
@@ -9352,6 +9378,12 @@
         "label": "Goldman Sachs",
         "ticker": "GS",
         "sector": "global investment banking"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
       }
     ],
     "captureRepair": {}
@@ -11780,6 +11812,78 @@
         "label": "LG디스플레이",
         "ticker": "034220",
         "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "신규 태양광·풍력 발전사업의 계통 접속 조건과 호남권 병목",
+    "url": "https://v.daum.net/v/uxrx1d8BvU",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-70",
+    "tags": [
+      "renewable-energy",
+      "power-grid",
+      "offshore-wind",
+      "energy-policy"
+    ],
+    "description": "- 서울경제 이정훈 기자의 2026-09-17 기사를 2026-09-19에 수집했다. 전재본에서 수치와 집계 범위를 대조했다. 전기위원회 제319~328차 전체 안건은 별도 대조가 필요하다. [서울경제 기사](https://v.daum.net/v/uxrx1d8BvU)",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "신규 태양광·풍력 발전사업의 계통 접속 조건과 호남권 병목",
+    "url": "https://www.mcee.go.kr/home/web/board/read.do?boardId=1864660&boardMasterId=939&menuId=10598",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-70",
+    "tags": [
+      "renewable-energy",
+      "power-grid",
+      "offshore-wind",
+      "energy-policy"
+    ],
+    "description": "- 서울경제 이정훈 기자의 2026-09-17 기사를 2026-09-19에 수집했다. 전재본에서 수치와 집계 범위를 대조했다. 전기위원회 제319~328차 전체 안건은 별도 대조가 필요하다. [서울경제 기사](https://v.daum.net/v/uxrx1d8BvU)",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "신규 태양광·풍력 발전사업의 계통 접속 조건과 호남권 병목",
+    "url": "https://www.mcee.go.kr/home/web/board/read.do?boardId=1894910&boardMasterId=939&menuId=10598",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-70",
+    "tags": [
+      "renewable-energy",
+      "power-grid",
+      "offshore-wind",
+      "energy-policy"
+    ],
+    "description": "- 서울경제 이정훈 기자의 2026-09-17 기사를 2026-09-19에 수집했다. 전재본에서 수치와 집계 범위를 대조했다. 전기위원회 제319~328차 전체 안건은 별도 대조가 필요하다. [서울경제 기사](https://v.daum.net/v/uxrx1d8BvU)",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
       }
     ]
   },
@@ -19402,6 +19506,12 @@
     ],
     "description": "LS전선과 대한전선이 생산설비와 포설선을 확충하며 해저케이블 제조부터 설치까지 수행할 역량을 강화하고 있다. 주요 목표는 해상풍력과 서해안 HVDC 사업이다.",
     "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
       {
         "id": "taihan-cable-and-solution",
         "label": "대한전선",
