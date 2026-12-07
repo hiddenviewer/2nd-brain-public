@@ -356,20 +356,94 @@
     "companies": []
   },
   {
-    "title": "메타, 차세대 AI 에이전트 'Muse Wonder' 및 'Muse Wonder Full' 공개",
+    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
     "url": "https://www.aitimes.kr/news/articleView.html?idxno=42272",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-14",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
     "tags": [
-      "inbox",
-      "article"
+      "meta",
+      "muse",
+      "personal-agents",
+      "memory",
+      "agent-evaluation"
     ],
-    "description": "메타가 장기 기억(Active Memory)과 지속적 문제 해결 능력(Active Focus)을 갖추고 최대 100만 토큰 문맥을 지원하는 차세대 AI 에이전트 모델 ‘Muse Wonder’와 ‘Muse Wonder Full’을 공개했습니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
+    "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "memory",
+      "agent-evaluation"
+    ],
+    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
+    "url": "https://research.meta.ai/static/muse-wonder-model-card",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "memory",
+      "agent-evaluation"
+    ],
+    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
+    "url": "https://research.meta.ai/blog/muse-wonder",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "memory",
+      "agent-evaluation"
+    ],
+    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse Wonder와 Wonder Full의 대화 간 기억과 장시간 작업",
+    "url": "https://research.meta.ai/blog/specialized-models-for-muse-and-metaai",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-15-ai-muse-wonder-muse-wonder-full",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "memory",
+      "agent-evaluation"
+    ],
+    "description": "- 2026년 10월 15일 한국시간에 수집한 인공지능신문 기사 요약과 동명 메타데이터다. 기사 본문에 직접 접근할 수 없어 발행일과 작성자는 확인을 보류했다. 출시일과 사양, 평가 방법은 Meta의 공개 자료에서 확인했다. [기사](https://www.aitimes.kr/news/articleView.html?idxno=42272) · [Meta 발표](https://about.fb.co",
+    "companies": []
   },
   {
     "title": "모델보다 팀 문서가 중요했다: Third Brain 구축 경험",
