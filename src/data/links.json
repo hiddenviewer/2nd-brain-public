@@ -430,22 +430,6 @@
     "companies": []
   },
   {
-    "title": "소프트웨어 엔지니어링은 어떻게 달라지고 있나: 두 시대의 이야기 | GeekNews",
-    "url": "https://news.hada.io/topic?id=36685",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-06",
-    "sourceNote": "2026-11-07-geeknews",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "AI 코딩 에이전트 도입과 함께 엔지니어의 자율성, 선택적 코드 리뷰, 제품 의사결정 방식이 변화하면서 월간 PR 수가 약 19개에서 207개로 11배 증가한 사례를 다루며, 코드 작성 속도가 빨라짐에 따라 협업과 승인 대기가 새로운 병목으로 떠오르고 있음을 설명한다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "실전 루프 엔지니어링",
     "url": "https://news.hada.io/topic?id=32519",
     "category": "ai",
@@ -1936,6 +1920,38 @@
       "article"
     ],
     "description": "AI Times 기사 요약 메모다. 에이전트 경쟁력이 모델 자체보다 모델, 도구, 메모리, 실행 환경, 권한 체계를 묶는 하네스 엔지니어링으로 이동하고 있다는 해석을 정리한다.",
+    "companies": []
+  },
+  {
+    "title": "AI 코딩 도입 이후의 PR 처리량과 팀 병목",
+    "url": "https://news.hada.io/topic?id=36685",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-geeknews",
+    "tags": [
+      "ai-agents",
+      "orchestration",
+      "code-review"
+    ],
+    "description": "- xguru가 2026-11-06에 올린 소개 글이다. 수집본은 소개문 일부와 댓글만 담고 있어 본문을 별도로 확인했다. [GeekNews 소개 글](https://news.hada.io/topic?id=36685) - Neil Kakkar는 2026-11-03에 공개된 기고문에서 Bloomberg, PostHog, Tano의 개발 방식을 자신의 경험과 PR 기록으로 비교했다. [The P",
+    "companies": []
+  },
+  {
+    "title": "AI 코딩 도입 이후의 PR 처리량과 팀 병목",
+    "url": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-geeknews",
+    "tags": [
+      "ai-agents",
+      "orchestration",
+      "code-review"
+    ],
+    "description": "- xguru가 2026-11-06에 올린 소개 글이다. 수집본은 소개문 일부와 댓글만 담고 있어 본문을 별도로 확인했다. [GeekNews 소개 글](https://news.hada.io/topic?id=36685) - Neil Kakkar는 2026-11-03에 공개된 기고문에서 Bloomberg, PostHog, Tano의 개발 방식을 자신의 경험과 PR 기록으로 비교했다. [The P",
     "companies": []
   },
   {
