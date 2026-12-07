@@ -22876,14 +22876,16 @@
     "url": "https://www.thelec.kr/news/articleView.html?idxno=63124",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-01",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-10-02-lg-46100",
     "tags": [
-      "inbox",
-      "article"
+      "lg-energy-solution",
+      "batteries",
+      "cylindrical-cells",
+      "ev"
     ],
-    "description": "디일렉은 LG에너지솔루션이 폴란드에 벤츠용 46100 배터리 생산라인을 구축해 2028년부터 공급할 전망이라고 보도했다. 모듈·팩 직접 생산도 검토 중이나 투자와 고객사 세부 사항은 공식 확정되지 않았다.",
+    "description": "- 디일렉은 벤츠향 46100 셀의 2028년 공급을 전망했다. LG에너지솔루션은 이후 2029년 폴란드 46시리즈 생산 계획을 발표했다. - 기사는 2026년 10월 1일에 발행됐고 한국 시간 10월 2일에 수집했다. 수집본과 메타데이터를 기준으로 정리하고 기사 검색 발췌문에서 오창 설비 관련 업계 설명과 회사의 투자 검토 입장을 확인했다.",
     "companies": [
       {
         "id": "lg-corp",
@@ -22897,8 +22899,37 @@
         "ticker": "373220",
         "sector": "batteries"
       }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션, 벤츠용 46100 원통형 배터리 공급 추진",
+    "url": "https://lg.co.kr/media/release/30741",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lg-46100",
+    "tags": [
+      "lg-energy-solution",
+      "batteries",
+      "cylindrical-cells",
+      "ev"
     ],
-    "captureRepair": {}
+    "description": "- 디일렉은 벤츠향 46100 셀의 2028년 공급을 전망했다. LG에너지솔루션은 이후 2029년 폴란드 46시리즈 생산 계획을 발표했다. - 기사는 2026년 10월 1일에 발행됐고 한국 시간 10월 2일에 수집했다. 수집본과 메타데이터를 기준으로 정리하고 기사 검색 발췌문에서 오창 설비 관련 업계 설명과 회사의 투자 검토 입장을 확인했다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "LG에너지솔루션, 북미 공장·광산 투자 손실과 현금 창출 과제",
