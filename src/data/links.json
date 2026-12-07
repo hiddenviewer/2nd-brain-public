@@ -1,5 +1,53 @@
 [
   {
+    "title": "중동 원유 공급 회복과 석유제품 부족에 따른 정제마진 강세",
+    "url": "https://biz.chosun.com/industry/company/2026/10/10/DB3FR5YXBRFHLE6B7AJLSGF7EQ/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-crude-supply-and-refining-margins",
+    "tags": [
+      "kr-stocks",
+      "oil",
+      "refining",
+      "sk-innovation"
+    ],
+    "description": "조선비즈 정미하 기자는 2026년 10월 10일 중동 원유 선적이 회복되는 가운데 석유제품 부족이 정제마진을 지지한다고 보도했다.",
+    "companies": [
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "중동 원유 공급 회복과 석유제품 부족에 따른 정제마진 강세",
+    "url": "https://askinno.com/global/archives/157228",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-crude-supply-and-refining-margins",
+    "tags": [
+      "kr-stocks",
+      "oil",
+      "refining",
+      "sk-innovation"
+    ],
+    "description": "조선비즈 정미하 기자는 2026년 10월 10일 중동 원유 선적이 회복되는 가운데 석유제품 부족이 정제마진을 지지한다고 보도했다.",
+    "companies": [
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
     "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=448545",
     "category": "investing",
@@ -16515,22 +16563,6 @@
     ],
     "description": "연준의 새 금융환경지수 FCI-G를 소개하는 네이버 프리미엄 기사 요약 메모다. 현재 확인 가능한 범위는 공개 프리뷰뿐이며, 지수의 개념과 기존 금융환경지수 대비 차별화 포인트를 설명하려는 문제의식까지만 파악된다.",
     "companies": []
-  },
-  {
-    "title": "원유 공급 회복에도 석유제품 부족 지속… 정유사 실적 개선 전망",
-    "url": "https://biz.chosun.com/industry/company/2026/10/10/DB3FR5YXBRFHLE6B7AJLSGF7EQ/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-10",
-    "sourceNote": "2026-10-11-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "기사에 따르면 중동 원유 공급은 셔틀 운항으로 회복되고 있지만, 재고 고갈과 정제 능력 부족으로 석유제품 공급난과 높은 정제마진은 지속될 전망이다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "유니슨, 2030년 매출 1조원 목표와 풍력 개발·운영 확대",
