@@ -1103,6 +1103,24 @@
     "captureRepair": {}
   },
   {
+    "title": "오픈AI Dots의 상시 업무 위임과 승인 경계",
+    "url": "https://www.mk.co.kr/news/it/12164277",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-01-ai-ai-dots",
+    "tags": [
+      "openai",
+      "dots",
+      "always-on-agents",
+      "tool-permissions",
+      "human-in-the-loop"
+    ],
+    "description": "원호섭 기자가 매일경제에서 상시형 에이전트 Dots의 공개를 보도했다. 기사는 OpenAI DevDay 2026의 9월 29일 발표를 바탕으로 업무 위임과 승인 방식을 설명한다. 한국 시간 9월 30일 발행됐고 볼트에는 10월 1일 수집됐다.",
+    "companies": []
+  },
+  {
     "title": "SK온의 LFP 양극재 조달 다변화와 국내 양산 원가",
     "url": "https://www.yeongnam.com/web/view.php?key=20260927029590246",
     "category": "investing",
@@ -1151,22 +1169,6 @@
       "article"
     ],
     "description": "SumUp에서 수십 개 서비스와 66개 저장소에 걸친 대규모 시스템 맥락을 파악하기 위해, 기술 스택이 아닌 비즈니스 도메인 단위로 AGENTS.md를 구성하고 주 에이전트·하위 에이전트 협업 및 주간 맥락 갱신 파이프라인을 구축한 사례입니다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "오픈AI, 상시 업무 수행 AI 에이전트 ‘Dots’ 공개",
-    "url": "https://www.mk.co.kr/news/it/12164277",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-30",
-    "sourceNote": "2026-10-01-ai-ai-dots",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "기사에 따르면 오픈AI는 목표와 권한에 따라 업무를 지속 수행하는 Dots를 공개하고, GPT-6.1 Sol 출시와 Pro 요금제 개편을 발표했다.",
     "companies": [],
     "captureRepair": {}
   },
