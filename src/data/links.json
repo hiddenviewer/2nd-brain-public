@@ -6269,22 +6269,6 @@
     "companies": []
   },
   {
-    "title": "2035년 해상풍력 목표 달성하려면…“서울 7배 바다 확보, 사업기간 1년 당겨야”",
-    "url": "https://www.hani.co.kr/arti/society/environment/1282363.html",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-14",
-    "sourceNote": "2026-10-14-2035-7-1",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "정부의 2035년 해상풍력 25GW 보급 목표를 달성하기 위해서는 서울 면적의 7.1배(4,340㎢)에 달하는 발전지구 지정과 함께 인허가 및 공사 기간을 1년 단축해야 한다는 분석이 나왔습니다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "게임모니터용 OLED 출하량, TV용 추월 전망",
     "url": "https://www.hankyung.com/article/2026101888391",
     "category": "general",
@@ -8358,6 +8342,74 @@
         "sector": "batteries"
       }
     ]
+  },
+  {
+    "title": "2035년 해상풍력 25GW 목표의 발전지구 면적과 준공 일정",
+    "url": "https://www.hani.co.kr/arti/society/environment/1282363.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-2035-7-1",
+    "tags": [
+      "offshore-wind",
+      "energy-policy",
+      "spatial-planning",
+      "power-grid"
+    ],
+    "description": "- 2026-10-14 KST에 수집한 한겨레 기사 요약이다. 기사 본문의 직접 열람이 어려워 같은 날 공개된 연구 요약과 연구기관 보도자료로 주요 수치를 대조했다. [한겨레 기사](https://www.hani.co.kr/arti/society/environment/1282363.html) · [연구 발간 페이지](https://www.forourclimate.org/research/695",
+    "companies": []
+  },
+  {
+    "title": "2035년 해상풍력 25GW 목표의 발전지구 면적과 준공 일정",
+    "url": "https://www.forourclimate.org/research/695",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-2035-7-1",
+    "tags": [
+      "offshore-wind",
+      "energy-policy",
+      "spatial-planning",
+      "power-grid"
+    ],
+    "description": "- 2026-10-14 KST에 수집한 한겨레 기사 요약이다. 기사 본문의 직접 열람이 어려워 같은 날 공개된 연구 요약과 연구기관 보도자료로 주요 수치를 대조했다. [한겨레 기사](https://www.hani.co.kr/arti/society/environment/1282363.html) · [연구 발간 페이지](https://www.forourclimate.org/research/695",
+    "companies": []
+  },
+  {
+    "title": "2035년 해상풍력 25GW 목표의 발전지구 면적과 준공 일정",
+    "url": "https://www.mcee.go.kr/m/mob/board/read.do?boardCategoryId=&boardId=1826910&boardMasterId=939&menuId=156",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-2035-7-1",
+    "tags": [
+      "offshore-wind",
+      "energy-policy",
+      "spatial-planning",
+      "power-grid"
+    ],
+    "description": "- 2026-10-14 KST에 수집한 한겨레 기사 요약이다. 기사 본문의 직접 열람이 어려워 같은 날 공개된 연구 요약과 연구기관 보도자료로 주요 수치를 대조했다. [한겨레 기사](https://www.hani.co.kr/arti/society/environment/1282363.html) · [연구 발간 페이지](https://www.forourclimate.org/research/695",
+    "companies": []
+  },
+  {
+    "title": "2035년 해상풍력 25GW 목표의 발전지구 면적과 준공 일정",
+    "url": "https://forourclimate.org/ko/newsroom/1267",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-2035-7-1",
+    "tags": [
+      "offshore-wind",
+      "energy-policy",
+      "spatial-planning",
+      "power-grid"
+    ],
+    "description": "- 2026-10-14 KST에 수집한 한겨레 기사 요약이다. 기사 본문의 직접 열람이 어려워 같은 날 공개된 연구 요약과 연구기관 보도자료로 주요 수치를 대조했다. [한겨레 기사](https://www.hani.co.kr/arti/society/environment/1282363.html) · [연구 발간 페이지](https://www.forourclimate.org/research/695",
+    "companies": []
   },
   {
     "title": "3차 ESS 시장 확대, 삼성SDI·SK온 물량 증가",
