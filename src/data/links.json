@@ -4387,6 +4387,91 @@
     "companies": []
   },
   {
+    "title": "Meta Muse의 초기 모바일 이용 지표와 쇼핑 권한",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=215566",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-ai-muse-gpt",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "agentic-commerce"
+    ],
+    "description": "2026년 9월 22일 AI타임스 박찬 기자가 보도한 개인형 에이전트 Muse의 초기 사용 지표와 쇼핑 연동 사례다.",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse의 초기 모바일 이용 지표와 쇼핑 권한",
+    "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-ai-muse-gpt",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "agentic-commerce"
+    ],
+    "description": "2026년 9월 22일 AI타임스 박찬 기자가 보도한 개인형 에이전트 Muse의 초기 사용 지표와 쇼핑 연동 사례다.",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse의 초기 모바일 이용 지표와 쇼핑 권한",
+    "url": "https://stripe.com/gb/newsroom/news/stripe-helps-meta-muse-shop-with-link",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-ai-muse-gpt",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "agentic-commerce"
+    ],
+    "description": "2026년 9월 22일 AI타임스 박찬 기자가 보도한 개인형 에이전트 Muse의 초기 사용 지표와 쇼핑 연동 사례다.",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse의 초기 모바일 이용 지표와 쇼핑 권한",
+    "url": "https://www.shopify.com/enterprise/blog/muse-shop-pay",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-ai-muse-gpt",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "agentic-commerce"
+    ],
+    "description": "2026년 9월 22일 AI타임스 박찬 기자가 보도한 개인형 에이전트 Muse의 초기 사용 지표와 쇼핑 연동 사례다.",
+    "companies": []
+  },
+  {
+    "title": "Meta Muse의 초기 모바일 이용 지표와 쇼핑 권한",
+    "url": "https://techcrunch.com/2026/09/21/metas-muse-is-outpacing-chatgpts-early-mobile-launch/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-ai-muse-gpt",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "agentic-commerce"
+    ],
+    "description": "2026년 9월 22일 AI타임스 박찬 기자가 보도한 개인형 에이전트 Muse의 초기 사용 지표와 쇼핑 연동 사례다.",
+    "companies": []
+  },
+  {
     "title": "MIT 테크놀로지 리뷰 Vol.28: AI가 다음 AI를 만드는 시대",
     "url": "https://www.technologyreview.kr/special/vol28/",
     "category": "ai",
@@ -5121,22 +5206,6 @@
       "article"
     ],
     "description": "Namespace는 Mac 공급 지연에 대응해 MacBook 랙을 구축하고, 가상화와 이미지 배포를 최적화해 iOS 빌드·테스트 인프라를 확장했다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "메타 개인형 AI 에이전트 'Muse', 초기 흥행으로 챗GPT 모바일 기록 추월",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=215566",
-    "category": "apple",
-    "categoryLabel": "Apple",
-    "status": "pending",
-    "updated": "2026-09-22",
-    "sourceNote": "2026-09-23-ai-muse-gpt",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "메타의 개인형 AI 에이전트 앱 'Muse'가 출시 초기 다운로드와 DAU에서 챗GPT의 초기 기록을 넘어서며 일상 대행 중심의 소비자용 AI 에이전트 시장에서 돌풍을 일으키고 있습니다.",
     "companies": [],
     "captureRepair": {}
   },
