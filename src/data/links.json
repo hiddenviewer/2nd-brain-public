@@ -31776,6 +31776,70 @@
     ]
   },
   {
+    "title": "SK이노베이션 2026년 3분기 증권사 7곳 전망과 정유·윤활유·LNG 실적",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4438865",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-sk-lng-3",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "refining",
+      "base-oil",
+      "lng",
+      "earnings"
+    ],
+    "description": "연합인포맥스 한종화 기자가 2026년 10월 13일 보도한 SK이노베이션의 3분기 실적 전망이다. 증권사 7곳의 연결 실적 전망과 정유·윤활유·LNG·배터리 사업별 요인을 담았다.",
+    "companies": [
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션 2026년 3분기 증권사 7곳 전망과 정유·윤활유·LNG 실적",
+    "url": "https://askinno.com/archives/172439",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-sk-lng-3",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "refining",
+      "base-oil",
+      "lng",
+      "earnings"
+    ],
+    "description": "연합인포맥스 한종화 기자가 2026년 10월 13일 보도한 SK이노베이션의 3분기 실적 전망이다. 증권사 7곳의 연결 실적 전망과 정유·윤활유·LNG·배터리 사업별 요인을 담았다.",
+    "companies": [
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
     "title": "SK이노베이션 바로사 LNG 이익 전망과 신한투자증권의 목표주가 수정",
     "url": "https://www.mt.co.kr/stock/2026/10/08/2026100808574781118",
     "category": "investing",
@@ -32269,41 +32333,6 @@
         "sector": "에너지·정유·화학"
       }
     ]
-  },
-  {
-    "title": "SK이노베이션, 유가 상승과 신규 LNG 공급원 확보로 3분기 호실적 전망",
-    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4438865",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-13",
-    "sourceNote": "2026-10-14-sk-lng-3",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "SK이노베이션이 유가 상승에 따른 정제마진 개선, 자회사 SK엔무브의 윤활유 호황, SKI E&S의 호주 신규 가스전 도입 효과에 힘입어 3분기 영업이익이 전년 동기 대비 434% 급증한 약 3조 675억 원에 달할 것으로 전망된다.",
-    "companies": [
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
-        "id": "sk-innovation",
-        "label": "SK이노베이션",
-        "ticker": "096770",
-        "sector": "에너지·정유·화학"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "SK이노베이션, 중동 윤활기유 공급 차질로 2027년 이후 수혜 전망",
