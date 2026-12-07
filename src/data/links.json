@@ -19,6 +19,23 @@
     "companies": []
   },
   {
+    "title": "Claude Code·Codex 스킬 가이드북의 선별 기준과 사용 기록",
+    "url": "https://news.hada.io/topic?id=34586",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-claude-code-codex",
+    "tags": [
+      "ai-agents",
+      "에이전트-스킬",
+      "claude-code",
+      "codex"
+    ],
+    "description": "- 2026년 10월 1일 buildnwrite가 [GeekNews Show GN에 올린 글](https://news.hada.io/topic?id=34586)이다. 링크가 가리키는 위키독스 책은 기존 [[2026-09-19-claude-codex-agent-guidebook|클로드 코덱스 스킬 가이드북]]과 같다. - 게시 시점에는 사업·마케팅·개발·운영자동화 등을 포함한 8개 부의 스킬 ",
+    "companies": []
+  },
+  {
     "title": "OpenAI Decisions API의 구조화된 판단과 요청 라우팅",
     "url": "https://news.hada.io/topic?id=34528",
     "category": "ai",
@@ -2899,22 +2916,6 @@
     ],
     "description": "GeekNews에 공유된 Claude Code Dynamic Workflows 기능 공개 메모다. 단일 에이전트가 감당하기 어려운 대규모 엔지니어링 작업을 수십~수백 개의 병렬 서브에이전트로 분해하고, 동적 오케스트레이션과 자체 검증으로 수렴시키는 기능으로 소개한다.",
     "companies": []
-  },
-  {
-    "title": "Claude Code·Codex 스킬을 한국어로 정리한 무료 가이드북 공개",
-    "url": "https://news.hada.io/topic?id=34586",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-01",
-    "sourceNote": "2026-10-02-claude-code-codex",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "GitHub에서 화제가 된 Claude Code·Codex용 에이전트 스킬을 골라 한국어로 정리한 가이드북이 위키독스에 무료 공개됐다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "Claude Code를 일상 개발 에이전트로 운영하는 방법",
