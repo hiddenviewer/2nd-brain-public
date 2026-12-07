@@ -431,22 +431,6 @@
     "captureRepair": {}
   },
   {
-    "title": "美 전력망 탈중국 가속과 K전력기기 수혜",
-    "url": "https://naver.me/Fz8Xl78x",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-08-29",
-    "sourceNote": "2026-08-30-k",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "미국 전력망에서 중국산 배제 흐름이 강해지며 한국 전력기기 업체들의 변압기·차단기 수요와 기업가치가 더 높아질 가능성이 제기됐다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "새로운 MCP 로드맵: 집중 개발을 위한 5가지 핵심 영역",
     "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports",
     "category": "ai",
@@ -8208,6 +8192,426 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=672091",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-us-grid-supply-chain",
+    "tags": [
+      "power-equipment",
+      "us-grid",
+      "supply-chain",
+      "ai-data-center"
+    ],
+    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
+    "url": "https://news.nate.com/view/20260829n08566",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-us-grid-supply-chain",
+    "tags": [
+      "power-equipment",
+      "us-grid",
+      "supply-chain",
+      "ai-data-center"
+    ],
+    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
+    "url": "https://naver.me/Fz8Xl78x",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-us-grid-supply-chain",
+    "tags": [
+      "power-equipment",
+      "us-grid",
+      "supply-chain",
+      "ai-data-center"
+    ],
+    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/08/declaring-a-national-emergency-to-secure-the-united-states-bulk-power-system/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-us-grid-supply-chain",
+    "tags": [
+      "power-equipment",
+      "us-grid",
+      "supply-chain",
+      "ai-data-center"
+    ],
+    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
+    "url": "https://www.energy.gov/ceser/declaring-national-emergency-secure-united-states-bulk-power-system-executive-order",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-us-grid-supply-chain",
+    "tags": [
+      "power-equipment",
+      "us-grid",
+      "supply-chain",
+      "ai-data-center"
+    ],
+    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
+    "url": "https://www.hd-hyundaielectric.com/elect/ko/PR/newsView.jsp?commBoardSeq=6165",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-us-grid-supply-chain",
+    "tags": [
+      "power-equipment",
+      "us-grid",
+      "supply-chain",
+      "ai-data-center"
+    ],
+    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
+    "url": "https://www.hyosung.com/kr/newsroom/view/19090",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-us-grid-supply-chain",
+    "tags": [
+      "power-equipment",
+      "us-grid",
+      "supply-chain",
+      "ai-data-center"
+    ],
+    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
+    "url": "https://nahpdev-web.ls-electric.com/company/articles/2771",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-us-grid-supply-chain",
+    "tags": [
+      "power-equipment",
+      "us-grid",
+      "supply-chain",
+      "ai-data-center"
+    ],
+    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
+    "url": "https://nahp.ls-electric.com/company/press/3427/ls-electric-accelerates-north-american-growth-with-ls-electric-utah-expansion",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-us-grid-supply-chain",
+    "tags": [
+      "power-equipment",
+      "us-grid",
+      "supply-chain",
+      "ai-data-center"
+    ],
+    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
+    "url": "https://www.energy.gov/sites/default/files/2026-10/Bulk%20Power%20System%20EO%20and%20DOE%20RFI%20FAQs.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-us-grid-supply-chain",
+    "tags": [
+      "power-equipment",
+      "us-grid",
+      "supply-chain",
+      "ai-data-center"
+    ],
+    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
   },
   {
     "title": "미국 중간선거 이후 K배터리·태양광 지원 확대 기대와 변수",
