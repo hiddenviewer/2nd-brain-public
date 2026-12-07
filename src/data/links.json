@@ -1946,20 +1946,38 @@
     "companies": []
   },
   {
-    "title": "AI 코딩 에이전트가 되살린 셀프 호스팅의 재미",
+    "title": "AI 코딩 에이전트와 Git 기반 셀프 호스팅 운영",
     "url": "https://news.hada.io/topic?id=37928",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-28",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-29-ai",
     "tags": [
-      "inbox",
-      "article"
+      "coding-agents",
+      "self-hosting",
+      "infrastructure",
+      "deployment"
     ],
-    "description": "AI 코딩 에이전트가 설정 변경과 실험의 부담을 줄여, 개인 셀프 호스팅에서 새로운 기술과 서비스를 시도하는 재미를 되살렸다는 글이다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "Jan-Lukas Else는 Git으로 관리하는 셀프 호스팅 설정을 AI 코딩 에이전트와 수정하고, 검토한 업데이트 PR을 병합하면 CI/CD가 배포하도록 구성했다.",
+    "companies": []
+  },
+  {
+    "title": "AI 코딩 에이전트와 Git 기반 셀프 호스팅 운영",
+    "url": "https://janlukas.blog/posts/ai-self-hosting",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-ai",
+    "tags": [
+      "coding-agents",
+      "self-hosting",
+      "infrastructure",
+      "deployment"
+    ],
+    "description": "Jan-Lukas Else는 Git으로 관리하는 셀프 호스팅 설정을 AI 코딩 에이전트와 수정하고, 검토한 업데이트 PR을 병합하면 CI/CD가 배포하도록 구성했다.",
+    "companies": []
   },
   {
     "title": "AI Universal Translator: 로컬 LLM과 Gemini를 지원하는 데스크톱 번역·요약 앱",
