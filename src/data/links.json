@@ -20476,56 +20476,6 @@
   },
   {
     "title": "LG그룹주 반등과 NVIDIA·Microsoft의 AI 협력",
-    "url": "https://lg.co.kr/media/release/30593",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-23-lg-nvidia-microsoft",
-    "tags": [
-      "lg",
-      "nvidia",
-      "microsoft",
-      "data-center",
-      "physical-ai",
-      "ax"
-    ],
-    "description": "김연지 기자의 2026년 9월 22일 한경닷컴 기사다. 수집본에는 제목과 설명이 주로 남아 있어 기사 전문에서 종가와 협력 범위를 다시 확인했다. [한국경제 기사](https://www.hankyung.com/article/2026092214766)",
-    "companies": [
-      {
-        "id": "lg-cns",
-        "label": "LG씨엔에스",
-        "ticker": "064400",
-        "sector": "it-services"
-      },
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-electronics",
-        "label": "LG전자",
-        "ticker": "066570",
-        "sector": "electronics"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "lg-innotek",
-        "label": "LG이노텍",
-        "ticker": "011070",
-        "sector": "electronic-components"
-      }
-    ]
-  },
-  {
-    "title": "LG그룹주 반등과 NVIDIA·Microsoft의 AI 협력",
     "url": "https://www.lg.co.kr/media/release/30452",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -20651,6 +20601,161 @@
         "label": "LG디스플레이",
         "ticker": "034220",
         "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션 JF2 AC Link, NVIDIA DSX Ready BESS 자격 획득",
+    "url": "https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-24-lg-nvidia-dsx-ready",
+    "tags": [
+      "lg-energy-solution",
+      "data-center",
+      "bess",
+      "lfp",
+      "nvidia-dsx"
+    ],
+    "description": "- 2026-09-24에 수집한 다음 기사 캡처다. 기사 본문에 다시 접근할 수 없어 발행일은 확인하지 못했다. 자격 획득과 제품 범위는 2026-09-21 NVIDIA 출범 발표와 2026-09-22 LG 공식 발표를 대조했다. [수집 기사](https://v.daum.net/v/uccVA9UZj9) · [NVIDIA 발표](https://blogs.nvidia.com/blog/dsx-re",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션 JF2 AC Link, NVIDIA DSX Ready BESS 자격 획득",
+    "url": "https://lg.co.kr/media/release/30593",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-24-lg-nvidia-dsx-ready",
+    "tags": [
+      "lg-energy-solution",
+      "data-center",
+      "bess",
+      "lfp",
+      "nvidia-dsx"
+    ],
+    "description": "- 2026-09-24에 수집한 다음 기사 캡처다. 기사 본문에 다시 접근할 수 없어 발행일은 확인하지 못했다. 자격 획득과 제품 범위는 2026-09-21 NVIDIA 출범 발표와 2026-09-22 LG 공식 발표를 대조했다. [수집 기사](https://v.daum.net/v/uccVA9UZj9) · [NVIDIA 발표](https://blogs.nvidia.com/blog/dsx-re",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션 JF2 AC Link, NVIDIA DSX Ready BESS 자격 획득",
+    "url": "https://v.daum.net/v/uccVA9UZj9",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-24-lg-nvidia-dsx-ready",
+    "tags": [
+      "lg-energy-solution",
+      "data-center",
+      "bess",
+      "lfp",
+      "nvidia-dsx"
+    ],
+    "description": "- 2026-09-24에 수집한 다음 기사 캡처다. 기사 본문에 다시 접근할 수 없어 발행일은 확인하지 못했다. 자격 획득과 제품 범위는 2026-09-21 NVIDIA 출범 발표와 2026-09-22 LG 공식 발표를 대조했다. [수집 기사](https://v.daum.net/v/uccVA9UZj9) · [NVIDIA 발표](https://blogs.nvidia.com/blog/dsx-re",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션 JF2 AC Link, NVIDIA DSX Ready BESS 자격 획득",
+    "url": "https://marketplace.nvidia.com/en-us/enterprise/dsx-infrastructure/?category=bess&limit=15&page=1&validationStatus=NVIDIA+DSX+Ready",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-24-lg-nvidia-dsx-ready",
+    "tags": [
+      "lg-energy-solution",
+      "data-center",
+      "bess",
+      "lfp",
+      "nvidia-dsx"
+    ],
+    "description": "- 2026-09-24에 수집한 다음 기사 캡처다. 기사 본문에 다시 접근할 수 없어 발행일은 확인하지 못했다. 자격 획득과 제품 범위는 2026-09-21 NVIDIA 출범 발표와 2026-09-22 LG 공식 발표를 대조했다. [수집 기사](https://v.daum.net/v/uccVA9UZj9) · [NVIDIA 발표](https://blogs.nvidia.com/blog/dsx-re",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션 JF2 AC Link, NVIDIA DSX Ready BESS 자격 획득",
+    "url": "https://news.lgensol.com/company-news/press-releases/5294/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-24-lg-nvidia-dsx-ready",
+    "tags": [
+      "lg-energy-solution",
+      "data-center",
+      "bess",
+      "lfp",
+      "nvidia-dsx"
+    ],
+    "description": "- 2026-09-24에 수집한 다음 기사 캡처다. 기사 본문에 다시 접근할 수 없어 발행일은 확인하지 못했다. 자격 획득과 제품 범위는 2026-09-21 NVIDIA 출범 발표와 2026-09-22 LG 공식 발표를 대조했다. [수집 기사](https://v.daum.net/v/uccVA9UZj9) · [NVIDIA 발표](https://blogs.nvidia.com/blog/dsx-re",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
       }
     ]
   },
@@ -21025,35 +21130,6 @@
       "article"
     ],
     "description": "LG에너지솔루션이 미국 인디고테크와 MOU를 체결하고 차세대 전기 상용차에 46시리즈 원통형 배터리를 적용한다. 성능 개선을 위한 기술 협력과 북미 상용차 시장 확대도 추진한다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
-    "title": "LG에너지솔루션, NVIDIA DSX Ready 합류",
-    "url": "https://v.daum.net/v/uccVA9UZj9",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-24",
-    "sourceNote": "2026-09-24-lg-nvidia-dsx-ready",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "LG에너지솔루션이 NVIDIA의 AI 팩토리 생태계 DSX Ready에 국내 배터리 기업 중 유일하게 BESS 파트너로 합류했다.",
     "companies": [
       {
         "id": "lg-corp",
@@ -21790,37 +21866,6 @@
   {
     "title": "LG전자 대용량 CDU, NVIDIA DSX Ready 승인",
     "url": "https://www.lge.co.kr/story/newsroom/236188",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-23-lg-2-5-cdu-nvidia-dsx-ready",
-    "tags": [
-      "lg-electronics",
-      "data-center",
-      "liquid-cooling",
-      "cdu",
-      "nvidia-dsx"
-    ],
-    "description": "이투데이 권태성 기자는 2026년 9월 22일 LG전자 대용량 액체냉각 CDU의 NVIDIA DSX Ready 승인을 보도했다. 기사에는 2.5MW로, LG전자 3분기 IR에는 2.6MW로 기록돼 있다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-electronics",
-        "label": "LG전자",
-        "ticker": "066570",
-        "sector": "electronics"
-      }
-    ]
-  },
-  {
-    "title": "LG전자 대용량 CDU, NVIDIA DSX Ready 승인",
-    "url": "https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
