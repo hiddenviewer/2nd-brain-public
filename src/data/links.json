@@ -598,19 +598,54 @@
   },
   {
     "title": "알렉산더 왕이 Muse를 만드는 이유: 바람을 실행으로 연결하는 개인 AI",
+    "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-muse-ai",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "goal-setting"
+    ],
+    "description": "2026년 9월 26일 GeekNews가 알렉산더 왕의 X 글을 소개한 기사다. 가족과 보내는 시간을 늘리거나 빵집을 열고 싶은 사람도 첫 단계가 막막하거나 일정과 행정 절차가 복잡해 실행을 미룬다는 문제의식에서 출발한다. [GeekNews 기사](https://news.hada.io/topic?id=34295)",
+    "companies": []
+  },
+  {
+    "title": "알렉산더 왕이 Muse를 만드는 이유: 바람을 실행으로 연결하는 개인 AI",
     "url": "https://news.hada.io/topic?id=34295",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-26",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-27-muse-ai",
     "tags": [
-      "inbox",
-      "article"
+      "meta",
+      "muse",
+      "personal-agents",
+      "goal-setting"
     ],
-    "description": "Muse는 사용자의 막연한 바람을 구체화하고 계획과 실행을 도와, 누구나 원하는 일을 시작하도록 돕는 개인 AI 에이전트를 지향한다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "2026년 9월 26일 GeekNews가 알렉산더 왕의 X 글을 소개한 기사다. 가족과 보내는 시간을 늘리거나 빵집을 열고 싶은 사람도 첫 단계가 막막하거나 일정과 행정 절차가 복잡해 실행을 미룬다는 문제의식에서 출발한다. [GeekNews 기사](https://news.hada.io/topic?id=34295)",
+    "companies": []
+  },
+  {
+    "title": "알렉산더 왕이 Muse를 만드는 이유: 바람을 실행으로 연결하는 개인 AI",
+    "url": "https://x.com/alexandr_wang/status/2103551714536439951",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-muse-ai",
+    "tags": [
+      "meta",
+      "muse",
+      "personal-agents",
+      "goal-setting"
+    ],
+    "description": "2026년 9월 26일 GeekNews가 알렉산더 왕의 X 글을 소개한 기사다. 가족과 보내는 시간을 늘리거나 빵집을 열고 싶은 사람도 첫 단계가 막막하거나 일정과 행정 절차가 복잡해 실행을 미룬다는 문제의식에서 출발한다. [GeekNews 기사](https://news.hada.io/topic?id=34295)",
+    "companies": []
   },
   {
     "title": "앤트로픽 2026년 2분기 잠정 실적과 IPO 추진 보도",
@@ -4372,23 +4407,6 @@
   {
     "title": "Meta Muse의 초기 모바일 이용 지표와 쇼핑 권한",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=215566",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-23-ai-muse-gpt",
-    "tags": [
-      "meta",
-      "muse",
-      "personal-agents",
-      "agentic-commerce"
-    ],
-    "description": "2026년 9월 22일 AI타임스 박찬 기자가 보도한 개인형 에이전트 Muse의 초기 사용 지표와 쇼핑 연동 사례다.",
-    "companies": []
-  },
-  {
-    "title": "Meta Muse의 초기 모바일 이용 지표와 쇼핑 권한",
-    "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
     "status": "public",
