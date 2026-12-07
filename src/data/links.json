@@ -1,5 +1,107 @@
 [
   {
+    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
+    "url": "https://news.hada.io/topic?id=35085",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-python-3-15-utf-8",
+    "tags": [
+      "python",
+      "cpython",
+      "utf-8",
+      "lazy-imports"
+    ],
+    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
+    "companies": []
+  },
+  {
+    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
+    "url": "https://www.python.org/downloads/release/python-3150/",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-python-3-15-utf-8",
+    "tags": [
+      "python",
+      "cpython",
+      "utf-8",
+      "lazy-imports"
+    ],
+    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
+    "companies": []
+  },
+  {
+    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
+    "url": "https://peps.python.org/pep-0686/",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-python-3-15-utf-8",
+    "tags": [
+      "python",
+      "cpython",
+      "utf-8",
+      "lazy-imports"
+    ],
+    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
+    "companies": []
+  },
+  {
+    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
+    "url": "https://docs.python.org/3.15/whatsnew/3.15.html#other-language-changes",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-python-3-15-utf-8",
+    "tags": [
+      "python",
+      "cpython",
+      "utf-8",
+      "lazy-imports"
+    ],
+    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
+    "companies": []
+  },
+  {
+    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
+    "url": "https://peps.python.org/pep-0810/",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-python-3-15-utf-8",
+    "tags": [
+      "python",
+      "cpython",
+      "utf-8",
+      "lazy-imports"
+    ],
+    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
+    "companies": []
+  },
+  {
+    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
+    "url": "https://docs.python.org/3.15/whatsnew/3.15.html",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-python-3-15-utf-8",
+    "tags": [
+      "python",
+      "cpython",
+      "utf-8",
+      "lazy-imports"
+    ],
+    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
+    "companies": []
+  },
+  {
     "title": "재생에너지 변동에 따른 LNG 발전기 기동과 정산비 증가",
     "url": "https://www.chosun.com/economy/industry-company/2026/10/10/D7MMQGNRI5ETND2OGODQNF62JQ/",
     "category": "investing",
@@ -6287,22 +6389,6 @@
     ],
     "description": "2022-11-30에 xguru가 GeekNews에 게시한 요약이다. macOS 내장 명령으로 유휴 절전을 막고, 셸과 클립보드를 연결하고, 문서와 이미지를 변환하는 방법을 다룬다. 연결된 Saurabh의 가이드는 macOS Sonoma 기준으로 갱신됐다.",
     "companies": []
-  },
-  {
-    "title": "Python 3.15 정식 출시: 지연 임포트, 불변 딕셔너리, UTF-8 기본 인코딩 도입",
-    "url": "https://news.hada.io/topic?id=35085",
-    "category": "apple",
-    "categoryLabel": "Apple",
-    "status": "pending",
-    "updated": "2026-10-10",
-    "sourceNote": "2026-10-10-python-3-15-utf-8",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Python 3.15.0 안정판이 정식 출시되어 UTF-8 기본 인코딩, 모듈 로딩을 늦춰 시작 시간을 줄이는 지연 임포트(Lazy Import), 내장 frozendict 및 sentinel 타입, 컴프리헨션 언패킹 등이 도입되었으며, 벤치마크 기준 7~12% 성능 향상과 자유 스레딩용 abi3t ABI가 추가되었습니다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "'FMM 탈피' 경쟁 불붙는 OLED…삼성D·LGD·비전옥스 각축전",
