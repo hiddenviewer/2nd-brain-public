@@ -54,6 +54,30 @@
     "companies": []
   },
   {
+    "title": "낙월해상풍력 364.8MW의 준공 과정과 장기 판매 계약",
+    "url": "https://v.daum.net/v/KDs8NWMV3O",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-364-8mw",
+    "tags": [
+      "offshore-wind",
+      "power-grid",
+      "rec",
+      "nakwol-blueheart"
+    ],
+    "description": "- 에너지경제 정승현 기자가 2026년 9월 30일 현장을 취재해 10월 1일 보도했다. 원본은 10월 2일 KST에 수집했다. [기사 열람본](https://v.daum.net/v/20261001153130549) · [[01-raw/articles/2026-10-02-364-8mw.md]]",
+    "companies": [
+      {
+        "id": "nakwol-blueheart",
+        "label": "낙월블루하트",
+        "ticker": "",
+        "sector": "해상풍력 발전"
+      }
+    ]
+  },
+  {
     "title": "선박 엔진 공급 부족과 중국 조선소의 한국산 엔진 수요",
     "url": "https://inews24.com/v/2010237",
     "category": "investing",
@@ -5983,22 +6007,6 @@
       "article"
     ],
     "description": "제공된 기사 제목과 설명에 따르면 구글은 군사·보안시설 가림과 좌표 표시 제거 등 정밀지도 국외 반출을 위한 보안 조치를 이행했다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "낙월해상풍력 준공 임박…364.8MW 규모와 사업성 확보 과제",
-    "url": "https://v.daum.net/v/KDs8NWMV3O",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-01",
-    "sourceNote": "2026-10-02-364-8mw",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "전남 영광 낙월해상풍력단지가 풍력발전기 64기 설치를 마치고 준공을 앞두고 있다. 연간 예상 발전량은 900GWh이며, 해상 작업 제약 극복과 장기 수익성·공급망 확보가 핵심 과제로 제시됐다.",
     "companies": [],
     "captureRepair": {}
   },
