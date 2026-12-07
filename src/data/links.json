@@ -11282,29 +11282,6 @@
     ]
   },
   {
-    "title": "삼성전기, AI 서버용 MLCC 장기계약 확대 전망",
-    "url": "https://v.daum.net/v/xDOXULx2YN",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-20",
-    "sourceNote": "2026-09-20-ai-mlcc",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "삼성전기가 AI 서버용 MLCC 추가 공급계약을 추진하며 올해 LTA 누적 규모가 4조원을 넘을 가능성이 제기됐다.",
-    "companies": [
-      {
-        "id": "samsung-electro-mechanics",
-        "label": "삼성전기",
-        "ticker": "009150",
-        "sector": "electronic-components"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "삼성전기·LG이노텍 기판 이익 격차, AI·서버용 제품 비중이 갈랐다",
     "url": "https://biz.chosun.com/it-science/ict/2026/11/20/Z7PMSZWUMBH27CVOFSE7UUZFFA/",
     "category": "investing",
@@ -11338,6 +11315,78 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "삼성전기의 AI 서버용 MLCC 장기공급계약 확대 전망",
+    "url": "https://v.daum.net/v/xDOXULx2YN",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-ai-mlcc",
+    "tags": [
+      "mlcc",
+      "ai-servers",
+      "electronic-components",
+      "supply-contracts"
+    ],
+    "description": "연합뉴스 강태우 기자는 2026-09-20 삼성전기의 AI 서버용 MLCC 추가 협상과 계약 성사 시 누적 4조원 돌파 가능성을 보도했다.",
+    "companies": [
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
+  },
+  {
+    "title": "삼성전기의 AI 서버용 MLCC 장기공급계약 확대 전망",
+    "url": "https://sem.samsung.com/kr/newsroom/news/view.do?id=10501",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-ai-mlcc",
+    "tags": [
+      "mlcc",
+      "ai-servers",
+      "electronic-components",
+      "supply-contracts"
+    ],
+    "description": "연합뉴스 강태우 기자는 2026-09-20 삼성전기의 AI 서버용 MLCC 추가 협상과 계약 성사 시 누적 4조원 돌파 가능성을 보도했다.",
+    "companies": [
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
+  },
+  {
+    "title": "삼성전기의 AI 서버용 MLCC 장기공급계약 확대 전망",
+    "url": "https://www.sem.samsung.com/kr/newsroom/news/view.do?id=10601",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-ai-mlcc",
+    "tags": [
+      "mlcc",
+      "ai-servers",
+      "electronic-components",
+      "supply-contracts"
+    ],
+    "description": "연합뉴스 강태우 기자는 2026-09-20 삼성전기의 AI 서버용 MLCC 추가 협상과 계약 성사 시 누적 4조원 돌파 가능성을 보도했다.",
+    "companies": [
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
   },
   {
     "title": "삼성전자 목표주가 전망 엇갈려…유안타증권 63만원 제시",
