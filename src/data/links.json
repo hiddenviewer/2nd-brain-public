@@ -14229,18 +14229,21 @@
     ]
   },
   {
-    "title": "알래스카 LNG 프로젝트 테마주 분석: 실제 수혜와 단순 기대감의 구분",
+    "title": "알래스카 LNG의 포스코인터내셔널 참여와 국내 테마주 수주 근거",
     "url": "https://m.blog.naver.com/PostView.naver?blogId=pokara61&logNo=224427472647&proxyReferer=https%3A%2F%2Fwww.google.com%2F&trackingCode=external",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-01",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-10-02-lng",
     "tags": [
-      "inbox",
-      "article"
+      "lng",
+      "alaska-lng",
+      "steel-pipe",
+      "project-finance",
+      "kr-stocks"
     ],
-    "description": "알래스카 LNG 프로젝트(총 사업비 약 445억~545억 달러) 기대감으로 강관 및 조선 관련주가 급등했으나, 실제 사업 연결고리가 확인된 포스코인터내셔널과 달리 대다수 강관주(KBI동양철관, 하이스틸 등)는 확정 수주가 없는 상태입니다. 최종투자결정(FID) 및 실질 발주 내역을 확인한 신중한 접근이 요구됩니다.",
+    "description": "- 포카라의 네이버 블로그 글을 2026-10-02 한국시간에 수집했다. 원문 접근이 제한돼 수집본과 동명 메타데이터를 개발사·회사·정부 발표에 대조했다.",
     "companies": [
       {
         "id": "hanwha-engine",
@@ -14249,19 +14252,383 @@
         "sector": "ship-engine"
       },
       {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
+        "id": "hi-steel",
+        "label": "하이스틸",
+        "ticker": "071090",
+        "sector": "강관 제조업"
       },
       {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
+        "id": "husteel",
+        "label": "휴스틸",
+        "ticker": "005010",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "hwaseong-valve",
+        "label": "화성밸브",
+        "ticker": "039610",
+        "sector": "탭·밸브 및 유사장치 제조업"
+      },
+      {
+        "id": "kbi-dongyang-steel-pipe",
+        "label": "KBI동양철관",
+        "ticker": "008970",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "nexteel",
+        "label": "넥스틸",
+        "ticker": "092790",
+        "sector": "1차 철강 제조업 · 강관"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "sk-oceanplant",
+        "label": "SK오션플랜트",
+        "ticker": "100090",
+        "sector": "강관 제조업 · 해상풍력·해양플랜트"
       }
+    ]
+  },
+  {
+    "title": "알래스카 LNG의 포스코인터내셔널 참여와 국내 테마주 수주 근거",
+    "url": "https://glenfarnegroup.com/glenfarne-welcomes-50-billion-plus-u-s-korea-investment-for-alaska-lng/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lng",
+    "tags": [
+      "lng",
+      "alaska-lng",
+      "steel-pipe",
+      "project-finance",
+      "kr-stocks"
     ],
-    "captureRepair": {}
+    "description": "- 포카라의 네이버 블로그 글을 2026-10-02 한국시간에 수집했다. 원문 접근이 제한돼 수집본과 동명 메타데이터를 개발사·회사·정부 발표에 대조했다.",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hi-steel",
+        "label": "하이스틸",
+        "ticker": "071090",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "husteel",
+        "label": "휴스틸",
+        "ticker": "005010",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "hwaseong-valve",
+        "label": "화성밸브",
+        "ticker": "039610",
+        "sector": "탭·밸브 및 유사장치 제조업"
+      },
+      {
+        "id": "kbi-dongyang-steel-pipe",
+        "label": "KBI동양철관",
+        "ticker": "008970",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "nexteel",
+        "label": "넥스틸",
+        "ticker": "092790",
+        "sector": "1차 철강 제조업 · 강관"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "sk-oceanplant",
+        "label": "SK오션플랜트",
+        "ticker": "100090",
+        "sector": "강관 제조업 · 해상풍력·해양플랜트"
+      }
+    ]
+  },
+  {
+    "title": "알래스카 LNG의 포스코인터내셔널 참여와 국내 테마주 수주 근거",
+    "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/87714c0d651333b50ef7546f3ac80449",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lng",
+    "tags": [
+      "lng",
+      "alaska-lng",
+      "steel-pipe",
+      "project-finance",
+      "kr-stocks"
+    ],
+    "description": "- 포카라의 네이버 블로그 글을 2026-10-02 한국시간에 수집했다. 원문 접근이 제한돼 수집본과 동명 메타데이터를 개발사·회사·정부 발표에 대조했다.",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hi-steel",
+        "label": "하이스틸",
+        "ticker": "071090",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "husteel",
+        "label": "휴스틸",
+        "ticker": "005010",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "hwaseong-valve",
+        "label": "화성밸브",
+        "ticker": "039610",
+        "sector": "탭·밸브 및 유사장치 제조업"
+      },
+      {
+        "id": "kbi-dongyang-steel-pipe",
+        "label": "KBI동양철관",
+        "ticker": "008970",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "nexteel",
+        "label": "넥스틸",
+        "ticker": "092790",
+        "sector": "1차 철강 제조업 · 강관"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "sk-oceanplant",
+        "label": "SK오션플랜트",
+        "ticker": "100090",
+        "sector": "강관 제조업 · 해상풍력·해양플랜트"
+      }
+    ]
+  },
+  {
+    "title": "알래스카 LNG의 포스코인터내셔널 참여와 국내 테마주 수주 근거",
+    "url": "https://glenfarnegroup.com/glenfarne-posco-international-announce-agreement-to-enter-strategic-alaska-lng-partnership-including-lng-offtake-and-steel-supply/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lng",
+    "tags": [
+      "lng",
+      "alaska-lng",
+      "steel-pipe",
+      "project-finance",
+      "kr-stocks"
+    ],
+    "description": "- 포카라의 네이버 블로그 글을 2026-10-02 한국시간에 수집했다. 원문 접근이 제한돼 수집본과 동명 메타데이터를 개발사·회사·정부 발표에 대조했다.",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hi-steel",
+        "label": "하이스틸",
+        "ticker": "071090",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "husteel",
+        "label": "휴스틸",
+        "ticker": "005010",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "hwaseong-valve",
+        "label": "화성밸브",
+        "ticker": "039610",
+        "sector": "탭·밸브 및 유사장치 제조업"
+      },
+      {
+        "id": "kbi-dongyang-steel-pipe",
+        "label": "KBI동양철관",
+        "ticker": "008970",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "nexteel",
+        "label": "넥스틸",
+        "ticker": "092790",
+        "sector": "1차 철강 제조업 · 강관"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "sk-oceanplant",
+        "label": "SK오션플랜트",
+        "ticker": "100090",
+        "sector": "강관 제조업 · 해상풍력·해양플랜트"
+      }
+    ]
+  },
+  {
+    "title": "알래스카 LNG의 포스코인터내셔널 참여와 국내 테마주 수주 근거",
+    "url": "https://www.poscointl.com/directors",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lng",
+    "tags": [
+      "lng",
+      "alaska-lng",
+      "steel-pipe",
+      "project-finance",
+      "kr-stocks"
+    ],
+    "description": "- 포카라의 네이버 블로그 글을 2026-10-02 한국시간에 수집했다. 원문 접근이 제한돼 수집본과 동명 메타데이터를 개발사·회사·정부 발표에 대조했다.",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hi-steel",
+        "label": "하이스틸",
+        "ticker": "071090",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "husteel",
+        "label": "휴스틸",
+        "ticker": "005010",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "hwaseong-valve",
+        "label": "화성밸브",
+        "ticker": "039610",
+        "sector": "탭·밸브 및 유사장치 제조업"
+      },
+      {
+        "id": "kbi-dongyang-steel-pipe",
+        "label": "KBI동양철관",
+        "ticker": "008970",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "nexteel",
+        "label": "넥스틸",
+        "ticker": "092790",
+        "sector": "1차 철강 제조업 · 강관"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "sk-oceanplant",
+        "label": "SK오션플랜트",
+        "ticker": "100090",
+        "sector": "강관 제조업 · 해상풍력·해양플랜트"
+      }
+    ]
+  },
+  {
+    "title": "알래스카 LNG의 포스코인터내셔널 참여와 국내 테마주 수주 근거",
+    "url": "https://glenfarnegroup.com/glenfarne-announces-major-phase-one-alaska-lng-milestones-with-construction-line-pipe-supply-and-in-state-gas-agreements/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lng",
+    "tags": [
+      "lng",
+      "alaska-lng",
+      "steel-pipe",
+      "project-finance",
+      "kr-stocks"
+    ],
+    "description": "- 포카라의 네이버 블로그 글을 2026-10-02 한국시간에 수집했다. 원문 접근이 제한돼 수집본과 동명 메타데이터를 개발사·회사·정부 발표에 대조했다.",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hi-steel",
+        "label": "하이스틸",
+        "ticker": "071090",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "husteel",
+        "label": "휴스틸",
+        "ticker": "005010",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "hwaseong-valve",
+        "label": "화성밸브",
+        "ticker": "039610",
+        "sector": "탭·밸브 및 유사장치 제조업"
+      },
+      {
+        "id": "kbi-dongyang-steel-pipe",
+        "label": "KBI동양철관",
+        "ticker": "008970",
+        "sector": "강관 제조업"
+      },
+      {
+        "id": "nexteel",
+        "label": "넥스틸",
+        "ticker": "092790",
+        "sector": "1차 철강 제조업 · 강관"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "sk-oceanplant",
+        "label": "SK오션플랜트",
+        "ticker": "100090",
+        "sector": "강관 제조업 · 해상풍력·해양플랜트"
+      }
+    ]
   },
   {
     "title": "에스티팜, 4분기 올리고 매출 최대치 전망…수주 확대가 성장 근거",
