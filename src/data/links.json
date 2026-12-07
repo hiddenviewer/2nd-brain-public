@@ -7132,27 +7132,76 @@
     "companies": []
   },
   {
-    "title": "Foundation Models framework, 온디바이스·클라우드 LLM을 Swift API로 통합",
+    "title": "Foundation Models framework의 온디바이스·클라우드 모델 통합과 Dynamic Profiles",
     "url": "https://news.hada.io/topic?id=37098",
     "category": "apple",
     "categoryLabel": "Apple",
-    "status": "pending",
-    "updated": "2026-11-15",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-15-foundation-models-framework-llm-swift-api",
     "tags": [
-      "inbox",
-      "article"
+      "apple",
+      "ios",
+      "swift",
+      "foundation-models",
+      "private-cloud-compute"
     ],
-    "description": "Apple의 Foundation Models framework가 온디바이스·클라우드 모델을 공통 Swift API로 연결하고, 이미지 이해·도구 호출·세션 내 모델 전환을 지원한다.",
-    "companies": [
-      {
-        "id": "device",
-        "label": "디바이스",
-        "ticker": "187870",
-        "sector": "display-semiconductor-equipment"
-      }
+    "description": "neo가 2026-11-13 GeekNews에 게시한 Apple 개발자 문서 소개다. 2026-11-15 수집본을 Apple 개발자 문서와 WWDC26 세션으로 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "Foundation Models framework의 온디바이스·클라우드 모델 통합과 Dynamic Profiles",
+    "url": "https://developer.apple.com/foundation-models-framework",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-foundation-models-framework-llm-swift-api",
+    "tags": [
+      "apple",
+      "ios",
+      "swift",
+      "foundation-models",
+      "private-cloud-compute"
     ],
-    "captureRepair": {}
+    "description": "neo가 2026-11-13 GeekNews에 게시한 Apple 개발자 문서 소개다. 2026-11-15 수집본을 Apple 개발자 문서와 WWDC26 세션으로 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "Foundation Models framework의 온디바이스·클라우드 모델 통합과 Dynamic Profiles",
+    "url": "https://developer.apple.com/videos/play/wwdc2026/241/",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-foundation-models-framework-llm-swift-api",
+    "tags": [
+      "apple",
+      "ios",
+      "swift",
+      "foundation-models",
+      "private-cloud-compute"
+    ],
+    "description": "neo가 2026-11-13 GeekNews에 게시한 Apple 개발자 문서 소개다. 2026-11-15 수집본을 Apple 개발자 문서와 WWDC26 세션으로 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "Foundation Models framework의 온디바이스·클라우드 모델 통합과 Dynamic Profiles",
+    "url": "https://developer.apple.com/private-cloud-compute/",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-foundation-models-framework-llm-swift-api",
+    "tags": [
+      "apple",
+      "ios",
+      "swift",
+      "foundation-models",
+      "private-cloud-compute"
+    ],
+    "description": "neo가 2026-11-13 GeekNews에 게시한 Apple 개발자 문서 소개다. 2026-11-15 수집본을 Apple 개발자 문서와 WWDC26 세션으로 대조했다.",
+    "companies": []
   },
   {
     "title": "Homebrew 7의 macOS 지원 정책과 패키지 점검",
