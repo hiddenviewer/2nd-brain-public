@@ -19,6 +19,24 @@
     "companies": []
   },
   {
+    "title": "OpenAI Decisions API의 구조화된 판단과 요청 라우팅",
+    "url": "https://news.hada.io/topic?id=34528",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-01-openai-jev-luna-decision-api",
+    "tags": [
+      "openai",
+      "gpt-6-luna",
+      "decision-ai",
+      "model-routing",
+      "classification"
+    ],
+    "description": "GeekNews의 stevenk가 DevDay에서 공개된 제한 프리뷰를 2026년 9월 30일 소개했다. 볼트에는 한국 시간 10월 1일에 수집됐다. 발표 내용과 이후 제공 상태를 OpenAI 공식 문서에서 대조했다. [GeekNews 게시물](https://news.hada.io/topic?id=34528), [DevDay 공식 요약](https://openai.com/index/devda",
+    "companies": []
+  },
+  {
     "title": "선박 엔진 공급 부족과 중국 조선소의 한국산 엔진 수요",
     "url": "https://inews24.com/v/2010237",
     "category": "investing",
@@ -4630,22 +4648,6 @@
     ],
     "description": "GeekNews에 공유된 OpenAI GPT-Live 공개 메모다. 기존 턴 기반 음성 대화의 지연과 끊김을 줄이기 위해 GPT-Live-1과 GPT-Live-1 mini가 전이중 대화 구조를 제공한다는 내용이다.",
     "companies": []
-  },
-  {
-    "title": "OpenAI, Jev와 경쟁할 Luna 기반 Decision API 공개",
-    "url": "https://news.hada.io/topic?id=34528",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-30",
-    "sourceNote": "2026-10-01-openai-jev-luna-decision-api",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "OpenAI가 DevDay에서 소형 모델 Luna 기반의 Decision API를 공개했습니다. 개발자가 질문, 맥락, 답변 후보를 전달하면 각 후보에 대한 신뢰도 점수를 반환하며, 기존 GPT-6 Luna 대비 약 10배 빠른 속도로 콘텐츠 분류, 요청 라우팅, 에이전트 의사결정을 지원합니다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "OpenKB: LLM이 문서를 자동으로 위키 형태의 지식 베이스로 컴파일하는 오픈소스 도구",
