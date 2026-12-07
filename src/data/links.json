@@ -1619,27 +1619,38 @@
     "companies": []
   },
   {
-    "title": "에이전트 워크플로우를 위한 Gemini 4 Hydrogen 소개",
+    "title": "Gemini 4 Hydrogen과 Google Antigravity의 동적 모델 전환",
     "url": "https://blog.google/intl/ko-kr/company-news/technology/introducing-gemini-4-hydrogen-kr/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-15",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-15-gemini-4-hydrogen",
     "tags": [
-      "inbox",
-      "article"
+      "gemini",
+      "antigravity",
+      "orchestration",
+      "model-routing"
     ],
-    "description": "구글이 일상적인 코딩과 에이전틱 워크플로우의 신속한 실행에 최적화된 빠르고 비용 효율적인 모델인 Gemini 4 Hydrogen을 출시했습니다. 단독 활용은 물론 Google Antigravity의 Orchestrator를 통해 Gemini 4 Carbon 및 Argon과 결합한 멀티 모델 협업 환경에서도 고효율 실행 엔진 역할을 수행합니다.",
-    "companies": [
-      {
-        "id": "anthropic",
-        "label": "앤트로픽",
-        "ticker": "ANT",
-        "sector": "생성형 AI 모델 및 서비스"
-      }
+    "description": "Google DeepMind의 Koray Kavukcuoglu가 2026-11-12에 공개한 제품 발표다. Gemini 4 Hydrogen은 일상적인 코딩과 빠른 에이전트 실행에 초점을 두며, Antigravity의 Orchestrator는 같은 세션에서 Carbon과 Hydrogen을 전환한다.",
+    "companies": []
+  },
+  {
+    "title": "Gemini 4 Hydrogen과 Google Antigravity의 동적 모델 전환",
+    "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-gemini-4-hydrogen",
+    "tags": [
+      "gemini",
+      "antigravity",
+      "orchestration",
+      "model-routing"
     ],
-    "captureRepair": {}
+    "description": "Google DeepMind의 Koray Kavukcuoglu가 2026-11-12에 공개한 제품 발표다. Gemini 4 Hydrogen은 일상적인 코딩과 빠른 에이전트 실행에 초점을 두며, Antigravity의 Orchestrator는 같은 세션에서 Carbon과 Hydrogen을 전환한다.",
+    "companies": []
   },
   {
     "title": "에이전트 코딩의 묵시록 4기사",
