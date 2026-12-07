@@ -1,1549 +1,5 @@
 [
   {
-    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
-    "url": "https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
-    "tags": [
-      "llm",
-      "model-routing",
-      "api-pricing",
-      "benchmarks"
-    ],
-    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
-    "companies": []
-  },
-  {
-    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
-    "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
-    "tags": [
-      "llm",
-      "model-routing",
-      "api-pricing",
-      "benchmarks"
-    ],
-    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
-    "companies": []
-  },
-  {
-    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
-    "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
-    "tags": [
-      "llm",
-      "model-routing",
-      "api-pricing",
-      "benchmarks"
-    ],
-    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
-    "companies": []
-  },
-  {
-    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
-    "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
-    "tags": [
-      "llm",
-      "model-routing",
-      "api-pricing",
-      "benchmarks"
-    ],
-    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
-    "companies": []
-  },
-  {
-    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
-    "url": "https://www.anthropic.com/claude-opus-5-5",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
-    "tags": [
-      "llm",
-      "model-routing",
-      "api-pricing",
-      "benchmarks"
-    ],
-    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
-    "companies": []
-  },
-  {
-    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
-    "url": "https://openai.com/index/practical-guide-building-gpt-6/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
-    "tags": [
-      "llm",
-      "model-routing",
-      "api-pricing",
-      "benchmarks"
-    ],
-    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
-    "companies": []
-  },
-  {
-    "title": "네이버 N배송 판매자의 FBN 전환 지원과 물류 운영 확대",
-    "url": "https://www.etnews.com/20261008000146",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-n-fbn",
-    "tags": [
-      "kr-stocks",
-      "naver",
-      "commerce",
-      "fulfillment"
-    ],
-    "description": "전자신문 윤희석 기자가 2026-10-11 온라인에 보도했다. 10월 12일 지면에 실렸으며 한국시간 수집일은 10월 12일이다. 기사는 네이버의 판매자 전환 지원과 반품 운영 확대를 다룬다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ]
-  },
-  {
-    "title": "네이버 N배송 판매자의 FBN 전환 지원과 물류 운영 확대",
-    "url": "https://help.sell.smartstore.naver.com/faq/content.help?faqId=17953",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-n-fbn",
-    "tags": [
-      "kr-stocks",
-      "naver",
-      "commerce",
-      "fulfillment"
-    ],
-    "description": "전자신문 윤희석 기자가 2026-10-11 온라인에 보도했다. 10월 12일 지면에 실렸으며 한국시간 수집일은 10월 12일이다. 기사는 네이버의 판매자 전환 지원과 반품 운영 확대를 다룬다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ]
-  },
-  {
-    "title": "네이버 N배송 판매자의 FBN 전환 지원과 물류 운영 확대",
-    "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034879",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-n-fbn",
-    "tags": [
-      "kr-stocks",
-      "naver",
-      "commerce",
-      "fulfillment"
-    ],
-    "description": "전자신문 윤희석 기자가 2026-10-11 온라인에 보도했다. 10월 12일 지면에 실렸으며 한국시간 수집일은 10월 12일이다. 기사는 네이버의 판매자 전환 지원과 반품 운영 확대를 다룬다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ]
-  },
-  {
-    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
-    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000800&page=0&pageSize=9",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai",
-    "tags": [
-      "ai-data-centers",
-      "gas-turbines",
-      "smr",
-      "fuel-cells",
-      "ccl"
-    ],
-    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
-    "companies": [
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      }
-    ]
-  },
-  {
-    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
-    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000828&page=0&pageSize=9",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai",
-    "tags": [
-      "ai-data-centers",
-      "gas-turbines",
-      "smr",
-      "fuel-cells",
-      "ccl"
-    ],
-    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
-    "companies": [
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      }
-    ]
-  },
-  {
-    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
-    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000787",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai",
-    "tags": [
-      "ai-data-centers",
-      "gas-turbines",
-      "smr",
-      "fuel-cells",
-      "ccl"
-    ],
-    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
-    "companies": [
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      }
-    ]
-  },
-  {
-    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
-    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000810&page=1&pageSize=9",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai",
-    "tags": [
-      "ai-data-centers",
-      "gas-turbines",
-      "smr",
-      "fuel-cells",
-      "ccl"
-    ],
-    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
-    "companies": [
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      }
-    ]
-  },
-  {
-    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
-    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000822&page=1&pageSize=9",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai",
-    "tags": [
-      "ai-data-centers",
-      "gas-turbines",
-      "smr",
-      "fuel-cells",
-      "ccl"
-    ],
-    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
-    "companies": [
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      }
-    ]
-  },
-  {
-    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
-    "url": "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=194",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai",
-    "tags": [
-      "ai-data-centers",
-      "gas-turbines",
-      "smr",
-      "fuel-cells",
-      "ccl"
-    ],
-    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
-    "companies": [
-      {
-        "id": "doosan-fuel-cell",
-        "label": "두산퓨얼셀",
-        "ticker": "336260",
-        "sector": "발전용 연료전지 제조 및 장기유지보수"
-      }
-    ]
-  },
-  {
-    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
-    "url": "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=196&page=0",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai",
-    "tags": [
-      "ai-data-centers",
-      "gas-turbines",
-      "smr",
-      "fuel-cells",
-      "ccl"
-    ],
-    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
-    "companies": [
-      {
-        "id": "doosan-fuel-cell",
-        "label": "두산퓨얼셀",
-        "ticker": "336260",
-        "sector": "발전용 연료전지 제조 및 장기유지보수"
-      }
-    ]
-  },
-  {
-    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai-k-3",
-    "tags": [
-      "power-equipment",
-      "ai-data-centers",
-      "north-america",
-      "earnings"
-    ],
-    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "hyosung-heavy-industries",
-        "label": "효성중공업",
-        "ticker": "298040",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "ls-electric",
-        "label": "LS일렉트릭",
-        "ticker": "010120",
-        "sector": "전기회로 개폐·보호장치 제조업"
-      }
-    ]
-  },
-  {
-    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
-    "url": "https://www.hd-hyundaielectric.com/upload/elec/presentation/2026_10_27_133124_1.pdf",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai-k-3",
-    "tags": [
-      "power-equipment",
-      "ai-data-centers",
-      "north-america",
-      "earnings"
-    ],
-    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "hyosung-heavy-industries",
-        "label": "효성중공업",
-        "ticker": "298040",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "ls-electric",
-        "label": "LS일렉트릭",
-        "ticker": "010120",
-        "sector": "전기회로 개폐·보호장치 제조업"
-      }
-    ]
-  },
-  {
-    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
-    "url": "https://samara.kr/disclosure/20261113001360",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai-k-3",
-    "tags": [
-      "power-equipment",
-      "ai-data-centers",
-      "north-america",
-      "earnings"
-    ],
-    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "hyosung-heavy-industries",
-        "label": "효성중공업",
-        "ticker": "298040",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "ls-electric",
-        "label": "LS일렉트릭",
-        "ticker": "010120",
-        "sector": "전기회로 개폐·보호장치 제조업"
-      }
-    ]
-  },
-  {
-    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
-    "url": "https://samara.kr/disclosure/20261116002011",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai-k-3",
-    "tags": [
-      "power-equipment",
-      "ai-data-centers",
-      "north-america",
-      "earnings"
-    ],
-    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "hyosung-heavy-industries",
-        "label": "효성중공업",
-        "ticker": "298040",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "ls-electric",
-        "label": "LS일렉트릭",
-        "ticker": "010120",
-        "sector": "전기회로 개폐·보호장치 제조업"
-      }
-    ]
-  },
-  {
-    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
-    "url": "https://www.hd-hyundaielectric.com/elect/ko/etc/result_news.jsp?searchValue=2023",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai-k-3",
-    "tags": [
-      "power-equipment",
-      "ai-data-centers",
-      "north-america",
-      "earnings"
-    ],
-    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "hyosung-heavy-industries",
-        "label": "효성중공업",
-        "ticker": "298040",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "ls-electric",
-        "label": "LS일렉트릭",
-        "ticker": "010120",
-        "sector": "전기회로 개폐·보호장치 제조업"
-      }
-    ]
-  },
-  {
-    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
-    "url": "https://www.hyosung.com/en/newsroom/view/19312",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai-k-3",
-    "tags": [
-      "power-equipment",
-      "ai-data-centers",
-      "north-america",
-      "earnings"
-    ],
-    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "hyosung-heavy-industries",
-        "label": "효성중공업",
-        "ticker": "298040",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "ls-electric",
-        "label": "LS일렉트릭",
-        "ticker": "010120",
-        "sector": "전기회로 개폐·보호장치 제조업"
-      }
-    ]
-  },
-  {
-    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
-    "url": "https://homepage.ls-electric.com/ko/company/data/26_3Q_Results.pdf#page=9",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai-k-3",
-    "tags": [
-      "power-equipment",
-      "ai-data-centers",
-      "north-america",
-      "earnings"
-    ],
-    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "hyosung-heavy-industries",
-        "label": "효성중공업",
-        "ticker": "298040",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "ls-electric",
-        "label": "LS일렉트릭",
-        "ticker": "010120",
-        "sector": "전기회로 개폐·보호장치 제조업"
-      }
-    ]
-  },
-  {
-    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
-    "url": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172502/view",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai-k-3",
-    "tags": [
-      "power-equipment",
-      "ai-data-centers",
-      "north-america",
-      "earnings"
-    ],
-    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "hyosung-heavy-industries",
-        "label": "효성중공업",
-        "ticker": "298040",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "ls-electric",
-        "label": "LS일렉트릭",
-        "ticker": "010120",
-        "sector": "전기회로 개폐·보호장치 제조업"
-      }
-    ]
-  },
-  {
-    "title": "중동 원유 공급 회복과 석유제품 부족에 따른 정제마진 강세",
-    "url": "https://biz.chosun.com/industry/company/2026/10/10/DB3FR5YXBRFHLE6B7AJLSGF7EQ/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-11-crude-supply-and-refining-margins",
-    "tags": [
-      "kr-stocks",
-      "oil",
-      "refining",
-      "sk-innovation"
-    ],
-    "description": "조선비즈 정미하 기자는 2026년 10월 10일 중동 원유 선적이 회복되는 가운데 석유제품 부족이 정제마진을 지지한다고 보도했다.",
-    "companies": [
-      {
-        "id": "sk-innovation",
-        "label": "SK이노베이션",
-        "ticker": "096770",
-        "sector": "에너지·정유·화학"
-      }
-    ]
-  },
-  {
-    "title": "중동 원유 공급 회복과 석유제품 부족에 따른 정제마진 강세",
-    "url": "https://askinno.com/global/archives/157228",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-11-crude-supply-and-refining-margins",
-    "tags": [
-      "kr-stocks",
-      "oil",
-      "refining",
-      "sk-innovation"
-    ],
-    "description": "조선비즈 정미하 기자는 2026년 10월 10일 중동 원유 선적이 회복되는 가운데 석유제품 부족이 정제마진을 지지한다고 보도했다.",
-    "companies": [
-      {
-        "id": "sk-innovation",
-        "label": "SK이노베이션",
-        "ticker": "096770",
-        "sector": "에너지·정유·화학"
-      }
-    ]
-  },
-  {
-    "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
-    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=448545",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-11-lng",
-    "tags": [
-      "kr-stocks",
-      "lng",
-      "natural-gas",
-      "energy-security"
-    ],
-    "description": "- 비즈니스포스트는 유럽의 낮은 천연가스 재고와 중동산 LNG 공급 차질이 한국의 대체 물량 조달에 부담을 줄 수 있다고 보도했다. [기사 주소](https://www.businesspost.co.kr/BP?command=article_view&num=448545) - 2026-10-11 수집본은 제목과 요약을 담고 있다. 동일 기사 번호의 검색 색인에서 도입부를 확인했다. 기사 본문과 발행",
-    "companies": [
-      {
-        "id": "korea-gas-corporation",
-        "label": "한국가스공사",
-        "ticker": "036460",
-        "sector": "연료용 가스 제조 및 배관공급업"
-      }
-    ]
-  },
-  {
-    "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
-    "url": "https://www.iea.org/files/42bb838f-d20d-4815-8554-32146033967d/GlobalGasSecurityReview2026.pdf#page=61",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-11-lng",
-    "tags": [
-      "kr-stocks",
-      "lng",
-      "natural-gas",
-      "energy-security"
-    ],
-    "description": "- 비즈니스포스트는 유럽의 낮은 천연가스 재고와 중동산 LNG 공급 차질이 한국의 대체 물량 조달에 부담을 줄 수 있다고 보도했다. [기사 주소](https://www.businesspost.co.kr/BP?command=article_view&num=448545) - 2026-10-11 수집본은 제목과 요약을 담고 있다. 동일 기사 번호의 검색 색인에서 도입부를 확인했다. 기사 본문과 발행",
-    "companies": [
-      {
-        "id": "korea-gas-corporation",
-        "label": "한국가스공사",
-        "ticker": "036460",
-        "sector": "연료용 가스 제조 및 배관공급업"
-      }
-    ]
-  },
-  {
-    "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
-    "url": "https://www.kogas.or.kr/site/koGas/bbs/View.do?Key=1010202000000&boardIdx=46725&cbIdx=41",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-11-lng",
-    "tags": [
-      "kr-stocks",
-      "lng",
-      "natural-gas",
-      "energy-security"
-    ],
-    "description": "- 비즈니스포스트는 유럽의 낮은 천연가스 재고와 중동산 LNG 공급 차질이 한국의 대체 물량 조달에 부담을 줄 수 있다고 보도했다. [기사 주소](https://www.businesspost.co.kr/BP?command=article_view&num=448545) - 2026-10-11 수집본은 제목과 요약을 담고 있다. 동일 기사 번호의 검색 색인에서 도입부를 확인했다. 기사 본문과 발행",
-    "companies": [
-      {
-        "id": "korea-gas-corporation",
-        "label": "한국가스공사",
-        "ticker": "036460",
-        "sector": "연료용 가스 제조 및 배관공급업"
-      }
-    ]
-  },
-  {
-    "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
-    "url": "https://www.kogas.or.kr/site/koGas/bbs/View.do?Key=1010202000000&boardIdx=47472&cbIdx=41",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-11-lng",
-    "tags": [
-      "kr-stocks",
-      "lng",
-      "natural-gas",
-      "energy-security"
-    ],
-    "description": "- 비즈니스포스트는 유럽의 낮은 천연가스 재고와 중동산 LNG 공급 차질이 한국의 대체 물량 조달에 부담을 줄 수 있다고 보도했다. [기사 주소](https://www.businesspost.co.kr/BP?command=article_view&num=448545) - 2026-10-11 수집본은 제목과 요약을 담고 있다. 동일 기사 번호의 검색 색인에서 도입부를 확인했다. 기사 본문과 발행",
-    "companies": [
-      {
-        "id": "korea-gas-corporation",
-        "label": "한국가스공사",
-        "ticker": "036460",
-        "sector": "연료용 가스 제조 및 배관공급업"
-      }
-    ]
-  },
-  {
-    "title": "포스코퓨처엠의 2029년 LFP용 인산철 전구체 자체 생산 계획",
-    "url": "https://www.thelec.kr/news/articleView.html?idxno=63565",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-13-2029-lfp",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "lfp",
-      "cathode-materials",
-      "precursors"
-    ],
-    "description": "2026-10-12 디일렉은 포스코퓨처엠이 초기에 LFP용 인산철 전구체를 외부에서 조달하고, 제철소 폐산을 활용한 염화철법을 개발해 2029년 자체 생산을 목표로 한다고 보도했다.",
-    "companies": [
-      {
-        "id": "posco-future-m",
-        "label": "포스코퓨처엠",
-        "ticker": "003670",
-        "sector": "이차전지 양·음극재 및 내화물 제조"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "포스코퓨처엠의 2029년 LFP용 인산철 전구체 자체 생산 계획",
-    "url": "https://samara.kr/disclosure/20261112000009",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-13-2029-lfp",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "lfp",
-      "cathode-materials",
-      "precursors"
-    ],
-    "description": "2026-10-12 디일렉은 포스코퓨처엠이 초기에 LFP용 인산철 전구체를 외부에서 조달하고, 제철소 폐산을 활용한 염화철법을 개발해 2029년 자체 생산을 목표로 한다고 보도했다.",
-    "companies": [
-      {
-        "id": "posco-future-m",
-        "label": "포스코퓨처엠",
-        "ticker": "003670",
-        "sector": "이차전지 양·음극재 및 내화물 제조"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "포스코퓨처엠의 2029년 LFP용 인산철 전구체 자체 생산 계획",
-    "url": "https://qpx.kr/materials/articles/%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0-%EC%97%BC%ED%99%94%EC%B2%A0%EB%B2%95%EC%9C%BC%EB%A1%9C-fp-%EC%A0%84%EA%B5%AC%EC%B2%B4-%EA%B5%AD%EC%82%B0%ED%99%94-%EC%B6%94%EC%A7%84-28876",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-13-2029-lfp",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "lfp",
-      "cathode-materials",
-      "precursors"
-    ],
-    "description": "2026-10-12 디일렉은 포스코퓨처엠이 초기에 LFP용 인산철 전구체를 외부에서 조달하고, 제철소 폐산을 활용한 염화철법을 개발해 2029년 자체 생산을 목표로 한다고 보도했다.",
-    "companies": [
-      {
-        "id": "posco-future-m",
-        "label": "포스코퓨처엠",
-        "ticker": "003670",
-        "sector": "이차전지 양·음극재 및 내화물 제조"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "포스코퓨처엠의 2029년 LFP용 인산철 전구체 자체 생산 계획",
-    "url": "https://samara.kr/disclosure/20261006800617",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-13-2029-lfp",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "lfp",
-      "cathode-materials",
-      "precursors"
-    ],
-    "description": "2026-10-12 디일렉은 포스코퓨처엠이 초기에 LFP용 인산철 전구체를 외부에서 조달하고, 제철소 폐산을 활용한 염화철법을 개발해 2029년 자체 생산을 목표로 한다고 보도했다.",
-    "companies": [
-      {
-        "id": "posco-future-m",
-        "label": "포스코퓨처엠",
-        "ticker": "003670",
-        "sector": "이차전지 양·음극재 및 내화물 제조"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "AI 부품·전력기기 확보 경쟁과 장기공급계약 확대",
-    "url": "https://sem.samsung.com/global/about-us/investor-relations/disclosure/view.do?id=330",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-11-ai",
-    "tags": [
-      "ai-data-centers",
-      "memory",
-      "mlcc",
-      "power-equipment",
-      "supply-contracts"
-    ],
-    "description": "- 한국경제 노유정·김채연 기자의 2026-10-09 기사다. 2026-10-12 수정본을 확인했다. [한국경제 기사](https://www.hankyung.com/article/2026100929011)",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "lg-electronics",
-        "label": "LG전자",
-        "ticker": "066570",
-        "sector": "electronics"
-      },
-      {
-        "id": "lg-innotek",
-        "label": "LG이노텍",
-        "ticker": "011070",
-        "sector": "electronic-components"
-      },
-      {
-        "id": "ls-cable-and-system",
-        "label": "LS전선",
-        "ticker": "",
-        "sector": "전선 및 케이블 제조"
-      },
-      {
-        "id": "samsung-electro-mechanics",
-        "label": "삼성전기",
-        "ticker": "009150",
-        "sector": "electronic-components"
-      },
-      {
-        "id": "samsung-electronics",
-        "label": "삼성전자",
-        "ticker": "005930",
-        "sector": "semiconductors"
-      },
-      {
-        "id": "sk-hynix",
-        "label": "SK하이닉스",
-        "ticker": "000660",
-        "sector": "semiconductors"
-      }
-    ]
-  },
-  {
-    "title": "AI 부품·전력기기 확보 경쟁과 장기공급계약 확대",
-    "url": "https://www.lscns.co.kr/kr/pr/news_view.asp?brd_id=news1&idx=119979&lang_cd=kr&mode=MOD",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-11-ai",
-    "tags": [
-      "ai-data-centers",
-      "memory",
-      "mlcc",
-      "power-equipment",
-      "supply-contracts"
-    ],
-    "description": "- 한국경제 노유정·김채연 기자의 2026-10-09 기사다. 2026-10-12 수정본을 확인했다. [한국경제 기사](https://www.hankyung.com/article/2026100929011)",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "lg-electronics",
-        "label": "LG전자",
-        "ticker": "066570",
-        "sector": "electronics"
-      },
-      {
-        "id": "lg-innotek",
-        "label": "LG이노텍",
-        "ticker": "011070",
-        "sector": "electronic-components"
-      },
-      {
-        "id": "ls-cable-and-system",
-        "label": "LS전선",
-        "ticker": "",
-        "sector": "전선 및 케이블 제조"
-      },
-      {
-        "id": "samsung-electro-mechanics",
-        "label": "삼성전기",
-        "ticker": "009150",
-        "sector": "electronic-components"
-      },
-      {
-        "id": "samsung-electronics",
-        "label": "삼성전자",
-        "ticker": "005930",
-        "sector": "semiconductors"
-      },
-      {
-        "id": "sk-hynix",
-        "label": "SK하이닉스",
-        "ticker": "000660",
-        "sector": "semiconductors"
-      }
-    ]
-  },
-  {
-    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
-    "url": "https://news.hada.io/topic?id=35085",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-python-3-15-utf-8",
-    "tags": [
-      "python",
-      "cpython",
-      "utf-8",
-      "lazy-imports"
-    ],
-    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
-    "companies": []
-  },
-  {
-    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
-    "url": "https://www.python.org/downloads/release/python-3150/",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-python-3-15-utf-8",
-    "tags": [
-      "python",
-      "cpython",
-      "utf-8",
-      "lazy-imports"
-    ],
-    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
-    "companies": []
-  },
-  {
-    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
-    "url": "https://peps.python.org/pep-0686/",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-python-3-15-utf-8",
-    "tags": [
-      "python",
-      "cpython",
-      "utf-8",
-      "lazy-imports"
-    ],
-    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
-    "companies": []
-  },
-  {
-    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
-    "url": "https://docs.python.org/3.15/whatsnew/3.15.html#other-language-changes",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-python-3-15-utf-8",
-    "tags": [
-      "python",
-      "cpython",
-      "utf-8",
-      "lazy-imports"
-    ],
-    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
-    "companies": []
-  },
-  {
-    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
-    "url": "https://peps.python.org/pep-0810/",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-python-3-15-utf-8",
-    "tags": [
-      "python",
-      "cpython",
-      "utf-8",
-      "lazy-imports"
-    ],
-    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
-    "companies": []
-  },
-  {
-    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
-    "url": "https://docs.python.org/3.15/whatsnew/3.15.html",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-python-3-15-utf-8",
-    "tags": [
-      "python",
-      "cpython",
-      "utf-8",
-      "lazy-imports"
-    ],
-    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
-    "companies": []
-  },
-  {
-    "title": "재생에너지 변동에 따른 LNG 발전기 기동과 정산비 증가",
-    "url": "https://www.chosun.com/economy/industry-company/2026/10/10/D7MMQGNRI5ETND2OGODQNF62JQ/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-lng",
-    "tags": [
-      "kr-stocks",
-      "lng",
-      "renewable-energy",
-      "power-grid",
-      "power-market"
-    ],
-    "description": "- 조선일보 전준범 기자가 2026년 10월 10일 보도하고 10월 12일 갱신한 기사다. 캡처에는 제목과 요약만 남아 있어 검색에서 확인한 같은 URL의 기사 본문으로 비교 기간과 정산 항목을 보완했다. 수치는 기사가 인용한 전력거래소의 이철규 의원실 제출 자료에 근거한다. [기사 원문](https://www.chosun.com/economy/industry-company/2026/10/1",
-    "companies": [
-      {
-        "id": "korea-electric-power-corporation",
-        "label": "한국전력공사",
-        "ticker": "015760",
-        "sector": "전기 판매, 송배전 및 발전"
-      }
-    ]
-  },
-  {
-    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
-    "url": "https://www.mk.co.kr/news/business/12171311",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-hbf-ai",
-    "tags": [
-      "semiconductors",
-      "ai-inference",
-      "hbf",
-      "nand"
-    ],
-    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
-    "companies": [
-      {
-        "id": "samsung-electronics",
-        "label": "삼성전자",
-        "ticker": "005930",
-        "sector": "semiconductors"
-      },
-      {
-        "id": "sk-hynix",
-        "label": "SK하이닉스",
-        "ticker": "000660",
-        "sector": "semiconductors"
-      }
-    ]
-  },
-  {
-    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
-    "url": "https://news.skhynix.com/en/hbf-at-fms-2026/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-hbf-ai",
-    "tags": [
-      "semiconductors",
-      "ai-inference",
-      "hbf",
-      "nand"
-    ],
-    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
-    "companies": [
-      {
-        "id": "samsung-electronics",
-        "label": "삼성전자",
-        "ticker": "005930",
-        "sector": "semiconductors"
-      },
-      {
-        "id": "sk-hynix",
-        "label": "SK하이닉스",
-        "ticker": "000660",
-        "sector": "semiconductors"
-      }
-    ]
-  },
-  {
-    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
-    "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-03-Sandisk-and-sk-hynix-advance-global-standardization-of-hbf",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-hbf-ai",
-    "tags": [
-      "semiconductors",
-      "ai-inference",
-      "hbf",
-      "nand"
-    ],
-    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
-    "companies": [
-      {
-        "id": "samsung-electronics",
-        "label": "삼성전자",
-        "ticker": "005930",
-        "sector": "semiconductors"
-      },
-      {
-        "id": "sk-hynix",
-        "label": "SK하이닉스",
-        "ticker": "000660",
-        "sector": "semiconductors"
-      }
-    ]
-  },
-  {
-    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
-    "url": "https://www.opencompute.org/documents/ocp-hbf-architecture-specification-v0-7-0-final-pdf/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-hbf-ai",
-    "tags": [
-      "semiconductors",
-      "ai-inference",
-      "hbf",
-      "nand"
-    ],
-    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
-    "companies": [
-      {
-        "id": "samsung-electronics",
-        "label": "삼성전자",
-        "ticker": "005930",
-        "sector": "semiconductors"
-      },
-      {
-        "id": "sk-hynix",
-        "label": "SK하이닉스",
-        "ticker": "000660",
-        "sector": "semiconductors"
-      }
-    ]
-  },
-  {
-    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
-    "url": "https://semiconductor.samsung.com/news-events/tech-blog/samsung-presents-its-vision-for-next-generation-ai-infrastructure-with-3d-memory-architecture-at-fms-2026/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-hbf-ai",
-    "tags": [
-      "semiconductors",
-      "ai-inference",
-      "hbf",
-      "nand"
-    ],
-    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
-    "companies": [
-      {
-        "id": "samsung-electronics",
-        "label": "삼성전자",
-        "ticker": "005930",
-        "sector": "semiconductors"
-      },
-      {
-        "id": "sk-hynix",
-        "label": "SK하이닉스",
-        "ticker": "000660",
-        "sector": "semiconductors"
-      }
-    ]
-  },
-  {
-    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
-    "url": "https://semiconductor.samsung.com/news-events/tech-blog/memory-innovation-powering-a-new-ai-infrastructure-cycle-ep2/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-hbf-ai",
-    "tags": [
-      "semiconductors",
-      "ai-inference",
-      "hbf",
-      "nand"
-    ],
-    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
-    "companies": [
-      {
-        "id": "samsung-electronics",
-        "label": "삼성전자",
-        "ticker": "005930",
-        "sector": "semiconductors"
-      },
-      {
-        "id": "sk-hynix",
-        "label": "SK하이닉스",
-        "ticker": "000660",
-        "sector": "semiconductors"
-      }
-    ]
-  },
-  {
-    "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
-    "url": "https://www.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-hd",
-    "tags": [
-      "kr-stocks",
-      "hd-hyundai-marine-solution",
-      "marine-services",
-      "mro",
-      "acquisition"
-    ],
-    "description": "- 서울신문 김지예 기자의 2026년 10월 8일 기사다. 골텐스 인수 계약과 회사가 기대하는 엔진 정비·육상 발전 사업 효과를 다룬다. [서울신문 모바일 기사](https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256)",
-    "companies": [
-      {
-        "id": "hd-hyundai-marine-solution",
-        "label": "HD현대마린솔루션",
-        "ticker": "443060",
-        "sector": "marine-services"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      }
-    ]
-  },
-  {
-    "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
-    "url": "https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-hd",
-    "tags": [
-      "kr-stocks",
-      "hd-hyundai-marine-solution",
-      "marine-services",
-      "mro",
-      "acquisition"
-    ],
-    "description": "- 서울신문 김지예 기자의 2026년 10월 8일 기사다. 골텐스 인수 계약과 회사가 기대하는 엔진 정비·육상 발전 사업 효과를 다룬다. [서울신문 모바일 기사](https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256)",
-    "companies": [
-      {
-        "id": "hd-hyundai-marine-solution",
-        "label": "HD현대마린솔루션",
-        "ticker": "443060",
-        "sector": "marine-services"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      }
-    ]
-  },
-  {
-    "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000497",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-hd",
-    "tags": [
-      "kr-stocks",
-      "hd-hyundai-marine-solution",
-      "marine-services",
-      "mro",
-      "acquisition"
-    ],
-    "description": "- 서울신문 김지예 기자의 2026년 10월 8일 기사다. 골텐스 인수 계약과 회사가 기대하는 엔진 정비·육상 발전 사업 효과를 다룬다. [서울신문 모바일 기사](https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256)",
-    "companies": [
-      {
-        "id": "hd-hyundai-marine-solution",
-        "label": "HD현대마린솔루션",
-        "ticker": "443060",
-        "sector": "marine-services"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      }
-    ]
-  },
-  {
-    "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
-    "url": "https://samara.kr/disclosure/20261008000497",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-hd",
-    "tags": [
-      "kr-stocks",
-      "hd-hyundai-marine-solution",
-      "marine-services",
-      "mro",
-      "acquisition"
-    ],
-    "description": "- 서울신문 김지예 기자의 2026년 10월 8일 기사다. 골텐스 인수 계약과 회사가 기대하는 엔진 정비·육상 발전 사업 효과를 다룬다. [서울신문 모바일 기사](https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256)",
-    "companies": [
-      {
-        "id": "hd-hyundai-marine-solution",
-        "label": "HD현대마린솔루션",
-        "ticker": "443060",
-        "sector": "marine-services"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      }
-    ]
-  },
-  {
-    "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000467",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-hd",
-    "tags": [
-      "kr-stocks",
-      "hd-hyundai-marine-solution",
-      "marine-services",
-      "mro",
-      "acquisition"
-    ],
-    "description": "- 서울신문 김지예 기자의 2026년 10월 8일 기사다. 골텐스 인수 계약과 회사가 기대하는 엔진 정비·육상 발전 사업 효과를 다룬다. [서울신문 모바일 기사](https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256)",
-    "companies": [
-      {
-        "id": "hd-hyundai-marine-solution",
-        "label": "HD현대마린솔루션",
-        "ticker": "443060",
-        "sector": "marine-services"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      }
-    ]
-  },
-  {
-    "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
-    "url": "https://financialfilings.com/filings/hd-hyundai-marine-solution-co-ltd/interim-quarterly-report/2026/76185559/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-10-hd",
-    "tags": [
-      "kr-stocks",
-      "hd-hyundai-marine-solution",
-      "marine-services",
-      "mro",
-      "acquisition"
-    ],
-    "description": "- 서울신문 김지예 기자의 2026년 10월 8일 기사다. 골텐스 인수 계약과 회사가 기대하는 엔진 정비·육상 발전 사업 효과를 다룬다. [서울신문 모바일 기사](https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256)",
-    "companies": [
-      {
-        "id": "hd-hyundai-marine-solution",
-        "label": "HD현대마린솔루션",
-        "ticker": "443060",
-        "sector": "marine-services"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      }
-    ]
-  },
-  {
     "title": "‘AI스러운’ 웹디자인을 줄이는 Muzli MCP",
     "url": "https://theladylearner.com/5065/",
     "category": "ai",
@@ -1761,29 +217,6 @@
     "companies": []
   },
   {
-    "title": "네이버지도·티맵 추석 이용자 격차 446만명으로 확대",
-    "url": "https://biz.chosun.com/it-science/ict/2026/10/12/DOM4XNRY3BG3DK4XTB7N6TGGYI/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-12",
-    "sourceNote": "2026-10-13-446",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "2026년 추석 당일 네이버지도 DAU는 약 963만명, 티맵은 약 517만명으로 격차가 커졌다. 기사는 네이버지도의 통합 편의 기능과 티맵의 길 안내 품질 논란을 주요 배경으로 제시한다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "네이버클라우드, 2028년 200MW AI 팩토리 공급 역량 확보 추진",
     "url": "https://zdnet.co.kr/view/?no=20261105104305",
     "category": "ai",
@@ -1828,43 +261,6 @@
       }
     ],
     "captureRepair": {}
-  },
-  {
-    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
-    "url": "https://www.hankyung.com/article/2026101139881",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-ai",
-    "tags": [
-      "ai-data-centers",
-      "gas-turbines",
-      "smr",
-      "fuel-cells",
-      "ccl"
-    ],
-    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
-    "companies": [
-      {
-        "id": "doosan-corp",
-        "label": "㈜두산",
-        "ticker": "000150",
-        "sector": "인쇄회로기판용 전자소재 및 지주사업"
-      },
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      },
-      {
-        "id": "doosan-fuel-cell",
-        "label": "두산퓨얼셀",
-        "ticker": "336260",
-        "sector": "발전용 연료전지 제조 및 장기유지보수"
-      }
-    ]
   },
   {
     "title": "라이너 Pencil의 디자인 하네스와 기획·디자인·리뷰 분리",
@@ -2725,42 +1121,6 @@
     "companies": []
   },
   {
-    "title": "오픈AI Dots의 상시 업무 위임과 승인 경계",
-    "url": "https://openai.com/index/introducing-dots/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-01-ai-ai-dots",
-    "tags": [
-      "openai",
-      "dots",
-      "always-on-agents",
-      "tool-permissions",
-      "human-in-the-loop"
-    ],
-    "description": "원호섭 기자가 매일경제에서 상시형 에이전트 Dots의 공개를 보도했다. 기사는 OpenAI DevDay 2026의 9월 29일 발표를 바탕으로 업무 위임과 승인 방식을 설명한다. 한국 시간 9월 30일 발행됐고 볼트에는 10월 1일 수집됐다.",
-    "companies": []
-  },
-  {
-    "title": "오픈AI Dots의 상시 업무 위임과 승인 경계",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-01-ai-ai-dots",
-    "tags": [
-      "openai",
-      "dots",
-      "always-on-agents",
-      "tool-permissions",
-      "human-in-the-loop"
-    ],
-    "description": "원호섭 기자가 매일경제에서 상시형 에이전트 Dots의 공개를 보도했다. 기사는 OpenAI DevDay 2026의 9월 29일 발표를 바탕으로 업무 위임과 승인 방식을 설명한다. 한국 시간 9월 30일 발행됐고 볼트에는 10월 1일 수집됐다.",
-    "companies": []
-  },
-  {
     "title": "오픈AI, Codex CLI에 장기 자율 작업 기능 '/goal' 추가",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=210020",
     "category": "ai",
@@ -3392,6 +1752,57 @@
       "figma"
     ],
     "description": "GeekNews에 공유된 Figma 전략 해석 메모다. AI 코딩 도구와 에이전트 워크플로가 정적 목업과 handoff 단계를 줄이면서, Figma의 캔버스 중심 제품 경험과 협업 좌석 모델이 동시에 압박받고 있다는 관점을 제시한다.",
+    "companies": []
+  },
+  {
+    "title": "AI 앱 소비자 결제 순위와 Claude Haiku 5.5·OpenAI Dots",
+    "url": "https://openai.com/index/introducing-dots/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-ai-top-100-claude-haiku-5-5-openai-dots",
+    "tags": [
+      "consumer-ai",
+      "monetization",
+      "claude-haiku",
+      "dots"
+    ],
+    "description": "- 2026년 10월 11일 한국시간에 수집한 요즘IT 기사다. 기사 본문은 직접 열리지 않아 수집본과 동명 메타데이터를 읽고, 보고서·제품 발표·인터뷰 공개 요약을 대조했다. 기사 발행일과 작성자는 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3982/)",
+    "companies": []
+  },
+  {
+    "title": "AI 앱 소비자 결제 순위와 Claude Haiku 5.5·OpenAI Dots",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-ai-top-100-claude-haiku-5-5-openai-dots",
+    "tags": [
+      "consumer-ai",
+      "monetization",
+      "claude-haiku",
+      "dots"
+    ],
+    "description": "- 2026년 10월 11일 한국시간에 수집한 요즘IT 기사다. 기사 본문은 직접 열리지 않아 수집본과 동명 메타데이터를 읽고, 보고서·제품 발표·인터뷰 공개 요약을 대조했다. 기사 발행일과 작성자는 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3982/)",
+    "companies": []
+  },
+  {
+    "title": "AI 앱 소비자 결제 순위와 Claude Haiku 5.5·OpenAI Dots",
+    "url": "https://www.anthropic.com/claude-haiku-5-5",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-ai-top-100-claude-haiku-5-5-openai-dots",
+    "tags": [
+      "consumer-ai",
+      "monetization",
+      "claude-haiku",
+      "dots"
+    ],
+    "description": "- 2026년 10월 11일 한국시간에 수집한 요즘IT 기사다. 기사 본문은 직접 열리지 않아 수집본과 동명 메타데이터를 읽고, 보고서·제품 발표·인터뷰 공개 요약을 대조했다. 기사 발행일과 작성자는 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3982/)",
     "companies": []
   },
   {
@@ -5032,30 +3443,6 @@
   },
   {
     "title": "Claude Haiku 5.5의 구간별 API 요금과 서브에이전트 비용",
-    "url": "https://www.anthropic.com/claude-haiku-5-5",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-08-api-90-claude-haiku-5-5",
-    "tags": [
-      "anthropic",
-      "claude-haiku",
-      "api-pricing",
-      "agent-cost"
-    ],
-    "description": "- 2026년 10월 8일 한국시간에 수집한 AI타임스 임대준 기자의 기사다. 수집본과 검색 발췌를 읽고, 가격과 평가 수치를 Anthropic 발표 및 Artificial Analysis의 측정과 대조했다.",
-    "companies": [
-      {
-        "id": "anthropic",
-        "label": "앤트로픽",
-        "ticker": "ANT",
-        "sector": "생성형 AI 모델 및 서비스"
-      }
-    ]
-  },
-  {
-    "title": "Claude Haiku 5.5의 구간별 API 요금과 서브에이전트 비용",
     "url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
@@ -5125,6 +3512,108 @@
         "sector": "생성형 AI 모델 및 서비스"
       }
     ]
+  },
+  {
+    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
+    "url": "https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
+    "tags": [
+      "llm",
+      "model-routing",
+      "api-pricing",
+      "benchmarks"
+    ],
+    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
+    "companies": []
+  },
+  {
+    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
+    "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
+    "tags": [
+      "llm",
+      "model-routing",
+      "api-pricing",
+      "benchmarks"
+    ],
+    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
+    "companies": []
+  },
+  {
+    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
+    "tags": [
+      "llm",
+      "model-routing",
+      "api-pricing",
+      "benchmarks"
+    ],
+    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
+    "companies": []
+  },
+  {
+    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
+    "tags": [
+      "llm",
+      "model-routing",
+      "api-pricing",
+      "benchmarks"
+    ],
+    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
+    "companies": []
+  },
+  {
+    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
+    "url": "https://www.anthropic.com/claude-opus-5-5",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
+    "tags": [
+      "llm",
+      "model-routing",
+      "api-pricing",
+      "benchmarks"
+    ],
+    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
+    "companies": []
+  },
+  {
+    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
+    "url": "https://openai.com/index/practical-guide-building-gpt-6/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
+    "tags": [
+      "llm",
+      "model-routing",
+      "api-pricing",
+      "benchmarks"
+    ],
+    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
+    "companies": []
   },
   {
     "title": "Claude Skills로 자연스러운 고품질 PPT를 만드는 방법",
@@ -8477,191 +6966,6 @@
     "captureRepair": {}
   },
   {
-    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
-    "url": "https://www.hankyung.com/article/2026101139801",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-posco-triple-core",
-    "tags": [
-      "posco",
-      "steel",
-      "lithium",
-      "energy",
-      "capital-allocation"
-    ],
-    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
-    "companies": [
-      {
-        "id": "posco-argentina",
-        "label": "포스코아르헨티나",
-        "ticker": "null",
-        "sector": "lithium"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
-    "url": "https://newsroom.posco.com/kr/%ED%8F%AC%EC%8A%A4%EC%BD%94%EA%B7%B8%EB%A3%B9-%EC%9E%A5%EC%9D%B8%ED%99%94-%ED%9A%8C%EC%9E%A5-%EC%B2%A0%EA%B0%95-%EB%84%98%EC%96%B4-%EB%A6%AC%ED%8A%AC%C2%B7%EC%97%90%EB%84%88%EC%A7%80%EA%B9%8C/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-posco-triple-core",
-    "tags": [
-      "posco",
-      "steel",
-      "lithium",
-      "energy",
-      "capital-allocation"
-    ],
-    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
-    "companies": [
-      {
-        "id": "posco-argentina",
-        "label": "포스코아르헨티나",
-        "ticker": "null",
-        "sector": "lithium"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
-    "url": "https://www.posco-inc.com/hs91a1-homepage/attach/download/f7b74b6b-f45e-4b7b-a7f0-3797fb498137",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-posco-triple-core",
-    "tags": [
-      "posco",
-      "steel",
-      "lithium",
-      "energy",
-      "capital-allocation"
-    ],
-    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
-    "companies": [
-      {
-        "id": "posco-argentina",
-        "label": "포스코아르헨티나",
-        "ticker": "null",
-        "sector": "lithium"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
-    "url": "https://newsroom.posco.com/kr/%ED%8F%AC%EC%8A%A4%EC%BD%94-%EA%B5%AD%EB%82%B4-%EC%B5%9C%EB%8C%80-%EA%B7%9C%EB%AA%A8-%EC%A0%84%EA%B8%B0%EB%A1%9C-%EC%A4%80%EA%B3%B5%EC%9C%BC%EB%A1%9C-%ED%83%88%ED%83%84%EC%86%8C-%EC%83%9D%EC%82%B0/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-posco-triple-core",
-    "tags": [
-      "posco",
-      "steel",
-      "lithium",
-      "energy",
-      "capital-allocation"
-    ],
-    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
-    "companies": [
-      {
-        "id": "posco-argentina",
-        "label": "포스코아르헨티나",
-        "ticker": "null",
-        "sector": "lithium"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
-    "url": "https://www.posco-inc.com/hs91a1-homepage/attach/download/f7b74b6b-f45e-4b7b-a7f0-3797fb498137#page=29",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-12-posco-triple-core",
-    "tags": [
-      "posco",
-      "steel",
-      "lithium",
-      "energy",
-      "capital-allocation"
-    ],
-    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
-    "companies": [
-      {
-        "id": "posco-argentina",
-        "label": "포스코아르헨티나",
-        "ticker": "null",
-        "sector": "lithium"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
     "title": "포스코그룹, CATL과 2026~2028년 리튬 공급계약 체결",
     "url": "https://www.etoday.co.kr/news/view/2649889",
     "category": "general",
@@ -9206,6 +7510,108 @@
       "wearables"
     ],
     "description": "AI매터스는 안경 부분이 약 100g인 Meta VR Glasses의 공개를 보도했다. 이 제품은 연산·배터리·저장 장치를 안경과 유선으로 연결한 외부 본체에 둔다. Meta의 발표 당시 판매 계획은 2027년 봄, 미화 1,299.99달러였다. 보도는 한국시간 2026년 9월 26일 수집했다. 기사 전체 본문과 정확한 발행일은 재확인하지 못해 보존된 수집본을 읽고, 발표일과 주요 사양은 M",
+    "companies": []
+  },
+  {
+    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
+    "url": "https://news.hada.io/topic?id=35085",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-python-3-15-utf-8",
+    "tags": [
+      "python",
+      "cpython",
+      "utf-8",
+      "lazy-imports"
+    ],
+    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
+    "companies": []
+  },
+  {
+    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
+    "url": "https://www.python.org/downloads/release/python-3150/",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-python-3-15-utf-8",
+    "tags": [
+      "python",
+      "cpython",
+      "utf-8",
+      "lazy-imports"
+    ],
+    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
+    "companies": []
+  },
+  {
+    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
+    "url": "https://peps.python.org/pep-0686/",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-python-3-15-utf-8",
+    "tags": [
+      "python",
+      "cpython",
+      "utf-8",
+      "lazy-imports"
+    ],
+    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
+    "companies": []
+  },
+  {
+    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
+    "url": "https://docs.python.org/3.15/whatsnew/3.15.html#other-language-changes",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-python-3-15-utf-8",
+    "tags": [
+      "python",
+      "cpython",
+      "utf-8",
+      "lazy-imports"
+    ],
+    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
+    "companies": []
+  },
+  {
+    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
+    "url": "https://peps.python.org/pep-0810/",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-python-3-15-utf-8",
+    "tags": [
+      "python",
+      "cpython",
+      "utf-8",
+      "lazy-imports"
+    ],
+    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
+    "companies": []
+  },
+  {
+    "title": "Python 3.15의 UTF-8 기본 모드와 명시적 지연 임포트",
+    "url": "https://docs.python.org/3.15/whatsnew/3.15.html",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-python-3-15-utf-8",
+    "tags": [
+      "python",
+      "cpython",
+      "utf-8",
+      "lazy-imports"
+    ],
+    "description": "- GeekNews가 2026년 10월 10일에 Python 3.15.0의 변경사항을 정리했다. Python 공식 릴리스 노트에서 2026년 10월 9일 안정판 출시를 확인했다. [GeekNews 글](https://news.hada.io/topic?id=35085) · [Python 3.15.0 릴리스 노트](https://www.python.org/downloads/release/pyth",
     "companies": []
   },
   {
@@ -10214,6 +8620,486 @@
     ]
   },
   {
+    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
+    "url": "https://nahp.ls-electric.com/company/press/3427/ls-electric-accelerates-north-american-growth-with-ls-electric-utah-expansion",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-k-3",
+    "tags": [
+      "power-equipment",
+      "ai-data-centers",
+      "north-america",
+      "earnings"
+    ],
+    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
+    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172253/view",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-k-3",
+    "tags": [
+      "power-equipment",
+      "ai-data-centers",
+      "north-america",
+      "earnings"
+    ],
+    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-k-3",
+    "tags": [
+      "power-equipment",
+      "ai-data-centers",
+      "north-america",
+      "earnings"
+    ],
+    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
+    "url": "https://www.hd-hyundaielectric.com/upload/elec/presentation/2026_10_27_133124_1.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-k-3",
+    "tags": [
+      "power-equipment",
+      "ai-data-centers",
+      "north-america",
+      "earnings"
+    ],
+    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
+    "url": "https://samara.kr/disclosure/20261113001360",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-k-3",
+    "tags": [
+      "power-equipment",
+      "ai-data-centers",
+      "north-america",
+      "earnings"
+    ],
+    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
+    "url": "https://samara.kr/disclosure/20261116002011",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-k-3",
+    "tags": [
+      "power-equipment",
+      "ai-data-centers",
+      "north-america",
+      "earnings"
+    ],
+    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
+    "url": "https://www.hd-hyundaielectric.com/elect/ko/etc/result_news.jsp?searchValue=2023",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-k-3",
+    "tags": [
+      "power-equipment",
+      "ai-data-centers",
+      "north-america",
+      "earnings"
+    ],
+    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
+    "url": "https://www.hyosung.com/en/newsroom/view/19312",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-k-3",
+    "tags": [
+      "power-equipment",
+      "ai-data-centers",
+      "north-america",
+      "earnings"
+    ],
+    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
+    "url": "https://homepage.ls-electric.com/ko/company/data/26_3Q_Results.pdf#page=9",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-k-3",
+    "tags": [
+      "power-equipment",
+      "ai-data-centers",
+      "north-america",
+      "earnings"
+    ],
+    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "국내 전력기기 3사의 2026년 3분기 전망·실적과 미국 생산 확대",
+    "url": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172502/view",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-k-3",
+    "tags": [
+      "power-equipment",
+      "ai-data-centers",
+      "north-america",
+      "earnings"
+    ],
+    "description": "- 이데일리 이수빈 기자의 2026-10-11 기사다. 수집본은 제목과 설명을 바탕으로 작성됐으며, 위키는 같은 날 수정된 기사 본문을 확인해 기업별 전망과 투자 계획을 보완했다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02676486645611936&mediaCodeNo=257)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
     "title": "국내 해상풍력 경쟁입찰 19개 사업의 터빈 채택과 저풍속형 8MW 개발",
     "url": "https://v.daum.net/v/20261006085113713",
     "category": "investing",
@@ -10637,6 +9523,126 @@
     ]
   },
   {
+    "title": "네이버 N배송 판매자의 FBN 전환 지원과 물류 운영 확대",
+    "url": "https://help.naver.com/service/23168/contents/25700",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-n-fbn",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "fulfillment"
+    ],
+    "description": "전자신문 윤희석 기자가 2026-10-11 온라인에 보도했다. 10월 12일 지면에 실렸으며 한국시간 수집일은 10월 12일이다. 기사는 네이버의 판매자 전환 지원과 반품 운영 확대를 다룬다.",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 N배송 판매자의 FBN 전환 지원과 물류 운영 확대",
+    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034481",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-n-fbn",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "fulfillment"
+    ],
+    "description": "전자신문 윤희석 기자가 2026-10-11 온라인에 보도했다. 10월 12일 지면에 실렸으며 한국시간 수집일은 10월 12일이다. 기사는 네이버의 판매자 전환 지원과 반품 운영 확대를 다룬다.",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 N배송 판매자의 FBN 전환 지원과 물류 운영 확대",
+    "url": "https://www.etnews.com/20261008000146",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-n-fbn",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "fulfillment"
+    ],
+    "description": "전자신문 윤희석 기자가 2026-10-11 온라인에 보도했다. 10월 12일 지면에 실렸으며 한국시간 수집일은 10월 12일이다. 기사는 네이버의 판매자 전환 지원과 반품 운영 확대를 다룬다.",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 N배송 판매자의 FBN 전환 지원과 물류 운영 확대",
+    "url": "https://help.sell.smartstore.naver.com/faq/content.help?faqId=17953",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-n-fbn",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "fulfillment"
+    ],
+    "description": "전자신문 윤희석 기자가 2026-10-11 온라인에 보도했다. 10월 12일 지면에 실렸으며 한국시간 수집일은 10월 12일이다. 기사는 네이버의 판매자 전환 지원과 반품 운영 확대를 다룬다.",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 N배송 판매자의 FBN 전환 지원과 물류 운영 확대",
+    "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034879",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-n-fbn",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "fulfillment"
+    ],
+    "description": "전자신문 윤희석 기자가 2026-10-11 온라인에 보도했다. 10월 12일 지면에 실렸으며 한국시간 수집일은 10월 12일이다. 기사는 네이버의 판매자 전환 지원과 반품 운영 확대를 다룬다.",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
     "title": "네이버, 1784 모델 일본 대형 복합빌딩에 첫 상용 적용",
     "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=43740",
     "category": "investing",
@@ -10963,56 +9969,6 @@
     ]
   },
   {
-    "title": "네이버, N배송 새벽배송을 멤버십 전용으로 전환",
-    "url": "https://help.naver.com/service/23168/contents/25700",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-06-11-n",
-    "tags": [
-      "kr-stocks",
-      "naver",
-      "commerce",
-      "fulfillment",
-      "membership"
-    ],
-    "description": "- 전자신문 윤희석 기자의 2026-09-04 기사다. 2026-09-06 한국시간 수집본과 동명 메타데이터를 보관하고 기사 본문과 대조했다. [전자신문 기사](https://www.etnews.com/20260904000138)",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ]
-  },
-  {
-    "title": "네이버, N배송 새벽배송을 멤버십 전용으로 전환",
-    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034481",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-06-11-n",
-    "tags": [
-      "kr-stocks",
-      "naver",
-      "commerce",
-      "fulfillment",
-      "membership"
-    ],
-    "description": "- 전자신문 윤희석 기자의 2026-09-04 기사다. 2026-09-06 한국시간 수집본과 동명 메타데이터를 보관하고 기사 본문과 대조했다. [전자신문 기사](https://www.etnews.com/20260904000138)",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ]
-  },
-  {
     "title": "네이버·브룩필드 1GW급 AI 팩토리 후속 논의와 200MW 조달 구조",
     "url": "https://n.news.naver.com/mnews/article/293/0000090050",
     "category": "investing",
@@ -11219,6 +10175,106 @@
       "data-center"
     ],
     "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버지도·티맵 추석 이용자 격차 446만명으로 확대",
+    "url": "https://biz.chosun.com/it-science/ict/2026/10/12/DOM4XNRY3BG3DK4XTB7N6TGGYI/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-13-446",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "tmap",
+      "mobility",
+      "maps"
+    ],
+    "description": "조선비즈 이호준 기자의 2026-10-12 보도다. 모바일인덱스 추산치와 양사 설명을 인용한다. 기사 발행일과 한국시간 수집일(2026-10-13)을 구분했다. [조선비즈 원문](https://biz.chosun.com/it-science/ict/2026/10/12/DOM4XNRY3BG3DK4XTB7N6TGGYI/)",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버지도·티맵 추석 이용자 격차 446만명으로 확대",
+    "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=31882",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-13-446",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "tmap",
+      "mobility",
+      "maps"
+    ],
+    "description": "조선비즈 이호준 기자의 2026-10-12 보도다. 모바일인덱스 추산치와 양사 설명을 인용한다. 기사 발행일과 한국시간 수집일(2026-10-13)을 구분했다. [조선비즈 원문](https://biz.chosun.com/it-science/ict/2026/10/12/DOM4XNRY3BG3DK4XTB7N6TGGYI/)",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버지도·티맵 추석 이용자 격차 446만명으로 확대",
+    "url": "https://www.tmapmobility.com/story/pr/detail/158",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-13-446",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "tmap",
+      "mobility",
+      "maps"
+    ],
+    "description": "조선비즈 이호준 기자의 2026-10-12 보도다. 모바일인덱스 추산치와 양사 설명을 인용한다. 기사 발행일과 한국시간 수집일(2026-10-13)을 구분했다. [조선비즈 원문](https://biz.chosun.com/it-science/ict/2026/10/12/DOM4XNRY3BG3DK4XTB7N6TGGYI/)",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버지도·티맵 추석 이용자 격차 446만명으로 확대",
+    "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034408",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-13-446",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "tmap",
+      "mobility",
+      "maps"
+    ],
+    "description": "조선비즈 이호준 기자의 2026-10-12 보도다. 모바일인덱스 추산치와 양사 설명을 인용한다. 기사 발행일과 한국시간 수집일(2026-10-13)을 구분했다. [조선비즈 원문](https://biz.chosun.com/it-science/ict/2026/10/12/DOM4XNRY3BG3DK4XTB7N6TGGYI/)",
     "companies": [
       {
         "id": "naver",
@@ -12569,6 +11625,501 @@
     "captureRepair": {}
   },
   {
+    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
+    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000832",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai",
+    "tags": [
+      "ai-data-centers",
+      "gas-turbines",
+      "smr",
+      "fuel-cells",
+      "ccl"
+    ],
+    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
+    "companies": [
+      {
+        "id": "doosan-corp",
+        "label": "㈜두산",
+        "ticker": "000150",
+        "sector": "인쇄회로기판용 전자소재 및 지주사업"
+      },
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "doosan-fuel-cell",
+        "label": "두산퓨얼셀",
+        "ticker": "336260",
+        "sector": "발전용 연료전지 제조 및 장기유지보수"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-siltron",
+        "label": "SK실트론",
+        "ticker": "",
+        "sector": "실리콘 웨이퍼 및 반도체 소재"
+      }
+    ]
+  },
+  {
+    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
+    "url": "https://www.hankyung.com/article/2026101139881",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai",
+    "tags": [
+      "ai-data-centers",
+      "gas-turbines",
+      "smr",
+      "fuel-cells",
+      "ccl"
+    ],
+    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
+    "companies": [
+      {
+        "id": "doosan-corp",
+        "label": "㈜두산",
+        "ticker": "000150",
+        "sector": "인쇄회로기판용 전자소재 및 지주사업"
+      },
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "doosan-fuel-cell",
+        "label": "두산퓨얼셀",
+        "ticker": "336260",
+        "sector": "발전용 연료전지 제조 및 장기유지보수"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-siltron",
+        "label": "SK실트론",
+        "ticker": "",
+        "sector": "실리콘 웨이퍼 및 반도체 소재"
+      }
+    ]
+  },
+  {
+    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
+    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000800&page=0&pageSize=9",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai",
+    "tags": [
+      "ai-data-centers",
+      "gas-turbines",
+      "smr",
+      "fuel-cells",
+      "ccl"
+    ],
+    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
+    "companies": [
+      {
+        "id": "doosan-corp",
+        "label": "㈜두산",
+        "ticker": "000150",
+        "sector": "인쇄회로기판용 전자소재 및 지주사업"
+      },
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "doosan-fuel-cell",
+        "label": "두산퓨얼셀",
+        "ticker": "336260",
+        "sector": "발전용 연료전지 제조 및 장기유지보수"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-siltron",
+        "label": "SK실트론",
+        "ticker": "",
+        "sector": "실리콘 웨이퍼 및 반도체 소재"
+      }
+    ]
+  },
+  {
+    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
+    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000828&page=0&pageSize=9",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai",
+    "tags": [
+      "ai-data-centers",
+      "gas-turbines",
+      "smr",
+      "fuel-cells",
+      "ccl"
+    ],
+    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
+    "companies": [
+      {
+        "id": "doosan-corp",
+        "label": "㈜두산",
+        "ticker": "000150",
+        "sector": "인쇄회로기판용 전자소재 및 지주사업"
+      },
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "doosan-fuel-cell",
+        "label": "두산퓨얼셀",
+        "ticker": "336260",
+        "sector": "발전용 연료전지 제조 및 장기유지보수"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-siltron",
+        "label": "SK실트론",
+        "ticker": "",
+        "sector": "실리콘 웨이퍼 및 반도체 소재"
+      }
+    ]
+  },
+  {
+    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
+    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000787",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai",
+    "tags": [
+      "ai-data-centers",
+      "gas-turbines",
+      "smr",
+      "fuel-cells",
+      "ccl"
+    ],
+    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
+    "companies": [
+      {
+        "id": "doosan-corp",
+        "label": "㈜두산",
+        "ticker": "000150",
+        "sector": "인쇄회로기판용 전자소재 및 지주사업"
+      },
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "doosan-fuel-cell",
+        "label": "두산퓨얼셀",
+        "ticker": "336260",
+        "sector": "발전용 연료전지 제조 및 장기유지보수"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-siltron",
+        "label": "SK실트론",
+        "ticker": "",
+        "sector": "실리콘 웨이퍼 및 반도체 소재"
+      }
+    ]
+  },
+  {
+    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
+    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000810&page=1&pageSize=9",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai",
+    "tags": [
+      "ai-data-centers",
+      "gas-turbines",
+      "smr",
+      "fuel-cells",
+      "ccl"
+    ],
+    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
+    "companies": [
+      {
+        "id": "doosan-corp",
+        "label": "㈜두산",
+        "ticker": "000150",
+        "sector": "인쇄회로기판용 전자소재 및 지주사업"
+      },
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "doosan-fuel-cell",
+        "label": "두산퓨얼셀",
+        "ticker": "336260",
+        "sector": "발전용 연료전지 제조 및 장기유지보수"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-siltron",
+        "label": "SK실트론",
+        "ticker": "",
+        "sector": "실리콘 웨이퍼 및 반도체 소재"
+      }
+    ]
+  },
+  {
+    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
+    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000822&page=1&pageSize=9",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai",
+    "tags": [
+      "ai-data-centers",
+      "gas-turbines",
+      "smr",
+      "fuel-cells",
+      "ccl"
+    ],
+    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
+    "companies": [
+      {
+        "id": "doosan-corp",
+        "label": "㈜두산",
+        "ticker": "000150",
+        "sector": "인쇄회로기판용 전자소재 및 지주사업"
+      },
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "doosan-fuel-cell",
+        "label": "두산퓨얼셀",
+        "ticker": "336260",
+        "sector": "발전용 연료전지 제조 및 장기유지보수"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-siltron",
+        "label": "SK실트론",
+        "ticker": "",
+        "sector": "실리콘 웨이퍼 및 반도체 소재"
+      }
+    ]
+  },
+  {
+    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
+    "url": "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=194",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai",
+    "tags": [
+      "ai-data-centers",
+      "gas-turbines",
+      "smr",
+      "fuel-cells",
+      "ccl"
+    ],
+    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
+    "companies": [
+      {
+        "id": "doosan-corp",
+        "label": "㈜두산",
+        "ticker": "000150",
+        "sector": "인쇄회로기판용 전자소재 및 지주사업"
+      },
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "doosan-fuel-cell",
+        "label": "두산퓨얼셀",
+        "ticker": "336260",
+        "sector": "발전용 연료전지 제조 및 장기유지보수"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-siltron",
+        "label": "SK실트론",
+        "ticker": "",
+        "sector": "실리콘 웨이퍼 및 반도체 소재"
+      }
+    ]
+  },
+  {
+    "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
+    "url": "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=196&page=0",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai",
+    "tags": [
+      "ai-data-centers",
+      "gas-turbines",
+      "smr",
+      "fuel-cells",
+      "ccl"
+    ],
+    "description": "- 한국경제 안시욱 기자의 2026-10-11 기사다. 제목과 설명만 확보했던 수집본을 기사 본문 및 회사 발표와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139881)",
+    "companies": [
+      {
+        "id": "doosan-corp",
+        "label": "㈜두산",
+        "ticker": "000150",
+        "sector": "인쇄회로기판용 전자소재 및 지주사업"
+      },
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "doosan-fuel-cell",
+        "label": "두산퓨얼셀",
+        "ticker": "336260",
+        "sector": "발전용 연료전지 제조 및 장기유지보수"
+      },
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-siltron",
+        "label": "SK실트론",
+        "ticker": "",
+        "sector": "실리콘 웨이퍼 및 반도체 소재"
+      }
+    ]
+  },
+  {
     "title": "두산에너빌리티 2026년 상반기 수주와 가스터빈 납기",
     "url": "https://www.news1.kr/industry/general-industry/6269159",
     "category": "investing",
@@ -13399,48 +12950,6 @@
   },
   {
     "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
-    "url": "https://www.hd-hyundaielectric.com/elect/ko/PR/newsView.jsp?commBoardSeq=6165",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-08-30-us-grid-supply-chain",
-    "tags": [
-      "power-equipment",
-      "us-grid",
-      "supply-chain",
-      "ai-data-center"
-    ],
-    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      },
-      {
-        "id": "hyosung-heavy-industries",
-        "label": "효성중공업",
-        "ticker": "298040",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "ls-electric",
-        "label": "LS일렉트릭",
-        "ticker": "010120",
-        "sector": "전기회로 개폐·보호장치 제조업"
-      }
-    ]
-  },
-  {
-    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
     "url": "https://www.hyosung.com/kr/newsroom/view/19090",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -13484,48 +12993,6 @@
   {
     "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
     "url": "https://nahpdev-web.ls-electric.com/company/articles/2771",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-08-30-us-grid-supply-chain",
-    "tags": [
-      "power-equipment",
-      "us-grid",
-      "supply-chain",
-      "ai-data-center"
-    ],
-    "description": "- 블로터 김나영 기자, 2026-08-29 17:01. [원문](https://www.bloter.net/news/articleView.html?idxno=672091), [본문 확인에 사용한 네이트 전재본](https://news.nate.com/view/20260829n08566). - 2026-08-30 KST 수집. 부분 캡처와 동명 메타데이터를 보관했다. [[01-raw/artic",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      },
-      {
-        "id": "hyosung-heavy-industries",
-        "label": "효성중공업",
-        "ticker": "298040",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "ls-electric",
-        "label": "LS일렉트릭",
-        "ticker": "010120",
-        "sector": "전기회로 개폐·보호장치 제조업"
-      }
-    ]
-  },
-  {
-    "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
-    "url": "https://nahp.ls-electric.com/company/press/3427/ls-electric-accelerates-north-american-growth-with-ls-electric-utah-expansion",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -14769,29 +14236,6 @@
   {
     "title": "삼성전자 2027년 HBM4 가격 협상과 파운드리 베이스 다이",
     "url": "https://news.samsung.com/global/samsung-ships-industry-first-commercial-hbm4-with-ultimate-performance-for-ai-computing",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-05-samsung-hbm4-pricing-and-foundry",
-    "tags": [
-      "samsung-electronics",
-      "hbm4",
-      "foundry"
-    ],
-    "description": "- 2026년 10월 3일 김주원 기자의 글로벌이코노믹 기사다. 10월 5일 수집본에는 본문이 없었고, 위키 작성 시 발행처에서 본문을 확인했다. [글로벌이코노믹 기사](https://www.g-enews.com/article/Global-Biz/2026/10/202610031136088018fbbec65dfb_1)",
-    "companies": [
-      {
-        "id": "samsung-electronics",
-        "label": "삼성전자",
-        "ticker": "005930",
-        "sector": "semiconductors"
-      }
-    ]
-  },
-  {
-    "title": "삼성전자 2027년 HBM4 가격 협상과 파운드리 베이스 다이",
-    "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -16576,85 +16020,6 @@
   },
   {
     "title": "알래스카 LNG의 포스코인터내셔널 참여와 국내 테마주 수주 근거",
-    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172253/view",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-02-lng",
-    "tags": [
-      "lng",
-      "alaska-lng",
-      "steel-pipe",
-      "project-finance",
-      "kr-stocks"
-    ],
-    "description": "- 포카라의 네이버 블로그 글을 2026-10-02 한국시간에 수집했다. 원문 접근이 제한돼 수집본과 동명 메타데이터를 개발사·회사·정부 발표에 대조했다.",
-    "companies": [
-      {
-        "id": "hanwha-engine",
-        "label": "한화엔진",
-        "ticker": "082740",
-        "sector": "ship-engine"
-      },
-      {
-        "id": "hi-steel",
-        "label": "하이스틸",
-        "ticker": "071090",
-        "sector": "강관 제조업"
-      },
-      {
-        "id": "husteel",
-        "label": "휴스틸",
-        "ticker": "005010",
-        "sector": "강관 제조업"
-      },
-      {
-        "id": "hwaseong-valve",
-        "label": "화성밸브",
-        "ticker": "039610",
-        "sector": "탭·밸브 및 유사장치 제조업"
-      },
-      {
-        "id": "kbi-dongyang-steel-pipe",
-        "label": "KBI동양철관",
-        "ticker": "008970",
-        "sector": "강관 제조업"
-      },
-      {
-        "id": "nexteel",
-        "label": "넥스틸",
-        "ticker": "092790",
-        "sector": "1차 철강 제조업 · 강관"
-      },
-      {
-        "id": "posco-international",
-        "label": "포스코인터내셔널",
-        "ticker": "047050",
-        "sector": "상품 중개업 · 종합상사 및 에너지"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
-        "id": "sk-oceanplant",
-        "label": "SK오션플랜트",
-        "ticker": "100090",
-        "sector": "강관 제조업 · 해상풍력·해양플랜트"
-      }
-    ]
-  },
-  {
-    "title": "알래스카 LNG의 포스코인터내셔널 참여와 국내 테마주 수주 근거",
     "url": "https://m.blog.naver.com/PostView.naver?blogId=pokara61&logNo=224427472647&proxyReferer=https%3A%2F%2Fwww.google.com%2F&trackingCode=external",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -18030,6 +17395,102 @@
     ]
   },
   {
+    "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
+    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=448545",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-lng",
+    "tags": [
+      "kr-stocks",
+      "lng",
+      "natural-gas",
+      "energy-security"
+    ],
+    "description": "- 비즈니스포스트는 유럽의 낮은 천연가스 재고와 중동산 LNG 공급 차질이 한국의 대체 물량 조달에 부담을 줄 수 있다고 보도했다. [기사 주소](https://www.businesspost.co.kr/BP?command=article_view&num=448545) - 2026-10-11 수집본은 제목과 요약을 담고 있다. 동일 기사 번호의 검색 색인에서 도입부를 확인했다. 기사 본문과 발행",
+    "companies": [
+      {
+        "id": "korea-gas-corporation",
+        "label": "한국가스공사",
+        "ticker": "036460",
+        "sector": "연료용 가스 제조 및 배관공급업"
+      }
+    ]
+  },
+  {
+    "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
+    "url": "https://www.iea.org/files/42bb838f-d20d-4815-8554-32146033967d/GlobalGasSecurityReview2026.pdf#page=61",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-lng",
+    "tags": [
+      "kr-stocks",
+      "lng",
+      "natural-gas",
+      "energy-security"
+    ],
+    "description": "- 비즈니스포스트는 유럽의 낮은 천연가스 재고와 중동산 LNG 공급 차질이 한국의 대체 물량 조달에 부담을 줄 수 있다고 보도했다. [기사 주소](https://www.businesspost.co.kr/BP?command=article_view&num=448545) - 2026-10-11 수집본은 제목과 요약을 담고 있다. 동일 기사 번호의 검색 색인에서 도입부를 확인했다. 기사 본문과 발행",
+    "companies": [
+      {
+        "id": "korea-gas-corporation",
+        "label": "한국가스공사",
+        "ticker": "036460",
+        "sector": "연료용 가스 제조 및 배관공급업"
+      }
+    ]
+  },
+  {
+    "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
+    "url": "https://www.kogas.or.kr/site/koGas/bbs/View.do?Key=1010202000000&boardIdx=46725&cbIdx=41",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-lng",
+    "tags": [
+      "kr-stocks",
+      "lng",
+      "natural-gas",
+      "energy-security"
+    ],
+    "description": "- 비즈니스포스트는 유럽의 낮은 천연가스 재고와 중동산 LNG 공급 차질이 한국의 대체 물량 조달에 부담을 줄 수 있다고 보도했다. [기사 주소](https://www.businesspost.co.kr/BP?command=article_view&num=448545) - 2026-10-11 수집본은 제목과 요약을 담고 있다. 동일 기사 번호의 검색 색인에서 도입부를 확인했다. 기사 본문과 발행",
+    "companies": [
+      {
+        "id": "korea-gas-corporation",
+        "label": "한국가스공사",
+        "ticker": "036460",
+        "sector": "연료용 가스 제조 및 배관공급업"
+      }
+    ]
+  },
+  {
+    "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
+    "url": "https://www.kogas.or.kr/site/koGas/bbs/View.do?Key=1010202000000&boardIdx=47472&cbIdx=41",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-lng",
+    "tags": [
+      "kr-stocks",
+      "lng",
+      "natural-gas",
+      "energy-security"
+    ],
+    "description": "- 비즈니스포스트는 유럽의 낮은 천연가스 재고와 중동산 LNG 공급 차질이 한국의 대체 물량 조달에 부담을 줄 수 있다고 보도했다. [기사 주소](https://www.businesspost.co.kr/BP?command=article_view&num=448545) - 2026-10-11 수집본은 제목과 요약을 담고 있다. 동일 기사 번호의 검색 색인에서 도입부를 확인했다. 기사 본문과 발행",
+    "companies": [
+      {
+        "id": "korea-gas-corporation",
+        "label": "한국가스공사",
+        "ticker": "036460",
+        "sector": "연료용 가스 제조 및 배관공급업"
+      }
+    ]
+  },
+  {
     "title": "유안타증권 2026년 상반기 순이익과 최대주주 장내매수",
     "url": "https://www.bloter.net/news/articleView.html?idxno=672088",
     "category": "investing",
@@ -18437,6 +17898,81 @@
         "label": "SK하이닉스",
         "ticker": "000660",
         "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "재생에너지 변동에 따른 LNG 발전기 기동과 정산비 증가",
+    "url": "https://www.chosun.com/economy/industry-company/2026/10/10/D7MMQGNRI5ETND2OGODQNF62JQ/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-lng",
+    "tags": [
+      "kr-stocks",
+      "lng",
+      "renewable-energy",
+      "power-grid",
+      "power-market"
+    ],
+    "description": "- 조선일보 전준범 기자가 2026년 10월 10일 보도하고 10월 12일 갱신한 기사다. 캡처에는 제목과 요약만 남아 있어 검색에서 확인한 같은 URL의 기사 본문으로 비교 기간과 정산 항목을 보완했다. 수치는 기사가 인용한 전력거래소의 이철규 의원실 제출 자료에 근거한다. [기사 원문](https://www.chosun.com/economy/industry-company/2026/10/1",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "재생에너지 변동에 따른 LNG 발전기 기동과 정산비 증가",
+    "url": "https://new.kpx.or.kr/board.es?bid=0047&mid=a10504020000&nPage=3",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-lng",
+    "tags": [
+      "kr-stocks",
+      "lng",
+      "renewable-energy",
+      "power-grid",
+      "power-market"
+    ],
+    "description": "- 조선일보 전준범 기자가 2026년 10월 10일 보도하고 10월 12일 갱신한 기사다. 캡처에는 제목과 요약만 남아 있어 검색에서 확인한 같은 URL의 기사 본문으로 비교 기간과 정산 항목을 보완했다. 수치는 기사가 인용한 전력거래소의 이철규 의원실 제출 자료에 근거한다. [기사 원문](https://www.chosun.com/economy/industry-company/2026/10/1",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "재생에너지 변동에 따른 LNG 발전기 기동과 정산비 증가",
+    "url": "https://www.nrel.gov/docs/fy12osti/55433.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-lng",
+    "tags": [
+      "kr-stocks",
+      "lng",
+      "renewable-energy",
+      "power-grid",
+      "power-market"
+    ],
+    "description": "- 조선일보 전준범 기자가 2026년 10월 10일 보도하고 10월 12일 갱신한 기사다. 캡처에는 제목과 요약만 남아 있어 검색에서 확인한 같은 URL의 기사 본문으로 비교 기간과 정산 항목을 보완했다. 수치는 기사가 인용한 전력거래소의 이철규 의원실 제출 자료에 근거한다. [기사 원문](https://www.chosun.com/economy/industry-company/2026/10/1",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
       }
     ]
   },
@@ -19444,6 +18980,66 @@
         "label": "삼성디스플레이",
         "ticker": "비상장",
         "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "중동 원유 공급 회복과 석유제품 부족에 따른 정제마진 강세",
+    "url": "https://biz.chosun.com/industry/company/2026/10/10/DB3FR5YXBRFHLE6B7AJLSGF7EQ/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-crude-supply-and-refining-margins",
+    "tags": [
+      "kr-stocks",
+      "oil",
+      "refining",
+      "sk-innovation"
+    ],
+    "description": "조선비즈 정미하 기자는 2026년 10월 10일 중동 원유 선적이 회복되는 가운데 석유제품 부족이 정제마진을 지지한다고 보도했다.",
+    "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "중동 원유 공급 회복과 석유제품 부족에 따른 정제마진 강세",
+    "url": "https://askinno.com/global/archives/157228",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-crude-supply-and-refining-margins",
+    "tags": [
+      "kr-stocks",
+      "oil",
+      "refining",
+      "sk-innovation"
+    ],
+    "description": "조선비즈 정미하 기자는 2026년 10월 10일 중동 원유 선적이 회복되는 가운데 석유제품 부족이 정제마진을 지지한다고 보도했다.",
+    "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
       }
     ]
   },
@@ -21016,6 +20612,191 @@
     "captureRepair": {}
   },
   {
+    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
+    "url": "https://www.hankyung.com/article/2026101139801",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-posco-triple-core",
+    "tags": [
+      "posco",
+      "steel",
+      "lithium",
+      "energy",
+      "capital-allocation"
+    ],
+    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
+    "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
+    "url": "https://newsroom.posco.com/kr/%ED%8F%AC%EC%8A%A4%EC%BD%94%EA%B7%B8%EB%A3%B9-%EC%9E%A5%EC%9D%B8%ED%99%94-%ED%9A%8C%EC%9E%A5-%EC%B2%A0%EA%B0%95-%EB%84%98%EC%96%B4-%EB%A6%AC%ED%8A%AC%C2%B7%EC%97%90%EB%84%88%EC%A7%80%EA%B9%8C/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-posco-triple-core",
+    "tags": [
+      "posco",
+      "steel",
+      "lithium",
+      "energy",
+      "capital-allocation"
+    ],
+    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
+    "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
+    "url": "https://www.posco-inc.com/hs91a1-homepage/attach/download/f7b74b6b-f45e-4b7b-a7f0-3797fb498137",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-posco-triple-core",
+    "tags": [
+      "posco",
+      "steel",
+      "lithium",
+      "energy",
+      "capital-allocation"
+    ],
+    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
+    "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
+    "url": "https://newsroom.posco.com/kr/%ED%8F%AC%EC%8A%A4%EC%BD%94-%EA%B5%AD%EB%82%B4-%EC%B5%9C%EB%8C%80-%EA%B7%9C%EB%AA%A8-%EC%A0%84%EA%B8%B0%EB%A1%9C-%EC%A4%80%EA%B3%B5%EC%9C%BC%EB%A1%9C-%ED%83%88%ED%83%84%EC%86%8C-%EC%83%9D%EC%82%B0/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-posco-triple-core",
+    "tags": [
+      "posco",
+      "steel",
+      "lithium",
+      "energy",
+      "capital-allocation"
+    ],
+    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
+    "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
+    "url": "https://www.posco-inc.com/hs91a1-homepage/attach/download/f7b74b6b-f45e-4b7b-a7f0-3797fb498137#page=29",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-posco-triple-core",
+    "tags": [
+      "posco",
+      "steel",
+      "lithium",
+      "energy",
+      "capital-allocation"
+    ],
+    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
+    "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
     "title": "포스코아르헨티나 리튬 2공장 상공정 준공과 율촌 정제 계획",
     "url": "https://www.chosun.com/economy/industry-company/2026/10/07/LDOUPGGVNFDTDLTFZHW4N3LLHM/",
     "category": "investing",
@@ -21280,6 +21061,264 @@
         "label": "포스코",
         "ticker": "비상장",
         "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코퓨처엠의 2029년 LFP용 인산철 전구체 자체 생산 계획",
+    "url": "https://www.poscofuturem.com/pr/view.do?num=1049",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-13-2029-lfp",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "lfp",
+      "cathode-materials",
+      "precursors"
+    ],
+    "description": "2026-10-12 디일렉은 포스코퓨처엠이 초기에 LFP용 인산철 전구체를 외부에서 조달하고, 제철소 폐산을 활용한 염화철법을 개발해 2029년 자체 생산을 목표로 한다고 보도했다.",
+    "companies": [
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "포스코퓨처엠의 2029년 LFP용 인산철 전구체 자체 생산 계획",
+    "url": "https://www.poscofuturem.com/pr/view.do?num=1051",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-13-2029-lfp",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "lfp",
+      "cathode-materials",
+      "precursors"
+    ],
+    "description": "2026-10-12 디일렉은 포스코퓨처엠이 초기에 LFP용 인산철 전구체를 외부에서 조달하고, 제철소 폐산을 활용한 염화철법을 개발해 2029년 자체 생산을 목표로 한다고 보도했다.",
+    "companies": [
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "포스코퓨처엠의 2029년 LFP용 인산철 전구체 자체 생산 계획",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=63565",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-13-2029-lfp",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "lfp",
+      "cathode-materials",
+      "precursors"
+    ],
+    "description": "2026-10-12 디일렉은 포스코퓨처엠이 초기에 LFP용 인산철 전구체를 외부에서 조달하고, 제철소 폐산을 활용한 염화철법을 개발해 2029년 자체 생산을 목표로 한다고 보도했다.",
+    "companies": [
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "포스코퓨처엠의 2029년 LFP용 인산철 전구체 자체 생산 계획",
+    "url": "https://samara.kr/disclosure/20261112000009",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-13-2029-lfp",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "lfp",
+      "cathode-materials",
+      "precursors"
+    ],
+    "description": "2026-10-12 디일렉은 포스코퓨처엠이 초기에 LFP용 인산철 전구체를 외부에서 조달하고, 제철소 폐산을 활용한 염화철법을 개발해 2029년 자체 생산을 목표로 한다고 보도했다.",
+    "companies": [
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "포스코퓨처엠의 2029년 LFP용 인산철 전구체 자체 생산 계획",
+    "url": "https://qpx.kr/materials/articles/%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0-%EC%97%BC%ED%99%94%EC%B2%A0%EB%B2%95%EC%9C%BC%EB%A1%9C-fp-%EC%A0%84%EA%B5%AC%EC%B2%B4-%EA%B5%AD%EC%82%B0%ED%99%94-%EC%B6%94%EC%A7%84-28876",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-13-2029-lfp",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "lfp",
+      "cathode-materials",
+      "precursors"
+    ],
+    "description": "2026-10-12 디일렉은 포스코퓨처엠이 초기에 LFP용 인산철 전구체를 외부에서 조달하고, 제철소 폐산을 활용한 염화철법을 개발해 2029년 자체 생산을 목표로 한다고 보도했다.",
+    "companies": [
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "포스코퓨처엠의 2029년 LFP용 인산철 전구체 자체 생산 계획",
+    "url": "https://samara.kr/disclosure/20261006800617",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-13-2029-lfp",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "lfp",
+      "cathode-materials",
+      "precursors"
+    ],
+    "description": "2026-10-12 디일렉은 포스코퓨처엠이 초기에 LFP용 인산철 전구체를 외부에서 조달하고, 제철소 폐산을 활용한 염화철법을 개발해 2029년 자체 생산을 목표로 한다고 보도했다.",
+    "companies": [
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
       }
     ]
   },
@@ -23987,6 +24026,140 @@
   },
   {
     "title": "AI 부품·전력기기 확보 경쟁과 장기공급계약 확대",
+    "url": "https://www.hd-hyundaielectric.com/elect/ko/PR/newsView.jsp?commBoardSeq=6165",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-ai",
+    "tags": [
+      "ai-data-centers",
+      "memory",
+      "mlcc",
+      "power-equipment",
+      "supply-contracts"
+    ],
+    "description": "- 한국경제 노유정·김채연 기자의 2026-10-09 기사다. 2026-10-12 수정본을 확인했다. [한국경제 기사](https://www.hankyung.com/article/2026100929011)",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      },
+      {
+        "id": "lg-innotek",
+        "label": "LG이노텍",
+        "ticker": "011070",
+        "sector": "electronic-components"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      },
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "AI 부품·전력기기 확보 경쟁과 장기공급계약 확대",
+    "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-ai",
+    "tags": [
+      "ai-data-centers",
+      "memory",
+      "mlcc",
+      "power-equipment",
+      "supply-contracts"
+    ],
+    "description": "- 한국경제 노유정·김채연 기자의 2026-10-09 기사다. 2026-10-12 수정본을 확인했다. [한국경제 기사](https://www.hankyung.com/article/2026100929011)",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      },
+      {
+        "id": "lg-innotek",
+        "label": "LG이노텍",
+        "ticker": "011070",
+        "sector": "electronic-components"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      },
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "AI 부품·전력기기 확보 경쟁과 장기공급계약 확대",
     "url": "https://www.hankyung.com/article/2026100929011",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -24007,6 +24180,146 @@
         "label": "HD현대일렉트릭",
         "ticker": "267260",
         "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      },
+      {
+        "id": "lg-innotek",
+        "label": "LG이노텍",
+        "ticker": "011070",
+        "sector": "electronic-components"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      },
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "AI 부품·전력기기 확보 경쟁과 장기공급계약 확대",
+    "url": "https://sem.samsung.com/global/about-us/investor-relations/disclosure/view.do?id=330",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-ai",
+    "tags": [
+      "ai-data-centers",
+      "memory",
+      "mlcc",
+      "power-equipment",
+      "supply-contracts"
+    ],
+    "description": "- 한국경제 노유정·김채연 기자의 2026-10-09 기사다. 2026-10-12 수정본을 확인했다. [한국경제 기사](https://www.hankyung.com/article/2026100929011)",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      },
+      {
+        "id": "lg-innotek",
+        "label": "LG이노텍",
+        "ticker": "011070",
+        "sector": "electronic-components"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      },
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "AI 부품·전력기기 확보 경쟁과 장기공급계약 확대",
+    "url": "https://www.lscns.co.kr/kr/pr/news_view.asp?brd_id=news1&idx=119979&lang_cd=kr&mode=MOD",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-ai",
+    "tags": [
+      "ai-data-centers",
+      "memory",
+      "mlcc",
+      "power-equipment",
+      "supply-contracts"
+    ],
+    "description": "- 한국경제 노유정·김채연 기자의 2026-10-09 기사다. 2026-10-12 수정본을 확인했다. [한국경제 기사](https://www.hankyung.com/article/2026100929011)",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
       },
       {
         "id": "lg-electronics",
@@ -24509,6 +24822,222 @@
         "label": "LS일렉트릭",
         "ticker": "010120",
         "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
+  },
+  {
+    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
+    "url": "https://www.mk.co.kr/news/business/12171311",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-hbf-ai",
+    "tags": [
+      "semiconductors",
+      "ai-inference",
+      "hbf",
+      "nand"
+    ],
+    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
+    "url": "https://news.skhynix.com/en/hbf-at-fms-2026/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-hbf-ai",
+    "tags": [
+      "semiconductors",
+      "ai-inference",
+      "hbf",
+      "nand"
+    ],
+    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
+    "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-03-Sandisk-and-sk-hynix-advance-global-standardization-of-hbf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-hbf-ai",
+    "tags": [
+      "semiconductors",
+      "ai-inference",
+      "hbf",
+      "nand"
+    ],
+    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
+    "url": "https://www.opencompute.org/documents/ocp-hbf-architecture-specification-v0-7-0-final-pdf/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-hbf-ai",
+    "tags": [
+      "semiconductors",
+      "ai-inference",
+      "hbf",
+      "nand"
+    ],
+    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
+    "url": "https://semiconductor.samsung.com/news-events/tech-blog/samsung-presents-its-vision-for-next-generation-ai-infrastructure-with-3d-memory-architecture-at-fms-2026/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-hbf-ai",
+    "tags": [
+      "semiconductors",
+      "ai-inference",
+      "hbf",
+      "nand"
+    ],
+    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
+    "url": "https://semiconductor.samsung.com/news-events/tech-blog/memory-innovation-powering-a-new-ai-infrastructure-cycle-ep2/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-hbf-ai",
+    "tags": [
+      "semiconductors",
+      "ai-inference",
+      "hbf",
+      "nand"
+    ],
+    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
       }
     ]
   },
@@ -25143,67 +25672,6 @@
   },
   {
     "title": "ESS 수주 확대가 국내 LFP 양극재 수요로 확산",
-    "url": "https://www.poscofuturem.com/pr/view.do?num=1051",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-05-ess-lfp",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "lfp",
-      "ess",
-      "cathode-materials"
-    ],
-    "description": "- [시사저널e 기사](https://www.sisajournal-e.com/news/articleView.html?idxno=423467)를 2026-09-05와 2026-09-13 KST에 수집했다. 같은 URL의 두 캡처를 이 페이지에 모았다. 기사 원문에 접속할 수 없어 작성자와 발행일은 확인 필요다. - 최초 캡처는 프론트매터의 raw_path에 연결했다. 9월 13일 재수집본은 0",
-    "companies": [
-      {
-        "id": "fino",
-        "label": "피노",
-        "ticker": "033790",
-        "sector": "이차전지 소재·통신장비"
-      },
-      {
-        "id": "l-and-f",
-        "label": "엘앤에프",
-        "ticker": "066970",
-        "sector": "이차전지 양극활물질 제조"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "posco-future-m",
-        "label": "포스코퓨처엠",
-        "ticker": "003670",
-        "sector": "이차전지 양·음극재 및 내화물 제조"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "ESS 수주 확대가 국내 LFP 양극재 수요로 확산",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103800128",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -25670,6 +26138,192 @@
         "label": "SK하이닉스",
         "ticker": "000660",
         "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
+    "url": "https://www.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-hd",
+    "tags": [
+      "kr-stocks",
+      "hd-hyundai-marine-solution",
+      "marine-services",
+      "mro",
+      "acquisition"
+    ],
+    "description": "- 서울신문 김지예 기자의 2026년 10월 8일 기사다. 골텐스 인수 계약과 회사가 기대하는 엔진 정비·육상 발전 사업 효과를 다룬다. [서울신문 모바일 기사](https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256)",
+    "companies": [
+      {
+        "id": "hd-hyundai-marine-solution",
+        "label": "HD현대마린솔루션",
+        "ticker": "443060",
+        "sector": "marine-services"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
+    "url": "https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-hd",
+    "tags": [
+      "kr-stocks",
+      "hd-hyundai-marine-solution",
+      "marine-services",
+      "mro",
+      "acquisition"
+    ],
+    "description": "- 서울신문 김지예 기자의 2026년 10월 8일 기사다. 골텐스 인수 계약과 회사가 기대하는 엔진 정비·육상 발전 사업 효과를 다룬다. [서울신문 모바일 기사](https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256)",
+    "companies": [
+      {
+        "id": "hd-hyundai-marine-solution",
+        "label": "HD현대마린솔루션",
+        "ticker": "443060",
+        "sector": "marine-services"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000497",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-hd",
+    "tags": [
+      "kr-stocks",
+      "hd-hyundai-marine-solution",
+      "marine-services",
+      "mro",
+      "acquisition"
+    ],
+    "description": "- 서울신문 김지예 기자의 2026년 10월 8일 기사다. 골텐스 인수 계약과 회사가 기대하는 엔진 정비·육상 발전 사업 효과를 다룬다. [서울신문 모바일 기사](https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256)",
+    "companies": [
+      {
+        "id": "hd-hyundai-marine-solution",
+        "label": "HD현대마린솔루션",
+        "ticker": "443060",
+        "sector": "marine-services"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
+    "url": "https://samara.kr/disclosure/20261008000497",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-hd",
+    "tags": [
+      "kr-stocks",
+      "hd-hyundai-marine-solution",
+      "marine-services",
+      "mro",
+      "acquisition"
+    ],
+    "description": "- 서울신문 김지예 기자의 2026년 10월 8일 기사다. 골텐스 인수 계약과 회사가 기대하는 엔진 정비·육상 발전 사업 효과를 다룬다. [서울신문 모바일 기사](https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256)",
+    "companies": [
+      {
+        "id": "hd-hyundai-marine-solution",
+        "label": "HD현대마린솔루션",
+        "ticker": "443060",
+        "sector": "marine-services"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000467",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-hd",
+    "tags": [
+      "kr-stocks",
+      "hd-hyundai-marine-solution",
+      "marine-services",
+      "mro",
+      "acquisition"
+    ],
+    "description": "- 서울신문 김지예 기자의 2026년 10월 8일 기사다. 골텐스 인수 계약과 회사가 기대하는 엔진 정비·육상 발전 사업 효과를 다룬다. [서울신문 모바일 기사](https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256)",
+    "companies": [
+      {
+        "id": "hd-hyundai-marine-solution",
+        "label": "HD현대마린솔루션",
+        "ticker": "443060",
+        "sector": "marine-services"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
+    "url": "https://financialfilings.com/filings/hd-hyundai-marine-solution-co-ltd/interim-quarterly-report/2026/76185559/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-hd",
+    "tags": [
+      "kr-stocks",
+      "hd-hyundai-marine-solution",
+      "marine-services",
+      "mro",
+      "acquisition"
+    ],
+    "description": "- 서울신문 김지예 기자의 2026년 10월 8일 기사다. 골텐스 인수 계약과 회사가 기대하는 엔진 정비·육상 발전 사업 효과를 다룬다. [서울신문 모바일 기사](https://m.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256)",
+    "companies": [
+      {
+        "id": "hd-hyundai-marine-solution",
+        "label": "HD현대마린솔루션",
+        "ticker": "443060",
+        "sector": "marine-services"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
       }
     ]
   },
@@ -26257,39 +26911,6 @@
   {
     "title": "K-GX의 재생에너지 100GW 목표와 에너지 공급망 육성",
     "url": "https://www.electimes.com/news/articleView.html?idxno=374080",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-09-k-gx-100gw",
-    "tags": [
-      "kr-stocks",
-      "k-gx",
-      "renewable-energy",
-      "power-grid",
-      "hvdc",
-      "ess",
-      "smr"
-    ],
-    "description": "- 전기신문 김부미 기자의 2026년 10월 7일 보도다. K-GX 전략 중 재생에너지 보급, 전력시장 개편, 송배전망 보강과 국내 제조 기반 육성을 다뤘다. - 발행일과 작성자는 기사 검색 발췌에서 확인했다. 10월 9일은 수집일이다. 기사 본문 직접 열람이 제한되어 일부 세부 수치는 수집본에 근거한다. [기사 원문](https://www.electimes.com/news/articleVi",
-    "companies": [
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      },
-      {
-        "id": "korea-electric-power-corporation",
-        "label": "한국전력공사",
-        "ticker": "015760",
-        "sector": "전기 판매, 송배전 및 발전"
-      }
-    ]
-  },
-  {
-    "title": "K-GX의 재생에너지 100GW 목표와 에너지 공급망 육성",
-    "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000832",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -29751,6 +30372,12 @@
     "description": "2026-10-11 수집한 본미디어 기사는 가전 이용 기록에 대한 접근권한을 토큰으로 관리하는 LG전자의 미국 특허 출원을 다룬다. 기사 본문에 직접 접근할 수 없어 수집본을 공개특허 사본과 대조했다.",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-electronics",
         "label": "LG전자",
         "ticker": "066570",
@@ -29775,6 +30402,12 @@
     ],
     "description": "2026-10-11 수집한 본미디어 기사는 가전 이용 기록에 대한 접근권한을 토큰으로 관리하는 LG전자의 미국 특허 출원을 다룬다. 기사 본문에 직접 접근할 수 없어 수집본을 공개특허 사본과 대조했다.",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-electronics",
         "label": "LG전자",
@@ -30690,54 +31323,6 @@
         "label": "엘앤에프",
         "ticker": "066970",
         "sector": "이차전지 양극활물질 제조"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "SK온의 LFP 양극재 조달 다변화와 국내 양산 원가",
-    "url": "https://www.poscofuturem.com/pr/view.do?num=1049",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-29-sk-lfp",
-    "tags": [
-      "kr-stocks",
-      "lfp",
-      "ess",
-      "cathode-materials"
-    ],
-    "description": "- 영남일보 이동현 기자의 2026-09-27 기사다. 한국시간 2026-09-29에 수집했으며 기사 원문과 두 공급사의 발표를 대조했다. [영남일보 원문](https://www.yeongnam.com/web/view.php?key=20260927029590246) · [수집 메타데이터](../../01-raw/articles/2026-09-29-sk-lfp.metadata.json)",
-    "companies": [
-      {
-        "id": "l-and-f",
-        "label": "엘앤에프",
-        "ticker": "066970",
-        "sector": "이차전지 양극활물질 제조"
-      },
-      {
-        "id": "posco-future-m",
-        "label": "포스코퓨처엠",
-        "ticker": "003670",
-        "sector": "이차전지 양·음극재 및 내화물 제조"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
       },
       {
         "id": "sk-inc",
