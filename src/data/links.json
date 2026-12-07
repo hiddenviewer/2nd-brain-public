@@ -6791,29 +6791,6 @@
     "captureRepair": {}
   },
   {
-    "title": "포스코, K-GX 참여…수소환원제철과 저탄소 철강 생태계 추진",
-    "url": "https://m.ekn.kr/view.php?key=20261008022213629",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-08",
-    "sourceNote": "2026-10-08-k-gx",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "포스코는 HyREX 기반 철강 탈탄소화를 추진하며, 경제적인 청정에너지 공급과 저탄소 철강의 추가 비용을 인정하는 시장 조성을 정부에 제안했다.",
-    "companies": [
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "포스코그룹, CATL과 2026~2028년 리튬 공급계약 체결",
     "url": "https://www.etoday.co.kr/news/view/2649889",
     "category": "general",
@@ -18715,6 +18692,37 @@
         "id": "posco-holdings",
         "label": "포스코홀딩스",
         "ticker": "005490",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코의 K-GX 참여와 포항 HyREX 실증 계획",
+    "url": "https://m.ekn.kr/view.php?key=20261008022213629",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-k-gx",
+    "tags": [
+      "kr-stocks",
+      "posco",
+      "steel",
+      "hyrex",
+      "k-gx"
+    ],
+    "description": "- 에너지경제신문 전지성 기자의 2026년 10월 8일 보도다. 포스코그룹이 K-GX 전략 행사에서 공개한 포항 HyREX 실증 일정과 청정에너지·저탄소 강재 시장 조성 제안을 다뤘다. 행사 날짜와 발표 내용을 포스코그룹 보도자료에서 대조했다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
         "sector": "steel"
       }
     ]
