@@ -7237,16 +7237,30 @@
     "url": "https://v.daum.net/v/20260909112348129",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-10",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-11-ls",
     "tags": [
-      "inbox",
-      "article"
+      "copper",
+      "power-grid",
+      "power-equipment",
+      "ai-data-center"
     ],
-    "description": "구리 가격 급등, AI 데이터센터발 전력망 수요, 공급 차질이 맞물리며 LS 그룹 전력 인프라 계열사 주가가 동반 상승했다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 서울경제 윤민혁 기자, 2026-09-09. 원문을 대조해 캡처에서 빠진 계열사명을 확인했다. [기사](https://v.daum.net/v/20260909112348129). - 2026-09-11 KST에 수집한 기사 요약과 동명 메타데이터. [[01-raw/articles/2026-09-11-ls.md]].",
+    "companies": [
+      {
+        "id": "ls-corp",
+        "label": "LS(엘에스)",
+        "ticker": "006260",
+        "sector": "지주회사"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      }
+    ]
   },
   {
     "title": "국내 상장 로봇기업 1분기 실적 부진",
