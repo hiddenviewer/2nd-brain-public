@@ -10374,7 +10374,14 @@
       "display-materials"
     ],
     "description": "- 2026-09-11 디일렉 기사. 2026-09-13 수집본과 메타데이터를 바탕으로 요약했으며, 검색에 노출된 원문 일부와 회사 IR을 대조했다. 기사 전문은 직접 열리지 않았다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=62171)",
-    "companies": []
+    "companies": [
+      {
+        "id": "duksan-neolux",
+        "label": "덕산네오룩스",
+        "ticker": "213420",
+        "sector": "OLED 소재·전자부품 제조업"
+      }
+    ]
   },
   {
     "title": "북타입 폴더블폰 확대와 덕산네오룩스의 OLED 소재 수요",
@@ -10391,7 +10398,14 @@
       "display-materials"
     ],
     "description": "- 2026-09-11 디일렉 기사. 2026-09-13 수집본과 메타데이터를 바탕으로 요약했으며, 검색에 노출된 원문 일부와 회사 IR을 대조했다. 기사 전문은 직접 열리지 않았다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=62171)",
-    "companies": []
+    "companies": [
+      {
+        "id": "duksan-neolux",
+        "label": "덕산네오룩스",
+        "ticker": "213420",
+        "sector": "OLED 소재·전자부품 제조업"
+      }
+    ]
   },
   {
     "title": "북타입 폴더블폰 확대와 덕산네오룩스의 OLED 소재 수요",
@@ -10408,7 +10422,14 @@
       "display-materials"
     ],
     "description": "- 2026-09-11 디일렉 기사. 2026-09-13 수집본과 메타데이터를 바탕으로 요약했으며, 검색에 노출된 원문 일부와 회사 IR을 대조했다. 기사 전문은 직접 열리지 않았다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=62171)",
-    "companies": []
+    "companies": [
+      {
+        "id": "duksan-neolux",
+        "label": "덕산네오룩스",
+        "ticker": "213420",
+        "sector": "OLED 소재·전자부품 제조업"
+      }
+    ]
   },
   {
     "title": "삼성·SK AI 데이터센터 투자 기대와 한국판 스타게이트 전망",
