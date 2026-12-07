@@ -6834,6 +6834,57 @@
     ]
   },
   {
+    "title": "엔비디아의 네오클라우드 지원 보도와 조건부 약정·보증",
+    "url": "https://www.chosun.com/economy/tech_it/2026/10/23/QY63DLBT3NF6HI4VKTRSH5YJXQ/",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-25-nvidia-neocloud-support",
+    "tags": [
+      "nvidia",
+      "neocloud",
+      "ai-infrastructure",
+      "credit-guarantee"
+    ],
+    "description": "조선일보는 엔비디아의 네오클라우드 지원에 투자·약정·보증을 포함해 약 227조 원을 집계했다. 2026년 10월 25일 KST 수집본과 검색 요약을 근거로 기사 내용을 정리하고, SEC 공시에서 조건부 약정과 최대 보증 노출액을 확인했다.",
+    "companies": []
+  },
+  {
+    "title": "엔비디아의 네오클라우드 지원 보도와 조건부 약정·보증",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-25-nvidia-neocloud-support",
+    "tags": [
+      "nvidia",
+      "neocloud",
+      "ai-infrastructure",
+      "credit-guarantee"
+    ],
+    "description": "조선일보는 엔비디아의 네오클라우드 지원에 투자·약정·보증을 포함해 약 227조 원을 집계했다. 2026년 10월 25일 KST 수집본과 검색 요약을 근거로 기사 내용을 정리하고, SEC 공시에서 조건부 약정과 최대 보증 노출액을 확인했다.",
+    "companies": []
+  },
+  {
+    "title": "엔비디아의 네오클라우드 지원 보도와 조건부 약정·보증",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-25-nvidia-neocloud-support",
+    "tags": [
+      "nvidia",
+      "neocloud",
+      "ai-infrastructure",
+      "credit-guarantee"
+    ],
+    "description": "조선일보는 엔비디아의 네오클라우드 지원에 투자·약정·보증을 포함해 약 227조 원을 집계했다. 2026년 10월 25일 KST 수집본과 검색 요약을 근거로 기사 내용을 정리하고, SEC 공시에서 조건부 약정과 최대 보증 노출액을 확인했다.",
+    "companies": []
+  },
+  {
     "title": "엔지니어링 리더의 하루는 보이지 않는 조율의 연속",
     "url": "https://news.hada.io/topic?id=32376",
     "category": "general",
@@ -17865,22 +17916,6 @@
         "sector": "environmental-materials-and-semiconductor-emissions-equipment"
       }
     ]
-  },
-  {
-    "title": "엔비디아, 227조원 지원으로 네오클라우드 생태계 강화",
-    "url": "https://www.chosun.com/economy/tech_it/2026/10/23/QY63DLBT3NF6HI4VKTRSH5YJXQ/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-24",
-    "sourceNote": "2026-10-25-227",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "엔비디아가 AI 클라우드 고객사에 대규모 투자와 보증을 제공해 판매 기반을 확대하지만, 자금 회수 불확실성이 우려로 제기된다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "연준의 새로운 금융환경지수 FCI-G, 연준 통화정책과 미국경제에 미치는 영향",
