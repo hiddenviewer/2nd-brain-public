@@ -7546,22 +7546,6 @@
     "companies": []
   },
   {
-    "title": "재생에너지 PF의 핵심은 안정적 매출과 명확한 위험분담",
-    "url": "https://www.mk.co.kr/news/society/12208208",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-11-15",
-    "sourceNote": "2026-11-15-pf",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "재생에너지 계약시장 전환은 수익 예측 가능성을 높이지만, 실제 대출 여부와 조건은 사업 위험의 분담, 계약의 안정성, 담보권의 실효성에 달려 있다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "정부, 국산 전기차 250만원 세제 지원안 예고",
     "url": "https://www.hankyung.com/article/2026112007481",
     "category": "general",
@@ -21914,6 +21898,102 @@
         "label": "자이에스앤디",
         "ticker": "317400",
         "sector": "construction-housing-home-solution"
+      }
+    ]
+  },
+  {
+    "title": "재생에너지 계약시장 전환과 프로젝트금융 심사",
+    "url": "https://www.mk.co.kr/news/society/12208208",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-pf",
+    "tags": [
+      "renewable-energy",
+      "offshore-wind",
+      "project-finance",
+      "power-purchase-agreement"
+    ],
+    "description": "법무법인 지평 김이태·유혜린 변호사가 2026년 11월 14일 매일경제에 기고한 칼럼이다. 파일명에 담긴 11월 15일은 수집일이다. [매일경제 원문](https://www.mk.co.kr/news/society/12208208)",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "재생에너지 계약시장 전환과 프로젝트금융 심사",
+    "url": "https://law.go.kr/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260915&lsId=&lsiSeq=289777&urlMode=lsEfInfoR&viewCls=lsRvsDocInfoR",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-pf",
+    "tags": [
+      "renewable-energy",
+      "offshore-wind",
+      "project-finance",
+      "power-purchase-agreement"
+    ],
+    "description": "법무법인 지평 김이태·유혜린 변호사가 2026년 11월 14일 매일경제에 기고한 칼럼이다. 파일명에 담긴 11월 15일은 수집일이다. [매일경제 원문](https://www.mk.co.kr/news/society/12208208)",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "재생에너지 계약시장 전환과 프로젝트금융 심사",
+    "url": "https://www.mcee.go.kr/home/web/board/read.do?boardId=1890940&boardMasterId=939&menuId=10598",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-pf",
+    "tags": [
+      "renewable-energy",
+      "offshore-wind",
+      "project-finance",
+      "power-purchase-agreement"
+    ],
+    "description": "법무법인 지평 김이태·유혜린 변호사가 2026년 11월 14일 매일경제에 기고한 칼럼이다. 파일명에 담긴 11월 15일은 수집일이다. [매일경제 원문](https://www.mk.co.kr/news/society/12208208)",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "재생에너지 계약시장 전환과 프로젝트금융 심사",
+    "url": "https://www.moleg.go.kr/lawinfo/makingInfo.mo?lawSeq=88734&lawType=TYPE5&mid=a10104010000",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-pf",
+    "tags": [
+      "renewable-energy",
+      "offshore-wind",
+      "project-finance",
+      "power-purchase-agreement"
+    ],
+    "description": "법무법인 지평 김이태·유혜린 변호사가 2026년 11월 14일 매일경제에 기고한 칼럼이다. 파일명에 담긴 11월 15일은 수집일이다. [매일경제 원문](https://www.mk.co.kr/news/society/12208208)",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
       }
     ]
   },
