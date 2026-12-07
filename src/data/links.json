@@ -9037,25 +9037,21 @@
     "captureRepair": {}
   },
   {
-    "title": "빨라진 韓 LFP 양산 판도…삼성SDI·SK온 추격 본격화",
-    "url": "https://v.daum.net/v/20260904171809792",
+    "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
+    "url": "https://www.globenewswire.com/news-release/2026/08/31/3353297/0/en/neovolta-announces-strategic-u-s-battery-cell-supply-and-bess-manufacturing-collaboration-with-sk-on.html",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-04",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-05-lfp-sdi-sk",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess"
     ],
-    "description": "국내 배터리 3사가 북미 ESS용 LFP 배터리 시장에서 양산·수주 경쟁을 본격화하고 있다.",
+    "description": "- 디지털데일리 고성현 기자가 2026-09-04 발행했다. 2026-09-05 KST에 수집한 캡처와 메타데이터를 기사 전재본과 대조했다. [디지털데일리 기사](https://v.daum.net/v/20260904171809792)",
     "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
       {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
@@ -9080,8 +9076,259 @@
         "ticker": "비상장",
         "sector": "batteries"
       }
+    ]
+  },
+  {
+    "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
+    "url": "https://v.daum.net/v/20260904171809792",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-lfp-sdi-sk",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess"
     ],
-    "captureRepair": {}
+    "description": "- 디지털데일리 고성현 기자가 2026-09-04 발행했다. 2026-09-05 KST에 수집한 캡처와 메타데이터를 기사 전재본과 대조했다. [디지털데일리 기사](https://v.daum.net/v/20260904171809792)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
+    "url": "https://www.sec.gov/Archives/edgar/data/1748137/000168316826008619/neovolta_ex9901.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-lfp-sdi-sk",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess"
+    ],
+    "description": "- 디지털데일리 고성현 기자가 2026-09-04 발행했다. 2026-09-05 KST에 수집한 캡처와 메타데이터를 기사 전재본과 대조했다. [디지털데일리 기사](https://v.daum.net/v/20260904171809792)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
+    "url": "https://news.samsungsdi.com/global/press/view?seq=470",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-lfp-sdi-sk",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess"
+    ],
+    "description": "- 디지털데일리 고성현 기자가 2026-09-04 발행했다. 2026-09-05 KST에 수집한 캡처와 메타데이터를 기사 전재본과 대조했다. [디지털데일리 기사](https://v.daum.net/v/20260904171809792)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
+    "url": "https://www.samsungsdi.com/sdi-now/sdi-news/5149.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-lfp-sdi-sk",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess"
+    ],
+    "description": "- 디지털데일리 고성현 기자가 2026-09-04 발행했다. 2026-09-05 KST에 수집한 캡처와 메타데이터를 기사 전재본과 대조했다. [디지털데일리 기사](https://v.daum.net/v/20260904171809792)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
+    "url": "https://www.lgensol.com/en/company/newsroom-detail?seq=8779",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-lfp-sdi-sk",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess"
+    ],
+    "description": "- 디지털데일리 고성현 기자가 2026-09-04 발행했다. 2026-09-05 KST에 수집한 캡처와 메타데이터를 기사 전재본과 대조했다. [디지털데일리 기사](https://v.daum.net/v/20260904171809792)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
+    "url": "https://news.samsungsdi.com/global/press/view?seq=390",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-lfp-sdi-sk",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "lfp",
+      "ess"
+    ],
+    "description": "- 디지털데일리 고성현 기자가 2026-09-04 발행했다. 2026-09-05 KST에 수집한 캡처와 메타데이터를 기사 전재본과 대조했다. [디지털데일리 기사](https://v.daum.net/v/20260904171809792)",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "삼성·SK AI 데이터센터 투자 기대와 한국판 스타게이트 전망",
@@ -13963,67 +14210,6 @@
   {
     "title": "ESS 수주 확대가 국내 LFP 양극재 수요로 확산",
     "url": "https://kind.krx.co.kr/external/dst/irReference/18418/FINO_IR_Book_20260429.pdf#page=13",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-05-ess-lfp",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "lfp",
-      "ess",
-      "cathode-materials"
-    ],
-    "description": "- [시사저널e 기사](https://www.sisajournal-e.com/news/articleView.html?idxno=423467)를 2026-09-05 KST에 수집했다. 원문 접속이 되지 않아 작성자와 발행일은 확인 필요다. 요약은 캡처와 동명 메타데이터를 사용했다.",
-    "companies": [
-      {
-        "id": "fino",
-        "label": "피노",
-        "ticker": "033790",
-        "sector": "이차전지 소재·통신장비"
-      },
-      {
-        "id": "l-and-f",
-        "label": "엘앤에프",
-        "ticker": "066970",
-        "sector": "이차전지 양극활물질 제조"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "posco-future-m",
-        "label": "포스코퓨처엠",
-        "ticker": "003670",
-        "sector": "이차전지 양·음극재 및 내화물 제조"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "ESS 수주 확대가 국내 LFP 양극재 수요로 확산",
-    "url": "https://www.globenewswire.com/news-release/2026/08/31/3353297/0/en/neovolta-announces-strategic-u-s-battery-cell-supply-and-bess-manufacturing-collaboration-with-sk-on.html",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
