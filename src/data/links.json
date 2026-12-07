@@ -7406,29 +7406,6 @@
     "captureRepair": {}
   },
   {
-    "title": "SK이노 E&S, 주차 솔루션 아이파킹 매각 추진",
-    "url": "https://www.hankyung.com/article/2026100817641",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-08",
-    "sourceNote": "2026-10-08-sk-e-s",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "한국경제 기사 제목과 설명에 따르면 SK이노 E&S가 아이파킹 매각을 추진하며, 홍콩계 앵커EP가 인수 후보로 거론된다. 최대 4000억원대 가격이 논의되는 것으로 소개됐다.",
-    "companies": [
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "SpaceX 우주 데이터센터 위성 100만기 승인 주장과 남은 과제",
     "url": "https://m.blog.naver.com/PostView.naver?blogId=ranto28&logNo=224494575952&proxyReferer=https%3A%2F%2Fwww.google.com%2F&trackingCode=external",
     "category": "general",
@@ -27861,6 +27838,36 @@
         "label": "SK온",
         "ticker": "비상장",
         "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션 E&S의 아이파킹 지분 매각 추진",
+    "url": "https://www.hankyung.com/article/2026100817641",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-sk-e-s",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "iparking",
+      "portfolio-rebalancing"
+    ],
+    "description": "한국경제 송은경 기자는 2026년 10월 8일 SK이노베이션 E&S의 아이파킹 지분 44.4% 매각 추진을 보도했다. 지분 100% 기준 논의 가격은 3,000억~4,000억원대였다. SK이노베이션은 10월 29일 보유 지분 전량을 1,530억원에 매각하는 계약을 체결했다. 수집본에는 제목과 설명이 남아 있었으며, 기사 원문에서 지분율과 논의 가격의 기준을 확인했다.",
+    "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
       }
     ]
   },
