@@ -5313,6 +5313,40 @@
     "companies": []
   },
   {
+    "title": "REA의 Hyper 정적 분석 실험과 검증 한계",
+    "url": "https://brunch.co.kr/@ainote/158",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-21-rea-hyper-static-analysis",
+    "tags": [
+      "rea",
+      "static-analysis",
+      "tool-evaluation",
+      "electron"
+    ],
+    "description": "AINOTE가 2026-10-19 브런치스토리에 공개한 실험 기록이다. 오픈소스 Electron 터미널 앱 Hyper 3.4.1 배포 파일의 정적 분석 결과를 공개 소스와 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "REA의 Hyper 정적 분석 실험과 검증 한계",
+    "url": "https://github.com/vercel/hyper/releases/tag/v3.4.1",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-21-rea-hyper-static-analysis",
+    "tags": [
+      "rea",
+      "static-analysis",
+      "tool-evaluation",
+      "electron"
+    ],
+    "description": "AINOTE가 2026-10-19 브런치스토리에 공개한 실험 기록이다. 오픈소스 Electron 터미널 앱 Hyper 3.4.1 배포 파일의 정적 분석 결과를 공개 소스와 대조했다.",
+    "companies": []
+  },
+  {
     "title": "REA·Open WebUI와 AI 활용 경험의 격차",
     "url": "https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/",
     "category": "ai",
@@ -6647,45 +6681,6 @@
     ],
     "description": "- Sam Boughedda가 2026년 10월 1일 Investing.com에서 BofA 리서치 노트를 인용해 보도했다. 기사 본문을 확인했으며 은행 노트의 분석 방법과 시장 범위는 확인이 필요하다. [Investing.com 기사](https://kr.investing.com/news/stock-market-news/article-2113164)",
     "companies": []
-  },
-  {
-    "title": "브런치 글 확인 실패",
-    "url": "https://brunch.co.kr/@ainote/158",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "review",
-    "updated": "2026-10-20",
-    "sourceNote": "2026-10-21-untitled",
-    "tags": [
-      "inbox",
-      "article",
-      "inaccessible"
-    ],
-    "description": "요청한 글에 접근하지 못해 내용을 요약할 수 없습니다.",
-    "companies": [],
-    "captureRepair": {
-      "status": "manual_review",
-      "reason": "network_error",
-      "retry_attempted": true,
-      "retry_method": "curl-alt",
-      "retry_result": "failed",
-      "last_attempt_at": "2026-10-20T17:14:10.981758+00:00",
-      "operator_note": "원문 사전 추출 실패: curl 실패: curl: (47) Maximum (50) redirects followed",
-      "attempts": [
-        {
-          "method": "curl",
-          "ok": false,
-          "reason": "network_error",
-          "detail": "curl: (47) Maximum (50) redirects followed"
-        },
-        {
-          "method": "curl-alt",
-          "ok": false,
-          "reason": "network_error",
-          "detail": "curl: (47) Maximum (50) redirects followed"
-        }
-      ]
-    }
   },
   {
     "title": "솔트포스, 미국 부유식 SMR 인허가 사전 협의 착수…한국 기업 협력 확대 추진",
