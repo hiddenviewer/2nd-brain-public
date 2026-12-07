@@ -7202,22 +7202,6 @@
     "companies": []
   },
   {
-    "title": "“심혈관 망가뜨릴지도”… 건강하려고 우유 대신 넣었던 ‘귀리 음료’",
-    "url": "https://naver.me/5Ol2PlA1",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-11-20",
-    "sourceNote": "2026-11-21-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "라테 등에 우유 대신 건강 목적으로 선택하는 귀리 음료는 제품에 따라 당류·탄수화물 함량이 높고 혈당을 빠르게 올릴 수 있어, 과다 섭취 시 심혈관 건강에 부담을 줄 수 있으므로 영양성분표를 확인해 선택해야 한다는 내용의 기사입니다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "2026년 노트북 사양 선택 가이드: CPU·NPU·RAM 중심 핵심 구매 기준",
     "url": "https://wikidocs.net/blog/@openwiki/26943/",
     "category": "general",
@@ -7264,6 +7248,74 @@
       "feedback"
     ],
     "description": "GeekNews의 darjeeling이 2026년 11월 1일 Gergely Orosz의 글을 요약했다. 원문은 2022년 1월 18일 발행됐으며, 볼트 수집일은 한국 시간으로 2026년 11월 2일이다. [GeekNews 게시물과 댓글](https://news.hada.io/topic?id=36367) · [The Pragmatic Engineer 원문](https://newsletter.",
+    "companies": []
+  },
+  {
+    "title": "귀리 음료의 제품별 당류와 혈당지수 근거",
+    "url": "https://naver.me/5Ol2PlA1",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-oat-drink-sugars-and-glycemic-index",
+    "tags": [
+      "health",
+      "nutrition",
+      "oat-drink",
+      "glycemic-index"
+    ],
+    "description": "- 헬스조선 이아라 기자의 2026-11-20 기사다. 네이버 단축 링크를 통해 수집한 마크다운과 동명 메타데이터에는 제목, 설명, 검색 요약을 바탕으로 만든 수집본이 남아 있다. 발행사 페이지에서 기사 전문을 확인했다. [헬스조선 기사](https://health.chosun.com/site/data/html_dir/2026/11/19/2026111902652.html)",
+    "companies": []
+  },
+  {
+    "title": "귀리 음료의 제품별 당류와 혈당지수 근거",
+    "url": "https://health.chosun.com/site/data/html_dir/2026/11/19/2026111902652.html",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-oat-drink-sugars-and-glycemic-index",
+    "tags": [
+      "health",
+      "nutrition",
+      "oat-drink",
+      "glycemic-index"
+    ],
+    "description": "- 헬스조선 이아라 기자의 2026-11-20 기사다. 네이버 단축 링크를 통해 수집한 마크다운과 동명 메타데이터에는 제목, 설명, 검색 요약을 바탕으로 만든 수집본이 남아 있다. 발행사 페이지에서 기사 전문을 확인했다. [헬스조선 기사](https://health.chosun.com/site/data/html_dir/2026/11/19/2026111902652.html)",
+    "companies": []
+  },
+  {
+    "title": "귀리 음료의 제품별 당류와 혈당지수 근거",
+    "url": "https://www.mdpi.com/2304-8158/12/3/453",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-oat-drink-sugars-and-glycemic-index",
+    "tags": [
+      "health",
+      "nutrition",
+      "oat-drink",
+      "glycemic-index"
+    ],
+    "description": "- 헬스조선 이아라 기자의 2026-11-20 기사다. 네이버 단축 링크를 통해 수집한 마크다운과 동명 메타데이터에는 제목, 설명, 검색 요약을 바탕으로 만든 수집본이 남아 있다. 발행사 페이지에서 기사 전문을 확인했다. [헬스조선 기사](https://health.chosun.com/site/data/html_dir/2026/11/19/2026111902652.html)",
+    "companies": []
+  },
+  {
+    "title": "귀리 음료의 제품별 당류와 혈당지수 근거",
+    "url": "https://doi.org/10.1007/s11130-016-0583-0",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-oat-drink-sugars-and-glycemic-index",
+    "tags": [
+      "health",
+      "nutrition",
+      "oat-drink",
+      "glycemic-index"
+    ],
+    "description": "- 헬스조선 이아라 기자의 2026-11-20 기사다. 네이버 단축 링크를 통해 수집한 마크다운과 동명 메타데이터에는 제목, 설명, 검색 요약을 바탕으로 만든 수집본이 남아 있다. 발행사 페이지에서 기사 전문을 확인했다. [헬스조선 기사](https://health.chosun.com/site/data/html_dir/2026/11/19/2026111902652.html)",
     "companies": []
   },
   {
