@@ -57963,14 +57963,15 @@
     "label": "포스코퓨처엠",
     "ticker": "003670",
     "sector": "이차전지 양·음극재 및 내화물 제조",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "high",
     "dartCorpCode": "00155276",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=003670",
     "sources": [
       "2026-09-05-ess-lfp",
       "2026-09-23-sk-1-lfp",
-      "2026-09-29-sk-lfp"
+      "2026-09-29-sk-lfp",
+      "2026-10-13-2029-lfp"
     ],
     "aliases": [
       "posco-future-m",
@@ -66458,7 +66459,7 @@
     "label": "삼성SDI",
     "ticker": "006400",
     "sector": "batteries",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "medium",
     "dartCorpCode": "00126362",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=006400",
@@ -66482,7 +66483,8 @@
       "2026-09-23-ess-3",
       "2026-09-30-ess-k-3",
       "2026-09-30-sdi",
-      "2026-10-08-sdi-2027"
+      "2026-10-08-sdi-2027",
+      "2026-10-13-2029-lfp"
     ],
     "aliases": [
       "samsung-sdi",
