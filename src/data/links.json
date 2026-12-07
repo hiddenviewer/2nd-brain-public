@@ -894,18 +894,19 @@
     "companies": []
   },
   {
-    "title": "에이전트 메모리 설계 - 무엇을 기억하고, 잘못된 기억은 어떻게 고칠까 | GeekNews",
+    "title": "에이전트 메모리의 세션 간 검증과 위키 검색",
     "url": "https://news.hada.io/topic?id=36775",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-08",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-08-geeknews",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "memory",
+      "knowledge-base"
     ],
-    "description": "Anthropic이 Claude를 활용해 AI 에이전트가 다음 세션을 위해 무엇을 기억하고, 누적된 기억을 어떻게 정리 및 교정할지 실험한 내용을 다룬 GeekNews 아티클입니다.",
+    "description": "neo가 2026-11-08에 올린 GeekNews 소개 글이다. 수집본의 짧은 소개를 게시물 본문과 Lance Martin이 2026-11-06에 공개한 Anthropic의 자체 실험 보고로 보완했다.",
     "companies": [
       {
         "id": "anthropic",
@@ -913,8 +914,30 @@
         "ticker": "ANT",
         "sector": "생성형 AI 모델 및 서비스"
       }
+    ]
+  },
+  {
+    "title": "에이전트 메모리의 세션 간 검증과 위키 검색",
+    "url": "https://www.anthropic.com/research/components-of-agent-memory",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-geeknews",
+    "tags": [
+      "ai-agents",
+      "memory",
+      "knowledge-base"
     ],
-    "captureRepair": {}
+    "description": "neo가 2026-11-08에 올린 GeekNews 소개 글이다. 수집본의 짧은 소개를 게시물 본문과 Lance Martin이 2026-11-06에 공개한 Anthropic의 자체 실험 보고로 보완했다.",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "에이전트 설계 용어 정리 — 워크플로우·하네스·Context/Memory·MCP/A2A",
