@@ -21925,20 +21925,28 @@
     ]
   },
   {
-    "title": "BOE, 디스플레이 기반으로 IoT·센싱·의료 사업 확장",
+    "title": "BOE의 디스플레이 기반 IoT 다각화와 매출 구성",
     "url": "https://www.newspim.com/news/view/20261008001092",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-09",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-10-09-boe-iot",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "display",
+      "boe",
+      "iot"
     ],
-    "description": "BOE는 ‘1+4+N+생태계’ 전략으로 디스플레이 기술을 다양한 IoT 사업에 연결하고 있다. 다만 2026년 상반기 매출의 79.27%가 디스플레이에서 발생해 기존 사업 의존도는 여전히 높다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "뉴스핌 배상희 기자가 BOE의 디스플레이 기반 IoT 다각화와 사업별 매출 구성을 다뤘다. 중국 공급망 연재 2편으로, GAM에 2026년 10월 8일 먼저 출고됐고 10월 9일 공개됐다.",
+    "companies": [
+      {
+        "id": "boe-technology-group",
+        "label": "BOE(징둥팡)",
+        "ticker": "000725",
+        "sector": "디스플레이 패널 및 IoT 솔루션"
+      }
+    ]
   },
   {
     "title": "DB증권, 2027년 수출 호조로 달러-원 1,250원 가능성 전망",
