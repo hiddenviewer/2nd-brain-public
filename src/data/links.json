@@ -8777,6 +8777,12 @@
         "label": "삼성전자",
         "ticker": "005930",
         "sector": "semiconductors"
+      },
+      {
+        "id": "yuanta-securities-korea",
+        "label": "유안타증권",
+        "ticker": "003470",
+        "sector": "증권 중개업"
       }
     ],
     "captureRepair": {}
@@ -10470,6 +10476,12 @@
         "label": "Goldman Sachs",
         "ticker": "GS",
         "sector": "global investment banking"
+      },
+      {
+        "id": "yuanta-securities-korea",
+        "label": "유안타증권",
+        "ticker": "003470",
+        "sector": "증권 중개업"
       }
     ]
   },
@@ -10500,6 +10512,12 @@
         "label": "Goldman Sachs",
         "ticker": "GS",
         "sector": "global investment banking"
+      },
+      {
+        "id": "yuanta-securities-korea",
+        "label": "유안타증권",
+        "ticker": "003470",
+        "sector": "증권 중개업"
       }
     ]
   },
@@ -10530,6 +10548,12 @@
         "label": "Goldman Sachs",
         "ticker": "GS",
         "sector": "global investment banking"
+      },
+      {
+        "id": "yuanta-securities-korea",
+        "label": "유안타증권",
+        "ticker": "003470",
+        "sector": "증권 중개업"
       }
     ]
   },
@@ -10560,6 +10584,12 @@
         "label": "Goldman Sachs",
         "ticker": "GS",
         "sector": "global investment banking"
+      },
+      {
+        "id": "yuanta-securities-korea",
+        "label": "유안타증권",
+        "ticker": "003470",
+        "sector": "증권 중개업"
       }
     ]
   },
@@ -10590,6 +10620,12 @@
         "label": "Goldman Sachs",
         "ticker": "GS",
         "sector": "global investment banking"
+      },
+      {
+        "id": "yuanta-securities-korea",
+        "label": "유안타증권",
+        "ticker": "003470",
+        "sector": "증권 중개업"
       }
     ]
   },
@@ -10620,6 +10656,12 @@
         "label": "Goldman Sachs",
         "ticker": "GS",
         "sector": "global investment banking"
+      },
+      {
+        "id": "yuanta-securities-korea",
+        "label": "유안타증권",
+        "ticker": "003470",
+        "sector": "증권 중개업"
       }
     ]
   },
