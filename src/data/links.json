@@ -1,21 +1,5 @@
 [
   {
-    "title": "‘AI스러운’ 웹디자인을 줄이는 Muzli MCP",
-    "url": "https://theladylearner.com/5065/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-20",
-    "sourceNote": "2026-11-21-ai-muzli-mcp",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Muzli MCP는 AI가 디자인 제작 전에 실제 웹사이트 레퍼런스를 검색·분석하도록 연결해, 획일적인 디자인 패턴을 줄이는 도구다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "2026년 7월 오픈소스 AI 현황",
     "url": "https://news.hada.io/topic?id=31538",
     "category": "ai",
@@ -5398,6 +5382,40 @@
       "research-automation"
     ],
     "description": "MIT 테크놀로지 리뷰 코리아 2026년 9·10월호의 공개 특집 소개다. AI 연구개발에 코드 자기 수정, 경험 기반 학습, 시스템 설계·최적화를 적용하는 연구를 소개한다.",
+    "companies": []
+  },
+  {
+    "title": "Muzli MCP의 웹디자인 레퍼런스 탐색과 게시 권한",
+    "url": "https://theladylearner.com/5065/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-ai-muzli-mcp",
+    "tags": [
+      "mcp",
+      "muzli",
+      "web-design",
+      "design-research"
+    ],
+    "description": "레이디러너가 2026-11-18에 발행한 기사로, Muzli MCP가 웹디자인 레퍼런스를 탐색해 랜딩 페이지에 적용한 Overdue 사례를 소개한다. 파일명의 2026-11-21은 한국 시간 기준 수집일이다.",
+    "companies": []
+  },
+  {
+    "title": "Muzli MCP의 웹디자인 레퍼런스 탐색과 게시 권한",
+    "url": "https://muz.li/mcp/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-ai-muzli-mcp",
+    "tags": [
+      "mcp",
+      "muzli",
+      "web-design",
+      "design-research"
+    ],
+    "description": "레이디러너가 2026-11-18에 발행한 기사로, Muzli MCP가 웹디자인 레퍼런스를 탐색해 랜딩 페이지에 적용한 Overdue 사례를 소개한다. 파일명의 2026-11-21은 한국 시간 기준 수집일이다.",
     "companies": []
   },
   {
