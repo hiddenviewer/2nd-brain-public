@@ -525,16 +525,17 @@
     "url": "https://news.hada.io/topic?id=34974",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-08",
-    "sourceNote": "2026-10-08-untitled",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-software-developers-are-not-okay",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "coding-agents",
+      "developer-experience",
+      "human-review"
     ],
-    "description": "AI 도입으로 인해 코딩의 즐거움과 몰입감이 사라지고, 불완전한 AI 산출물을 수습하며 인력 감축 압박을 받는 소프트웨어 개발자들의 소외감과 정체성 위기를 다룹니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "GeekNews가 2026년 10월 8일 소개한 Baldur Bjarnason의 에세이다. 저자는 AI에 구현을 위임한 뒤 개발자가 맡게 되는 오류 수습과 품질 유지 부담을 논한다.",
+    "companies": []
   },
   {
     "title": "소프트웨어 엔지니어링은 어떻게 달라지고 있나: 두 시대의 이야기 | GeekNews",
