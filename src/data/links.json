@@ -1450,16 +1450,51 @@
     "url": "https://news.hada.io/topic?id=33547",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-13",
-    "sourceNote": "2026-09-13-untitled",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-slopcodebench",
     "tags": [
-      "inbox",
-      "article"
+      "coding-agents",
+      "code-review",
+      "maintainability",
+      "evaluation"
     ],
-    "description": "AI 코딩 에이전트가 단위 테스트를 통과하더라도 중복, 불필요한 추상화, 설계 결함 등 '코드 조잡함(slop)'을 양산하는 문제를 짚고, 이를 정량적으로 측정하기 위한 벤치마크인 SlopCodeBench(장황성 및 침식도 지표)와 반복 개발 환경에서의 아키텍처 부채 누적 문제를 설명합니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "2026-09-10 Earendil 글을 소개한 GeekNews 수집본이다. 지표의 정의와 평가 범위는 2026-05-07 개정된 SlopCodeBench 논문 v2와 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "코딩이 해결됐다면, 코드의 조잡함은 어떻게 측정할까?",
+    "url": "https://earendil.com/posts/measuring-code-sloppiness/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-slopcodebench",
+    "tags": [
+      "coding-agents",
+      "code-review",
+      "maintainability",
+      "evaluation"
+    ],
+    "description": "2026-09-10 Earendil 글을 소개한 GeekNews 수집본이다. 지표의 정의와 평가 범위는 2026-05-07 개정된 SlopCodeBench 논문 v2와 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "코딩이 해결됐다면, 코드의 조잡함은 어떻게 측정할까?",
+    "url": "https://arxiv.org/html/2603.24755v2",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-slopcodebench",
+    "tags": [
+      "coding-agents",
+      "code-review",
+      "maintainability",
+      "evaluation"
+    ],
+    "description": "2026-09-10 Earendil 글을 소개한 GeekNews 수집본이다. 지표의 정의와 평가 범위는 2026-05-07 개정된 SlopCodeBench 논문 v2와 대조했다.",
+    "companies": []
   },
   {
     "title": "클로드 코덱스 스킬 가이드북",
