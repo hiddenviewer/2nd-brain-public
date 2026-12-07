@@ -267,70 +267,6 @@
     "companies": []
   },
   {
-    "title": "Namespace의 MacBook 랙 운영과 macOS VM 이미지 배포",
-    "url": "https://news.hada.io/topic?id=36543",
-    "category": "apple",
-    "categoryLabel": "Apple",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-05-mac-macbook-macos-vm",
-    "tags": [
-      "macos",
-      "ios",
-      "ci",
-      "virtualization"
-    ],
-    "description": "- 수집 대상은 neo가 2026-11-04에 게시한 [GeekNews 요약](https://news.hada.io/topic?id=36543)이다. - Kirill Nikolaev가 2026-11-03에 발표한 Namespace의 [Mac at any scale](https://namespace.so/blog/mac-at-any-scale)과 대조했다.",
-    "companies": []
-  },
-  {
-    "title": "Namespace의 MacBook 랙 운영과 macOS VM 이미지 배포",
-    "url": "https://namespace.so/blog/mac-at-any-scale",
-    "category": "apple",
-    "categoryLabel": "Apple",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-05-mac-macbook-macos-vm",
-    "tags": [
-      "macos",
-      "ios",
-      "ci",
-      "virtualization"
-    ],
-    "description": "- 수집 대상은 neo가 2026-11-04에 게시한 [GeekNews 요약](https://news.hada.io/topic?id=36543)이다. - Kirill Nikolaev가 2026-11-03에 발표한 Namespace의 [Mac at any scale](https://namespace.so/blog/mac-at-any-scale)과 대조했다.",
-    "companies": []
-  },
-  {
-    "title": "네이버클라우드의 2028년 AI 팩토리 200MW 공급 목표와 운영 전략",
-    "url": "https://zdnet.co.kr/view/?no=20261105104305",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-05-2028-200mw-ai",
-    "tags": [
-      "kr-stocks",
-      "naver-cloud",
-      "ai-infrastructure",
-      "data-center"
-    ],
-    "description": "- 2026년 11월 5일 ZDNet korea 한정호 기자의 김병준 네이버클라우드 이사 인터뷰다. 기사 전문을 수집본 및 네이버의 10월 27일 인프라 확보 계약 발표와 대조했다. [인터뷰 원문](https://zdnet.co.kr/view/?no=20261105104305) · [네이버 계약 발표](https://navercorp.com/media/pressReleasesDetail?se",
-    "companies": [
-      {
-        "id": "naver-cloud",
-        "label": "네이버클라우드",
-        "ticker": "",
-        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
-      },
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ]
-  },
-  {
     "title": "라이너 Pencil의 디자인 하네스와 기획·디자인·리뷰 분리",
     "url": "https://liner.com/ko/blog/liner-pencil-design-harness",
     "category": "ai",
@@ -6719,6 +6655,40 @@
     "companies": []
   },
   {
+    "title": "Namespace의 MacBook 랙 운영과 macOS VM 이미지 배포",
+    "url": "https://news.hada.io/topic?id=36543",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-mac-macbook-macos-vm",
+    "tags": [
+      "macos",
+      "ios",
+      "ci",
+      "virtualization"
+    ],
+    "description": "- 수집 대상은 neo가 2026-11-04에 게시한 [GeekNews 요약](https://news.hada.io/topic?id=36543)이다. - Kirill Nikolaev가 2026-11-03에 발표한 Namespace의 [Mac at any scale](https://namespace.so/blog/mac-at-any-scale)과 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "Namespace의 MacBook 랙 운영과 macOS VM 이미지 배포",
+    "url": "https://namespace.so/blog/mac-at-any-scale",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-mac-macbook-macos-vm",
+    "tags": [
+      "macos",
+      "ios",
+      "ci",
+      "virtualization"
+    ],
+    "description": "- 수집 대상은 neo가 2026-11-04에 게시한 [GeekNews 요약](https://news.hada.io/topic?id=36543)이다. - Kirill Nikolaev가 2026-11-03에 발표한 Namespace의 [Mac at any scale](https://namespace.so/blog/mac-at-any-scale)과 대조했다.",
+    "companies": []
+  },
+  {
     "title": "'FMM 탈피' 경쟁 불붙는 OLED…삼성D·LGD·비전옥스 각축전",
     "url": "https://www.hankooki.com/news/articleView.html?idxno=347819",
     "category": "general",
@@ -6893,29 +6863,6 @@
     "captureRepair": {}
   },
   {
-    "title": "넷마블, 나 혼자만 레벨업 콘솔 출시로 서구 시장 확대",
-    "url": "https://www.econovill.com/news/articleView.html?idxno=755985",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-11-04",
-    "sourceNote": "2026-11-05-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "넷마블이 나 혼자만 레벨업:어라이즈 오버드라이브를 PS5와 Xbox Series X|S로 출시했다. PC 버전의 서구권 판매 순위와 IP 인지도를 바탕으로 콘솔 이용자층 확대를 추진한다.",
-    "companies": [
-      {
-        "id": "netmarble",
-        "label": "넷마블",
-        "ticker": "251270",
-        "sector": "games"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "모건스탠리의 미국 AI 데이터센터 전력 부족 전망",
     "url": "https://v.daum.net/v/ZlSFoztWIf",
     "category": "general",
@@ -7030,6 +6977,75 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "수면 시간의 규칙성과 심혈관질환 위험의 연관성",
+    "url": "https://naver.me/5kPc1QXw",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-04-sleep-regularity-cardiovascular-risk",
+    "tags": [
+      "health",
+      "sleep",
+      "cardiovascular-health"
+    ],
+    "description": "- 지디넷코리아 기사로 색인된 수면 규칙성 보도다. 2026-11-04 캡처에는 제목과 일부 설명만 남아 있고, 네이버 단축 링크의 기사 전문 및 정확한 발행 시각은 확인하지 못했다. [캡처한 기사 링크](https://naver.me/5kPc1QXw) - 미국심장협회가 2026-11-02에 학술대회 초록 MDP2618을 소개했다. 대상자 수와 연구 결과를 같은 연구팀의 저널 논문과 대조했다",
+    "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "수면 시간의 규칙성과 심혈관질환 위험의 연관성",
+    "url": "https://newsroom.heart.org/news/is-a-consistent-sleep-schedule-important-to-heart-health",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-04-sleep-regularity-cardiovascular-risk",
+    "tags": [
+      "health",
+      "sleep",
+      "cardiovascular-health"
+    ],
+    "description": "- 지디넷코리아 기사로 색인된 수면 규칙성 보도다. 2026-11-04 캡처에는 제목과 일부 설명만 남아 있고, 네이버 단축 링크의 기사 전문 및 정확한 발행 시각은 확인하지 못했다. [캡처한 기사 링크](https://naver.me/5kPc1QXw) - 미국심장협회가 2026-11-02에 학술대회 초록 MDP2618을 소개했다. 대상자 수와 연구 결과를 같은 연구팀의 저널 논문과 대조했다",
+    "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "수면 시간의 규칙성과 심혈관질환 위험의 연관성",
+    "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCOUTCOMES.126.014445#page=2",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-04-sleep-regularity-cardiovascular-risk",
+    "tags": [
+      "health",
+      "sleep",
+      "cardiovascular-health"
+    ],
+    "description": "- 지디넷코리아 기사로 색인된 수면 규칙성 보도다. 2026-11-04 캡처에는 제목과 일부 설명만 남아 있고, 네이버 단축 링크의 기사 전문 및 정확한 발행 시각은 확인하지 못했다. [캡처한 기사 링크](https://naver.me/5kPc1QXw) - 미국심장협회가 2026-11-02에 학술대회 초록 MDP2618을 소개했다. 대상자 수와 연구 결과를 같은 연구팀의 저널 논문과 대조했다",
+    "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
   },
   {
     "title": "시스템 설계 면접의 5단계와 스트리밍·예약·메시징 사례",
@@ -7378,54 +7394,6 @@
       "사망률"
     ],
     "description": "김현정의 고수다 채널이 서울의대 정세희 교수를 초대해 달리기를 다룬 인터뷰다. YouTube oEmbed에서 채널명과 영상 제목을 확인했다. 게시일은 채널 집계 페이지에 표기된 2026년 9월 1일이다. [YouTube 영상](https://www.youtube.com/watch?v=NXvWMePx_HI), [채널 영상 목록](https://dhesy.com/creators/UCn4rmpFq",
-    "companies": []
-  },
-  {
-    "title": "수면 시간의 규칙성과 심혈관질환 위험의 연관성",
-    "url": "https://naver.me/5kPc1QXw",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-04-sleep-regularity-cardiovascular-risk",
-    "tags": [
-      "health",
-      "sleep",
-      "cardiovascular-health"
-    ],
-    "description": "- 지디넷코리아 기사로 색인된 수면 규칙성 보도다. 2026-11-04 캡처에는 제목과 일부 설명만 남아 있고, 네이버 단축 링크의 기사 전문 및 정확한 발행 시각은 확인하지 못했다. [캡처한 기사 링크](https://naver.me/5kPc1QXw) - 미국심장협회가 2026-11-02에 학술대회 초록 MDP2618을 소개했다. 대상자 수와 연구 결과를 같은 연구팀의 저널 논문과 대조했다",
-    "companies": []
-  },
-  {
-    "title": "수면 시간의 규칙성과 심혈관질환 위험의 연관성",
-    "url": "https://newsroom.heart.org/news/is-a-consistent-sleep-schedule-important-to-heart-health",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-04-sleep-regularity-cardiovascular-risk",
-    "tags": [
-      "health",
-      "sleep",
-      "cardiovascular-health"
-    ],
-    "description": "- 지디넷코리아 기사로 색인된 수면 규칙성 보도다. 2026-11-04 캡처에는 제목과 일부 설명만 남아 있고, 네이버 단축 링크의 기사 전문 및 정확한 발행 시각은 확인하지 못했다. [캡처한 기사 링크](https://naver.me/5kPc1QXw) - 미국심장협회가 2026-11-02에 학술대회 초록 MDP2618을 소개했다. 대상자 수와 연구 결과를 같은 연구팀의 저널 논문과 대조했다",
-    "companies": []
-  },
-  {
-    "title": "수면 시간의 규칙성과 심혈관질환 위험의 연관성",
-    "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCOUTCOMES.126.014445#page=2",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-04-sleep-regularity-cardiovascular-risk",
-    "tags": [
-      "health",
-      "sleep",
-      "cardiovascular-health"
-    ],
-    "description": "- 지디넷코리아 기사로 색인된 수면 규칙성 보도다. 2026-11-04 캡처에는 제목과 일부 설명만 남아 있고, 네이버 단축 링크의 기사 전문 및 정확한 발행 시각은 확인하지 못했다. [캡처한 기사 링크](https://naver.me/5kPc1QXw) - 미국심장협회가 2026-11-02에 학술대회 초록 MDP2618을 소개했다. 대상자 수와 연구 결과를 같은 연구팀의 저널 논문과 대조했다",
     "companies": []
   },
   {
@@ -10958,6 +10926,12 @@
     "description": "파이낸셜리뷰 기사 요약 메모다. 팀네이버가 NTT동일본, 미쓰이부동산과 함께 도쿄역 연결 복합빌딩 도쿄 미드타운 야에스에 네이버 사옥 1784에서 검증한 스마트빌딩·로봇 운영 기술을 적용한다는 내용을 다룬다.",
     "companies": [
       {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
+      {
         "id": "naver",
         "label": "네이버",
         "ticker": "035420",
@@ -10982,6 +10956,12 @@
     ],
     "description": "네이버클라우드가 2026년 6월 1일자로 국방 AX 전담 조직을 신설해 한국형 국방 AI 플랫폼 사업화를 추진한다는 기사 요약 메모다. 같은 URL의 기존 수집 실패 메모인 [[2026-05-31-naver-news-011-0004626231-inaccessible|네이버뉴스 기사 접근 불가 메모]]를 보완하는 후속 source다.",
     "companies": [
+      {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
       {
         "id": "naver",
         "label": "네이버",
@@ -11281,6 +11261,12 @@
     "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
     "companies": [
       {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
+      {
         "id": "naver",
         "label": "네이버",
         "ticker": "035420",
@@ -11304,6 +11290,12 @@
     ],
     "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
     "companies": [
+      {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
       {
         "id": "naver",
         "label": "네이버",
@@ -11329,40 +11321,16 @@
     "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
     "companies": [
       {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ]
-  },
-  {
-    "title": "네이버·브룩필드 1GW급 AI 팩토리 후속 논의와 200MW 조달 구조",
-    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034795",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-06-1gw-ai",
-    "tags": [
-      "kr-stocks",
-      "naver",
-      "ai-infrastructure",
-      "data-center"
-    ],
-    "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      },
-      {
         "id": "naver-cloud",
         "label": "네이버클라우드",
         "ticker": "",
         "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
       }
     ]
   },
@@ -11382,6 +11350,12 @@
     ],
     "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
     "companies": [
+      {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
       {
         "id": "naver",
         "label": "네이버",
@@ -11407,6 +11381,12 @@
     "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
     "companies": [
       {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
+      {
         "id": "naver",
         "label": "네이버",
         "ticker": "035420",
@@ -11430,6 +11410,12 @@
     ],
     "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
     "companies": [
+      {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
       {
         "id": "naver",
         "label": "네이버",
@@ -11455,6 +11441,12 @@
     "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
     "companies": [
       {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
+      {
         "id": "naver",
         "label": "네이버",
         "ticker": "035420",
@@ -11478,6 +11470,12 @@
     ],
     "description": "- 2026-09-06 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 기사 전문 접근이 제한되어 회동과 투자 계획은 네이버 및 파트너 공동 발표에서 대조했다. [수집 기사](https://n.news.naver.com/mnews/article/293/0000090050), [네이버 9월 4일 발표](https://navercorp.com/media/pressReleasesDeta",
     "companies": [
+      {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
       {
         "id": "naver",
         "label": "네이버",
@@ -11646,6 +11644,12 @@
         "sector": "telecom"
       },
       {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
+      {
         "id": "naver",
         "label": "네이버",
         "ticker": "035420",
@@ -11687,6 +11691,12 @@
         "label": "LG유플러스",
         "ticker": "032640",
         "sector": "telecom"
+      },
+      {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
       },
       {
         "id": "naver",
@@ -11732,6 +11742,12 @@
         "sector": "telecom"
       },
       {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
+      {
         "id": "naver",
         "label": "네이버",
         "ticker": "035420",
@@ -11773,6 +11789,72 @@
         "label": "LG유플러스",
         "ticker": "032640",
         "sector": "telecom"
+      },
+      {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버클라우드의 2028년 AI 팩토리 200MW 공급 목표와 운영 전략",
+    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034795",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-2028-200mw-ai",
+    "tags": [
+      "kr-stocks",
+      "naver-cloud",
+      "ai-infrastructure",
+      "data-center"
+    ],
+    "description": "- 2026년 11월 5일 ZDNet korea 한정호 기자의 김병준 네이버클라우드 이사 인터뷰다. 기사 전문을 수집본 및 네이버의 10월 27일 인프라 확보 계약 발표와 대조했다. [인터뷰 원문](https://zdnet.co.kr/view/?no=20261105104305) · [네이버 계약 발표](https://navercorp.com/media/pressReleasesDetail?se",
+    "companies": [
+      {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버클라우드의 2028년 AI 팩토리 200MW 공급 목표와 운영 전략",
+    "url": "https://zdnet.co.kr/view/?no=20261105104305",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-2028-200mw-ai",
+    "tags": [
+      "kr-stocks",
+      "naver-cloud",
+      "ai-infrastructure",
+      "data-center"
+    ],
+    "description": "- 2026년 11월 5일 ZDNet korea 한정호 기자의 김병준 네이버클라우드 이사 인터뷰다. 기사 전문을 수집본 및 네이버의 10월 27일 인프라 확보 계약 발표와 대조했다. [인터뷰 원문](https://zdnet.co.kr/view/?no=20261105104305) · [네이버 계약 발표](https://navercorp.com/media/pressReleasesDetail?se",
+    "companies": [
+      {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
       },
       {
         "id": "naver",
@@ -12107,6 +12189,54 @@
       "game-licensing"
     ],
     "description": "- 디지털데일리 이학범 기자의 2026년 8월 31일 기사. 한국 시간 9월 2일에 수집했다. 수집본은 기사 제목과 요약을 담고 있으며, 기사 전문은 다음 전재본에서 확인했다. [수집 링크](https://naver.me/GlR0g2jH) · [디지털데일리 기사 전문](https://v.daum.net/v/20260831213128023)",
+    "companies": [
+      {
+        "id": "netmarble",
+        "label": "넷마블",
+        "ticker": "251270",
+        "sector": "games"
+      }
+    ]
+  },
+  {
+    "title": "넷마블의 나 혼자만 레벨업 어라이즈 오버드라이브 콘솔 출시",
+    "url": "https://www.econovill.com/news/articleView.html?idxno=755985",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-netmarble-solo-leveling-overdrive-console",
+    "tags": [
+      "kr-stocks",
+      "netmarble",
+      "gaming",
+      "console"
+    ],
+    "description": "- 이코노믹리뷰 기사 요약을 2026년 11월 5일 한국 시간에 수집했다. 기사 전문과 발행일은 확인하지 못했으며, 출시일과 주요 내용은 넷마블 공식 발표와 대조했다. [이코노믹리뷰 수집 링크](https://www.econovill.com/news/articleView.html?idxno=755985) · [넷마블 공식 발표](https://ch.netmarble.com/Newsroom/D",
+    "companies": [
+      {
+        "id": "netmarble",
+        "label": "넷마블",
+        "ticker": "251270",
+        "sector": "games"
+      }
+    ]
+  },
+  {
+    "title": "넷마블의 나 혼자만 레벨업 어라이즈 오버드라이브 콘솔 출시",
+    "url": "https://ch.netmarble.com/Newsroom/Detail?bbs_code=1013&post_seq=7102",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-netmarble-solo-leveling-overdrive-console",
+    "tags": [
+      "kr-stocks",
+      "netmarble",
+      "gaming",
+      "console"
+    ],
+    "description": "- 이코노믹리뷰 기사 요약을 2026년 11월 5일 한국 시간에 수집했다. 기사 전문과 발행일은 확인하지 못했으며, 출시일과 주요 내용은 넷마블 공식 발표와 대조했다. [이코노믹리뷰 수집 링크](https://www.econovill.com/news/articleView.html?idxno=755985) · [넷마블 공식 발표](https://ch.netmarble.com/Newsroom/D",
     "companies": [
       {
         "id": "netmarble",
@@ -16809,6 +16939,12 @@
     "description": "전자신문 기사 요약 메모다. 과기정통부와 NIPA의 2026년 AI 컴퓨팅자원 활용 기반 강화사업에서 삼성SDS, 네이버클라우드, 엘리스그룹이 우선협상대상자로 선정됐다는 내용을 다룬다.",
     "companies": [
       {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
+      {
         "id": "naver",
         "label": "네이버",
         "ticker": "035420",
@@ -20399,6 +20535,12 @@
     "description": "파이낸셜뉴스 보도 요약 메모다. Jensen Huang NVIDIA CEO가 2026년 6월 5일 이해진 네이버 의장과 회동하고 6월 8일 네이버 제2사옥 1784를 방문할 가능성이 있다는 보도를 바탕으로, 네이버와 NVIDIA의 Sovereign AI, Physical AI, 국방 AI 협력 확대 기대를 다룬다.",
     "companies": [
       {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
+      {
         "id": "naver",
         "label": "네이버",
         "ticker": "035420",
@@ -23918,6 +24060,49 @@
   },
   {
     "title": "포스코홀딩스 3분기 콘퍼런스콜의 열연 가격 협상과 리튬 수익성",
+    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526480734/d166728dex991.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-posco-holdings-steel-pricing-and-lithium",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "steel",
+      "lithium",
+      "earnings-call"
+    ],
+    "description": "- 철강금속신문 윤철주 기자가 2026년 11월 2일 포스코홀딩스 3분기 콘퍼런스콜 질의응답을 정리했다. [철강금속신문 원문](https://www.snmnews.com/news/articleView.html?idxno=576787) - OpenDART와 회사의 분기보고서에서 2026년 3분기 연결 매출 19조 1,415억원, 영업이익 9,447억원, 순이익 3,798억원을 확인했다. 아래 ",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스 3분기 콘퍼런스콜의 열연 가격 협상과 리튬 수익성",
     "url": "https://www.snmnews.com/news/articleView.html?idxno=576787",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -23933,6 +24118,12 @@
     ],
     "description": "- 철강금속신문 윤철주 기자가 2026년 11월 2일 포스코홀딩스 3분기 콘퍼런스콜 질의응답을 정리했다. [철강금속신문 원문](https://www.snmnews.com/news/articleView.html?idxno=576787) - OpenDART와 회사의 분기보고서에서 2026년 3분기 연결 매출 19조 1,415억원, 영업이익 9,447억원, 순이익 3,798억원을 확인했다. 아래 ",
     "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
       {
         "id": "posco-argentina",
         "label": "포스코아르헨티나",
@@ -24116,54 +24307,6 @@
         "label": "포스코홀딩스",
         "ticker": "005490",
         "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "포스코홀딩스의 지분 유동화 재원과 2,500억원 자사주 취득 결정",
-    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526480734/d166728dex991.htm",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-03-2-500",
-    "tags": [
-      "kr-stocks",
-      "posco-holdings",
-      "shareholder-returns",
-      "lithium"
-    ],
-    "description": "- 연합인포맥스 주동일 기자가 2026년 11월 2일 3분기 실적 콘퍼런스콜을 보도했다. 기사는 11월 3일 수정됐다. [연합인포맥스 원문](https://news.einfomax.co.kr/news/articleView.html?idxno=4442583)",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "posco-future-m",
-        "label": "포스코퓨처엠",
-        "ticker": "003670",
-        "sector": "이차전지 양·음극재 및 내화물 제조"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco-international",
-        "label": "포스코인터내셔널",
-        "ticker": "047050",
-        "sector": "상품 중개업 · 종합상사 및 에너지"
       },
       {
         "id": "posco",
@@ -24431,6 +24574,12 @@
     "description": "- 팝콘뉴스 김용석 기자의 2026년 11월 2일 콘퍼런스콜 보도다. 수집본과 검색 색인에서 기사·발행일을 확인했다. 기사 주소에서는 전문을 직접 열지 못했다. 동일 콘퍼런스콜의 수치와 전망은 [[2026-11-03-posco-holdings-steel-pricing-and-lithium|철강금속신문 질의응답 정리]]와 대조했다.",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "posco-argentina",
         "label": "포스코아르헨티나",
         "ticker": "null",
@@ -24467,6 +24616,24 @@
     ],
     "description": "- 팝콘뉴스 김용석 기자의 2026년 11월 2일 콘퍼런스콜 보도다. 수집본과 검색 색인에서 기사·발행일을 확인했다. 기사 주소에서는 전문을 직접 열지 못했다. 동일 콘퍼런스콜의 수치와 전망은 [[2026-11-03-posco-holdings-steel-pricing-and-lithium|철강금속신문 질의응답 정리]]와 대조했다.",
     "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
       {
         "id": "posco",
         "label": "포스코",
