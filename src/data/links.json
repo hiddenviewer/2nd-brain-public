@@ -6417,29 +6417,6 @@
     "companies": []
   },
   {
-    "title": "게임모니터용 OLED 출하량, TV용 추월 전망",
-    "url": "https://www.hankyung.com/article/2026101888391",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-18",
-    "sourceNote": "2026-10-19-oled-tv",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "한국경제는 고사양 게임 수요 확대에 따라 게임모니터용 OLED 출하량이 TV용을 추월하고, 2년 뒤 762만 대에 이를 것으로 전망했다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "구글, 한국 정밀지도 반출 관련 정부 보안 요구 수용",
     "url": "https://naver.me/xhPoVBOq",
     "category": "general",
@@ -8631,6 +8608,126 @@
         "label": "SK온",
         "ticker": "비상장",
         "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "2028년 모니터용 OLED의 TV용 출하량 추월 전망과 국내 패널사 대응",
+    "url": "https://www.hankyung.com/article/2026101888391",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-19-oled-tv",
+    "tags": [
+      "kr-stocks",
+      "display",
+      "oled",
+      "gaming-monitors"
+    ],
+    "description": "- 2026-10-18 김채연 기자의 한국경제 기사. 2026-10-19 수정본의 본문에서 조사기관, 추월 시점, 관련 공급사를 확인했다. 보관한 수집본은 제목과 기사 설명을 담고 있다. [한국경제 기사](https://www.hankyung.com/article/2026101888391)",
+    "companies": [
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "2028년 모니터용 OLED의 TV용 출하량 추월 전망과 국내 패널사 대응",
+    "url": "https://www.asrock.com/news/?id=5850",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-19-oled-tv",
+    "tags": [
+      "kr-stocks",
+      "display",
+      "oled",
+      "gaming-monitors"
+    ],
+    "description": "- 2026-10-18 김채연 기자의 한국경제 기사. 2026-10-19 수정본의 본문에서 조사기관, 추월 시점, 관련 공급사를 확인했다. 보관한 수집본은 제목과 기사 설명을 담고 있다. [한국경제 기사](https://www.hankyung.com/article/2026101888391)",
+    "companies": [
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "2028년 모니터용 OLED의 TV용 출하량 추월 전망과 국내 패널사 대응",
+    "url": "https://global.samsungdisplay.com/31484",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-19-oled-tv",
+    "tags": [
+      "kr-stocks",
+      "display",
+      "oled",
+      "gaming-monitors"
+    ],
+    "description": "- 2026-10-18 김채연 기자의 한국경제 기사. 2026-10-19 수정본의 본문에서 조사기관, 추월 시점, 관련 공급사를 확인했다. 보관한 수집본은 제목과 기사 설명을 담고 있다. [한국경제 기사](https://www.hankyung.com/article/2026101888391)",
+    "companies": [
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "2028년 모니터용 OLED의 TV용 출하량 추월 전망과 국내 패널사 대응",
+    "url": "https://omdia.tech.informa.com/pr/2026/oct/oled-monitor-display-shipments-set-for-79percent-full-year-growth-in-2026-with-asus-leading-purchase",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-19-oled-tv",
+    "tags": [
+      "kr-stocks",
+      "display",
+      "oled",
+      "gaming-monitors"
+    ],
+    "description": "- 2026-10-18 김채연 기자의 한국경제 기사. 2026-10-19 수정본의 본문에서 조사기관, 추월 시점, 관련 공급사를 확인했다. 보관한 수집본은 제목과 기사 설명을 담고 있다. [한국경제 기사](https://www.hankyung.com/article/2026101888391)",
+    "companies": [
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
       }
     ]
   },
