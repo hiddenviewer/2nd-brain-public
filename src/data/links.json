@@ -1,5 +1,107 @@
 [
   {
+    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
+    "url": "https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
+    "tags": [
+      "llm",
+      "model-routing",
+      "api-pricing",
+      "benchmarks"
+    ],
+    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
+    "companies": []
+  },
+  {
+    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
+    "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
+    "tags": [
+      "llm",
+      "model-routing",
+      "api-pricing",
+      "benchmarks"
+    ],
+    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
+    "companies": []
+  },
+  {
+    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
+    "tags": [
+      "llm",
+      "model-routing",
+      "api-pricing",
+      "benchmarks"
+    ],
+    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
+    "companies": []
+  },
+  {
+    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
+    "tags": [
+      "llm",
+      "model-routing",
+      "api-pricing",
+      "benchmarks"
+    ],
+    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
+    "companies": []
+  },
+  {
+    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
+    "url": "https://www.anthropic.com/claude-opus-5-5",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
+    "tags": [
+      "llm",
+      "model-routing",
+      "api-pricing",
+      "benchmarks"
+    ],
+    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
+    "companies": []
+  },
+  {
+    "title": "Claude Opus 5.5와 GPT-6 Luna의 API 단가·지연 시간 비교",
+    "url": "https://openai.com/index/practical-guide-building-gpt-6/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
+    "tags": [
+      "llm",
+      "model-routing",
+      "api-pricing",
+      "benchmarks"
+    ],
+    "description": "- OrcaRouter의 모델 비교 페이지를 2026년 10월 12일 한국 시간에 수집했다. 비교 원문은 12월 8일 재열람할 수 없어 발행일과 측정 방법을 확인하지 못했다. [OrcaRouter 비교 페이지](https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna)",
+    "companies": []
+  },
+  {
     "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
     "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000800&page=0&pageSize=9",
     "category": "investing",
@@ -4623,22 +4725,6 @@
         "sector": "생성형 AI 모델 및 서비스"
       }
     ]
-  },
-  {
-    "title": "Claude Opus 5.5 vs GPT-6 Luna 비교: 벤치마크, 가격, 속도 분석",
-    "url": "https://www.orcarouter.ai/ko/compare/claude-opus-5.5-vs-gpt-6-luna",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-11",
-    "sourceNote": "2026-10-12-claude-opus-5-5-vs-gpt-6-luna",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "OrcaRouter의 비교 데이터에 따르면 GPT-6 Luna는 입력($0.10/1M)과 출력($0.50/1M) 비용이 압도적으로 저렴하고 p50 지연 시간(1,512ms)이 짧은 반면, Claude Opus 5.5는 고비용($4.00 및 $20.00/1M)이지만 종합 벤치마크 품질 지수에서 앞섭니다. 두 모델 모두 1M 컨텍스트 윈도우를 지원하며, 일반 워크로드는 GPT-6 Luna로 처리하고 고난도 작업에는 Claude Opus 5.5를 사용하는 계층화 라우팅이 권장됩니다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "Claude Skills로 자연스러운 고품질 PPT를 만드는 방법",
