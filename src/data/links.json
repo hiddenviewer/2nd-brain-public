@@ -1453,6 +1453,42 @@
     "companies": []
   },
   {
+    "title": "코딩 에이전트의 모바일 앱 탐색과 테스트 재실행",
+    "url": "https://news.hada.io/topic?id=32078",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-mobile-app-exploration-and-test-replay",
+    "tags": [
+      "ai-agents",
+      "ios",
+      "android",
+      "cli",
+      "ui-testing"
+    ],
+    "description": "GeekNews에 실린 Callstack의 agent-device 소개다. 에이전트가 앱 상태를 읽어 다음 동작을 선택하고 그 결과를 다시 확인하는 흐름을 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "코딩 에이전트의 모바일 앱 탐색과 테스트 재실행",
+    "url": "https://github.com/callstack/agent-device",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-mobile-app-exploration-and-test-replay",
+    "tags": [
+      "ai-agents",
+      "ios",
+      "android",
+      "cli",
+      "ui-testing"
+    ],
+    "description": "GeekNews에 실린 Callstack의 agent-device 소개다. 에이전트가 앱 상태를 읽어 다음 동작을 선택하고 그 결과를 다시 확인하는 흐름을 다룬다.",
+    "companies": []
+  },
+  {
     "title": "코딩이 해결됐다면, 코드의 조잡함은 어떻게 측정할까?",
     "url": "https://news.hada.io/topic?id=33547",
     "category": "ai",
@@ -5202,29 +5238,6 @@
         "sector": "holding-company"
       }
     ]
-  },
-  {
-    "title": "agent-device - AI 에이전트가 iOS/Android 기기를 제어하도록 돕는 CLI",
-    "url": "https://news.hada.io/topic?id=32078",
-    "category": "apple",
-    "categoryLabel": "Apple",
-    "status": "pending",
-    "updated": "2026-09-20",
-    "sourceNote": "2026-09-20-agent-device-ai-ios-android-cli",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Callstack에서 공개한 agent-device는 코딩 AI 에이전트가 모바일, TV, 데스크톱 환경의 실행 중인 앱을 직접 검사·조작·검증하고 아티팩트를 수집할 수 있도록 지원하는 CLI 도구입니다.",
-    "companies": [
-      {
-        "id": "device",
-        "label": "디바이스",
-        "ticker": "187870",
-        "sector": "display-semiconductor-equipment"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "Apple WWDC 2026, Gemini 기반 Siri AI와 Tim Cook 퇴임 보도",
