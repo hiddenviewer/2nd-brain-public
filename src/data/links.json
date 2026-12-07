@@ -21972,49 +21972,6 @@
   },
   {
     "title": "포스코홀딩스 2026년 3분기 증권사 10곳 전망과 실제 실적",
-    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526442812/d191175d6k.htm",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-16-posco-holdings-q3-consensus",
-    "tags": [
-      "kr-stocks",
-      "posco-holdings",
-      "steel",
-      "energy",
-      "earnings"
-    ],
-    "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco-international",
-        "label": "포스코인터내셔널",
-        "ticker": "047050",
-        "sector": "상품 중개업 · 종합상사 및 에너지"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "포스코홀딩스 2026년 3분기 증권사 10곳 전망과 실제 실적",
     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4439123",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -22030,12 +21987,6 @@
     ],
     "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
     "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
       {
         "id": "posco-holdings",
         "label": "포스코홀딩스",
@@ -22074,12 +22025,6 @@
     "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
     "companies": [
       {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
         "id": "posco-holdings",
         "label": "포스코홀딩스",
         "ticker": "005490",
@@ -22116,12 +22061,6 @@
     ],
     "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
     "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
       {
         "id": "posco-holdings",
         "label": "포스코홀딩스",
@@ -22160,28 +22099,10 @@
     "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
     "companies": [
       {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
         "id": "posco-international",
         "label": "포스코인터내셔널",
         "ticker": "047050",
         "sector": "상품 중개업 · 종합상사 및 에너지"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
       }
     ]
   },
@@ -32020,6 +31941,48 @@
     ],
     "description": "- 서울경제 김남명 기자가 2026-09-23에 발행한 기사다. 원문과 OECD 중간 전망을 대조했다. [서울경제 기사](https://v.daum.net/v/20260923190250982) · [OECD 9월 중간 전망](https://www.oecd.org/en/publications/oecd-economic-outlook-interim-report-september-2026_f751d",
     "companies": []
+  },
+  {
+    "title": "POSCO홀딩스 2026년 3분기 철강 수익성 전망과 실제 실적",
+    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526442812/d191175d6k.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-posco",
+    "tags": [
+      "posco-holdings",
+      "steel",
+      "lithium",
+      "earnings"
+    ],
+    "description": "- 한국증권신문 김연수 인턴기자가 신한투자증권 박광래 연구원의 보고서를 인용한 기사다. 기사 원문은 접속이 제한되어 수집본과 메타데이터를 사용했다. 기사 발행일은 확인하지 못했으며, 수집일은 2026년 10월 2일 KST다. [한국증권신문 기사](http://www.ksdaily.co.kr/news/articleView.html?idxno=110984) - 신한 리서치가 배포한 요약으로 보고",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
   },
   {
     "title": "POSCO홀딩스 2026년 3분기 철강 수익성 전망과 실제 실적",
