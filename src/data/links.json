@@ -2008,20 +2008,21 @@
     "companies": []
   },
   {
-    "title": "하네스가 곧 회사다: AI 에이전트 시대의 기업 구조와 하네스 중심 전환",
+    "title": "하네스가 곧 회사다",
     "url": "https://news.hada.io/topic?id=34718",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-04",
-    "sourceNote": "2026-10-04-ai",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-04-the-harness-is-the-company",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "harness",
+      "workflows",
+      "human-review"
     ],
-    "description": "AI 에이전트가 개발·기획·영업 등 핵심 업무를 주도하게 되면서, 기업은 무상태 LLM에 업무 지식, 도구, 권한, 검토 체계를 제공하는 '하네스(Harness)'로 진화하고 인간은 에이전트 산출물을 검토·판단하는 안목 중심 조직으로 재편된다는 분석입니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "GeekNews가 2026년 10월 4일 소개한 Shrivu Shankar의 에세이다. 8월 24일 공개된 원문은 조직이 업무 우선순위와 검토 기준을 직접 관리하고, 명세 구현처럼 범위가 정해진 작업에는 외부 도구를 연결하는 방식을 제안한다.",
+    "companies": []
   },
   {
     "title": "하이퍼하네스(HyperHarness): 사용자 히스토리로 개인화 에이전트 하네스를 생성하는 법을 학습하다",
