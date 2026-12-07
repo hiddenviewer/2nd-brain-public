@@ -1,5 +1,30 @@
 [
   {
+    "title": "재생에너지 변동에 따른 LNG 발전기 기동과 정산비 증가",
+    "url": "https://www.chosun.com/economy/industry-company/2026/10/10/D7MMQGNRI5ETND2OGODQNF62JQ/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-10-lng",
+    "tags": [
+      "kr-stocks",
+      "lng",
+      "renewable-energy",
+      "power-grid",
+      "power-market"
+    ],
+    "description": "- 조선일보 전준범 기자가 2026년 10월 10일 보도하고 10월 12일 갱신한 기사다. 캡처에는 제목과 요약만 남아 있어 검색에서 확인한 같은 URL의 기사 본문으로 비교 기간과 정산 항목을 보완했다. 수치는 기사가 인용한 전력거래소의 이철규 의원실 제출 자료에 근거한다. [기사 원문](https://www.chosun.com/economy/industry-company/2026/10/1",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
     "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
     "url": "https://www.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256",
     "category": "investing",
@@ -6859,22 +6884,6 @@
         "sector": "construction-housing-home-solution"
       }
     ],
-    "captureRepair": {}
-  },
-  {
-    "title": "재생에너지 변동성 보완하는 LNG 발전, 재가동 정산 비용 증가",
-    "url": "https://www.chosun.com/economy/industry-company/2026/10/10/D7MMQGNRI5ETND2OGODQNF62JQ/",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-10",
-    "sourceNote": "2026-10-10-lng",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "재생에너지의 출력 변동을 보완하는 LNG 발전기의 잦은 기동·정지로 정산 비용이 5년 만에 두 배 이상 늘었다는 보도다.",
-    "companies": [],
     "captureRepair": {}
   },
   {
