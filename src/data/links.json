@@ -23662,18 +23662,22 @@
     ]
   },
   {
-    "title": "파마리서치, 수출 확대로 3분기 매출 1715억원 기록",
+    "title": "파마리서치 2026년 3분기 수출 성장과 영업이익률 하락",
     "url": "https://www.mk.co.kr/news/it/12200625",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-08",
-    "sourceNote": "2026-11-08-3-1715",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-pharma-research-q3-export-growth",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "pharma-research",
+      "cosmetics",
+      "medical-devices",
+      "earnings",
+      "exports"
     ],
-    "description": "파마리서치의 3분기 매출이 전년 동기 대비 26.7% 증가했다. 화장품·의료기기 수출이 성장을 이끌었지만 영업이익 증가는 1.2%에 그쳤고 순이익은 감소했다.",
+    "description": "- 매일경제 신유진 기자의 2026년 11월 6일 기사다. 11월 8일 수집본에서 빠진 실적 연도를 기사 발행일과 회사 발표에서 확인했다. [매일경제 원문](https://www.mk.co.kr/news/it/12200625), [파마리서치 실적 발표](https://pharmaresearch.com/sub/press/view.html?idx=484)",
     "companies": [
       {
         "id": "pharma-research",
@@ -23681,8 +23685,59 @@
         "ticker": "214450",
         "sector": "pharmaceuticals-aesthetics"
       }
+    ]
+  },
+  {
+    "title": "파마리서치 2026년 3분기 수출 성장과 영업이익률 하락",
+    "url": "https://pharmaresearch.com/sub/press/view.html?idx=484",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-pharma-research-q3-export-growth",
+    "tags": [
+      "kr-stocks",
+      "pharma-research",
+      "cosmetics",
+      "medical-devices",
+      "earnings",
+      "exports"
     ],
-    "captureRepair": {}
+    "description": "- 매일경제 신유진 기자의 2026년 11월 6일 기사다. 11월 8일 수집본에서 빠진 실적 연도를 기사 발행일과 회사 발표에서 확인했다. [매일경제 원문](https://www.mk.co.kr/news/it/12200625), [파마리서치 실적 발표](https://pharmaresearch.com/sub/press/view.html?idx=484)",
+    "companies": [
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      }
+    ]
+  },
+  {
+    "title": "파마리서치 2026년 3분기 수출 성장과 영업이익률 하락",
+    "url": "https://www.pharmaresearch.com/sub/ir/view.html?curpage=1&idx=59",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-pharma-research-q3-export-growth",
+    "tags": [
+      "kr-stocks",
+      "pharma-research",
+      "cosmetics",
+      "medical-devices",
+      "earnings",
+      "exports"
+    ],
+    "description": "- 매일경제 신유진 기자의 2026년 11월 6일 기사다. 11월 8일 수집본에서 빠진 실적 연도를 기사 발행일과 회사 발표에서 확인했다. [매일경제 원문](https://www.mk.co.kr/news/it/12200625), [파마리서치 실적 발표](https://pharmaresearch.com/sub/press/view.html?idx=484)",
+    "companies": [
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      }
+    ]
   },
   {
     "title": "포스코-GS, AI 데이터센터 맞손…철강·건설 역량 결집",
