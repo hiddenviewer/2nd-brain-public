@@ -12853,58 +12853,6 @@
     ]
   },
   {
-    "title": "에코프로비엠 헝가리 NCA 제조동 가동정지와 시정 조치",
-    "url": "https://www.ecopro.co.kr/sub0401/view/page/1/view/id/1370/sub020104/id/2221",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-13-nca",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "cathode",
-      "nca",
-      "hungary",
-      "ecopro-bm"
-    ],
-    "description": "- 글로벌이코노믹 김주원 기자의 2026-09-12 보도다. 2026-09-13 수집본은 제목과 발췌에 기반한 부분 캡처였으며, ingest 시 기사 전문과 처분 결정문을 대조했다. [기사 원문](https://m.g-enews.com/article/Global-Biz/2026/09/2026091217344412fbbec65dfb_1), [수집 메타데이터](../../01-raw/articl",
-    "companies": [
-      {
-        "id": "ecopro-bm",
-        "label": "에코프로비엠",
-        "ticker": "247540",
-        "sector": "battery materials"
-      }
-    ]
-  },
-  {
-    "title": "에코프로비엠 헝가리 NCA 제조동 가동정지와 시정 조치",
-    "url": "https://www.roic.ai/quote/KRX-247540/transcripts/2026-year/3-quarter",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-13-nca",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "cathode",
-      "nca",
-      "hungary",
-      "ecopro-bm"
-    ],
-    "description": "- 글로벌이코노믹 김주원 기자의 2026-09-12 보도다. 2026-09-13 수집본은 제목과 발췌에 기반한 부분 캡처였으며, ingest 시 기사 전문과 처분 결정문을 대조했다. [기사 원문](https://m.g-enews.com/article/Global-Biz/2026/09/2026091217344412fbbec65dfb_1), [수집 메타데이터](../../01-raw/articl",
-    "companies": [
-      {
-        "id": "ecopro-bm",
-        "label": "에코프로비엠",
-        "ticker": "247540",
-        "sector": "battery materials"
-      }
-    ]
-  },
-  {
     "title": "에코프로비엠, 9000억원 유상증자와 단기채무 부담의 엇갈림",
     "url": "https://www.goodkyung.com/news/articleView.html?idxno=292138",
     "category": "investing",
@@ -12957,29 +12905,6 @@
     "captureRepair": {}
   },
   {
-    "title": "에코프로비엠, CATL 양극재 공급 협상 추진",
-    "url": "https://www.thelec.kr/news/articleView.html?idxno=62506",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-19",
-    "sourceNote": "2026-09-19-catl",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "에코프로비엠이 CATL과 연 2만t 규모의 양극재 공급을 협의 중이며, 성사 시 국내 양극재 기업의 첫 CATL 진입 사례가 될 수 있다.",
-    "companies": [
-      {
-        "id": "ecopro-bm",
-        "label": "에코프로비엠",
-        "ticker": "247540",
-        "sector": "battery materials"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "에코프로비엠·삼성SDI, 전고체 배터리 소재 협력으로 2027년 상용화 추진",
     "url": "https://www.ddaily.co.kr/page/view/2026100610221788926",
     "category": "investing",
@@ -13007,6 +12932,106 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "에코프로비엠의 CATL 양극재 공급 협상 보도",
+    "url": "https://www.ecopro.co.kr/sub0401/view/page/1/view/id/1370/sub020104/id/2221",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-catl",
+    "tags": [
+      "kr-stocks",
+      "ecopro-bm",
+      "catl",
+      "cathode",
+      "hungary"
+    ],
+    "description": "- 디일렉의 2026-09-18 보도를 2026-09-19 한국시간에 수집했다. 원문 페이지는 직접 열리지 않아 검색 색인에서 확인한 기사 내용과 보존 수집본을 함께 사용했다. [기사 원문](https://www.thelec.kr/news/articleView.html?idxno=62506) · [수집 메타데이터](../../01-raw/articles/2026-09-19-catl.metad",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠의 CATL 양극재 공급 협상 보도",
+    "url": "https://www.roic.ai/quote/KRX-247540/transcripts/2026-year/3-quarter",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-catl",
+    "tags": [
+      "kr-stocks",
+      "ecopro-bm",
+      "catl",
+      "cathode",
+      "hungary"
+    ],
+    "description": "- 디일렉의 2026-09-18 보도를 2026-09-19 한국시간에 수집했다. 원문 페이지는 직접 열리지 않아 검색 색인에서 확인한 기사 내용과 보존 수집본을 함께 사용했다. [기사 원문](https://www.thelec.kr/news/articleView.html?idxno=62506) · [수집 메타데이터](../../01-raw/articles/2026-09-19-catl.metad",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠의 CATL 양극재 공급 협상 보도",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=62506",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-catl",
+    "tags": [
+      "kr-stocks",
+      "ecopro-bm",
+      "catl",
+      "cathode",
+      "hungary"
+    ],
+    "description": "- 디일렉의 2026-09-18 보도를 2026-09-19 한국시간에 수집했다. 원문 페이지는 직접 열리지 않아 검색 색인에서 확인한 기사 내용과 보존 수집본을 함께 사용했다. [기사 원문](https://www.thelec.kr/news/articleView.html?idxno=62506) · [수집 메타데이터](../../01-raw/articles/2026-09-19-catl.metad",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠의 CATL 양극재 공급 협상 보도",
+    "url": "https://www.ecopro.co.kr/sub0401/view/page/1/view/id/1445/sub030301/id/2203",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-catl",
+    "tags": [
+      "kr-stocks",
+      "ecopro-bm",
+      "catl",
+      "cathode",
+      "hungary"
+    ],
+    "description": "- 디일렉의 2026-09-18 보도를 2026-09-19 한국시간에 수집했다. 원문 페이지는 직접 열리지 않아 검색 색인에서 확인한 기사 내용과 보존 수집본을 함께 사용했다. [기사 원문](https://www.thelec.kr/news/articleView.html?idxno=62506) · [수집 메타데이터](../../01-raw/articles/2026-09-19-catl.metad",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
   },
   {
     "title": "에코프로에이치엔, 삼성E&A에 330억원 규모 RCS 공급",
