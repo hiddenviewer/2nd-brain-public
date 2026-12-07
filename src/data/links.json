@@ -1862,6 +1862,40 @@
     "companies": []
   },
   {
+    "title": "AI 에이전트 제품 설계를 위한 15가지 사고 도구",
+    "url": "https://news.hada.io/topic?id=35887",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-25-ai-15",
+    "tags": [
+      "ai-agents",
+      "evaluation",
+      "autonomy",
+      "product-design"
+    ],
+    "description": "2026년 10월 25일(KST)에 수집한 GeekNews 게시물은 xguru가 10월 24일 발행한 요약이다. Product Mindset이 10월 19일 발행한 원문은 자동화 경제성, 확률적 기능의 명세, 자율성과 권한, 모델 교체 후에도 남는 자산, 사람의 위임과 검토를 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "AI 에이전트 제품 설계를 위한 15가지 사고 도구",
+    "url": "https://productmindset.substack.com/p/mental-models-in-the-agentic-era",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-25-ai-15",
+    "tags": [
+      "ai-agents",
+      "evaluation",
+      "autonomy",
+      "product-design"
+    ],
+    "description": "2026년 10월 25일(KST)에 수집한 GeekNews 게시물은 xguru가 10월 24일 발행한 요약이다. Product Mindset이 10월 19일 발행한 원문은 자동화 경제성, 확률적 기능의 명세, 자율성과 권한, 모델 교체 후에도 남는 자산, 사람의 위임과 검토를 다룬다.",
+    "companies": []
+  },
+  {
     "title": "AI 에이전트의 웹 요청 증가와 CDN 사업자의 대응",
     "url": "https://biz.chosun.com/it-science/ict/2026/10/11/QNDXTMB23VCDXOSDMW7RXVIOWA/",
     "category": "ai",
@@ -6848,7 +6882,14 @@
       "credit-guarantee"
     ],
     "description": "조선일보는 엔비디아의 네오클라우드 지원에 투자·약정·보증을 포함해 약 227조 원을 집계했다. 2026년 10월 25일 KST 수집본과 검색 요약을 근거로 기사 내용을 정리하고, SEC 공시에서 조건부 약정과 최대 보증 노출액을 확인했다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "엔비디아의 네오클라우드 지원 보도와 조건부 약정·보증",
@@ -6865,7 +6906,14 @@
       "credit-guarantee"
     ],
     "description": "조선일보는 엔비디아의 네오클라우드 지원에 투자·약정·보증을 포함해 약 227조 원을 집계했다. 2026년 10월 25일 KST 수집본과 검색 요약을 근거로 기사 내용을 정리하고, SEC 공시에서 조건부 약정과 최대 보증 노출액을 확인했다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "엔비디아의 네오클라우드 지원 보도와 조건부 약정·보증",
@@ -6882,7 +6930,14 @@
       "credit-guarantee"
     ],
     "description": "조선일보는 엔비디아의 네오클라우드 지원에 투자·약정·보증을 포함해 약 227조 원을 집계했다. 2026년 10월 25일 KST 수집본과 검색 요약을 근거로 기사 내용을 정리하고, SEC 공시에서 조건부 약정과 최대 보증 노출액을 확인했다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "엔지니어링 리더의 하루는 보이지 않는 조율의 연속",
@@ -8131,7 +8186,7 @@
       "nand",
       "hbm"
     ],
-    "description": "머니투데이가 보도한 2026년 4분기 D램·낸드 계약가격과 2027년 HBM 가격 전망을 TrendForce 발표와 대조했다.",
+    "description": "- 머니투데이 최지은 기자가 2026년 10월 15일 발행한 산업 기사다. [기사 원문](https://www.mt.co.kr/industry/2026/10/15/2026101514104825515)",
     "companies": [
       {
         "id": "samsung-electronics",
@@ -8144,6 +8199,202 @@
         "label": "SK하이닉스",
         "ticker": "000660",
         "sector": "semiconductors"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "2026년 4분기 메모리 계약가격과 2027년 HBM 가격 전망",
+    "url": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-memory-contract-price-outlook",
+    "tags": [
+      "kr-stocks",
+      "samsung-electronics",
+      "sk-hynix",
+      "dram",
+      "nand",
+      "hbm"
+    ],
+    "description": "- 머니투데이 최지은 기자가 2026년 10월 15일 발행한 산업 기사다. [기사 원문](https://www.mt.co.kr/industry/2026/10/15/2026101514104825515)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "2026년 4분기 메모리 계약가격과 2027년 HBM 가격 전망",
+    "url": "https://insights.trendforce.com/p/weekly-radar-005",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-memory-contract-price-outlook",
+    "tags": [
+      "kr-stocks",
+      "samsung-electronics",
+      "sk-hynix",
+      "dram",
+      "nand",
+      "hbm"
+    ],
+    "description": "- 머니투데이 최지은 기자가 2026년 10월 15일 발행한 산업 기사다. [기사 원문](https://www.mt.co.kr/industry/2026/10/15/2026101514104825515)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "2026년 4분기 메모리 계약가격과 2027년 HBM 가격 전망",
+    "url": "https://www.trendforce.com/presscenter/news/20261014-13269.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-memory-contract-price-outlook",
+    "tags": [
+      "kr-stocks",
+      "samsung-electronics",
+      "sk-hynix",
+      "dram",
+      "nand",
+      "hbm"
+    ],
+    "description": "- 머니투데이 최지은 기자가 2026년 10월 15일 발행한 산업 기사다. [기사 원문](https://www.mt.co.kr/industry/2026/10/15/2026101514104825515)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "2026년 4분기 메모리 계약가격과 2027년 HBM 가격 전망",
+    "url": "https://www.trendforce.com/presscenter/news/20260929-13255.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-memory-contract-price-outlook",
+    "tags": [
+      "kr-stocks",
+      "samsung-electronics",
+      "sk-hynix",
+      "dram",
+      "nand",
+      "hbm"
+    ],
+    "description": "- 머니투데이 최지은 기자가 2026년 10월 15일 발행한 산업 기사다. [기사 원문](https://www.mt.co.kr/industry/2026/10/15/2026101514104825515)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "2026년 4분기 메모리 계약가격과 2027년 HBM 가격 전망",
+    "url": "https://www.trendforce.com/presscenter/news/20260730-13158.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-memory-contract-price-outlook",
+    "tags": [
+      "kr-stocks",
+      "samsung-electronics",
+      "sk-hynix",
+      "dram",
+      "nand",
+      "hbm"
+    ],
+    "description": "- 머니투데이 최지은 기자가 2026년 10월 15일 발행한 산업 기사다. [기사 원문](https://www.mt.co.kr/industry/2026/10/15/2026101514104825515)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
       }
     ]
   },
@@ -15758,6 +16009,45 @@
   },
   {
     "title": "삼성SDI·LG에너지솔루션의 AI 데이터센터용 BBU 제품과 양산 계획",
+    "url": "https://www.samsungsdi.co.kr/sdi-now/sdi-news/5021.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-19-ai-bbu-sdi-lg",
+    "tags": [
+      "samsung-sdi",
+      "lg-energy-solution",
+      "batteries",
+      "bbu",
+      "ups",
+      "lfp",
+      "ai-infrastructure"
+    ],
+    "description": "아시아투데이 김아윤 기자의 2026년 10월 18일 기사다. 전기차 시장 성장 둔화 속에서 두 회사가 데이터센터용 백업 전원과 저장장치로 수요처를 넓히는 전략을 다룬다. 제목과 설명만 담긴 수집본을 기사 전문과 대조했다. [아시아투데이 기사](https://www.asiatoday.co.kr/kn/view.php?key=20261018010005652) · [수집 메타데이터](../../01",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "삼성SDI·LG에너지솔루션의 AI 데이터센터용 BBU 제품과 양산 계획",
     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261018010005652",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -15775,6 +16065,12 @@
     ],
     "description": "아시아투데이 김아윤 기자의 2026년 10월 18일 기사다. 전기차 시장 성장 둔화 속에서 두 회사가 데이터센터용 백업 전원과 저장장치로 수요처를 넓히는 전략을 다룬다. 제목과 설명만 담긴 수집본을 기사 전문과 대조했다. [아시아투데이 기사](https://www.asiatoday.co.kr/kn/view.php?key=20261018010005652) · [수집 메타데이터](../../01",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
@@ -15809,9 +16105,21 @@
     "description": "아시아투데이 김아윤 기자의 2026년 10월 18일 기사다. 전기차 시장 성장 둔화 속에서 두 회사가 데이터센터용 백업 전원과 저장장치로 수요처를 넓히는 전략을 다룬다. 제목과 설명만 담긴 수집본을 기사 전문과 대조했다. [아시아투데이 기사](https://www.asiatoday.co.kr/kn/view.php?key=20261018010005652) · [수집 메타데이터](../../01",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
         "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
         "sector": "batteries"
       }
     ]
@@ -15836,9 +16144,21 @@
     "description": "아시아투데이 김아윤 기자의 2026년 10월 18일 기사다. 전기차 시장 성장 둔화 속에서 두 회사가 데이터센터용 백업 전원과 저장장치로 수요처를 넓히는 전략을 다룬다. 제목과 설명만 담긴 수집본을 기사 전문과 대조했다. [아시아투데이 기사](https://www.asiatoday.co.kr/kn/view.php?key=20261018010005652) · [수집 메타데이터](../../01",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
         "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
         "sector": "batteries"
       }
     ]
@@ -15863,9 +16183,21 @@
     "description": "아시아투데이 김아윤 기자의 2026년 10월 18일 기사다. 전기차 시장 성장 둔화 속에서 두 회사가 데이터센터용 백업 전원과 저장장치로 수요처를 넓히는 전략을 다룬다. 제목과 설명만 담긴 수집본을 기사 전문과 대조했다. [아시아투데이 기사](https://www.asiatoday.co.kr/kn/view.php?key=20261018010005652) · [수집 메타데이터](../../01",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
         "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
         "sector": "batteries"
       }
     ]
@@ -15898,31 +16230,6 @@
   {
     "title": "삼성SDI의 AI 서버용 원통형 LFP 배터리와 말레이시아 극판 생산 계획",
     "url": "https://biz.heraldcorp.com/article/10900502",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-15-sdi-ai-lfp",
-    "tags": [
-      "samsung-sdi",
-      "batteries",
-      "lfp",
-      "bbu",
-      "ai-infrastructure"
-    ],
-    "description": "헤럴드경제 정경수 기자는 2026년 10월 13일 삼성SDI가 말레이시아 제2공장에서 서버 BBU용 LFP 양극 극판의 2027년 6월 양산을 추진한다고 보도했다. 삼성SDI는 2026년 9월 원통형 LFP 셀 공개를 발표했다.",
-    "companies": [
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "삼성SDI의 AI 서버용 원통형 LFP 배터리와 말레이시아 극판 생산 계획",
-    "url": "https://www.samsungsdi.co.kr/sdi-now/sdi-news/5021.html",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -22479,6 +22786,49 @@
   },
   {
     "title": "포스코홀딩스 2026년 3분기 증권사 10곳 전망과 실제 실적",
+    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526442812/d191175d6k.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-posco-holdings-q3-consensus",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "steel",
+      "energy",
+      "earnings"
+    ],
+    "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스 2026년 3분기 증권사 10곳 전망과 실제 실적",
     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4439123",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -22494,6 +22844,12 @@
     ],
     "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
     "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
       {
         "id": "posco-holdings",
         "label": "포스코홀딩스",
@@ -22532,6 +22888,12 @@
     "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "posco-holdings",
         "label": "포스코홀딩스",
         "ticker": "005490",
@@ -22568,6 +22930,12 @@
     ],
     "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
     "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
       {
         "id": "posco-holdings",
         "label": "포스코홀딩스",
@@ -22606,10 +22974,28 @@
     "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
         "id": "posco-international",
         "label": "포스코인터내셔널",
         "ticker": "047050",
         "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -26029,22 +26415,6 @@
         "sector": "electronic-components"
       }
     ]
-  },
-  {
-    "title": "AI 에이전트 제품 설계를 위한 15가지 사고 도구",
-    "url": "https://news.hada.io/topic?id=35887",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-25",
-    "sourceNote": "2026-10-25-ai-15",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "AI 에이전트의 가치는 토큰 가격보다 성공한 작업의 비용으로 평가하고, 평가·권한·검토 체계와 축적되는 데이터에 투자해야 한다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "AI 인프라 수요에 고성능 CCL 투자·증설 확대",
@@ -32723,48 +33093,6 @@
   },
   {
     "title": "POSCO홀딩스 2026년 3분기 철강 수익성 전망과 실제 실적",
-    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526442812/d191175d6k.htm",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-10-02-posco",
-    "tags": [
-      "posco-holdings",
-      "steel",
-      "lithium",
-      "earnings"
-    ],
-    "description": "- 한국증권신문 김연수 인턴기자가 신한투자증권 박광래 연구원의 보고서를 인용한 기사다. 기사 원문은 접속이 제한되어 수집본과 메타데이터를 사용했다. 기사 발행일은 확인하지 못했으며, 수집일은 2026년 10월 2일 KST다. [한국증권신문 기사](http://www.ksdaily.co.kr/news/articleView.html?idxno=110984) - 신한 리서치가 배포한 요약으로 보고",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "posco-argentina",
-        "label": "포스코아르헨티나",
-        "ticker": "null",
-        "sector": "lithium"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "POSCO홀딩스 2026년 3분기 철강 수익성 전망과 실제 실적",
     "url": "http://www.ksdaily.co.kr/news/articleView.html?idxno=110984",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -32944,6 +33272,12 @@
         "sector": "원유 및 천연가스 채굴업"
       },
       {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-innovation",
         "label": "SK이노베이션",
         "ticker": "096770",
@@ -32973,6 +33307,12 @@
         "label": "SK어스온",
         "ticker": "null",
         "sector": "원유 및 천연가스 채굴업"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
       },
       {
         "id": "sk-innovation",
@@ -33006,6 +33346,12 @@
         "sector": "원유 및 천연가스 채굴업"
       },
       {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-innovation",
         "label": "SK이노베이션",
         "ticker": "096770",
@@ -33037,6 +33383,12 @@
         "sector": "원유 및 천연가스 채굴업"
       },
       {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-innovation",
         "label": "SK이노베이션",
         "ticker": "096770",
@@ -33066,6 +33418,12 @@
         "label": "SK어스온",
         "ticker": "null",
         "sector": "원유 및 천연가스 채굴업"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
       },
       {
         "id": "sk-innovation",
@@ -34077,6 +34435,12 @@
         "label": "포스코이앤씨",
         "ticker": "",
         "sector": "종합건설 및 엔지니어링"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -34107,6 +34471,12 @@
         "label": "포스코이앤씨",
         "ticker": "",
         "sector": "종합건설 및 엔지니어링"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -34137,6 +34507,12 @@
         "label": "포스코이앤씨",
         "ticker": "",
         "sector": "종합건설 및 엔지니어링"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -34167,6 +34543,12 @@
         "label": "포스코이앤씨",
         "ticker": "",
         "sector": "종합건설 및 엔지니어링"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
