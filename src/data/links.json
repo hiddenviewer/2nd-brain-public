@@ -5065,20 +5065,38 @@
     "companies": []
   },
   {
-    "title": "LLM을 활용한 리버스 엔지니어링 (GeekNews)",
+    "title": "LLM을 활용한 리버스 엔지니어링과 가설 검증 기록",
     "url": "https://news.hada.io/topic?id=37466",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-20",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-21-llm-geeknews",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "harness",
+      "debugging",
+      "reverse-engineering"
     ],
-    "description": "20년간 수작업으로 수행해 온 하드웨어·소프트웨어 리버스 엔지니어링에 AI 에이전트와 전용 스킬을 도입하고, 사람이 분석 방향을 조율해 작업 시간을 크게 단축한 워크플로를 소개한 GeekNews 요약 글입니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "GeekNews가 ioma8의 LLM 활용 리버스 엔지니어링 경험을 2026-11-19에 요약했다. Slow Chronicle 원문은 2026-11-18에 발행됐으며, 파일명의 2026-11-21은 한국 시간 기준 수집일이다.",
+    "companies": []
+  },
+  {
+    "title": "LLM을 활용한 리버스 엔지니어링과 가설 검증 기록",
+    "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-llm-geeknews",
+    "tags": [
+      "ai-agents",
+      "harness",
+      "debugging",
+      "reverse-engineering"
+    ],
+    "description": "GeekNews가 ioma8의 LLM 활용 리버스 엔지니어링 경험을 2026-11-19에 요약했다. Slow Chronicle 원문은 2026-11-18에 발행됐으며, 파일명의 2026-11-21은 한국 시간 기준 수집일이다.",
+    "companies": []
   },
   {
     "title": "LLM이 소프트웨어 엔지니어의 전문성을 잠식한다는 GeekNews 토론",
