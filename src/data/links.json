@@ -1102,35 +1102,6 @@
     "captureRepair": {}
   },
   {
-    "title": "오픈AI 'GPT-6 아스트라', 앤트로픽 꺾고 '코드 아레나: 웹개발' 1위 등극",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=214899",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-06",
-    "sourceNote": "2026-09-06-ai-gpt-6-1",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "오픈AI의 최신 모델 'GPT-6 Astra (Max)'가 대표적인 블라인드 벤치마크 '코드 아레나: 웹개발' 부문에서 1797점을 기록하며 앤트로픽의 'Claude Fable 5.1'을 제치고 사상 처음으로 코딩 전문 분야 정상에 올랐습니다.",
-    "companies": [
-      {
-        "id": "anthropic",
-        "label": "앤트로픽",
-        "ticker": "ANT",
-        "sector": "생성형 AI 모델 및 서비스"
-      },
-      {
-        "id": "astk",
-        "label": "아스트",
-        "ticker": "067390",
-        "sector": "aerospace-parts"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "오픈AI, 상시 업무 수행 AI 에이전트 ‘Dots’ 공개",
     "url": "https://www.mk.co.kr/news/it/12164277",
     "category": "ai",
@@ -3364,23 +3335,6 @@
   },
   {
     "title": "GPT-6 Astra의 하네스별 성능과 작업당 비용",
-    "url": "https://openai.com/index/gpt-6-astra/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-05-gpt-6-astra",
-    "tags": [
-      "openai",
-      "agent-harness",
-      "benchmark",
-      "cost"
-    ],
-    "description": "AI Sparkup의 2026-09-04 출시 분석이다. ARC-AGI-3에서 추론 상태를 보존한 하네스의 성능을 살피고, Artificial Analysis의 후속 측정을 통해 모델별 작업 비용을 대조한다.",
-    "companies": []
-  },
-  {
-    "title": "GPT-6 Astra의 하네스별 성능과 작업당 비용",
     "url": "https://artificialanalysis.ai/articles/benchmarking-gpt-6-astra",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
@@ -3411,6 +3365,91 @@
       "cost"
     ],
     "description": "AI Sparkup의 2026-09-04 출시 분석이다. ARC-AGI-3에서 추론 상태를 보존한 하네스의 성능을 살피고, Artificial Analysis의 후속 측정을 통해 모델별 작업 비용을 대조한다.",
+    "companies": []
+  },
+  {
+    "title": "GPT-6 Astra의 Code Arena 웹개발 1위와 평가 기준",
+    "url": "https://openai.com/index/gpt-6-astra/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ai-gpt-6-1",
+    "tags": [
+      "openai",
+      "code-arena",
+      "web-development",
+      "benchmark"
+    ],
+    "description": "- AI타임스의 2026년 9월 6일 기사다. 기사 전문은 열람이 제한되어 보관된 발췌와 검색 결과를 확인하고 핵심 수치를 평가기관 발표와 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=214899), [Arena 공식 발표](https://www.linkedin.com/posts/arenaai_real-world-",
+    "companies": []
+  },
+  {
+    "title": "GPT-6 Astra의 Code Arena 웹개발 1위와 평가 기준",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=214899",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ai-gpt-6-1",
+    "tags": [
+      "openai",
+      "code-arena",
+      "web-development",
+      "benchmark"
+    ],
+    "description": "- AI타임스의 2026년 9월 6일 기사다. 기사 전문은 열람이 제한되어 보관된 발췌와 검색 결과를 확인하고 핵심 수치를 평가기관 발표와 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=214899), [Arena 공식 발표](https://www.linkedin.com/posts/arenaai_real-world-",
+    "companies": []
+  },
+  {
+    "title": "GPT-6 Astra의 Code Arena 웹개발 1위와 평가 기준",
+    "url": "https://www.linkedin.com/posts/arenaai_real-world-results-are-in-there-is-a-new-activity-7502056497493790720-BRu5",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ai-gpt-6-1",
+    "tags": [
+      "openai",
+      "code-arena",
+      "web-development",
+      "benchmark"
+    ],
+    "description": "- AI타임스의 2026년 9월 6일 기사다. 기사 전문은 열람이 제한되어 보관된 발췌와 검색 결과를 확인하고 핵심 수치를 평가기관 발표와 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=214899), [Arena 공식 발표](https://www.linkedin.com/posts/arenaai_real-world-",
+    "companies": []
+  },
+  {
+    "title": "GPT-6 Astra의 Code Arena 웹개발 1위와 평가 기준",
+    "url": "https://arena.ai/blog/code-arena",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ai-gpt-6-1",
+    "tags": [
+      "openai",
+      "code-arena",
+      "web-development",
+      "benchmark"
+    ],
+    "description": "- AI타임스의 2026년 9월 6일 기사다. 기사 전문은 열람이 제한되어 보관된 발췌와 검색 결과를 확인하고 핵심 수치를 평가기관 발표와 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=214899), [Arena 공식 발표](https://www.linkedin.com/posts/arenaai_real-world-",
+    "companies": []
+  },
+  {
+    "title": "GPT-6 Astra의 Code Arena 웹개발 1위와 평가 기준",
+    "url": "https://arena.ai/leaderboard/code/webdev",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ai-gpt-6-1",
+    "tags": [
+      "openai",
+      "code-arena",
+      "web-development",
+      "benchmark"
+    ],
+    "description": "- AI타임스의 2026년 9월 6일 기사다. 기사 전문은 열람이 제한되어 보관된 발췌와 검색 결과를 확인하고 핵심 수치를 평가기관 발표와 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=214899), [Arena 공식 발표](https://www.linkedin.com/posts/arenaai_real-world-",
     "companies": []
   },
   {
