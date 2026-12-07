@@ -2069,6 +2069,12 @@
     "description": "News.Hada에 올라온 요약 메모다. AI Universal Translator를 Tauri 2, Rust, React, TypeScript로 만든 데스크톱 번역·요약 앱으로 소개하며, LM Studio 기반 로컬 LLM과 Google API 기반 Gemini를 함께 붙여 텍스트와 파일 처리에 활용한다고 정리한다.",
     "companies": [
       {
+        "id": "kt",
+        "label": "케이티",
+        "ticker": "030200",
+        "sector": "telecommunications"
+      },
+      {
         "id": "sk-inc",
         "label": "SK",
         "ticker": "034730",
@@ -4204,6 +4210,12 @@
         "label": "앤트로픽",
         "ticker": "ANT",
         "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "kt",
+        "label": "케이티",
+        "ticker": "030200",
+        "sector": "telecommunications"
       }
     ],
     "captureRepair": {}
@@ -5425,7 +5437,14 @@
       "worktrees"
     ],
     "description": "- 2026-08-22에 수집한 요즘IT 기사 캡처다. 기사 전문과 발행일은 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3903/) · [캡처 메타데이터](../../01-raw/articles/2026-08-22-orca-vs-paseo-vs.metadata.json)",
-    "companies": []
+    "companies": [
+      {
+        "id": "kt",
+        "label": "케이티",
+        "ticker": "030200",
+        "sector": "telecommunications"
+      }
+    ]
   },
   {
     "title": "Orca vs. Paseo vs. 순정: 에이전트 관리 도구 비교",
@@ -5441,7 +5460,14 @@
       "worktrees"
     ],
     "description": "- 2026-08-22에 수집한 요즘IT 기사 캡처다. 기사 전문과 발행일은 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3903/) · [캡처 메타데이터](../../01-raw/articles/2026-08-22-orca-vs-paseo-vs.metadata.json)",
-    "companies": []
+    "companies": [
+      {
+        "id": "kt",
+        "label": "케이티",
+        "ticker": "030200",
+        "sector": "telecommunications"
+      }
+    ]
   },
   {
     "title": "Orca vs. Paseo vs. 순정: 에이전트 관리 도구 비교",
@@ -5457,7 +5483,14 @@
       "worktrees"
     ],
     "description": "- 2026-08-22에 수집한 요즘IT 기사 캡처다. 기사 전문과 발행일은 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3903/) · [캡처 메타데이터](../../01-raw/articles/2026-08-22-orca-vs-paseo-vs.metadata.json)",
-    "companies": []
+    "companies": [
+      {
+        "id": "kt",
+        "label": "케이티",
+        "ticker": "030200",
+        "sector": "telecommunications"
+      }
+    ]
   },
   {
     "title": "Prompt Master 소개와 핵심 기능 요약",
@@ -7231,43 +7264,6 @@
     "description": "기사는 정유시설 피해와 정기보수 지연으로 디젤 공급난이 2027년 중반까지 이어질 수 있다고 보도한다.",
     "companies": [],
     "captureRepair": {}
-  },
-  {
-    "title": "자이에스앤디 2026년 3분기 수주잔고와 수익성 회복 지연",
-    "url": "https://naver.me/I5wx4Nd0",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-03-xi-snd-backlog-and-profitability",
-    "tags": [
-      "kr-stocks",
-      "xi-snd",
-      "construction",
-      "data-centers",
-      "earnings"
-    ],
-    "description": "- 블로터 김호연 기자의 2026년 11월 2일 기사다. 수집 주소는 직접 열리지 않았으며 다음에 게재된 기사 전문을 확인했다. [블로터 기사 전문](https://v.daum.net/v/6HFXQJFYB2)",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "xi-cna",
-        "label": "자이씨앤에이",
-        "ticker": "",
-        "sector": "industrial-plant-data-center-epc"
-      },
-      {
-        "id": "xi-snd",
-        "label": "자이에스앤디",
-        "ticker": "317400",
-        "sector": "construction-housing-home-solution"
-      }
-    ]
   },
   {
     "title": "재생에너지 PF의 핵심은 안정적 매출과 명확한 위험분담",
@@ -14550,48 +14546,6 @@
   },
   {
     "title": "미국 ESS 출하와 K-배터리 2026년 3분기 실적 전망",
-    "url": "https://www.lgensol.com/upload/file/irEvent/26_3Q_Script.pdf",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-30-ess-k-3",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "ess",
-      "earnings"
-    ],
-    "description": "- 뉴스1 박종홍 기자의 2026-09-29 기사다. 2026-09-30 수집본에서 불명확했던 발행 연도와 전망 대상 분기를 원문에서 확인했다. [뉴스1 원문](https://www.news1.kr/industry/general-industry/6303870) · [다음 게재본](https://v.daum.net/v/UlqA2RYCYc) · [수집 메타데이터](../../01-raw/arti",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "미국 ESS 출하와 K-배터리 2026년 3분기 실적 전망",
     "url": "https://www.sec.gov/Archives/edgar/data/1748137/000168316826007324/neovolta_ex9901.htm",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -19601,6 +19555,43 @@
   },
   {
     "title": "자이에스앤디 2026년 3분기 수주잔고와 수익성 회복 지연",
+    "url": "https://naver.me/I5wx4Nd0",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-xi-snd-backlog-and-profitability",
+    "tags": [
+      "kr-stocks",
+      "xi-snd",
+      "construction",
+      "data-centers",
+      "earnings"
+    ],
+    "description": "- 블로터 김호연 기자의 2026년 11월 2일 기사다. 수집 주소는 직접 열리지 않았으며 다음에 게재된 기사 전문을 확인했다. [블로터 기사 전문](https://v.daum.net/v/6HFXQJFYB2)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "xi-cna",
+        "label": "자이씨앤에이",
+        "ticker": "",
+        "sector": "industrial-plant-data-center-epc"
+      },
+      {
+        "id": "xi-snd",
+        "label": "자이에스앤디",
+        "ticker": "317400",
+        "sector": "construction-housing-home-solution"
+      }
+    ]
+  },
+  {
+    "title": "자이에스앤디 2026년 3분기 수주잔고와 수익성 회복 지연",
     "url": "https://v.daum.net/v/6HFXQJFYB2",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -23801,49 +23792,6 @@
   },
   {
     "title": "포스코홀딩스 2026년 3분기 증권사 10곳 전망과 실제 실적",
-    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526480734/d166728dex991.htm",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-16-posco-holdings-q3-consensus",
-    "tags": [
-      "kr-stocks",
-      "posco-holdings",
-      "steel",
-      "energy",
-      "earnings"
-    ],
-    "description": "- 연합인포맥스 실적 전망 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 원문을 열람할 수 없어 정확한 발행일과 작성자는 확인하지 못했다. 실적 발표 당일 연합뉴스 보도에서 같은 8,128억원 집계가 2026년 3분기 전망이었음을 확인했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.ht",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco-international",
-        "label": "포스코인터내셔널",
-        "ticker": "047050",
-        "sector": "상품 중개업 · 종합상사 및 에너지"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "포스코홀딩스 2026년 3분기 증권사 10곳 전망과 실제 실적",
     "url": "https://www.poscointl.com/upload/file/202611/20261102b88064aece5948819890bc0d4455e1b1nKEDYo12l.pdf",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -24088,7 +24036,7 @@
   },
   {
     "title": "포스코홀딩스의 지분 유동화 재원과 2,500억원 자사주 취득 결정",
-    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442583",
+    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526480734/d166728dex991.htm",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -24102,6 +24050,12 @@
     ],
     "description": "- 연합인포맥스 주동일 기자가 2026년 11월 2일 3분기 실적 콘퍼런스콜을 보도했다. 기사는 11월 3일 수정됐다. [연합인포맥스 원문](https://news.einfomax.co.kr/news/articleView.html?idxno=4442583)",
     "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
       {
         "id": "posco-future-m",
         "label": "포스코퓨처엠",
@@ -24119,6 +24073,60 @@
         "label": "포스코인터내셔널",
         "ticker": "047050",
         "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스의 지분 유동화 재원과 2,500억원 자사주 취득 결정",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442583",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-2-500",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "shareholder-returns",
+      "lithium"
+    ],
+    "description": "- 연합인포맥스 주동일 기자가 2026년 11월 2일 3분기 실적 콘퍼런스콜을 보도했다. 기사는 11월 3일 수정됐다. [연합인포맥스 원문](https://news.einfomax.co.kr/news/articleView.html?idxno=4442583)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -24139,6 +24147,12 @@
     "description": "- 연합인포맥스 주동일 기자가 2026년 11월 2일 3분기 실적 콘퍼런스콜을 보도했다. 기사는 11월 3일 수정됐다. [연합인포맥스 원문](https://news.einfomax.co.kr/news/articleView.html?idxno=4442583)",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "posco-future-m",
         "label": "포스코퓨처엠",
         "ticker": "003670",
@@ -24155,6 +24169,12 @@
         "label": "포스코인터내셔널",
         "ticker": "047050",
         "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -24175,6 +24195,12 @@
     "description": "- 연합인포맥스 주동일 기자가 2026년 11월 2일 3분기 실적 콘퍼런스콜을 보도했다. 기사는 11월 3일 수정됐다. [연합인포맥스 원문](https://news.einfomax.co.kr/news/articleView.html?idxno=4442583)",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "posco-future-m",
         "label": "포스코퓨처엠",
         "ticker": "003670",
@@ -24191,6 +24217,12 @@
         "label": "포스코인터내셔널",
         "ticker": "047050",
         "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -24211,6 +24243,12 @@
     "description": "- 연합인포맥스 주동일 기자가 2026년 11월 2일 3분기 실적 콘퍼런스콜을 보도했다. 기사는 11월 3일 수정됐다. [연합인포맥스 원문](https://news.einfomax.co.kr/news/articleView.html?idxno=4442583)",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "posco-future-m",
         "label": "포스코퓨처엠",
         "ticker": "003670",
@@ -24227,6 +24265,12 @@
         "label": "포스코인터내셔널",
         "ticker": "047050",
         "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -24247,6 +24291,12 @@
     "description": "- 연합인포맥스 주동일 기자가 2026년 11월 2일 3분기 실적 콘퍼런스콜을 보도했다. 기사는 11월 3일 수정됐다. [연합인포맥스 원문](https://news.einfomax.co.kr/news/articleView.html?idxno=4442583)",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "posco-future-m",
         "label": "포스코퓨처엠",
         "ticker": "003670",
@@ -24263,6 +24313,12 @@
         "label": "포스코인터내셔널",
         "ticker": "047050",
         "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -31527,35 +31583,6 @@
     ]
   },
   {
-    "title": "LG에너지솔루션, 올해 매출 성장률 목표 35~40%로 상향",
-    "url": "https://www.thelec.kr/news/articleView.html?idxno=64782",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-03",
-    "sourceNote": "2026-11-03-lg-35-40",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "LG에너지솔루션이 매출 성장률 목표를 기존 10~20%에서 35~40%로 높였다. 3분기 보조금 제외 흑자를 기록했으며 북미 ESS 생산 확대와 차세대 배터리 개발을 추진한다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "LG에너지솔루션·인디고테크, 전기 상용차용 46시리즈 공급 협의",
     "url": "https://v.daum.net/v/20261001093257144?f=p",
     "category": "investing",
@@ -32266,6 +32293,228 @@
     ]
   },
   {
+    "title": "LG에너지솔루션의 2026년 매출 성장률 목표 35~40%와 북미 ESS 확대",
+    "url": "https://www.lgensol.com/kr/company/newsroom-detail?seq=8794",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-lg-35-40",
+    "tags": [
+      "kr-stocks",
+      "lg-energy-solution",
+      "batteries",
+      "ess",
+      "earnings"
+    ],
+    "description": "- 디일렉 김은규 기자가 2026년 11월 3일 LG에너지솔루션의 3분기 실적 발표와 경영계획 정정을 보도했다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=64782)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션의 2026년 매출 성장률 목표 35~40%와 북미 ESS 확대",
+    "url": "https://www.lgensol.com/upload/file/irEvent/26_3Q_Script.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-lg-35-40",
+    "tags": [
+      "kr-stocks",
+      "lg-energy-solution",
+      "batteries",
+      "ess",
+      "earnings"
+    ],
+    "description": "- 디일렉 김은규 기자가 2026년 11월 3일 LG에너지솔루션의 3분기 실적 발표와 경영계획 정정을 보도했다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=64782)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션의 2026년 매출 성장률 목표 35~40%와 북미 ESS 확대",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=64782",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-lg-35-40",
+    "tags": [
+      "kr-stocks",
+      "lg-energy-solution",
+      "batteries",
+      "ess",
+      "earnings"
+    ],
+    "description": "- 디일렉 김은규 기자가 2026년 11월 3일 LG에너지솔루션의 3분기 실적 발표와 경영계획 정정을 보도했다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=64782)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션의 2026년 매출 성장률 목표 35~40%와 북미 ESS 확대",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103800111",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-lg-35-40",
+    "tags": [
+      "kr-stocks",
+      "lg-energy-solution",
+      "batteries",
+      "ess",
+      "earnings"
+    ],
+    "description": "- 디일렉 김은규 기자가 2026년 11월 3일 LG에너지솔루션의 3분기 실적 발표와 경영계획 정정을 보도했다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=64782)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션의 2026년 매출 성장률 목표 35~40%와 북미 ESS 확대",
+    "url": "https://kind.krx.co.kr/external/2026/11/03/000087/20261027000628/99626.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-lg-35-40",
+    "tags": [
+      "kr-stocks",
+      "lg-energy-solution",
+      "batteries",
+      "ess",
+      "earnings"
+    ],
+    "description": "- 디일렉 김은규 기자가 2026년 11월 3일 LG에너지솔루션의 3분기 실적 발표와 경영계획 정정을 보도했다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=64782)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션의 2026년 매출 성장률 목표 35~40%와 북미 ESS 확대",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000421",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-lg-35-40",
+    "tags": [
+      "kr-stocks",
+      "lg-energy-solution",
+      "batteries",
+      "ess",
+      "earnings"
+    ],
+    "description": "- 디일렉 김은규 기자가 2026년 11월 3일 LG에너지솔루션의 3분기 실적 발표와 경영계획 정정을 보도했다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=64782)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
     "title": "LG에너지솔루션의 북미 리튬 장기 조달과 ESS 생산망",
     "url": "https://www.lgensol.com/en/company/newsroom-detail?seq=8779",
     "category": "investing",
@@ -32516,37 +32765,6 @@
   {
     "title": "LG에너지솔루션의 소듐이온 배터리 검증과 중국 증설 억제 보도",
     "url": "https://inside.lgensol.com/2025/06/sodium-ion-battery-%EC%86%8C%EB%93%90%EC%9D%B4%EC%98%A8%EB%B0%B0%ED%84%B0%EB%A6%AC/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-29-lg",
-    "tags": [
-      "lg-energy-solution",
-      "batteries",
-      "sodium-ion",
-      "ess",
-      "china"
-    ],
-    "description": "- 2026-09-28 뉴시스 박현준 기자 기사다. 다음 유통본으로 수집한 내용을 뉴시스 원문과 대조했다. [뉴시스 원문](https://www.newsis.com/view/NISX20260928_0003805075)",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "LG에너지솔루션의 소듐이온 배터리 검증과 중국 증설 억제 보도",
-    "url": "https://www.lgensol.com/kr/company/newsroom-detail?seq=8794",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
