@@ -14785,6 +14785,81 @@
     ]
   },
   {
+    "title": "현대차그룹의 내연기관·하이브리드 주행보조 개발과 양산 로드맵",
+    "url": "https://www.hankyung.com/article/2026090819621",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-09-hyundai-ice-hybrid-driving-assistance",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "hyundai",
+      "sdv",
+      "adas"
+    ],
+    "description": "- 한국경제 김우섭·정상원 기자의 2026-09-08 기사다. 2026-09-09 KST 수집본은 일부 발췌이며, 9월 14일 수정된 원문과 현대차·현대차그룹 발표를 대조했다. [한국경제 원문](https://www.hankyung.com/article/2026090819621)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "현대차그룹의 내연기관·하이브리드 주행보조 개발과 양산 로드맵",
+    "url": "https://www.hyundaimotorgroup.com/ko/news/automotive-fundamentals-future-mobility-value",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-09-hyundai-ice-hybrid-driving-assistance",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "hyundai",
+      "sdv",
+      "adas"
+    ],
+    "description": "- 한국경제 김우섭·정상원 기자의 2026-09-08 기사다. 2026-09-09 KST 수집본은 일부 발췌이며, 9월 14일 수정된 원문과 현대차·현대차그룹 발표를 대조했다. [한국경제 원문](https://www.hankyung.com/article/2026090819621)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "현대차그룹의 내연기관·하이브리드 주행보조 개발과 양산 로드맵",
+    "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-atria-ai-data-flywheel-seoul",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-09-hyundai-ice-hybrid-driving-assistance",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "hyundai",
+      "sdv",
+      "adas"
+    ],
+    "description": "- 한국경제 김우섭·정상원 기자의 2026-09-08 기사다. 2026-09-09 KST 수집본은 일부 발췌이며, 9월 14일 수정된 원문과 현대차·현대차그룹 발표를 대조했다. [한국경제 원문](https://www.hankyung.com/article/2026090819621)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
     "title": "현대캐피탈, 전기차 배터리 구독료·충전료 통합 요금제 설계",
     "url": "https://naver.me/GYDExbCl",
     "category": "investing",
@@ -14859,29 +14934,6 @@
     ],
     "description": "이세영 뤼튼테크놀로지스 대표 인터뷰 기사로, 유튜버처럼 AI 캐릭터를 제작해 수익을 창출하는 창작자 생태계와 이를 통해 올해 매출 2,000억 원(전년 대비 4배 성장)을 바라보는 뤼튼테크놀로지스의 성과를 다룬다. 다만 본문 텍스트가 정상 추출되지 않아 메타데이터 요약만 확인 가능한 상태다.",
     "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "휘발유차도 자율주행…현대차 기술 성벽 쌓는다 | 한국경제",
-    "url": "https://www.hankyung.com/article/2026090819621",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-08",
-    "sourceNote": "2026-09-09-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "현대자동차그룹이 전기차뿐만 아니라 휘발유차와 하이브리드카(HEV)에도 테슬라 수준의 레벨 2+ 자율주행을 적용하기 위한 기술 개발에 착수했습니다. 2028년 전기차 기반 자율주행차 출시를 시작으로 내연기관 및 하이브리드 차량까지 순차 확대하여 테슬라 및 중국 전기차 업체가 쉽게 따라오지 못하는 기술 장벽을 구축한다는 전략입니다.",
-    "companies": [
-      {
-        "id": "hyundai-motor",
-        "label": "현대차",
-        "ticker": "005380",
-        "sector": "automotive"
-      }
-    ],
     "captureRepair": {}
   },
   {
