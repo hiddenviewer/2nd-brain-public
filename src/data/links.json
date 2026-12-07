@@ -1299,6 +1299,30 @@
     "companies": []
   },
   {
+    "title": "제네시스 첫 하이브리드 GV80의 출시와 가격",
+    "url": "https://www.chosun.com/economy/industry-company/2026/10/04/XPZFCZQVF5H57AIDULHQ2PSBZU/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-05-genesis-gv80-hybrid",
+    "tags": [
+      "hyundai-motor",
+      "genesis",
+      "automotive",
+      "hybrid"
+    ],
+    "description": "2026년 10월 4일 조선일보는 제네시스의 첫 하이브리드인 GV80의 국내 시작가를 7,000만 원대 중후반으로 보도했다. 제네시스는 10월 6일 개별소비세 5% 기준 7,680만 원에 판매를 시작했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
     "title": "LG에너지솔루션·인디고테크, 전기 상용차용 46시리즈 공급 협의",
     "url": "https://v.daum.net/v/20261001093257144?f=p",
     "category": "investing",
@@ -4455,22 +4479,6 @@
         "sector": "holding-company"
       }
     ],
-    "captureRepair": {}
-  },
-  {
-    "title": "https://www.chosun.com/economy/industry-company/2026/10/04/XPZFCZQVF5H57AIDULHQ2PSBZU/",
-    "url": "https://www.chosun.com/economy/industry-company/2026/10/04/XPZFCZQVF5H57AIDULHQ2PSBZU/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-04",
-    "sourceNote": "2026-10-05-https-www-chosun-com-economy-industry-company-2026-10-04-xpzfczqvf5h57aidulhq2ps",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "에이전트가 JSON 형식 대신 일반 텍스트를 반환했습니다.",
-    "companies": [],
     "captureRepair": {}
   },
   {
