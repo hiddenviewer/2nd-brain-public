@@ -19397,20 +19397,28 @@
     ]
   },
   {
-    "title": "현대캐피탈, 전기차 배터리 구독료·충전료 통합 요금제 설계",
-    "url": "https://naver.me/GYDExbCl",
+    "title": "현대캐피탈의 전기차 배터리 구독료·충전료 설계",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=674248",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-26",
-    "sourceNote": "2026-09-27-untitled",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-hyundai-capital-ev-battery-subscription",
     "tags": [
-      "inbox",
-      "article"
+      "ev",
+      "battery",
+      "leasing",
+      "auto-finance"
     ],
-    "description": "배터리 소유권 분리 제도가 국회에서 논의되는 가운데, 현대캐피탈이 배터리 구독료와 충전료의 합산 비용을 내연기관차 유류비 수준으로 맞추는 요금제를 설계 중인 것으로 전해졌다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 2026-09-22 블로터 조재환 기자의 국회 세미나 현장 기사다. 2026-09-27 한국시간에 수집된 메모의 단축 URL은 접속이 제한됐으며, 행사와 발언이 일치하는 발행처 기사와 전재본을 확인했다. [블로터 기사](https://www.bloter.net/news/articleView.html?idxno=674248)",
+    "companies": [
+      {
+        "id": "hyundai-capital",
+        "label": "현대캐피탈",
+        "ticker": "비상장",
+        "sector": "finance-leasing"
+      }
+    ]
   },
   {
     "title": "호르무즈 해협 봉쇄에도 국제유가가 100달러를 넘지 않은 이유",
