@@ -6982,22 +6982,6 @@
     "captureRepair": {}
   },
   {
-    "title": "중국, 세포·유전자치료 핵심 공정 기술 수출금지 추진",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=02099206645613904",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-18",
-    "sourceNote": "2026-10-19-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "중국이 세포·유전자치료제 핵심 공정 기술의 수출금지와 표적 발굴·약물 전달체 제조 기술의 수출제한을 추진한다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "직장인으로서 부를 쌓는 방법",
     "url": "https://news.hada.io/topic?id=35198",
     "category": "general",
@@ -19246,6 +19230,74 @@
         "sector": "automotive"
       }
     ]
+  },
+  {
+    "title": "중국 바이오 기술 수출통제 개정안과 임시 사전등록",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=02099206645613904",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-19-china-biotech-export-controls",
+    "tags": [
+      "china",
+      "biotech",
+      "export-controls",
+      "licensing"
+    ],
+    "description": "- 이데일리 나은경 기자의 2026-10-17 기사다. 최초 수집본은 제목과 설명 중심이었으며, 기사 본문과 중국 정부의 제48호 공고 및 문답으로 보완했다.",
+    "companies": []
+  },
+  {
+    "title": "중국 바이오 기술 수출통제 개정안과 임시 사전등록",
+    "url": "https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/blgg/art/2026/art_718071a95e6948cdb652e2f08f422673.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-19-china-biotech-export-controls",
+    "tags": [
+      "china",
+      "biotech",
+      "export-controls",
+      "licensing"
+    ],
+    "description": "- 이데일리 나은경 기자의 2026-10-17 기사다. 최초 수집본은 제목과 설명 중심이었으며, 기사 본문과 중국 정부의 제48호 공고 및 문답으로 보완했다.",
+    "companies": []
+  },
+  {
+    "title": "중국 바이오 기술 수출통제 개정안과 임시 사전등록",
+    "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_a4acff07e134447fbe7bbeb486df3ea6.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-19-china-biotech-export-controls",
+    "tags": [
+      "china",
+      "biotech",
+      "export-controls",
+      "licensing"
+    ],
+    "description": "- 이데일리 나은경 기자의 2026-10-17 기사다. 최초 수집본은 제목과 설명 중심이었으며, 기사 본문과 중국 정부의 제48호 공고 및 문답으로 보완했다.",
+    "companies": []
+  },
+  {
+    "title": "중국 바이오 기술 수출통제 개정안과 임시 사전등록",
+    "url": "https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/index.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-19-china-biotech-export-controls",
+    "tags": [
+      "china",
+      "biotech",
+      "export-controls",
+      "licensing"
+    ],
+    "description": "- 이데일리 나은경 기자의 2026-10-17 기사다. 최초 수집본은 제목과 설명 중심이었으며, 기사 본문과 중국 정부의 제48호 공고 및 문답으로 보완했다.",
+    "companies": []
   },
   {
     "title": "중국 셀 업체의 한국 배터리 소재 조달과 계약 단계",
