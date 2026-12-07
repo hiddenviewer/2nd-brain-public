@@ -20134,18 +20134,21 @@
     "captureRepair": {}
   },
   {
-    "title": "SK온, 엘앤에프와 1600억원 규모 LFP 양극재 공급 계약",
+    "title": "SK온의 엘앤에프 ESS용 LFP 양극재 공급 계약",
     "url": "https://www.asiae.co.kr/article/2026091719144836146",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-19",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-19-sk-1600-lfp",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "sk-on",
+      "l-and-f",
+      "lfp",
+      "ess"
     ],
-    "description": "SK온이 ESS용 LFP 배터리 생산을 위해 엘앤에프와 2028년까지 약 1600억원 규모의 국산 LFP 양극재 공급 계약을 맺었다.",
+    "description": "- 아시아경제 이서희 기자의 2026-09-17 보도를 한국시간 2026-09-19에 수집했다. 아시아경제의 열람 가능한 기사 주소와 엘앤에프 발표, 공시 전재본을 대조했다. [아시아경제 기사](https://view.asiae.co.kr/article/2026091719144836146) · [엘앤에프 발표](https://www.newswire.co.kr/newsRead.php?no=10",
     "companies": [
       {
         "id": "l-and-f",
@@ -20165,8 +20168,155 @@
         "ticker": "비상장",
         "sector": "batteries"
       }
+    ]
+  },
+  {
+    "title": "SK온의 엘앤에프 ESS용 LFP 양극재 공급 계약",
+    "url": "https://view.asiae.co.kr/article/2026091719144836146",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-sk-1600-lfp",
+    "tags": [
+      "kr-stocks",
+      "sk-on",
+      "l-and-f",
+      "lfp",
+      "ess"
     ],
-    "captureRepair": {}
+    "description": "- 아시아경제 이서희 기자의 2026-09-17 보도를 한국시간 2026-09-19에 수집했다. 아시아경제의 열람 가능한 기사 주소와 엘앤에프 발표, 공시 전재본을 대조했다. [아시아경제 기사](https://view.asiae.co.kr/article/2026091719144836146) · [엘앤에프 발표](https://www.newswire.co.kr/newsRead.php?no=10",
+    "companies": [
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "SK온의 엘앤에프 ESS용 LFP 양극재 공급 계약",
+    "url": "https://www.newswire.co.kr/newsRead.php?no=1042886",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-sk-1600-lfp",
+    "tags": [
+      "kr-stocks",
+      "sk-on",
+      "l-and-f",
+      "lfp",
+      "ess"
+    ],
+    "description": "- 아시아경제 이서희 기자의 2026-09-17 보도를 한국시간 2026-09-19에 수집했다. 아시아경제의 열람 가능한 기사 주소와 엘앤에프 발표, 공시 전재본을 대조했다. [아시아경제 기사](https://view.asiae.co.kr/article/2026091719144836146) · [엘앤에프 발표](https://www.newswire.co.kr/newsRead.php?no=10",
+    "companies": [
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "SK온의 엘앤에프 ESS용 LFP 양극재 공급 계약",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260917800658",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-sk-1600-lfp",
+    "tags": [
+      "kr-stocks",
+      "sk-on",
+      "l-and-f",
+      "lfp",
+      "ess"
+    ],
+    "description": "- 아시아경제 이서희 기자의 2026-09-17 보도를 한국시간 2026-09-19에 수집했다. 아시아경제의 열람 가능한 기사 주소와 엘앤에프 발표, 공시 전재본을 대조했다. [아시아경제 기사](https://view.asiae.co.kr/article/2026091719144836146) · [엘앤에프 발표](https://www.newswire.co.kr/newsRead.php?no=10",
+    "companies": [
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "SK온의 엘앤에프 ESS용 LFP 양극재 공급 계약",
+    "url": "https://samara.kr/disclosure/20260917800658",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-sk-1600-lfp",
+    "tags": [
+      "kr-stocks",
+      "sk-on",
+      "l-and-f",
+      "lfp",
+      "ess"
+    ],
+    "description": "- 아시아경제 이서희 기자의 2026-09-17 보도를 한국시간 2026-09-19에 수집했다. 아시아경제의 열람 가능한 기사 주소와 엘앤에프 발표, 공시 전재본을 대조했다. [아시아경제 기사](https://view.asiae.co.kr/article/2026091719144836146) · [엘앤에프 발표](https://www.newswire.co.kr/newsRead.php?no=10",
+    "companies": [
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "SK이노베이션, 바로사 LNG 이익 기대로 목표주가 20% 상향",
