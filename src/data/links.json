@@ -9232,6 +9232,31 @@
   },
   {
     "title": "대미 전략투자 첫 사업과 원전·알래스카 LNG 후속 논의",
+    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172253/view",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-1-8-lng",
+    "tags": [
+      "us-investment",
+      "power-infrastructure",
+      "gas-power",
+      "nuclear",
+      "lng"
+    ],
+    "description": "2026년 9월 13일 뉴스1은 텍사스 엔시날 가스복합발전소를 대미 전략투자 1호 유력 후보로 보도했다. 10월 1일 한미 양국은 엔시날 사업 추진, 미국 원전 협력 합의, 알래스카 LNG 검토 착수를 발표했다.",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "대미 전략투자 첫 사업과 원전·알래스카 LNG 후속 논의",
     "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2026/09-30-2026-231920318",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -9258,6 +9283,31 @@
   {
     "title": "대미 전략투자 첫 사업과 원전·알래스카 LNG 후속 논의",
     "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/171196/view",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-1-8-lng",
+    "tags": [
+      "us-investment",
+      "power-infrastructure",
+      "gas-power",
+      "nuclear",
+      "lng"
+    ],
+    "description": "2026년 9월 13일 뉴스1은 텍사스 엔시날 가스복합발전소를 대미 전략투자 1호 유력 후보로 보도했다. 10월 1일 한미 양국은 엔시날 사업 추진, 미국 원전 협력 합의, 알래스카 LNG 검토 착수를 발표했다.",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "대미 전략투자 첫 사업과 원전·알래스카 LNG 후속 논의",
+    "url": "https://info.westinghousenuclear.com/news/u.s.-korea-framework-advances-deployment-of-westinghouse-nuclear-technology-in-the-united-states",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -10146,192 +10196,6 @@
       "power-equipment"
     ],
     "description": "- 2026-08-26 뉴스1 기사. 원문 페이지에서 제목과 부제까지 확인했고, 세부 내용은 수집본과 회사 공개 자료를 대조했다. [뉴스1 기사](https://www.news1.kr/industry/general-industry/6269159)",
-    "companies": [
-      {
-        "id": "doosan-corp",
-        "label": "㈜두산",
-        "ticker": "000150",
-        "sector": "인쇄회로기판용 전자소재 및 지주사업"
-      },
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      }
-    ]
-  },
-  {
-    "title": "두산에너빌리티의 하동 LNG EPC 수주와 한미 원전 협력",
-    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172253/view",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-23-doosan-hadong-lng-nuclear",
-    "tags": [
-      "kr-stocks",
-      "doosan-enerbility",
-      "lng",
-      "epc",
-      "nuclear"
-    ],
-    "description": "- 2026년 9월 21일 뉴시스 이창훈 기자의 기사다. 수집본과 메타데이터를 기사 원문과 대조했다. [[01-raw/articles/2026-09-23-untitled.md]] · [뉴시스 기사](https://www.newsis.com/view/NISX20260921_0003798080)",
-    "companies": [
-      {
-        "id": "doosan-corp",
-        "label": "㈜두산",
-        "ticker": "000150",
-        "sector": "인쇄회로기판용 전자소재 및 지주사업"
-      },
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      }
-    ]
-  },
-  {
-    "title": "두산에너빌리티의 하동 LNG EPC 수주와 한미 원전 협력",
-    "url": "https://info.westinghousenuclear.com/news/u.s.-korea-framework-advances-deployment-of-westinghouse-nuclear-technology-in-the-united-states",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-23-doosan-hadong-lng-nuclear",
-    "tags": [
-      "kr-stocks",
-      "doosan-enerbility",
-      "lng",
-      "epc",
-      "nuclear"
-    ],
-    "description": "- 2026년 9월 21일 뉴시스 이창훈 기자의 기사다. 수집본과 메타데이터를 기사 원문과 대조했다. [[01-raw/articles/2026-09-23-untitled.md]] · [뉴시스 기사](https://www.newsis.com/view/NISX20260921_0003798080)",
-    "companies": [
-      {
-        "id": "doosan-corp",
-        "label": "㈜두산",
-        "ticker": "000150",
-        "sector": "인쇄회로기판용 전자소재 및 지주사업"
-      },
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      }
-    ]
-  },
-  {
-    "title": "두산에너빌리티의 하동 LNG EPC 수주와 한미 원전 협력",
-    "url": "https://www.newsis.com/view/NISX20260921_0003798080",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-23-doosan-hadong-lng-nuclear",
-    "tags": [
-      "kr-stocks",
-      "doosan-enerbility",
-      "lng",
-      "epc",
-      "nuclear"
-    ],
-    "description": "- 2026년 9월 21일 뉴시스 이창훈 기자의 기사다. 수집본과 메타데이터를 기사 원문과 대조했다. [[01-raw/articles/2026-09-23-untitled.md]] · [뉴시스 기사](https://www.newsis.com/view/NISX20260921_0003798080)",
-    "companies": [
-      {
-        "id": "doosan-corp",
-        "label": "㈜두산",
-        "ticker": "000150",
-        "sector": "인쇄회로기판용 전자소재 및 지주사업"
-      },
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      }
-    ]
-  },
-  {
-    "title": "두산에너빌리티의 하동 LNG EPC 수주와 한미 원전 협력",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260901800387",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-23-doosan-hadong-lng-nuclear",
-    "tags": [
-      "kr-stocks",
-      "doosan-enerbility",
-      "lng",
-      "epc",
-      "nuclear"
-    ],
-    "description": "- 2026년 9월 21일 뉴시스 이창훈 기자의 기사다. 수집본과 메타데이터를 기사 원문과 대조했다. [[01-raw/articles/2026-09-23-untitled.md]] · [뉴시스 기사](https://www.newsis.com/view/NISX20260921_0003798080)",
-    "companies": [
-      {
-        "id": "doosan-corp",
-        "label": "㈜두산",
-        "ticker": "000150",
-        "sector": "인쇄회로기판용 전자소재 및 지주사업"
-      },
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      }
-    ]
-  },
-  {
-    "title": "두산에너빌리티의 하동 LNG EPC 수주와 한미 원전 협력",
-    "url": "https://samara.kr/disclosure/20260901800387",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-23-doosan-hadong-lng-nuclear",
-    "tags": [
-      "kr-stocks",
-      "doosan-enerbility",
-      "lng",
-      "epc",
-      "nuclear"
-    ],
-    "description": "- 2026년 9월 21일 뉴시스 이창훈 기자의 기사다. 수집본과 메타데이터를 기사 원문과 대조했다. [[01-raw/articles/2026-09-23-untitled.md]] · [뉴시스 기사](https://www.newsis.com/view/NISX20260921_0003798080)",
-    "companies": [
-      {
-        "id": "doosan-corp",
-        "label": "㈜두산",
-        "ticker": "000150",
-        "sector": "인쇄회로기판용 전자소재 및 지주사업"
-      },
-      {
-        "id": "doosan-enerbility",
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "sector": "발전설비, 원전, 해상풍력 터빈"
-      }
-    ]
-  },
-  {
-    "title": "두산에너빌리티의 하동 LNG EPC 수주와 한미 원전 협력",
-    "url": "https://www.doosanenerbility.com/heavy_file/management/data/overview_result/report/2024_report_kr.pdf#page=13",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-23-doosan-hadong-lng-nuclear",
-    "tags": [
-      "kr-stocks",
-      "doosan-enerbility",
-      "lng",
-      "epc",
-      "nuclear"
-    ],
-    "description": "- 2026년 9월 21일 뉴시스 이창훈 기자의 기사다. 수집본과 메타데이터를 기사 원문과 대조했다. [[01-raw/articles/2026-09-23-untitled.md]] · [뉴시스 기사](https://www.newsis.com/view/NISX20260921_0003798080)",
     "companies": [
       {
         "id": "doosan-corp",
@@ -16603,6 +16467,106 @@
     "description": "폴스타코리아가 폴스타 4의 평균 3개월 이상 출고 대기와 약 1500명의 대기 수요에 대응해 내년 배정 물량 일부의 조기 도입을 검토한다.",
     "companies": [],
     "captureRepair": {}
+  },
+  {
+    "title": "하동 LNG EPC 수주와 한미 원전 협력",
+    "url": "https://www.newsis.com/view/NISX20260921_0003798080",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-doosan-hadong-lng-nuclear",
+    "tags": [
+      "kr-stocks",
+      "doosan-enerbility",
+      "lng",
+      "epc",
+      "nuclear"
+    ],
+    "description": "2026년 9월 21일 뉴시스 이창훈 기자의 기사다. 두산에너빌리티의 하동 LNG 복합발전 수주와 미국 원전 기자재 공급 기회를 다룬다.",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "하동 LNG EPC 수주와 한미 원전 협력",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260901800387",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-doosan-hadong-lng-nuclear",
+    "tags": [
+      "kr-stocks",
+      "doosan-enerbility",
+      "lng",
+      "epc",
+      "nuclear"
+    ],
+    "description": "2026년 9월 21일 뉴시스 이창훈 기자의 기사다. 두산에너빌리티의 하동 LNG 복합발전 수주와 미국 원전 기자재 공급 기회를 다룬다.",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "하동 LNG EPC 수주와 한미 원전 협력",
+    "url": "https://samara.kr/disclosure/20260901800387",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-doosan-hadong-lng-nuclear",
+    "tags": [
+      "kr-stocks",
+      "doosan-enerbility",
+      "lng",
+      "epc",
+      "nuclear"
+    ],
+    "description": "2026년 9월 21일 뉴시스 이창훈 기자의 기사다. 두산에너빌리티의 하동 LNG 복합발전 수주와 미국 원전 기자재 공급 기회를 다룬다.",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "하동 LNG EPC 수주와 한미 원전 협력",
+    "url": "https://www.doosanenerbility.com/heavy_file/management/data/overview_result/report/2024_report_kr.pdf#page=13",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-doosan-hadong-lng-nuclear",
+    "tags": [
+      "kr-stocks",
+      "doosan-enerbility",
+      "lng",
+      "epc",
+      "nuclear"
+    ],
+    "description": "2026년 9월 21일 뉴시스 이창훈 기자의 기사다. 두산에너빌리티의 하동 LNG 복합발전 수주와 미국 원전 기자재 공급 기회를 다룬다.",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      }
+    ]
   },
   {
     "title": "한국 디스플레이 장비사, CSOT 8.6세대 OLED 투자 수혜",
