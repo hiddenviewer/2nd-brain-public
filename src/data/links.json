@@ -8092,22 +8092,6 @@
     "companies": []
   },
   {
-    "title": "KDI, 내년 한국 경제 성장률 3.9% 전망",
-    "url": "https://www.hankyung.com/article/2026111856011",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-11-18",
-    "sourceNote": "2026-11-18-kdi-3-9",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "제공된 기사 설명에 따르면 KDI는 한국 경제가 올해 3.8%, 내년 3.9% 성장할 것으로 전망했다. 기사 본문은 확인하지 못했다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "LCD 버리고 OLED 탑재, Apple 10월 8세대 iPad mini 조기 출시 전망",
     "url": "https://v.daum.net/v/20260717102624351?f=p",
     "category": "general",
@@ -33845,6 +33829,82 @@
         "sector": "batteries"
       }
     ]
+  },
+  {
+    "title": "KDI의 2027년 한국 성장률 전망 3.9% 상향과 반도체 의존도",
+    "url": "https://www.hankyung.com/article/2026111856011",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-18-kdi-3-9",
+    "tags": [
+      "macro",
+      "kdi",
+      "gdp",
+      "semiconductors",
+      "exports",
+      "inflation"
+    ],
+    "description": "한국경제 김익환 기자의 2026-11-18 기사다. KDI가 반도체 수출과 설비투자 호조를 반영해 2026년과 2027년의 한국 성장률 전망을 각각 3.8%, 3.9%로 높였다고 보도했다. - 수집 당시에는 기사 설명만 확보됐고, 위키 작성 시 기사 본문과 같은 날 공개된 KDI 발표를 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026111856",
+    "companies": []
+  },
+  {
+    "title": "KDI의 2027년 한국 성장률 전망 3.9% 상향과 반도체 의존도",
+    "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156789757",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-18-kdi-3-9",
+    "tags": [
+      "macro",
+      "kdi",
+      "gdp",
+      "semiconductors",
+      "exports",
+      "inflation"
+    ],
+    "description": "한국경제 김익환 기자의 2026-11-18 기사다. KDI가 반도체 수출과 설비투자 호조를 반영해 2026년과 2027년의 한국 성장률 전망을 각각 3.8%, 3.9%로 높였다고 보도했다. - 수집 당시에는 기사 설명만 확보됐고, 위키 작성 시 기사 본문과 같은 날 공개된 KDI 발표를 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026111856",
+    "companies": []
+  },
+  {
+    "title": "KDI의 2027년 한국 성장률 전망 3.9% 상향과 반도체 의존도",
+    "url": "https://eiec.kdi.re.kr/policy/domesticView.do?ac=0000208213",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-18-kdi-3-9",
+    "tags": [
+      "macro",
+      "kdi",
+      "gdp",
+      "semiconductors",
+      "exports",
+      "inflation"
+    ],
+    "description": "한국경제 김익환 기자의 2026-11-18 기사다. KDI가 반도체 수출과 설비투자 호조를 반영해 2026년과 2027년의 한국 성장률 전망을 각각 3.8%, 3.9%로 높였다고 보도했다. - 수집 당시에는 기사 설명만 확보됐고, 위키 작성 시 기사 본문과 같은 날 공개된 KDI 발표를 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026111856",
+    "companies": []
+  },
+  {
+    "title": "KDI의 2027년 한국 성장률 전망 3.9% 상향과 반도체 의존도",
+    "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=290243",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-18-kdi-3-9",
+    "tags": [
+      "macro",
+      "kdi",
+      "gdp",
+      "semiconductors",
+      "exports",
+      "inflation"
+    ],
+    "description": "한국경제 김익환 기자의 2026-11-18 기사다. KDI가 반도체 수출과 설비투자 호조를 반영해 2026년과 2027년의 한국 성장률 전망을 각각 3.8%, 3.9%로 높였다고 보도했다. - 수집 당시에는 기사 설명만 확보됐고, 위키 작성 시 기사 본문과 같은 날 공개된 KDI 발표를 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026111856",
+    "companies": []
   },
   {
     "title": "LG, 냉각·ESS·운영 기술 결합해 AI 데이터센터 시장 공략",
