@@ -10426,48 +10426,6 @@
   },
   {
     "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
-    "url": "https://www.lgensol.com/en/company/newsroom-detail?seq=8779",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-05-lfp-sdi-sk",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "lfp",
-      "ess"
-    ],
-    "description": "- 디지털데일리 고성현 기자가 2026-09-04 발행했다. 2026-09-05 KST에 수집한 캡처와 메타데이터를 기사 전재본과 대조했다. [디지털데일리 기사](https://v.daum.net/v/20260904171809792)",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
     "url": "https://news.samsungsdi.com/global/press/view?seq=390",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -17607,17 +17565,20 @@
   },
   {
     "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
-    "url": "https://v.daum.net/v/20260912050503578",
+    "url": "https://www.lgensol.com/en/company/newsroom-detail?seq=8779",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-13",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-13-lg-ess-5-lfp",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "lg-energy-solution"
     ],
-    "description": "LG에너지솔루션은 EV 수요 둔화에 대응해 북미 ESS 생산거점을 확대하고, ESS용 LFP 배터리 양산·안전기술·운영 플랫폼을 결합해 시장 주도권을 노리고 있다.",
+    "description": "- 신아일보 우현명 기자가 2026-09-12 발행한 LG에너지솔루션 중심의 기획 기사다. 2026-09-13 수집한 [메타데이터](../../01-raw/articles/2026-09-13-lg-ess-5-lfp.metadata.json)와 캡처를 기사 전문과 대조했다. [신아일보 기사](https://v.daum.net/v/20260912050503578)",
     "companies": [
       {
         "id": "lg-corp",
@@ -17631,8 +17592,224 @@
         "ticker": "373220",
         "sector": "batteries"
       }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
+    "url": "https://v.daum.net/v/20260912050503578",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-ess-5-lfp",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "lg-energy-solution"
     ],
-    "captureRepair": {}
+    "description": "- 신아일보 우현명 기자가 2026-09-12 발행한 LG에너지솔루션 중심의 기획 기사다. 2026-09-13 수집한 [메타데이터](../../01-raw/articles/2026-09-13-lg-ess-5-lfp.metadata.json)와 캡처를 기사 전문과 대조했다. [신아일보 기사](https://v.daum.net/v/20260912050503578)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
+    "url": "https://news.lgensol.com/company-news/supplementary-stories/4880/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-ess-5-lfp",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "lg-energy-solution"
+    ],
+    "description": "- 신아일보 우현명 기자가 2026-09-12 발행한 LG에너지솔루션 중심의 기획 기사다. 2026-09-13 수집한 [메타데이터](../../01-raw/articles/2026-09-13-lg-ess-5-lfp.metadata.json)와 캡처를 기사 전문과 대조했다. [신아일보 기사](https://v.daum.net/v/20260912050503578)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
+    "url": "https://www.lgensol.com/en/company/newsroom-detail?seq=8731",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-ess-5-lfp",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "lg-energy-solution"
+    ],
+    "description": "- 신아일보 우현명 기자가 2026-09-12 발행한 LG에너지솔루션 중심의 기획 기사다. 2026-09-13 수집한 [메타데이터](../../01-raw/articles/2026-09-13-lg-ess-5-lfp.metadata.json)와 캡처를 기사 전문과 대조했다. [신아일보 기사](https://v.daum.net/v/20260912050503578)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
+    "url": "https://lgcorp.com/media/release/30822",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-ess-5-lfp",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "lg-energy-solution"
+    ],
+    "description": "- 신아일보 우현명 기자가 2026-09-12 발행한 LG에너지솔루션 중심의 기획 기사다. 2026-09-13 수집한 [메타데이터](../../01-raw/articles/2026-09-13-lg-ess-5-lfp.metadata.json)와 캡처를 기사 전문과 대조했다. [신아일보 기사](https://v.daum.net/v/20260912050503578)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
+    "url": "https://news.lgensol.com/company-news/press-releases/4978/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-ess-5-lfp",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "lg-energy-solution"
+    ],
+    "description": "- 신아일보 우현명 기자가 2026-09-12 발행한 LG에너지솔루션 중심의 기획 기사다. 2026-09-13 수집한 [메타데이터](../../01-raw/articles/2026-09-13-lg-ess-5-lfp.metadata.json)와 캡처를 기사 전문과 대조했다. [신아일보 기사](https://v.daum.net/v/20260912050503578)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
+    "url": "https://dteenergy.com/us/en/newsroom/2026/DTE-Energy-invests-in-Michigan-made-battery-storage-systems%2C-advancing-clean-energy-goals-and-spurring-billions-in-economic-growth-across-the-state.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-ess-5-lfp",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "lg-energy-solution"
+    ],
+    "description": "- 신아일보 우현명 기자가 2026-09-12 발행한 LG에너지솔루션 중심의 기획 기사다. 2026-09-13 수집한 [메타데이터](../../01-raw/articles/2026-09-13-lg-ess-5-lfp.metadata.json)와 캡처를 기사 전문과 대조했다. [신아일보 기사](https://v.daum.net/v/20260912050503578)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
+    "url": "https://cypresscreekenergy.com/news/steel-river-groundbreaking/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-ess-5-lfp",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "lg-energy-solution"
+    ],
+    "description": "- 신아일보 우현명 기자가 2026-09-12 발행한 LG에너지솔루션 중심의 기획 기사다. 2026-09-13 수집한 [메타데이터](../../01-raw/articles/2026-09-13-lg-ess-5-lfp.metadata.json)와 캡처를 기사 전문과 대조했다. [신아일보 기사](https://v.daum.net/v/20260912050503578)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "LG에너지솔루션, 에스토니아 420MWh ESS 사업에 배터리 공급",
