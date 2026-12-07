@@ -9858,41 +9858,6 @@
     "companies": []
   },
   {
-    "title": "3차 ESS 시장 확대, 삼성SDI·SK온 물량 증가",
-    "url": "https://naver.me/FhuOTcWj",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-29",
-    "sourceNote": "2026-11-29-3-ess-sdi-sk",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "제공된 제목은 3차 ESS 시장 확대에 따른 삼성SDI의 수혜와 SK온의 물량 증가를 강조한다. 본문에 접근하지 못해 구체적인 규모와 배경은 확인하지 못했다.",
-    "companies": [
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "게임산업 국가전략콘텐츠자산 지정과 범부처 지원 특별법안",
     "url": "https://n.news.naver.com/article/031/0001078369?sid=105",
     "category": "investing",
@@ -22861,6 +22826,134 @@
     ],
     "description": "- 곽도흔 기자가 2026년 9월 2일 보도한 위원회 첫 회의 기사다. 볼트에는 9월 6일 한국 시간에 수집됐다. [이투데이 기사](https://www.etoday.co.kr/news/view/2621096)",
     "companies": []
+  },
+  {
+    "title": "제3차 ESS 중앙계약시장의 삼성SDI 공급 비중과 SK온 물량 확대",
+    "url": "https://naver.me/FhuOTcWj",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-3-ess-sdi-sk",
+    "tags": [
+      "kr-stocks",
+      "ess",
+      "batteries",
+      "power-grid",
+      "samsung-sdi",
+      "sk-on"
+    ],
+    "description": "- 2026-11-29에 수집한 디지털데일리 배터리레이다의 위클리배터리 기사다. 수집본에는 제목과 도입부가 남아 있다. 원문 전문과 발행일은 확인이 필요하다. 아래 수치는 정부 발표와 별도 보도에서 확인했다. [수집 링크](https://naver.me/FhuOTcWj) · [수집 메타데이터](../../01-raw/articles/2026-11-29-3-ess-sdi-sk.metadata.",
+    "companies": [
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "제3차 ESS 중앙계약시장의 삼성SDI 공급 비중과 SK온 물량 확대",
+    "url": "https://www.etnews.com/20261127000197",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-3-ess-sdi-sk",
+    "tags": [
+      "kr-stocks",
+      "ess",
+      "batteries",
+      "power-grid",
+      "samsung-sdi",
+      "sk-on"
+    ],
+    "description": "- 2026-11-29에 수집한 디지털데일리 배터리레이다의 위클리배터리 기사다. 수집본에는 제목과 도입부가 남아 있다. 원문 전문과 발행일은 확인이 필요하다. 아래 수치는 정부 발표와 별도 보도에서 확인했다. [수집 링크](https://naver.me/FhuOTcWj) · [수집 메타데이터](../../01-raw/articles/2026-11-29-3-ess-sdi-sk.metadata.",
+    "companies": [
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "제3차 ESS 중앙계약시장의 삼성SDI 공급 비중과 SK온 물량 확대",
+    "url": "https://www5.inews24.com/view/2031185",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-3-ess-sdi-sk",
+    "tags": [
+      "kr-stocks",
+      "ess",
+      "batteries",
+      "power-grid",
+      "samsung-sdi",
+      "sk-on"
+    ],
+    "description": "- 2026-11-29에 수집한 디지털데일리 배터리레이다의 위클리배터리 기사다. 수집본에는 제목과 도입부가 남아 있다. 원문 전문과 발행일은 확인이 필요하다. 아래 수치는 정부 발표와 별도 보도에서 확인했다. [수집 링크](https://naver.me/FhuOTcWj) · [수집 메타데이터](../../01-raw/articles/2026-11-29-3-ess-sdi-sk.metadata.",
+    "companies": [
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "제3차 ESS 중앙계약시장의 삼성SDI 공급 비중과 SK온 물량 확대",
+    "url": "https://file.alphasquare.co.kr/media/pdfs/market-report/%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B020261124.%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf#page=39",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-3-ess-sdi-sk",
+    "tags": [
+      "kr-stocks",
+      "ess",
+      "batteries",
+      "power-grid",
+      "samsung-sdi",
+      "sk-on"
+    ],
+    "description": "- 2026-11-29에 수집한 디지털데일리 배터리레이다의 위클리배터리 기사다. 수집본에는 제목과 도입부가 남아 있다. 원문 전문과 발행일은 확인이 필요하다. 아래 수치는 정부 발표와 별도 보도에서 확인했다. [수집 링크](https://naver.me/FhuOTcWj) · [수집 메타데이터](../../01-raw/articles/2026-11-29-3-ess-sdi-sk.metadata.",
+    "companies": [
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "제네시스 첫 하이브리드 GV80의 출시와 가격",
