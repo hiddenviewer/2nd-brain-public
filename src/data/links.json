@@ -6141,45 +6141,6 @@
     "captureRepair": {}
   },
   {
-    "title": "매일경제 기사 확인 실패",
-    "url": "https://m.mk.co.kr/news/business/12170754",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "review",
-    "updated": "2026-10-09",
-    "sourceNote": "2026-10-09-untitled",
-    "tags": [
-      "inbox",
-      "article",
-      "inaccessible"
-    ],
-    "description": "기사 본문에 접근하지 못해 내용을 요약할 수 없습니다.",
-    "companies": [],
-    "captureRepair": {
-      "status": "manual_review",
-      "reason": "empty_extraction",
-      "retry_attempted": true,
-      "retry_method": "curl-alt",
-      "retry_result": "failed",
-      "last_attempt_at": "2026-10-09T12:04:25.733201+00:00",
-      "operator_note": "원문 사전 추출 실패: HTML에서 제목/본문을 찾지 못했습니다.",
-      "attempts": [
-        {
-          "method": "curl",
-          "ok": false,
-          "reason": "empty_extraction",
-          "detail": "원문 사전 추출 실패: HTML에서 제목/본문을 찾지 못했습니다."
-        },
-        {
-          "method": "curl-alt",
-          "ok": false,
-          "reason": "empty_extraction",
-          "detail": "원문 사전 추출 실패: HTML에서 제목/본문을 찾지 못했습니다."
-        }
-      ]
-    }
-  },
-  {
     "title": "모건스탠리의 미국 AI 데이터센터 전력 부족 전망",
     "url": "https://v.daum.net/v/ZlSFoztWIf",
     "category": "general",
@@ -21832,6 +21793,30 @@
     "description": "AI 데이터센터 투자와 북미 전력기기 공급 부족으로 국내 업체의 3분기 실적 호조가 예상된다는 기사다. 다만 본문이 확보되지 않아 제공된 제목과 설명만 요약했다.",
     "companies": [],
     "captureRepair": {}
+  },
+  {
+    "title": "Apple HomeView와 LG전자의 스마트홈 기기 공동개발",
+    "url": "https://www.mk.co.kr/news/business/12170754",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-apple-lg-smart-home",
+    "tags": [
+      "lg-electronics",
+      "apple",
+      "smart-home",
+      "thinq"
+    ],
+    "description": "매일경제 원호섭·이덕주 기자는 2026년 10월 7일 Apple의 홈 허브 공개 계획과 LG전자와의 스마트홈 협력을 보도했다.",
+    "companies": [
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
   },
   {
     "title": "Apple, iPhone 18 OLED 패널 단가 20% 인하 압박",
