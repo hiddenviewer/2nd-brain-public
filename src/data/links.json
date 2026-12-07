@@ -18236,20 +18236,124 @@
     ]
   },
   {
-    "title": "해상풍력 확대의 핵심 과제는 전력망 선제 구축과 통합 계획",
+    "title": "해상풍력 입지와 전력망의 통합 계획",
     "url": "https://v.daum.net/v/Vg6Lqa3GsL",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-25",
-    "sourceNote": "2026-09-26-untitled",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-offshore-wind-grid-planning",
     "tags": [
-      "inbox",
-      "article"
+      "offshore-wind",
+      "power-grid",
+      "submarine-cables",
+      "energy-policy"
     ],
-    "description": "한국환경연구원(KEI)은 해상풍력의 발전제약과 중복 투자를 줄이려면 입지 선정부터 발전단지·해저케이블·공동접속설비·양육점을 통합 계획하고, 발전과 송전의 준공 일정을 조율해야 한다고 제안했다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 미디어펜 이소희 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. [미디어펜 기사](https://v.daum.net/v/Vg6Lqa3GsL) · [[01-raw/articles/2026-09-26-offshore-wind-grid-planning.md]] - 기사에서 인용한 연구는 2026년 8월 31일 발간됐다. 연구 원",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "해상풍력 입지와 전력망의 통합 계획",
+    "url": "https://www.kei.re.kr/elibList.es?act=view&c_id=770932&class_id=&elibName=environmentalforum&mid=a10102010000",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-offshore-wind-grid-planning",
+    "tags": [
+      "offshore-wind",
+      "power-grid",
+      "submarine-cables",
+      "energy-policy"
+    ],
+    "description": "- 미디어펜 이소희 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. [미디어펜 기사](https://v.daum.net/v/Vg6Lqa3GsL) · [[01-raw/articles/2026-09-26-offshore-wind-grid-planning.md]] - 기사에서 인용한 연구는 2026년 8월 31일 발간됐다. 연구 원",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "해상풍력 입지와 전력망의 통합 계획",
+    "url": "https://library.kei.re.kr/pyxis-api/1/digital-files/60aa3f61-06ec-4892-801b-db4451f39a56#page=27",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-offshore-wind-grid-planning",
+    "tags": [
+      "offshore-wind",
+      "power-grid",
+      "submarine-cables",
+      "energy-policy"
+    ],
+    "description": "- 미디어펜 이소희 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. [미디어펜 기사](https://v.daum.net/v/Vg6Lqa3GsL) · [[01-raw/articles/2026-09-26-offshore-wind-grid-planning.md]] - 기사에서 인용한 연구는 2026년 8월 31일 발간됐다. 연구 원",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "해상풍력 입지와 전력망의 통합 계획",
+    "url": "https://www.kei.re.kr/board.es?act=view&bid=0009&list_no=60540&mid=a10307020000",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-offshore-wind-grid-planning",
+    "tags": [
+      "offshore-wind",
+      "power-grid",
+      "submarine-cables",
+      "energy-policy"
+    ],
+    "description": "- 미디어펜 이소희 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. [미디어펜 기사](https://v.daum.net/v/Vg6Lqa3GsL) · [[01-raw/articles/2026-09-26-offshore-wind-grid-planning.md]] - 기사에서 인용한 연구는 2026년 8월 31일 발간됐다. 연구 원",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "해상풍력 입지와 전력망의 통합 계획",
+    "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=281141",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-offshore-wind-grid-planning",
+    "tags": [
+      "offshore-wind",
+      "power-grid",
+      "submarine-cables",
+      "energy-policy"
+    ],
+    "description": "- 미디어펜 이소희 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. [미디어펜 기사](https://v.daum.net/v/Vg6Lqa3GsL) · [[01-raw/articles/2026-09-26-offshore-wind-grid-planning.md]] - 기사에서 인용한 연구는 2026년 8월 31일 발간됐다. 연구 원",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
   },
   {
     "title": "현대차 아이오닉 3 유럽 주문 개시와 대중형 전기차 전략",
