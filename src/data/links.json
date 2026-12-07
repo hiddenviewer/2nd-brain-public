@@ -5220,29 +5220,6 @@
     "captureRepair": {}
   },
   {
-    "title": "네이버, 사우디서 MOU 8건으로 지도 기반 슈퍼앱 확장",
-    "url": "https://www.etnews.com/20260903000050",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-04",
-    "sourceNote": "2026-09-05-mou-8",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "네이버가 사우디에서 Meta, NSG 등 8곳과 MOU를 맺고 지도·예약·결제·부동산·우주 기술까지 연결하는 슈퍼앱 생태계 구축을 추진한다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "네이버·두나무 결합, 공정위 심의와 금융당국 규제가 변수",
     "url": "https://naver.me/GT4EKnVc",
     "category": "general",
@@ -7285,6 +7262,206 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "네이버, 사우디서 MOU 8건으로 지도 기반 슈퍼앱 확장",
+    "url": "https://www.etnews.com/20260903000050",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-mou-8",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "saudi-arabia",
+      "digital-twin",
+      "maps"
+    ],
+    "description": "- 전자신문 현대인 기자가 2026-09-03에 보도했다. 9월 5일 수집본과 메타데이터를 보존하고 모바일 기사 본문과 대조했다. [전자신문 기사](https://m.etnews.com/20260903000050) - 네이버클라우드와 사우디 주택공사(NHC) 측이 세운 합작법인 네이버 이노베이션은 네이버 아라비아의 첫 사업법인이다. 네이버는 2025-05-28 합작법인 설립 계약을 발표하며 ",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버, 사우디서 MOU 8건으로 지도 기반 슈퍼앱 확장",
+    "url": "https://m.etnews.com/20260903000050",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-mou-8",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "saudi-arabia",
+      "digital-twin",
+      "maps"
+    ],
+    "description": "- 전자신문 현대인 기자가 2026-09-03에 보도했다. 9월 5일 수집본과 메타데이터를 보존하고 모바일 기사 본문과 대조했다. [전자신문 기사](https://m.etnews.com/20260903000050) - 네이버클라우드와 사우디 주택공사(NHC) 측이 세운 합작법인 네이버 이노베이션은 네이버 아라비아의 첫 사업법인이다. 네이버는 2025-05-28 합작법인 설립 계약을 발표하며 ",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버, 사우디서 MOU 8건으로 지도 기반 슈퍼앱 확장",
+    "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=32533",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-mou-8",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "saudi-arabia",
+      "digital-twin",
+      "maps"
+    ],
+    "description": "- 전자신문 현대인 기자가 2026-09-03에 보도했다. 9월 5일 수집본과 메타데이터를 보존하고 모바일 기사 본문과 대조했다. [전자신문 기사](https://m.etnews.com/20260903000050) - 네이버클라우드와 사우디 주택공사(NHC) 측이 세운 합작법인 네이버 이노베이션은 네이버 아라비아의 첫 사업법인이다. 네이버는 2025-05-28 합작법인 설립 계약을 발표하며 ",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버, 사우디서 MOU 8건으로 지도 기반 슈퍼앱 확장",
+    "url": "https://neospacegroup.com/PressRelease/Details?lang=1&pageid=1807",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-mou-8",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "saudi-arabia",
+      "digital-twin",
+      "maps"
+    ],
+    "description": "- 전자신문 현대인 기자가 2026-09-03에 보도했다. 9월 5일 수집본과 메타데이터를 보존하고 모바일 기사 본문과 대조했다. [전자신문 기사](https://m.etnews.com/20260903000050) - 네이버클라우드와 사우디 주택공사(NHC) 측이 세운 합작법인 네이버 이노베이션은 네이버 아라비아의 첫 사업법인이다. 네이버는 2025-05-28 합작법인 설립 계약을 발표하며 ",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버, 사우디서 MOU 8건으로 지도 기반 슈퍼앱 확장",
+    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034600",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-mou-8",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "saudi-arabia",
+      "digital-twin",
+      "maps"
+    ],
+    "description": "- 전자신문 현대인 기자가 2026-09-03에 보도했다. 9월 5일 수집본과 메타데이터를 보존하고 모바일 기사 본문과 대조했다. [전자신문 기사](https://m.etnews.com/20260903000050) - 네이버클라우드와 사우디 주택공사(NHC) 측이 세운 합작법인 네이버 이노베이션은 네이버 아라비아의 첫 사업법인이다. 네이버는 2025-05-28 합작법인 설립 계약을 발표하며 ",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버, 사우디서 MOU 8건으로 지도 기반 슈퍼앱 확장",
+    "url": "https://www.chosun.com/english/industry-en/2026/10/29/UXU45WOTHFBJBHGHZ7TWJ4F36I/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-mou-8",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "saudi-arabia",
+      "digital-twin",
+      "maps"
+    ],
+    "description": "- 전자신문 현대인 기자가 2026-09-03에 보도했다. 9월 5일 수집본과 메타데이터를 보존하고 모바일 기사 본문과 대조했다. [전자신문 기사](https://m.etnews.com/20260903000050) - 네이버클라우드와 사우디 주택공사(NHC) 측이 세운 합작법인 네이버 이노베이션은 네이버 아라비아의 첫 사업법인이다. 네이버는 2025-05-28 합작법인 설립 계약을 발표하며 ",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버, 사우디서 MOU 8건으로 지도 기반 슈퍼앱 확장",
+    "url": "https://apps.apple.com/sa/app/balady/id6811765383",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-mou-8",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "saudi-arabia",
+      "digital-twin",
+      "maps"
+    ],
+    "description": "- 전자신문 현대인 기자가 2026-09-03에 보도했다. 9월 5일 수집본과 메타데이터를 보존하고 모바일 기사 본문과 대조했다. [전자신문 기사](https://m.etnews.com/20260903000050) - 네이버클라우드와 사우디 주택공사(NHC) 측이 세운 합작법인 네이버 이노베이션은 네이버 아라비아의 첫 사업법인이다. 네이버는 2025-05-28 합작법인 설립 계약을 발표하며 ",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버, 사우디서 MOU 8건으로 지도 기반 슈퍼앱 확장",
+    "url": "https://play.google.com/store/apps/details?gl=SA&id=com.naveri.baladyplus",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-mou-8",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "saudi-arabia",
+      "digital-twin",
+      "maps"
+    ],
+    "description": "- 전자신문 현대인 기자가 2026-09-03에 보도했다. 9월 5일 수집본과 메타데이터를 보존하고 모바일 기사 본문과 대조했다. [전자신문 기사](https://m.etnews.com/20260903000050) - 네이버클라우드와 사우디 주택공사(NHC) 측이 세운 합작법인 네이버 이노베이션은 네이버 아라비아의 첫 사업법인이다. 네이버는 2025-05-28 합작법인 설립 계약을 발표하며 ",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
   },
   {
     "title": "네이버, AI팩토리 가동 시 연 20조원 신규 매출 전망",
