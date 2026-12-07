@@ -20488,7 +20488,8 @@
       "2026-08-02-ai-k-3-2",
       "2026-08-30-us-grid-supply-chain",
       "2026-09-20-hd",
-      "2026-10-11-ai"
+      "2026-10-11-ai",
+      "2026-10-12-ai-k-3"
     ],
     "aliases": [
       "hd-hyundai-electric",
@@ -27532,14 +27533,15 @@
     "label": "효성중공업",
     "ticker": "298040",
     "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "medium",
     "dartCorpCode": "01316245",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=298040",
     "sources": [
       "2026-08-02-ai-k-3-2",
       "2026-08-30-us-grid-supply-chain",
-      "2026-10-02-lg-ls-ls-ai-k"
+      "2026-10-02-lg-ls-ls-ai-k",
+      "2026-10-12-ai-k-3"
     ],
     "aliases": [
       "hyosung-heavy-industries",
@@ -52372,7 +52374,7 @@
     "label": "LS일렉트릭",
     "ticker": "010120",
     "sector": "전기회로 개폐·보호장치 제조업",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "medium",
     "dartCorpCode": "00105855",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=010120",
@@ -52380,7 +52382,8 @@
       "2026-08-02-ai-k-3-2",
       "2026-08-30-us-grid-supply-chain",
       "2026-09-11-ls",
-      "2026-10-02-lg-ls-ls-ai-k"
+      "2026-10-02-lg-ls-ls-ai-k",
+      "2026-10-12-ai-k-3"
     ],
     "aliases": [
       "ls-electric",
