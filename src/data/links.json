@@ -297,29 +297,6 @@
     ]
   },
   {
-    "title": "넷마블, 게임 개발·운영 전반으로 ‘실용적 AI’ 확대",
-    "url": "https://www.donga.com/news/Economy/article/all/20261103/134951509/2",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-04",
-    "sourceNote": "2026-11-05-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "넷마블이 축적한 AI 기술을 바탕으로 연구 조직과 게임 개발·운영, 사내 업무의 AI 활용 범위를 확대하고 있다는 내용이다.",
-    "companies": [
-      {
-        "id": "netmarble",
-        "label": "넷마블",
-        "ticker": "251270",
-        "sector": "games"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "라이너 Pencil의 디자인 하네스와 기획·디자인·리뷰 분리",
     "url": "https://liner.com/ko/blog/liner-pencil-design-harness",
     "category": "ai",
@@ -12112,6 +12089,78 @@
       "game-licensing"
     ],
     "description": "- 디지털데일리 이학범 기자의 2026년 8월 31일 기사. 한국 시간 9월 2일에 수집했다. 수집본은 기사 제목과 요약을 담고 있으며, 기사 전문은 다음 전재본에서 확인했다. [수집 링크](https://naver.me/GlR0g2jH) · [디지털데일리 기사 전문](https://v.daum.net/v/20260831213128023)",
+    "companies": [
+      {
+        "id": "netmarble",
+        "label": "넷마블",
+        "ticker": "251270",
+        "sector": "games"
+      }
+    ]
+  },
+  {
+    "title": "넷마블의 라이브 게임 AI 이상 탐지와 개발·업무 자동화",
+    "url": "https://www.donga.com/news/Economy/article/all/20261103/134951509/2",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-ai",
+    "tags": [
+      "kr-stocks",
+      "netmarble",
+      "gaming",
+      "ai-agents"
+    ],
+    "description": "- 동아일보 조선희 기자의 2026년 11월 4일 기사다. 수집 당시 제목과 메타 설명만 확보됐으며, 같은 기사 ID의 다른 주소에서 전문과 발행일을 확인했다. [기사 전문](https://www.donga.com/news/article/all/20261103/134951509/2)",
+    "companies": [
+      {
+        "id": "netmarble",
+        "label": "넷마블",
+        "ticker": "251270",
+        "sector": "games"
+      }
+    ]
+  },
+  {
+    "title": "넷마블의 라이브 게임 AI 이상 탐지와 개발·업무 자동화",
+    "url": "https://www.donga.com/news/article/all/20261103/134951509/2",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-ai",
+    "tags": [
+      "kr-stocks",
+      "netmarble",
+      "gaming",
+      "ai-agents"
+    ],
+    "description": "- 동아일보 조선희 기자의 2026년 11월 4일 기사다. 수집 당시 제목과 메타 설명만 확보됐으며, 같은 기사 ID의 다른 주소에서 전문과 발행일을 확인했다. [기사 전문](https://www.donga.com/news/article/all/20261103/134951509/2)",
+    "companies": [
+      {
+        "id": "netmarble",
+        "label": "넷마블",
+        "ticker": "251270",
+        "sector": "games"
+      }
+    ]
+  },
+  {
+    "title": "넷마블의 라이브 게임 AI 이상 탐지와 개발·업무 자동화",
+    "url": "https://ch.netmarble.com/Newsroom/PressRelease/Detail?bbs_code=1014&post_seq=6610",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-ai",
+    "tags": [
+      "kr-stocks",
+      "netmarble",
+      "gaming",
+      "ai-agents"
+    ],
+    "description": "- 동아일보 조선희 기자의 2026년 11월 4일 기사다. 수집 당시 제목과 메타 설명만 확보됐으며, 같은 기사 ID의 다른 주소에서 전문과 발행일을 확인했다. [기사 전문](https://www.donga.com/news/article/all/20261103/134951509/2)",
     "companies": [
       {
         "id": "netmarble",
