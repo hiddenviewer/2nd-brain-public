@@ -5313,40 +5313,6 @@
     "companies": []
   },
   {
-    "title": "REA의 Hyper 정적 분석 실험과 검증 한계",
-    "url": "https://brunch.co.kr/@ainote/158",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-21-rea-hyper-static-analysis",
-    "tags": [
-      "rea",
-      "static-analysis",
-      "tool-evaluation",
-      "electron"
-    ],
-    "description": "AINOTE가 2026-10-19 브런치스토리에 공개한 실험 기록이다. 오픈소스 Electron 터미널 앱 Hyper 3.4.1 배포 파일의 정적 분석 결과를 공개 소스와 대조했다.",
-    "companies": []
-  },
-  {
-    "title": "REA의 Hyper 정적 분석 실험과 검증 한계",
-    "url": "https://github.com/vercel/hyper/releases/tag/v3.4.1",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-21-rea-hyper-static-analysis",
-    "tags": [
-      "rea",
-      "static-analysis",
-      "tool-evaluation",
-      "electron"
-    ],
-    "description": "AINOTE가 2026-10-19 브런치스토리에 공개한 실험 기록이다. 오픈소스 Electron 터미널 앱 Hyper 3.4.1 배포 파일의 정적 분석 결과를 공개 소스와 대조했다.",
-    "companies": []
-  },
-  {
     "title": "REA·Open WebUI와 AI 활용 경험의 격차",
     "url": "https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/",
     "category": "ai",
@@ -5412,6 +5378,40 @@
       "self-hosting"
     ],
     "description": "요즘IT의 요즘 프로덕트 메이커 뉴스레터 수집본이다. 앱 분석 도구 REA, Open WebUI의 로컬·외부 모델 연결, 과제와 모델에 따른 AI 활용 경험의 차이를 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "REA의 Hyper 정적 분석 실험과 검증 한계",
+    "url": "https://brunch.co.kr/@ainote/158",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-21-rea-hyper-static-analysis",
+    "tags": [
+      "rea",
+      "static-analysis",
+      "tool-evaluation",
+      "electron"
+    ],
+    "description": "AINOTE가 2026-10-19 브런치스토리에 공개한 실험 기록이다. 오픈소스 Electron 터미널 앱 Hyper 3.4.1 배포 파일의 정적 분석 결과를 공개 소스와 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "REA의 Hyper 정적 분석 실험과 검증 한계",
+    "url": "https://github.com/vercel/hyper/releases/tag/v3.4.1",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-21-rea-hyper-static-analysis",
+    "tags": [
+      "rea",
+      "static-analysis",
+      "tool-evaluation",
+      "electron"
+    ],
+    "description": "AINOTE가 2026-10-19 브런치스토리에 공개한 실험 기록이다. 오픈소스 Electron 터미널 앱 Hyper 3.4.1 배포 파일의 정적 분석 결과를 공개 소스와 대조했다.",
     "companies": []
   },
   {
@@ -17146,18 +17146,21 @@
     ]
   },
   {
-    "title": "에스티팜, 4분기 올리고 매출 최대치 전망…수주 확대가 성장 근거",
-    "url": "http://www.dailyinvest.kr/news/articleView.html?idxno=72334",
+    "title": "에스티팜의 913억원 올리고 공급계약과 2026년 4분기 출하 전망",
+    "url": "https://www.dailyinvest.kr/news/articleView.html?idxno=72334",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-23",
-    "sourceNote": "2026-10-24-4",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-24-st-pharm-oligonucleotide-orders",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "st-pharm",
+      "oligonucleotide",
+      "cdmo",
+      "supply-contract"
     ],
-    "description": "에스티팜은 상업화 올리고 수주 증가로 성장이 기대된다. 증권가는 3분기 출하 이연 영향을 4분기에 만회할 것으로 보지만, 실적과 주가 반등은 아직 전망이다.",
+    "description": "데일리인베스트 이민 기자의 기사를 2026년 10월 24일(한국 시간)에 수집했다. 검색 색인에서 제목과 작성자를 확인했다. 기사 전문과 정확한 발행일은 확인되지 않아 본문 요약과 동명 메타데이터를 사용했다. [데일리인베스트 기사](https://www.dailyinvest.kr/news/articleView.html?idxno=72334)",
     "companies": [
       {
         "id": "st-pharm",
@@ -17165,8 +17168,82 @@
         "ticker": "237690",
         "sector": "oligonucleotide-cdmo"
       }
+    ]
+  },
+  {
+    "title": "에스티팜의 913억원 올리고 공급계약과 2026년 4분기 출하 전망",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260918900224",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-24-st-pharm-oligonucleotide-orders",
+    "tags": [
+      "kr-stocks",
+      "st-pharm",
+      "oligonucleotide",
+      "cdmo",
+      "supply-contract"
     ],
-    "captureRepair": {}
+    "description": "데일리인베스트 이민 기자의 기사를 2026년 10월 24일(한국 시간)에 수집했다. 검색 색인에서 제목과 작성자를 확인했다. 기사 전문과 정확한 발행일은 확인되지 않아 본문 요약과 동명 메타데이터를 사용했다. [데일리인베스트 기사](https://www.dailyinvest.kr/news/articleView.html?idxno=72334)",
+    "companies": [
+      {
+        "id": "st-pharm",
+        "label": "에스티팜",
+        "ticker": "237690",
+        "sector": "oligonucleotide-cdmo"
+      }
+    ]
+  },
+  {
+    "title": "에스티팜의 913억원 올리고 공급계약과 2026년 4분기 출하 전망",
+    "url": "https://opendart.fss.or.kr/xbrl/viewer/main.do?rcpNo=20260814003399",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-24-st-pharm-oligonucleotide-orders",
+    "tags": [
+      "kr-stocks",
+      "st-pharm",
+      "oligonucleotide",
+      "cdmo",
+      "supply-contract"
+    ],
+    "description": "데일리인베스트 이민 기자의 기사를 2026년 10월 24일(한국 시간)에 수집했다. 검색 색인에서 제목과 작성자를 확인했다. 기사 전문과 정확한 발행일은 확인되지 않아 본문 요약과 동명 메타데이터를 사용했다. [데일리인베스트 기사](https://www.dailyinvest.kr/news/articleView.html?idxno=72334)",
+    "companies": [
+      {
+        "id": "st-pharm",
+        "label": "에스티팜",
+        "ticker": "237690",
+        "sector": "oligonucleotide-cdmo"
+      }
+    ]
+  },
+  {
+    "title": "에스티팜의 913억원 올리고 공급계약과 2026년 4분기 출하 전망",
+    "url": "https://opendart.fss.or.kr/xbrl/viewer/main.do?rcpNo=20261116001993",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-24-st-pharm-oligonucleotide-orders",
+    "tags": [
+      "kr-stocks",
+      "st-pharm",
+      "oligonucleotide",
+      "cdmo",
+      "supply-contract"
+    ],
+    "description": "데일리인베스트 이민 기자의 기사를 2026년 10월 24일(한국 시간)에 수집했다. 검색 색인에서 제목과 작성자를 확인했다. 기사 전문과 정확한 발행일은 확인되지 않아 본문 요약과 동명 메타데이터를 사용했다. [데일리인베스트 기사](https://www.dailyinvest.kr/news/articleView.html?idxno=72334)",
+    "companies": [
+      {
+        "id": "st-pharm",
+        "label": "에스티팜",
+        "ticker": "237690",
+        "sector": "oligonucleotide-cdmo"
+      }
+    ]
   },
   {
     "title": "에코프로, 2026년 3분기 실적발표 컨퍼런스콜 전문",
