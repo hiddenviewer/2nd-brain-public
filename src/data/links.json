@@ -4205,33 +4205,94 @@
     "companies": []
   },
   {
-    "title": "Google Antigravity 2.29 업데이트: 새 디자인, Gemini Live 보이스 모드, 원격 에이전트 도입",
+    "title": "Google Antigravity 2.29의 Gemini Live 음성 모드와 클라우드 원격 에이전트",
     "url": "https://mezha.net/ko/news/mezha-855abf095054e25ec7050b25_google-antigravity-update-brings-a-redesign/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-07",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-08-google-antigravity-2-29-gemini-live",
     "tags": [
-      "inbox",
-      "article"
+      "google",
+      "antigravity",
+      "gemini-live",
+      "remote-agents",
+      "git-worktree"
     ],
-    "description": "Google이 에이전트 기반 개발 플랫폼 Antigravity 2.29 버전을 배포하며 개편된 UI, Gemini Live 기반 음성 대화 기능, 그리고 Google AI Pro 및 Ultra 구독자용 클라우드 기반 원격 에이전트 기능을 도입했다.",
-    "companies": [
-      {
-        "id": "anthropic",
-        "label": "앤트로픽",
-        "ticker": "ANT",
-        "sector": "생성형 AI 모델 및 서비스"
-      },
-      {
-        "id": "kt",
-        "label": "케이티",
-        "ticker": "030200",
-        "sector": "telecommunications"
-      }
+    "description": "- 2026년 11월 8일 한국 시간에 수집한 Mezha 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 배포 일정은 Google 공식 문서로 대조했다. [Mezha 기사](https://mezha.net/ko/news/mezha-855abf095054e25ec7050b25_google-antigravity-update-brings-a-redesign/), [Google 릴리스 ",
+    "companies": []
+  },
+  {
+    "title": "Google Antigravity 2.29의 Gemini Live 음성 모드와 클라우드 원격 에이전트",
+    "url": "https://antigravity.google/docs/changelog/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-google-antigravity-2-29-gemini-live",
+    "tags": [
+      "google",
+      "antigravity",
+      "gemini-live",
+      "remote-agents",
+      "git-worktree"
     ],
-    "captureRepair": {}
+    "description": "- 2026년 11월 8일 한국 시간에 수집한 Mezha 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 배포 일정은 Google 공식 문서로 대조했다. [Mezha 기사](https://mezha.net/ko/news/mezha-855abf095054e25ec7050b25_google-antigravity-update-brings-a-redesign/), [Google 릴리스 ",
+    "companies": []
+  },
+  {
+    "title": "Google Antigravity 2.29의 Gemini Live 음성 모드와 클라우드 원격 에이전트",
+    "url": "https://antigravity.google/blog/antigravity-voice-mode/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-google-antigravity-2-29-gemini-live",
+    "tags": [
+      "google",
+      "antigravity",
+      "gemini-live",
+      "remote-agents",
+      "git-worktree"
+    ],
+    "description": "- 2026년 11월 8일 한국 시간에 수집한 Mezha 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 배포 일정은 Google 공식 문서로 대조했다. [Mezha 기사](https://mezha.net/ko/news/mezha-855abf095054e25ec7050b25_google-antigravity-update-brings-a-redesign/), [Google 릴리스 ",
+    "companies": []
+  },
+  {
+    "title": "Google Antigravity 2.29의 Gemini Live 음성 모드와 클라우드 원격 에이전트",
+    "url": "https://antigravity.google/docs/remote-agents/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-google-antigravity-2-29-gemini-live",
+    "tags": [
+      "google",
+      "antigravity",
+      "gemini-live",
+      "remote-agents",
+      "git-worktree"
+    ],
+    "description": "- 2026년 11월 8일 한국 시간에 수집한 Mezha 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 배포 일정은 Google 공식 문서로 대조했다. [Mezha 기사](https://mezha.net/ko/news/mezha-855abf095054e25ec7050b25_google-antigravity-update-brings-a-redesign/), [Google 릴리스 ",
+    "companies": []
+  },
+  {
+    "title": "Google Antigravity 2.29의 Gemini Live 음성 모드와 클라우드 원격 에이전트",
+    "url": "https://antigravity.google/docs/remote-control/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-google-antigravity-2-29-gemini-live",
+    "tags": [
+      "google",
+      "antigravity",
+      "gemini-live",
+      "remote-agents",
+      "git-worktree"
+    ],
+    "description": "- 2026년 11월 8일 한국 시간에 수집한 Mezha 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 배포 일정은 Google 공식 문서로 대조했다. [Mezha 기사](https://mezha.net/ko/news/mezha-855abf095054e25ec7050b25_google-antigravity-update-brings-a-redesign/), [Google 릴리스 ",
+    "companies": []
   },
   {
     "title": "Google I/O 2026 주요 발표 12가지 키노트 모아보기",
