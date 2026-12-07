@@ -11631,25 +11631,21 @@
     "captureRepair": {}
   },
   {
-    "title": "미국 ESS 수요 확대에 K-배터리 3분기 실적 기대 상승",
-    "url": "https://v.daum.net/v/UlqA2RYCYc",
+    "title": "미국 ESS 출하와 K-배터리 2026년 3분기 실적 전망",
+    "url": "https://www.news1.kr/industry/general-industry/6303870",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-30",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-30-ess-k-3",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "earnings"
     ],
-    "description": "미국 ESS 출하 증가로 LG에너지솔루션과 삼성SDI의 3분기 실적이 시장 예상을 웃돌 것이라는 전망이다. 컨센서스의 2배 이상인 추정치는 삼성SDI에 해당하며, 확정 실적은 아니다.",
+    "description": "뉴스1은 미국 ESS 수요와 이월 물량 출하를 근거로 LG에너지솔루션과 삼성SDI의 2026년 3분기 영업이익이 당시 컨센서스를 웃돌 것으로 보도했다. 후속 실적 발표에서 두 회사의 영업이익은 기사에 제시된 최고 추정치도 웃돌았다.",
     "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
       {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
@@ -11661,9 +11657,14 @@
         "label": "삼성SDI",
         "ticker": "006400",
         "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "미국 PFE 규제 강화와 K-배터리 공급망 재편",
