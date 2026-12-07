@@ -6871,35 +6871,6 @@
     "companies": []
   },
   {
-    "title": "HD현대일렉트릭 변압기, 유럽 해상풍력단지 첫 납품 사례",
-    "url": "https://m.ekn.kr/view.php?key=20260918022556556",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-20",
-    "sourceNote": "2026-09-20-hd",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "HD현대일렉트릭의 275kV급 변압기와 분로리액터가 탑재된 해상변전소가 폴란드 Baltica 2 해상풍력 프로젝트 현장으로 출항했다.",
-    "companies": [
-      {
-        "id": "hd-hyundai-electric",
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "KDI, 내년 한국 경제 성장률 3.9% 전망",
     "url": "https://www.hankyung.com/article/2026111856011",
     "category": "general",
@@ -18051,6 +18022,126 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "HD현대일렉트릭의 폴란드 Baltica 2 해상풍력 전력기기 공급",
+    "url": "https://m.ekn.kr/view.php?key=20260918022556556",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-hd",
+    "tags": [
+      "power-equipment",
+      "offshore-wind",
+      "transformers",
+      "europe"
+    ],
+    "description": "에너지경제신문 박주성 기자와 유재호 인턴기자의 2026-09-18 보도를 2026-09-20 수집했다. [기사 원문](https://m.ekn.kr/view.php?key=20260918022556556)",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "HD현대일렉트릭의 폴란드 Baltica 2 해상풍력 전력기기 공급",
+    "url": "https://www.semcomaritime.com/news/baltica2-substations",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-hd",
+    "tags": [
+      "power-equipment",
+      "offshore-wind",
+      "transformers",
+      "europe"
+    ],
+    "description": "에너지경제신문 박주성 기자와 유재호 인턴기자의 2026-09-18 보도를 2026-09-20 수집했다. [기사 원문](https://m.ekn.kr/view.php?key=20260918022556556)",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "HD현대일렉트릭의 폴란드 Baltica 2 해상풍력 전력기기 공급",
+    "url": "https://mc.ptsc.com.vn/news/baltica-2-project-marks-major-delivery-milestone-as-four-offshore-substations-set-sail-for-poland",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-hd",
+    "tags": [
+      "power-equipment",
+      "offshore-wind",
+      "transformers",
+      "europe"
+    ],
+    "description": "에너지경제신문 박주성 기자와 유재호 인턴기자의 2026-09-18 보도를 2026-09-20 수집했다. [기사 원문](https://m.ekn.kr/view.php?key=20260918022556556)",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "HD현대일렉트릭의 폴란드 Baltica 2 해상풍력 전력기기 공급",
+    "url": "https://baltica.energy/en/news/2026/12/secondary-structures-installation-on-baltica-2-foundations-completed",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-hd",
+    "tags": [
+      "power-equipment",
+      "offshore-wind",
+      "transformers",
+      "europe"
+    ],
+    "description": "에너지경제신문 박주성 기자와 유재호 인턴기자의 2026-09-18 보도를 2026-09-20 수집했다. [기사 원문](https://m.ekn.kr/view.php?key=20260918022556556)",
+    "companies": [
+      {
+        "id": "hd-hyundai-electric",
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "hd-hyundai",
+        "label": "HD현대",
+        "ticker": "267250",
+        "sector": "holding-company"
+      }
+    ]
   },
   {
     "title": "HD현대중공업 힘센엔진의 미국 AI 데이터센터 발전설비 수주",
