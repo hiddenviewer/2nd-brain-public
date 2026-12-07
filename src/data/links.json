@@ -31985,20 +31985,334 @@
     ]
   },
   {
-    "title": "K-뷰티 ETF KBTY 뉴욕증시 상장…화장품에서 의료 미용까지 확대",
+    "title": "K-뷰티 ETF KBTY의 NYSE Arca 상장과 의료미용 편입",
     "url": "https://n.news.naver.com/article/008/0005441028",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-14",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-14-k-etf-kbty",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "etf",
+      "k-beauty",
+      "cosmetics",
+      "aesthetics"
     ],
-    "description": "기니스 앳킨슨이 한국 뷰티·에스테틱 기업 25곳에 투자하는 KBTY를 뉴욕증시에 상장했다. 의료 미용 수요 확대에 주목하지만 장기 생존에는 실적과 자금 유입이 관건이다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 머니투데이 기사 수집본과 동명 메타데이터를 2026-11-14에 확보했다. 기사 페이지에 다시 접근하지 못해 정확한 발행 시각은 확인하지 못했다. [머니투데이 기사](https://n.news.naver.com/article/008/0005441028) - 출시 발표일과 상장 시장을 운용사 발표, 2026-11-12 거래 공지 및 SEC 투자설명서에서 대조했다. [운용사 발표](https",
+    "companies": [
+      {
+        "id": "amorepacific",
+        "label": "아모레퍼시픽",
+        "ticker": "090430",
+        "sector": "cosmetics"
+      },
+      {
+        "id": "apr",
+        "label": "에이피알",
+        "ticker": "278470",
+        "sector": "cosmetics-beauty-devices"
+      },
+      {
+        "id": "dongkook-pharmaceutical",
+        "label": "디케이센텔리안(구 동국제약)",
+        "ticker": "086450",
+        "sector": "pharmaceuticals-cosmetics"
+      },
+      {
+        "id": "kolmar-korea",
+        "label": "한국콜마",
+        "ticker": "161890",
+        "sector": "cosmetics-odm"
+      },
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      },
+      {
+        "id": "pum-tech-korea",
+        "label": "펌텍코리아",
+        "ticker": "251970",
+        "sector": "cosmetics-packaging"
+      }
+    ]
+  },
+  {
+    "title": "K-뷰티 ETF KBTY의 NYSE Arca 상장과 의료미용 편입",
+    "url": "https://www.prnewswire.com/news-releases/guinness-atkinson-launches-k-beauty-etf-302937060.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-14-k-etf-kbty",
+    "tags": [
+      "kr-stocks",
+      "etf",
+      "k-beauty",
+      "cosmetics",
+      "aesthetics"
+    ],
+    "description": "- 머니투데이 기사 수집본과 동명 메타데이터를 2026-11-14에 확보했다. 기사 페이지에 다시 접근하지 못해 정확한 발행 시각은 확인하지 못했다. [머니투데이 기사](https://n.news.naver.com/article/008/0005441028) - 출시 발표일과 상장 시장을 운용사 발표, 2026-11-12 거래 공지 및 SEC 투자설명서에서 대조했다. [운용사 발표](https",
+    "companies": [
+      {
+        "id": "amorepacific",
+        "label": "아모레퍼시픽",
+        "ticker": "090430",
+        "sector": "cosmetics"
+      },
+      {
+        "id": "apr",
+        "label": "에이피알",
+        "ticker": "278470",
+        "sector": "cosmetics-beauty-devices"
+      },
+      {
+        "id": "dongkook-pharmaceutical",
+        "label": "디케이센텔리안(구 동국제약)",
+        "ticker": "086450",
+        "sector": "pharmaceuticals-cosmetics"
+      },
+      {
+        "id": "kolmar-korea",
+        "label": "한국콜마",
+        "ticker": "161890",
+        "sector": "cosmetics-odm"
+      },
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      },
+      {
+        "id": "pum-tech-korea",
+        "label": "펌텍코리아",
+        "ticker": "251970",
+        "sector": "cosmetics-packaging"
+      }
+    ]
+  },
+  {
+    "title": "K-뷰티 ETF KBTY의 NYSE Arca 상장과 의료미용 편입",
+    "url": "https://nasdaqtrader.com/Trader.aspx?id=ntx_circulars26",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-14-k-etf-kbty",
+    "tags": [
+      "kr-stocks",
+      "etf",
+      "k-beauty",
+      "cosmetics",
+      "aesthetics"
+    ],
+    "description": "- 머니투데이 기사 수집본과 동명 메타데이터를 2026-11-14에 확보했다. 기사 페이지에 다시 접근하지 못해 정확한 발행 시각은 확인하지 못했다. [머니투데이 기사](https://n.news.naver.com/article/008/0005441028) - 출시 발표일과 상장 시장을 운용사 발표, 2026-11-12 거래 공지 및 SEC 투자설명서에서 대조했다. [운용사 발표](https",
+    "companies": [
+      {
+        "id": "amorepacific",
+        "label": "아모레퍼시픽",
+        "ticker": "090430",
+        "sector": "cosmetics"
+      },
+      {
+        "id": "apr",
+        "label": "에이피알",
+        "ticker": "278470",
+        "sector": "cosmetics-beauty-devices"
+      },
+      {
+        "id": "dongkook-pharmaceutical",
+        "label": "디케이센텔리안(구 동국제약)",
+        "ticker": "086450",
+        "sector": "pharmaceuticals-cosmetics"
+      },
+      {
+        "id": "kolmar-korea",
+        "label": "한국콜마",
+        "ticker": "161890",
+        "sector": "cosmetics-odm"
+      },
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      },
+      {
+        "id": "pum-tech-korea",
+        "label": "펌텍코리아",
+        "ticker": "251970",
+        "sector": "cosmetics-packaging"
+      }
+    ]
+  },
+  {
+    "title": "K-뷰티 ETF KBTY의 NYSE Arca 상장과 의료미용 편입",
+    "url": "https://www.sec.gov/Archives/edgar/data/919160/000121390026125944/ea0306550-02_497k.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-14-k-etf-kbty",
+    "tags": [
+      "kr-stocks",
+      "etf",
+      "k-beauty",
+      "cosmetics",
+      "aesthetics"
+    ],
+    "description": "- 머니투데이 기사 수집본과 동명 메타데이터를 2026-11-14에 확보했다. 기사 페이지에 다시 접근하지 못해 정확한 발행 시각은 확인하지 못했다. [머니투데이 기사](https://n.news.naver.com/article/008/0005441028) - 출시 발표일과 상장 시장을 운용사 발표, 2026-11-12 거래 공지 및 SEC 투자설명서에서 대조했다. [운용사 발표](https",
+    "companies": [
+      {
+        "id": "amorepacific",
+        "label": "아모레퍼시픽",
+        "ticker": "090430",
+        "sector": "cosmetics"
+      },
+      {
+        "id": "apr",
+        "label": "에이피알",
+        "ticker": "278470",
+        "sector": "cosmetics-beauty-devices"
+      },
+      {
+        "id": "dongkook-pharmaceutical",
+        "label": "디케이센텔리안(구 동국제약)",
+        "ticker": "086450",
+        "sector": "pharmaceuticals-cosmetics"
+      },
+      {
+        "id": "kolmar-korea",
+        "label": "한국콜마",
+        "ticker": "161890",
+        "sector": "cosmetics-odm"
+      },
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      },
+      {
+        "id": "pum-tech-korea",
+        "label": "펌텍코리아",
+        "ticker": "251970",
+        "sector": "cosmetics-packaging"
+      }
+    ]
+  },
+  {
+    "title": "K-뷰티 ETF KBTY의 NYSE Arca 상장과 의료미용 편입",
+    "url": "https://www.indxx.com/index/indxx-k-beauty-index",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-14-k-etf-kbty",
+    "tags": [
+      "kr-stocks",
+      "etf",
+      "k-beauty",
+      "cosmetics",
+      "aesthetics"
+    ],
+    "description": "- 머니투데이 기사 수집본과 동명 메타데이터를 2026-11-14에 확보했다. 기사 페이지에 다시 접근하지 못해 정확한 발행 시각은 확인하지 못했다. [머니투데이 기사](https://n.news.naver.com/article/008/0005441028) - 출시 발표일과 상장 시장을 운용사 발표, 2026-11-12 거래 공지 및 SEC 투자설명서에서 대조했다. [운용사 발표](https",
+    "companies": [
+      {
+        "id": "amorepacific",
+        "label": "아모레퍼시픽",
+        "ticker": "090430",
+        "sector": "cosmetics"
+      },
+      {
+        "id": "apr",
+        "label": "에이피알",
+        "ticker": "278470",
+        "sector": "cosmetics-beauty-devices"
+      },
+      {
+        "id": "dongkook-pharmaceutical",
+        "label": "디케이센텔리안(구 동국제약)",
+        "ticker": "086450",
+        "sector": "pharmaceuticals-cosmetics"
+      },
+      {
+        "id": "kolmar-korea",
+        "label": "한국콜마",
+        "ticker": "161890",
+        "sector": "cosmetics-odm"
+      },
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      },
+      {
+        "id": "pum-tech-korea",
+        "label": "펌텍코리아",
+        "ticker": "251970",
+        "sector": "cosmetics-packaging"
+      }
+    ]
+  },
+  {
+    "title": "K-뷰티 ETF KBTY의 NYSE Arca 상장과 의료미용 편입",
+    "url": "https://www.ajupress.com/view/20261114151947193",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-14-k-etf-kbty",
+    "tags": [
+      "kr-stocks",
+      "etf",
+      "k-beauty",
+      "cosmetics",
+      "aesthetics"
+    ],
+    "description": "- 머니투데이 기사 수집본과 동명 메타데이터를 2026-11-14에 확보했다. 기사 페이지에 다시 접근하지 못해 정확한 발행 시각은 확인하지 못했다. [머니투데이 기사](https://n.news.naver.com/article/008/0005441028) - 출시 발표일과 상장 시장을 운용사 발표, 2026-11-12 거래 공지 및 SEC 투자설명서에서 대조했다. [운용사 발표](https",
+    "companies": [
+      {
+        "id": "amorepacific",
+        "label": "아모레퍼시픽",
+        "ticker": "090430",
+        "sector": "cosmetics"
+      },
+      {
+        "id": "apr",
+        "label": "에이피알",
+        "ticker": "278470",
+        "sector": "cosmetics-beauty-devices"
+      },
+      {
+        "id": "dongkook-pharmaceutical",
+        "label": "디케이센텔리안(구 동국제약)",
+        "ticker": "086450",
+        "sector": "pharmaceuticals-cosmetics"
+      },
+      {
+        "id": "kolmar-korea",
+        "label": "한국콜마",
+        "ticker": "161890",
+        "sector": "cosmetics-odm"
+      },
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      },
+      {
+        "id": "pum-tech-korea",
+        "label": "펌텍코리아",
+        "ticker": "251970",
+        "sector": "cosmetics-packaging"
+      }
+    ]
   },
   {
     "title": "K-GX의 재생에너지 100GW 목표와 에너지 공급망 육성",
