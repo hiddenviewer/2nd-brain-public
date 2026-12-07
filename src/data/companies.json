@@ -36636,7 +36636,8 @@
       "2026-10-05-genesis-gv80-hybrid",
       "2026-10-15-hyundai-pune-plant",
       "2026-10-18-ai",
-      "2026-11-21-250"
+      "2026-11-21-250",
+      "2026-11-29-ai-4-3"
     ],
     "aliases": [
       "hyundai-motor",
@@ -46719,7 +46720,7 @@
     "label": "대한항공",
     "ticker": "003490",
     "sector": "airline",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "medium",
     "dartCorpCode": "00113526",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=003490",
@@ -46738,7 +46739,8 @@
       "2026-07-14-korean-air-q2-record-revenue-profit-decline",
       "2026-07-18-korean-air-ai-cargo-yield-surge",
       "2026-08-16-korean-air-asiana-route-mileage-integration",
-      "2026-09-06-mro"
+      "2026-09-06-mro",
+      "2026-11-29-ai-4-3"
     ],
     "aliases": [
       "korean-air",

@@ -10760,18 +10760,20 @@
     ]
   },
   {
-    "title": "국민성장펀드, 현대차 AI·대한항공 무인기 등에 4.3조원 지원",
+    "title": "국민성장펀드의 현대차그룹 새만금 GPU·대한항공 미래항공 사업 금융 승인",
     "url": "https://naver.me/FbVTHyDK",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-29",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-29-ai-4-3",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "policy-finance",
+      "ai-infrastructure",
+      "aerospace"
     ],
-    "description": "국민성장펀드가 현대차그룹의 새만금 AI 인프라 GPU 도입사업에 약 2조2000억원을 지원한다. 기사 제목은 대한항공 무인기 등을 포함한 전체 지원 규모를 4.3조원으로 제시한다.",
+    "description": "- 2026-11-29에 수집한 기사 링크다. 수집본에는 제목과 일부 설명이 남아 있다. 원문 전문과 발행처는 확인이 필요하다. 승인일과 세부 자금 구성은 금융위원회가 2026-11-30 게시한 보도자료에서 확인했다.",
     "companies": [
       {
         "id": "hyundai-motor",
@@ -10785,8 +10787,37 @@
         "ticker": "003490",
         "sector": "airline"
       }
+    ]
+  },
+  {
+    "title": "국민성장펀드의 현대차그룹 새만금 GPU·대한항공 미래항공 사업 금융 승인",
+    "url": "https://fsc.go.kr/no010101/88265?curPage=1&srchBeginDt=&srchCtgry=&srchEndDt=&srchKey=&srchText=",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-ai-4-3",
+    "tags": [
+      "kr-stocks",
+      "policy-finance",
+      "ai-infrastructure",
+      "aerospace"
     ],
-    "captureRepair": {}
+    "description": "- 2026-11-29에 수집한 기사 링크다. 수집본에는 제목과 일부 설명이 남아 있다. 원문 전문과 발행처는 확인이 필요하다. 승인일과 세부 자금 구성은 금융위원회가 2026-11-30 게시한 보도자료에서 확인했다.",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ]
   },
   {
     "title": "국민참여성장펀드 2차 판매 계획과 모집 결과",
