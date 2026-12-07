@@ -3983,20 +3983,22 @@
     "companies": []
   },
   {
-    "title": "GPT‑6와 Intelligent UI, ChatGPT 사용자에게 순차 제공",
+    "title": "GPT-6와 Intelligent UI의 ChatGPT 순차 제공",
     "url": "https://openai.com/ko-KR/index/gpt-6-for-everyone/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-09",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-10-09-gpt-6-intelligent-ui-chatgpt",
     "tags": [
-      "inbox",
-      "article"
+      "openai",
+      "chatgpt",
+      "gpt-6",
+      "intelligent-ui",
+      "streaming"
     ],
-    "description": "OpenAI는 질문에 맞는 시각 자료와 인터랙티브 도구를 생성하는 Intelligent UI를 GPT‑6에 도입하고, ChatGPT 요금제별로 순차 제공한다고 발표했습니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- OpenAI의 제품 발표를 2026년 10월 9일에 수집했다. 수집본에서 확인하지 못했던 발표일과 배포 시작일은 원문과 릴리스 노트로 확인했다. [OpenAI 제품 발표](https://openai.com/ko-KR/index/gpt-6-for-everyone/), [ChatGPT 릴리스 노트](https://help.openai.com/en/articles/6825453-chatgpt-",
+    "companies": []
   },
   {
     "title": "Harness Engineering",
