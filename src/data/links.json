@@ -32587,7 +32587,14 @@
       "robotis"
     ],
     "description": "- AI타임스 기사 수집본이다. 메타데이터의 기사 갱신일은 2026년 11월 13일이다. AI타임스 기사에 재접근하지 못해 11월 12일 Reuters 송고본으로 전망치와 공급사 언급을 대조했다. JP모건 보고서 전문은 확인하지 못했다. [AI타임스 원문](https://www.aitimes.com/news/articleView.html?idxno=217376), [Reuters 송고본](h",
-    "companies": []
+    "companies": [
+      {
+        "id": "robotis",
+        "label": "로보티즈",
+        "ticker": "108490",
+        "sector": "robotics-components"
+      }
+    ]
   },
   {
     "title": "JP모건의 미국 휴머노이드 생산 전망과 로보티즈 부품 공급 기회",
@@ -32605,7 +32612,14 @@
       "robotis"
     ],
     "description": "- AI타임스 기사 수집본이다. 메타데이터의 기사 갱신일은 2026년 11월 13일이다. AI타임스 기사에 재접근하지 못해 11월 12일 Reuters 송고본으로 전망치와 공급사 언급을 대조했다. JP모건 보고서 전문은 확인하지 못했다. [AI타임스 원문](https://www.aitimes.com/news/articleView.html?idxno=217376), [Reuters 송고본](h",
-    "companies": []
+    "companies": [
+      {
+        "id": "robotis",
+        "label": "로보티즈",
+        "ticker": "108490",
+        "sector": "robotics-components"
+      }
+    ]
   },
   {
     "title": "K-배터리, LFP 배터리 시장 확대로 새 성장 기회 모색",
