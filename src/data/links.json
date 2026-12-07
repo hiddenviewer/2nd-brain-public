@@ -12419,18 +12419,21 @@
     ]
   },
   {
-    "title": "에코프로에이치엔, 올해 누적 수주 1천914억원 달성",
+    "title": "에코프로에이치엔의 2026년 9월 누적 수주 1,914억원과 운영 매출 목표",
     "url": "https://www.imaeil.com/page/view/2026091415402507215",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-14",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-14-1-914",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "ecopro-hn",
+      "emissions",
+      "semiconductor-equipment",
+      "orders"
     ],
-    "description": "에코프로에이치엔이 반도체 온실가스 저감 설비와 발전소 친환경 설비 수주 확대에 힘입어 올해 누적 수주액 1천914억원을 기록했다.",
+    "description": "- 2026-09-14 매일신문 박승혁 기자의 기사다. 9월 11일 서울 여의도 기업설명회에서 공개한 수주 현황과 중장기 사업 방향을 9월 14일 회사 발표에 대조했다. [매일신문 기사](https://www.imaeil.com/page/view/2026091415402507215) · [에코프로에이치엔 발표](https://www.ecoprohn.com/sub0801/view/id/2188",
     "companies": [
       {
         "id": "ecopro-hn",
@@ -12438,8 +12441,32 @@
         "ticker": "383310",
         "sector": "environmental-materials-and-semiconductor-emissions-equipment"
       }
+    ]
+  },
+  {
+    "title": "에코프로에이치엔의 2026년 9월 누적 수주 1,914억원과 운영 매출 목표",
+    "url": "https://www.ecoprohn.com/sub0801/view/id/2188",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-14-1-914",
+    "tags": [
+      "kr-stocks",
+      "ecopro-hn",
+      "emissions",
+      "semiconductor-equipment",
+      "orders"
     ],
-    "captureRepair": {}
+    "description": "- 2026-09-14 매일신문 박승혁 기자의 기사다. 9월 11일 서울 여의도 기업설명회에서 공개한 수주 현황과 중장기 사업 방향을 9월 14일 회사 발표에 대조했다. [매일신문 기사](https://www.imaeil.com/page/view/2026091415402507215) · [에코프로에이치엔 발표](https://www.ecoprohn.com/sub0801/view/id/2188",
+    "companies": [
+      {
+        "id": "ecopro-hn",
+        "label": "에코프로에이치엔",
+        "ticker": "383310",
+        "sector": "environmental-materials-and-semiconductor-emissions-equipment"
+      }
+    ]
   },
   {
     "title": "엔비디아, 227조원 지원으로 네오클라우드 생태계 강화",
