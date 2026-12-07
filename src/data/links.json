@@ -6031,6 +6031,74 @@
     "captureRepair": {}
   },
   {
+    "title": "정세희 교수의 달리기 인터뷰와 사망 위험 연구",
+    "url": "https://www.youtube.com/watch?v=NXvWMePx_HI",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-youtube",
+    "tags": [
+      "youtube",
+      "달리기",
+      "운동",
+      "사망률"
+    ],
+    "description": "김현정의 고수다 채널이 서울의대 정세희 교수를 초대해 달리기를 다룬 인터뷰다. YouTube oEmbed에서 채널명과 영상 제목을 확인했다. 게시일은 채널 집계 페이지에 표기된 2026년 9월 1일이다. [YouTube 영상](https://www.youtube.com/watch?v=NXvWMePx_HI), [채널 영상 목록](https://dhesy.com/creators/UCn4rmpFq",
+    "companies": []
+  },
+  {
+    "title": "정세희 교수의 달리기 인터뷰와 사망 위험 연구",
+    "url": "https://dhesy.com/creators/UCn4rmpFqCWgnXIKmHPdhN4g",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-youtube",
+    "tags": [
+      "youtube",
+      "달리기",
+      "운동",
+      "사망률"
+    ],
+    "description": "김현정의 고수다 채널이 서울의대 정세희 교수를 초대해 달리기를 다룬 인터뷰다. YouTube oEmbed에서 채널명과 영상 제목을 확인했다. 게시일은 채널 집계 페이지에 표기된 2026년 9월 1일이다. [YouTube 영상](https://www.youtube.com/watch?v=NXvWMePx_HI), [채널 영상 목록](https://dhesy.com/creators/UCn4rmpFq",
+    "companies": []
+  },
+  {
+    "title": "정세희 교수의 달리기 인터뷰와 사망 위험 연구",
+    "url": "https://www.jacc.org/doi/10.1016/j.jacc.2014.04.058",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-youtube",
+    "tags": [
+      "youtube",
+      "달리기",
+      "운동",
+      "사망률"
+    ],
+    "description": "김현정의 고수다 채널이 서울의대 정세희 교수를 초대해 달리기를 다룬 인터뷰다. YouTube oEmbed에서 채널명과 영상 제목을 확인했다. 게시일은 채널 집계 페이지에 표기된 2026년 9월 1일이다. [YouTube 영상](https://www.youtube.com/watch?v=NXvWMePx_HI), [채널 영상 목록](https://dhesy.com/creators/UCn4rmpFq",
+    "companies": []
+  },
+  {
+    "title": "정세희 교수의 달리기 인터뷰와 사망 위험 연구",
+    "url": "https://bjsm.bmj.com/content/54/15/898",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-youtube",
+    "tags": [
+      "youtube",
+      "달리기",
+      "운동",
+      "사망률"
+    ],
+    "description": "김현정의 고수다 채널이 서울의대 정세희 교수를 초대해 달리기를 다룬 인터뷰다. YouTube oEmbed에서 채널명과 영상 제목을 확인했다. 게시일은 채널 집계 페이지에 표기된 2026년 9월 1일이다. [YouTube 영상](https://www.youtube.com/watch?v=NXvWMePx_HI), [채널 영상 목록](https://dhesy.com/creators/UCn4rmpFq",
+    "companies": []
+  },
+  {
     "title": "저PBR 명단 공개 앞두고 상장사 62곳 개선계획 제출",
     "url": "https://www.chosun.com/economy/stock-finance/2026/10/25/AFKJRKVUHRGMLIEJHA5F6QMPYA/",
     "category": "general",
@@ -6834,45 +6902,6 @@
       "retry_method": "curl-alt",
       "retry_result": "failed",
       "last_attempt_at": "2026-09-27T05:38:58.153836+00:00",
-      "operator_note": "원문 사전 추출 실패: HTML에서 제목/본문을 찾지 못했습니다.",
-      "attempts": [
-        {
-          "method": "curl",
-          "ok": false,
-          "reason": "empty_extraction",
-          "detail": "원문 사전 추출 실패: HTML에서 제목/본문을 찾지 못했습니다."
-        },
-        {
-          "method": "curl-alt",
-          "ok": false,
-          "reason": "empty_extraction",
-          "detail": "원문 사전 추출 실패: HTML에서 제목/본문을 찾지 못했습니다."
-        }
-      ]
-    }
-  },
-  {
-    "title": "YouTube 영상 접근 제한",
-    "url": "https://youtube.com/watch?v=NXvWMePx_HI&si=kRM4G2kan1n3l21h",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "review",
-    "updated": "2026-09-06",
-    "sourceNote": "2026-09-06-youtube",
-    "tags": [
-      "inbox",
-      "youtube",
-      "inaccessible"
-    ],
-    "description": "제공된 YouTube URL의 본문·자막·영상 내용을 직접 확인할 수 없어 요약을 완료하지 못했습니다.",
-    "companies": [],
-    "captureRepair": {
-      "status": "manual_review",
-      "reason": "empty_extraction",
-      "retry_attempted": true,
-      "retry_method": "curl-alt",
-      "retry_result": "failed",
-      "last_attempt_at": "2026-09-06T05:51:45.967954+00:00",
       "operator_note": "원문 사전 추출 실패: HTML에서 제목/본문을 찾지 못했습니다.",
       "attempts": [
         {
