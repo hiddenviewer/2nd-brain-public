@@ -9122,14 +9122,16 @@
     "url": "https://www.electimes.com/news/articleView.html?idxno=372743",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-22",
-    "sourceNote": "2026-09-23-4-2",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-taihan-order-backlog",
     "tags": [
-      "inbox",
-      "article"
+      "taihan-cable-and-solution",
+      "power-cables",
+      "hvdc",
+      "order-backlog"
     ],
-    "description": "AI 데이터센터와 재생에너지 확산에 따른 전력 인프라 투자 확대 속에서 대한전선이 창사 이래 처음 수주잔고 4조원을 넘기고 분기 최대 실적을 기록했다.",
+    "description": "- 전기신문 윤정일 기자, 2026-09-22 입력, 2026-09-28 수정. 9월 23일 KST 수집본과 동명 메타데이터를 보존했다. 기사 본문은 검색 열람본으로 확인했다. [기사](https://www.electimes.com/news/articleView.html?idxno=372743) · [[01-raw/articles/2026-09-23-4-2.md]].",
     "companies": [
       {
         "id": "korea-electric-power-corporation",
@@ -9143,8 +9145,127 @@
         "ticker": "001440",
         "sector": "power-cables"
       }
+    ]
+  },
+  {
+    "title": "대한전선, 수주잔고 4조원 돌파와 2분기 최대 실적",
+    "url": "https://www.taihan.com/news/pr/releaseDetail?idx=439",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-taihan-order-backlog",
+    "tags": [
+      "taihan-cable-and-solution",
+      "power-cables",
+      "hvdc",
+      "order-backlog"
     ],
-    "captureRepair": {}
+    "description": "- 전기신문 윤정일 기자, 2026-09-22 입력, 2026-09-28 수정. 9월 23일 KST 수집본과 동명 메타데이터를 보존했다. 기사 본문은 검색 열람본으로 확인했다. [기사](https://www.electimes.com/news/articleView.html?idxno=372743) · [[01-raw/articles/2026-09-23-4-2.md]].",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ]
+  },
+  {
+    "title": "대한전선, 수주잔고 4조원 돌파와 2분기 최대 실적",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003722",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-taihan-order-backlog",
+    "tags": [
+      "taihan-cable-and-solution",
+      "power-cables",
+      "hvdc",
+      "order-backlog"
+    ],
+    "description": "- 전기신문 윤정일 기자, 2026-09-22 입력, 2026-09-28 수정. 9월 23일 KST 수집본과 동명 메타데이터를 보존했다. 기사 본문은 검색 열람본으로 확인했다. [기사](https://www.electimes.com/news/articleView.html?idxno=372743) · [[01-raw/articles/2026-09-23-4-2.md]].",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ]
+  },
+  {
+    "title": "대한전선, 수주잔고 4조원 돌파와 2분기 최대 실적",
+    "url": "https://www.taihan.com/resources/files/2025%EB%85%84%20%EC%82%AC%EC%97%85%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-taihan-order-backlog",
+    "tags": [
+      "taihan-cable-and-solution",
+      "power-cables",
+      "hvdc",
+      "order-backlog"
+    ],
+    "description": "- 전기신문 윤정일 기자, 2026-09-22 입력, 2026-09-28 수정. 9월 23일 KST 수집본과 동명 메타데이터를 보존했다. 기사 본문은 검색 열람본으로 확인했다. [기사](https://www.electimes.com/news/articleView.html?idxno=372743) · [[01-raw/articles/2026-09-23-4-2.md]].",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ]
+  },
+  {
+    "title": "대한전선, 수주잔고 4조원 돌파와 2분기 최대 실적",
+    "url": "https://www.taihan.com/resources/files/%5B%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0%5D%EB%B6%84%EA%B8%B0%EB%B3%B4%EA%B3%A0%EC%84%9C%282026.11.13%29.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-taihan-order-backlog",
+    "tags": [
+      "taihan-cable-and-solution",
+      "power-cables",
+      "hvdc",
+      "order-backlog"
+    ],
+    "description": "- 전기신문 윤정일 기자, 2026-09-22 입력, 2026-09-28 수정. 9월 23일 KST 수집본과 동명 메타데이터를 보존했다. 기사 본문은 검색 열람본으로 확인했다. [기사](https://www.electimes.com/news/articleView.html?idxno=372743) · [[01-raw/articles/2026-09-23-4-2.md]].",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ]
   },
   {
     "title": "대한항공, 2026년 2분기 매출 역대 최대에도 영업이익 감소",
