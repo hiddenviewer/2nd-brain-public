@@ -5185,29 +5185,6 @@
     "captureRepair": {}
   },
   {
-    "title": "네이버, 11월 말 멤버십 전용 N배송 새벽배송 전환",
-    "url": "https://www.etnews.com/20260904000138",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-05",
-    "sourceNote": "2026-09-06-11-n",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "네이버가 2026년 11월 말부터 N배송 새벽배송을 네이버플러스 멤버십 전용 혜택으로 전환하며 쿠팡의 와우멤버십·로켓배송 모델과 직접 경쟁에 나선다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "네이버, 멤버십 리브랜딩과 오프라인 혜택 확대 추진",
     "url": "https://share.google/c2K4YWk8enO55dWaS",
     "category": "general",
@@ -7512,6 +7489,106 @@
       "ai-infrastructure"
     ],
     "description": "네이버가 NVIDIA와의 협력을 바탕으로 글로벌 AI 팩토리 사업에 진출하고, 2030년까지 1GW급 컴퓨팅 인프라를 구축할 경우 연 20조원 규모의 신규 매출이 가능하다는 증권사 분석 기사다.",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버, N배송 새벽배송을 멤버십 전용으로 전환",
+    "url": "https://www.etnews.com/20260904000138",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-11-n",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "fulfillment",
+      "membership"
+    ],
+    "description": "- 전자신문 윤희석 기자의 2026-09-04 기사다. 2026-09-06 한국시간 수집본과 동명 메타데이터를 보관하고 기사 본문과 대조했다. [전자신문 기사](https://www.etnews.com/20260904000138)",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버, N배송 새벽배송을 멤버십 전용으로 전환",
+    "url": "https://notice.naver.com/notices/shopping/34919",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-11-n",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "fulfillment",
+      "membership"
+    ],
+    "description": "- 전자신문 윤희석 기자의 2026-09-04 기사다. 2026-09-06 한국시간 수집본과 동명 메타데이터를 보관하고 기사 본문과 대조했다. [전자신문 기사](https://www.etnews.com/20260904000138)",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버, N배송 새벽배송을 멤버십 전용으로 전환",
+    "url": "https://help.naver.com/service/23168/contents/25700",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-11-n",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "fulfillment",
+      "membership"
+    ],
+    "description": "- 전자신문 윤희석 기자의 2026-09-04 기사다. 2026-09-06 한국시간 수집본과 동명 메타데이터를 보관하고 기사 본문과 대조했다. [전자신문 기사](https://www.etnews.com/20260904000138)",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버, N배송 새벽배송을 멤버십 전용으로 전환",
+    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034481",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-11-n",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "fulfillment",
+      "membership"
+    ],
+    "description": "- 전자신문 윤희석 기자의 2026-09-04 기사다. 2026-09-06 한국시간 수집본과 동명 메타데이터를 보관하고 기사 본문과 대조했다. [전자신문 기사](https://www.etnews.com/20260904000138)",
     "companies": [
       {
         "id": "naver",
