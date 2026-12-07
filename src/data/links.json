@@ -6724,22 +6724,6 @@
     "captureRepair": {}
   },
   {
-    "title": "한국·중국 LNG선 수주 경쟁 막판 변수",
-    "url": "https://v.daum.net/v/b1nb1RfzYO",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-20",
-    "sourceNote": "2026-09-20-lng",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "연말 LNG선 추가 발주 가능성이 커지면서 한국과 중국 조선사 간 수주 경쟁이 이어지고 있다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "혈관 건강에 도움 되는 음식 5가지",
     "url": "https://v.daum.net/v/20260708123108159",
     "category": "general",
@@ -7438,6 +7422,68 @@
         "label": "자이에스앤디",
         "ticker": "317400",
         "sector": "construction-housing-home-solution"
+      }
+    ]
+  },
+  {
+    "title": "2026년 한·중 LNG선 수주 경쟁과 연말 추가 발주 전망",
+    "url": "https://v.daum.net/v/b1nb1RfzYO",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-lng",
+    "tags": [
+      "shipbuilding",
+      "lng-carriers",
+      "korea",
+      "china",
+      "orders"
+    ],
+    "description": "헤럴드경제 한영대 기자의 2026년 9월 20일 보도를 수집했다. [기사 원문](https://v.daum.net/v/b1nb1RfzYO)",
+    "companies": [
+      {
+        "id": "hanwha-ocean",
+        "label": "한화오션",
+        "ticker": "042660",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "hd-korea-shipbuilding-offshore-engineering",
+        "label": "HD한국조선해양",
+        "ticker": "009540",
+        "sector": "shipbuilding"
+      }
+    ]
+  },
+  {
+    "title": "2026년 한·중 LNG선 수주 경쟁과 연말 추가 발주 전망",
+    "url": "https://www.hanwhaocean.com/media/news10/?notcSeqNo=57164",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-lng",
+    "tags": [
+      "shipbuilding",
+      "lng-carriers",
+      "korea",
+      "china",
+      "orders"
+    ],
+    "description": "헤럴드경제 한영대 기자의 2026년 9월 20일 보도를 수집했다. [기사 원문](https://v.daum.net/v/b1nb1RfzYO)",
+    "companies": [
+      {
+        "id": "hanwha-ocean",
+        "label": "한화오션",
+        "ticker": "042660",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "hd-korea-shipbuilding-offshore-engineering",
+        "label": "HD한국조선해양",
+        "ticker": "009540",
+        "sector": "shipbuilding"
       }
     ]
   },
