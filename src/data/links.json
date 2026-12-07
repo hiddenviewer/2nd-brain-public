@@ -24046,35 +24046,6 @@
     ]
   },
   {
-    "title": "포스코홀딩스, 철강 판매 감소 대응과 2027년 리튬 수익성 개선 추진",
-    "url": "http://www.popcornnews.net/news/articleView.html?idxno=138377",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-04",
-    "sourceNote": "2026-11-05-2027",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "포스코홀딩스는 설비 정비로 2027년 1분기까지 철강 판매 감소를 예상하며, 리튬 공장 가동률 확대와 원가 절감으로 수익성 개선을 추진한다.",
-    "companies": [
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "포스코홀딩스의 지분 유동화 재원과 2,500억원 자사주 취득 결정",
     "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526480734/d166728dex991.htm",
     "category": "investing",
@@ -24354,6 +24325,68 @@
         "ticker": "047050",
         "sector": "상품 중개업 · 종합상사 및 에너지"
       },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스의 철강 판매 감소 전망과 2027년 리튬 수익성 계획",
+    "url": "http://www.popcornnews.net/news/articleView.html?idxno=138377",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-posco-steel-sales-and-lithium-outlook",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "steel",
+      "lithium",
+      "earnings-call"
+    ],
+    "description": "- 팝콘뉴스 김용석 기자의 2026년 11월 2일 콘퍼런스콜 보도다. 수집본과 검색 색인에서 기사·발행일을 확인했다. 기사 주소에서는 전문을 직접 열지 못했다. 동일 콘퍼런스콜의 수치와 전망은 [[2026-11-03-posco-holdings-steel-pricing-and-lithium|철강금속신문 질의응답 정리]]와 대조했다.",
+    "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스의 철강 판매 감소 전망과 2027년 리튬 수익성 계획",
+    "url": "https://www.clevelandcliffs.com/investors/sec-filings/all-sec-filings/content/0000764065-26-000115/clf-20260930.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-posco-steel-sales-and-lithium-outlook",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "steel",
+      "lithium",
+      "earnings-call"
+    ],
+    "description": "- 팝콘뉴스 김용석 기자의 2026년 11월 2일 콘퍼런스콜 보도다. 수집본과 검색 색인에서 기사·발행일을 확인했다. 기사 주소에서는 전문을 직접 열지 못했다. 동일 콘퍼런스콜의 수치와 전망은 [[2026-11-03-posco-holdings-steel-pricing-and-lithium|철강금속신문 질의응답 정리]]와 대조했다.",
+    "companies": [
       {
         "id": "posco",
         "label": "포스코",
