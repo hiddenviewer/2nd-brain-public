@@ -19019,7 +19019,8 @@
       "2026-09-19-2026-ai-5-3",
       "2026-09-25-ai",
       "2026-10-06-gs-100mw-ai",
-      "2026-11-07-smr"
+      "2026-11-07-smr",
+      "2026-11-12-gs-ai"
     ],
     "aliases": [
       "gs-engineering-construction",
@@ -19911,7 +19912,8 @@
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=078930",
     "sources": [
       "2026-10-06-gs-100mw-ai",
-      "2026-11-06-gs-ai"
+      "2026-11-06-gs-ai",
+      "2026-11-12-gs-ai"
     ],
     "aliases": [
       "gs-holdings",
@@ -64776,7 +64778,8 @@
       "2026-10-16-posco-holdings-q3-consensus",
       "2026-11-03-2-500",
       "2026-11-03-posco-holdings-steel-pricing-and-lithium",
-      "2026-11-05-posco-steel-sales-and-lithium-outlook"
+      "2026-11-05-posco-steel-sales-and-lithium-outlook",
+      "2026-11-12-gs-ai"
     ],
     "aliases": [
       "posco-holdings",
@@ -66568,7 +66571,8 @@
       "2026-10-08-k-gx",
       "2026-10-12-posco-triple-core",
       "2026-11-03-posco-holdings-steel-pricing-and-lithium",
-      "2026-11-05-posco-steel-sales-and-lithium-outlook"
+      "2026-11-05-posco-steel-sales-and-lithium-outlook",
+      "2026-11-12-gs-ai"
     ],
     "aliases": [
       "posco",

@@ -1,5 +1,137 @@
 [
   {
+    "title": "포스코·GS의 AI 데이터센터 협약과 초기 설계 단계 철강 공급",
+    "url": "https://www.dailian.co.kr/news/view/1713854/%ED%8F%AC%EC%8A%A4%EC%BD%94-GS-AI-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EB%A7%9E%EC%86%90%EC%B2%A0%EA%B0%95-2026",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-12-gs-ai",
+    "tags": [
+      "posco",
+      "gs-holdings",
+      "gs-engineering-construction",
+      "ai-infrastructure",
+      "data-center",
+      "steel"
+    ],
+    "description": "- 데일리안 이소영 기자가 2026-11-11 보도했고, 한국시간 2026-11-12에 수집했다. 수집본은 제목과 요약에 한정되어 있어 동일 제목의 데일리안 기사와 양사 발표로 보완했다.",
+    "companies": [
+      {
+        "id": "gs-engineering-construction",
+        "label": "GS건설",
+        "ticker": "006360",
+        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
+      },
+      {
+        "id": "gs-holdings",
+        "label": "㈜GS",
+        "ticker": "078930",
+        "sector": "지주회사, 에너지·발전, 유통"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코·GS의 AI 데이터센터 협약과 초기 설계 단계 철강 공급",
+    "url": "https://www.gs.co.kr/ko/news/view?bbsSq=930",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-12-gs-ai",
+    "tags": [
+      "posco",
+      "gs-holdings",
+      "gs-engineering-construction",
+      "ai-infrastructure",
+      "data-center",
+      "steel"
+    ],
+    "description": "- 데일리안 이소영 기자가 2026-11-11 보도했고, 한국시간 2026-11-12에 수집했다. 수집본은 제목과 요약에 한정되어 있어 동일 제목의 데일리안 기사와 양사 발표로 보완했다.",
+    "companies": [
+      {
+        "id": "gs-engineering-construction",
+        "label": "GS건설",
+        "ticker": "006360",
+        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
+      },
+      {
+        "id": "gs-holdings",
+        "label": "㈜GS",
+        "ticker": "078930",
+        "sector": "지주회사, 에너지·발전, 유통"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코·GS의 AI 데이터센터 협약과 초기 설계 단계 철강 공급",
+    "url": "https://www.posco.co.kr/homepage/docs/kor7/jsp/prcenter/press/s91c600110v.jsp?%3FonPage=1&idx=3758",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-12-gs-ai",
+    "tags": [
+      "posco",
+      "gs-holdings",
+      "gs-engineering-construction",
+      "ai-infrastructure",
+      "data-center",
+      "steel"
+    ],
+    "description": "- 데일리안 이소영 기자가 2026-11-11 보도했고, 한국시간 2026-11-12에 수집했다. 수집본은 제목과 요약에 한정되어 있어 동일 제목의 데일리안 기사와 양사 발표로 보완했다.",
+    "companies": [
+      {
+        "id": "gs-engineering-construction",
+        "label": "GS건설",
+        "ticker": "006360",
+        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
+      },
+      {
+        "id": "gs-holdings",
+        "label": "㈜GS",
+        "ticker": "078930",
+        "sector": "지주회사, 에너지·발전, 유통"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
     "title": "BMW의 Gen6 배터리 공급망 다변화와 삼성SDI·LG에너지솔루션",
     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=451639",
     "category": "investing",
@@ -24499,35 +24631,6 @@
         "sector": "pharmaceuticals-aesthetics"
       }
     ]
-  },
-  {
-    "title": "포스코-GS, AI 데이터센터 맞손…철강·건설 역량 결집",
-    "url": "https://naver.me/xZKMYwZx",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-11",
-    "sourceNote": "2026-11-12-gs-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "포스코와 GS그룹이 협력하여 AI 데이터센터 사업에 진출한다. 포스코는 설계 단계부터 참여해 맞춤형 철강 소재를 공급하며, 양사는 국내 실적을 바탕으로 북미 및 아시아 등 해외 시장으로 협력을 확대할 계획이다.",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
