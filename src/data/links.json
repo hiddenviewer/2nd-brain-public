@@ -5466,41 +5466,6 @@
     "captureRepair": {}
   },
   {
-    "title": "신형 Genesis G90, OLED 첫 탑재 전망",
-    "url": "https://www.thelec.kr/news/articleView.html?idxno=61826",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-04",
-    "sourceNote": "2026-09-05-genesis-g90-oled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "The Elec은 신형 Genesis G90 부분변경 모델에 LG Display의 차량용 P-OLED가 처음 적용될 전망이라고 보도했다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-display",
-        "label": "LG디스플레이",
-        "ticker": "034220",
-        "sector": "display"
-      },
-      {
-        "id": "samsung-display",
-        "label": "삼성디스플레이",
-        "ticker": "비상장",
-        "sector": "display"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "심근경색 후 LDL 콜레스테롤 감소와 5년 예후",
     "url": "https://naver.me/Ghw4CIZP",
     "category": "general",
@@ -10301,6 +10266,221 @@
         "label": "SK하이닉스",
         "ticker": "000660",
         "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "신형 제네시스 G90, 첫 OLED 탑재와 LG디스플레이 공급 전망",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=61826",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-genesis-g90-oled",
+    "tags": [
+      "kr-stocks",
+      "display",
+      "oled",
+      "automotive",
+      "genesis"
+    ],
+    "description": "- 디일렉의 2026-09-04 보도를 2026-09-05 KST에 수집했다. 보관 캡처와 동명 메타데이터를 기사 검색본과 대조했다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=61826)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "신형 제네시스 G90, 첫 OLED 탑재와 LG디스플레이 공급 전망",
+    "url": "https://www.lgdisplay.com/kor/company/media-center/latest-news?contentId=5535",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-genesis-g90-oled",
+    "tags": [
+      "kr-stocks",
+      "display",
+      "oled",
+      "automotive",
+      "genesis"
+    ],
+    "description": "- 디일렉의 2026-09-04 보도를 2026-09-05 KST에 수집했다. 보관 캡처와 동명 메타데이터를 기사 검색본과 대조했다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=61826)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "신형 제네시스 G90, 첫 OLED 탑재와 LG디스플레이 공급 전망",
+    "url": "https://global.samsungdisplay.com/31483",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-genesis-g90-oled",
+    "tags": [
+      "kr-stocks",
+      "display",
+      "oled",
+      "automotive",
+      "genesis"
+    ],
+    "description": "- 디일렉의 2026-09-04 보도를 2026-09-05 KST에 수집했다. 보관 캡처와 동명 메타데이터를 기사 검색본과 대조했다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=61826)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "신형 제네시스 G90, 첫 OLED 탑재와 LG디스플레이 공급 전망",
+    "url": "https://newsroom.genesis.com/genesis-commences-sales-of-gv90-neolun-and-gv90-in-korea/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-genesis-g90-oled",
+    "tags": [
+      "kr-stocks",
+      "display",
+      "oled",
+      "automotive",
+      "genesis"
+    ],
+    "description": "- 디일렉의 2026-09-04 보도를 2026-09-05 KST에 수집했다. 보관 캡처와 동명 메타데이터를 기사 검색본과 대조했다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=61826)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "신형 제네시스 G90, 첫 OLED 탑재와 LG디스플레이 공급 전망",
+    "url": "https://opes.co.kr/genesis-g-ninety-facelift-production-update-2026-12/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-genesis-g90-oled",
+    "tags": [
+      "kr-stocks",
+      "display",
+      "oled",
+      "automotive",
+      "genesis"
+    ],
+    "description": "- 디일렉의 2026-09-04 보도를 2026-09-05 KST에 수집했다. 보관 캡처와 동명 메타데이터를 기사 검색본과 대조했다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=61826)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
       }
     ]
   },
