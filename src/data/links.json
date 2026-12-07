@@ -8491,6 +8491,81 @@
     ]
   },
   {
+    "title": "대한항공, 태국 TAI와 군용기 정비 협력",
+    "url": "https://v.daum.net/v/20260904155149409",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-mro",
+    "tags": [
+      "kr-stocks",
+      "korean-air",
+      "aerospace",
+      "mro",
+      "thailand"
+    ],
+    "description": "- 한국금융신문 정진아 기자의 2026년 9월 4일 기사다. 9월 6일 수집한 캡처와 메타데이터를 기사 본문 및 9월 2일 대한항공 발표와 대조했다. [다음 전재 기사](https://v.daum.net/v/20260904155149409), [대한항공 뉴스룸](https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%ED%83%9C",
+    "companies": [
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ]
+  },
+  {
+    "title": "대한항공, 태국 TAI와 군용기 정비 협력",
+    "url": "https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%ED%83%9C%EA%B5%AD-%EA%B5%AD%EC%98%81-%EB%B0%A9%EC%82%B0%EC%97%85%EC%B2%B4-tai%EC%99%80-%ED%95%AD%EA%B3%B5-mro-%EC%82%AC%EC%97%85-%ED%98%91%EB%A0%A5%ED%82%A4/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-mro",
+    "tags": [
+      "kr-stocks",
+      "korean-air",
+      "aerospace",
+      "mro",
+      "thailand"
+    ],
+    "description": "- 한국금융신문 정진아 기자의 2026년 9월 4일 기사다. 9월 6일 수집한 캡처와 메타데이터를 기사 본문 및 9월 2일 대한항공 발표와 대조했다. [다음 전재 기사](https://v.daum.net/v/20260904155149409), [대한항공 뉴스룸](https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%ED%83%9C",
+    "companies": [
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ]
+  },
+  {
+    "title": "대한항공, 태국 TAI와 군용기 정비 협력",
+    "url": "https://kind.krx.co.kr/external/2026/06/11/000057/20260611000066/10601.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-mro",
+    "tags": [
+      "kr-stocks",
+      "korean-air",
+      "aerospace",
+      "mro",
+      "thailand"
+    ],
+    "description": "- 한국금융신문 정진아 기자의 2026년 9월 4일 기사다. 9월 6일 수집한 캡처와 메타데이터를 기사 본문 및 9월 2일 대한항공 발표와 대조했다. [다음 전재 기사](https://v.daum.net/v/20260904155149409), [대한항공 뉴스룸](https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%ED%83%9C",
+    "companies": [
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ]
+  },
+  {
     "title": "대한항공, 합병인가 넘어도 아시아나 적자 흡수 과제 산적",
     "url": "https://naver.me/Ge7l9cFF",
     "category": "investing",
@@ -17746,29 +17821,6 @@
         "sector": "건설, 원전 시공, 인프라"
       }
     ]
-  },
-  {
-    "title": "대한항공, 태국을 시작으로 동남아 군용기 MRO 확장",
-    "url": "https://v.daum.net/v/20260904155149409",
-    "category": "travel",
-    "categoryLabel": "여행",
-    "status": "pending",
-    "updated": "2026-09-06",
-    "sourceNote": "2026-09-06-mro",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "대한항공이 UH-60 정비 경험을 앞세워 태국 TAI와 협력하며 동남아 군용기 MRO 시장 진출을 본격화한다.",
-    "companies": [
-      {
-        "id": "korean-air",
-        "label": "대한항공",
-        "ticker": "003490",
-        "sector": "airline"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "대한항공·아시아나항공 통합 앞두고 여객·화물 연계 강화",
