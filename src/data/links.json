@@ -6274,29 +6274,6 @@
     }
   },
   {
-    "title": "삼성전자, P5 첫 양산라인 장비 반입 조기 추진",
-    "url": "https://naver.me/FqItKV5y",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-28",
-    "sourceNote": "2026-09-29-p5",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "삼성전자가 평택5캠퍼스(P5) 첫 양산라인의 장비 반입 목표를 내년 3분기에서 2분기로 앞당기는 방안을 주요 장비업체와 논의 중인 것으로 전해졌다.",
-    "companies": [
-      {
-        "id": "samsung-electronics",
-        "label": "삼성전자",
-        "ticker": "005930",
-        "sector": "semiconductors"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "솔트포스, 미국 부유식 SMR 인허가 사전 협의 착수…한국 기업 협력 확대 추진",
     "url": "https://theguru.co.kr/mobile/article.html?no=109344",
     "category": "general",
@@ -12547,6 +12524,30 @@
       "valuation"
     ],
     "description": "- 이데일리 김소연 기자가 2026년 9월 25일 두 증권사의 삼성전자 보고서를 비교했다. 최초 수집일은 한국시간 2026년 9월 26일이다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02023766645583728&mediaCodeNo=257)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "삼성전자 평택 P5 첫 양산라인의 장비 반입 조기화 협의",
+    "url": "https://zdnet.co.kr/view/?no=20260928095625",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-29-p5",
+    "tags": [
+      "samsung-electronics",
+      "semiconductors",
+      "capex",
+      "pyeongtaek-p5"
+    ],
+    "description": "- 2026-09-28 ZDNet Korea 장경윤 기자의 취재 기사다. 원문 발행일을 기준으로 수집본의 ‘내년’을 2027년으로 확인했다.",
     "companies": [
       {
         "id": "samsung-electronics",
