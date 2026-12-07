@@ -267,27 +267,34 @@
     "companies": []
   },
   {
-    "title": "네이버클라우드, 2028년 200MW AI 팩토리 공급 역량 확보 추진",
+    "title": "네이버클라우드의 2028년 AI 팩토리 200MW 공급 목표와 운영 전략",
     "url": "https://zdnet.co.kr/view/?no=20261105104305",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-05",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-05-2028-200mw-ai",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "naver-cloud",
+      "ai-infrastructure",
+      "data-center"
     ],
-    "description": "네이버클라우드는 약 10년의 GPU 운영 경험과 NVIDIA 협력을 바탕으로 아시아 대표 AI 팩토리 사업자를 목표로 글로벌 시장을 공략한다.",
+    "description": "- 2026년 11월 5일 ZDNet korea 한정호 기자의 김병준 네이버클라우드 이사 인터뷰다. 기사 전문을 수집본 및 네이버의 10월 27일 인프라 확보 계약 발표와 대조했다. [인터뷰 원문](https://zdnet.co.kr/view/?no=20261105104305) · [네이버 계약 발표](https://navercorp.com/media/pressReleasesDetail?se",
     "companies": [
+      {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
       {
         "id": "naver",
         "label": "네이버",
         "ticker": "035420",
         "sector": "internet-platform"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "넷마블, 게임 개발·운영 전반으로 ‘실용적 AI’ 확대",
@@ -11355,6 +11362,12 @@
         "label": "네이버",
         "ticker": "035420",
         "sector": "internet-platform"
+      },
+      {
+        "id": "naver-cloud",
+        "label": "네이버클라우드",
+        "ticker": "",
+        "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
       }
     ]
   },
