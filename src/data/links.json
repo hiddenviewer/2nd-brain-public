@@ -3477,6 +3477,40 @@
     "companies": []
   },
   {
+    "title": "GPT-6 Astra 코딩 실험에 대한 회의적 후기",
+    "url": "https://news.hada.io/topic?id=33524",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-gpt-6-astra",
+    "tags": [
+      "gpt-6-astra",
+      "agent-harness",
+      "code-review",
+      "coding-agents"
+    ],
+    "description": "GeekNews에 소개된 Armin Ronacher의 2026-09-07 실험 후기를 원문과 대조했다. 가상 스레드와 렉시컬 스코프를 CPython에 도입하는 작업에서 모델에 작업 방식과 컨텍스트 관리, 하위 에이전트 사용을 맡겼다.",
+    "companies": []
+  },
+  {
+    "title": "GPT-6 Astra 코딩 실험에 대한 회의적 후기",
+    "url": "https://lucumr.pocoo.org/2026/9/7/astra-why/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-gpt-6-astra",
+    "tags": [
+      "gpt-6-astra",
+      "agent-harness",
+      "code-review",
+      "coding-agents"
+    ],
+    "description": "GeekNews에 소개된 Armin Ronacher의 2026-09-07 실험 후기를 원문과 대조했다. 가상 스레드와 렉시컬 스코프를 CPython에 도입하는 작업에서 모델에 작업 방식과 컨텍스트 관리, 하위 에이전트 사용을 맡겼다.",
+    "companies": []
+  },
+  {
     "title": "GPT-6 Astra를 위한 스킬과 프롬프트 다시 생각하기",
     "url": "https://news.hada.io/topic?id=33404",
     "category": "ai",
@@ -6612,22 +6646,6 @@
     ],
     "description": "News.Hada에 올라온 요약 메모다. Fincept Terminal을 Bloomberg Terminal 대안을 지향하는 오픈소스 금융 분석 플랫폼으로 소개하며, 전통 금융 분석 기능 위에 다수의 AI 에이전트와 멀티 LLM, 데이터 커넥터, 트레이딩 기능을 결합한 통합 작업 표면으로 설명한다.",
     "companies": []
-  },
-  {
-    "title": "GPT-6 Astra 코딩 실험에 대한 회의적 후기",
-    "url": "https://news.hada.io/topic?id=33524",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-13",
-    "sourceNote": "2026-09-13-gpt-6-astra",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Astra는 컴퓨터 사용과 이미지 이해에는 강하지만, 장시간 자율 코딩에서는 비용·가독성·신뢰성 문제가 두드러졌다는 GeekNews 요약이다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "HD현대일렉트릭 변압기, 유럽 해상풍력단지 첫 납품 사례",
