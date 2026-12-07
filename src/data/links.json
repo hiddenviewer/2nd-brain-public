@@ -2150,27 +2150,55 @@
     "companies": []
   },
   {
-    "title": "AI 앱 Top 100 매출 트렌드와 Claude Haiku 5.5, OpenAI 에이전트 'dots' 핵심 소식",
+    "title": "AI 앱 소비자 결제 순위와 Claude Haiku 5.5·OpenAI Dots",
     "url": "https://yozm.wishket.com/magazine/detail/3982/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-11",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-10-11-ai-top-100-claude-haiku-5-5-openai-dots",
     "tags": [
-      "inbox",
-      "article"
+      "consumer-ai",
+      "monetization",
+      "claude-haiku",
+      "dots"
     ],
-    "description": "a16z의 AI 앱 매출 순위를 통해 업무 자동화·제작 도구 중심의 실제 결제 트렌드를 분석하고, 앤트로픽의 초저비용 경량 모델 Claude Haiku 5.5 출시 및 OpenAI의 자율 에이전트 'dots' 전략과 제품 메이커를 위한 인사이트를 정리한 글입니다.",
-    "companies": [
-      {
-        "id": "anthropic",
-        "label": "앤트로픽",
-        "ticker": "ANT",
-        "sector": "생성형 AI 모델 및 서비스"
-      }
+    "description": "- 2026년 10월 11일 한국시간에 수집한 요즘IT 기사다. 기사 본문은 직접 열리지 않아 수집본과 동명 메타데이터를 읽고, 보고서·제품 발표·인터뷰 공개 요약을 대조했다. 기사 발행일과 작성자는 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3982/)",
+    "companies": []
+  },
+  {
+    "title": "AI 앱 소비자 결제 순위와 Claude Haiku 5.5·OpenAI Dots",
+    "url": "https://a16z.com/100-gen-ai-apps-7/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-ai-top-100-claude-haiku-5-5-openai-dots",
+    "tags": [
+      "consumer-ai",
+      "monetization",
+      "claude-haiku",
+      "dots"
     ],
-    "captureRepair": {}
+    "description": "- 2026년 10월 11일 한국시간에 수집한 요즘IT 기사다. 기사 본문은 직접 열리지 않아 수집본과 동명 메타데이터를 읽고, 보고서·제품 발표·인터뷰 공개 요약을 대조했다. 기사 발행일과 작성자는 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3982/)",
+    "companies": []
+  },
+  {
+    "title": "AI 앱 소비자 결제 순위와 Claude Haiku 5.5·OpenAI Dots",
+    "url": "https://www.lennysnewsletter.com/p/openais-head-of-chatgpt-were-entering",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-ai-top-100-claude-haiku-5-5-openai-dots",
+    "tags": [
+      "consumer-ai",
+      "monetization",
+      "claude-haiku",
+      "dots"
+    ],
+    "description": "- 2026년 10월 11일 한국시간에 수집한 요즘IT 기사다. 기사 본문은 직접 열리지 않아 수집본과 동명 메타데이터를 읽고, 보고서·제품 발표·인터뷰 공개 요약을 대조했다. 기사 발행일과 작성자는 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3982/)",
+    "companies": []
   },
   {
     "title": "AI 에이전트 확산으로 인한 인터넷 트래픽 급증과 CDN 인프라 기업의 급성장",
