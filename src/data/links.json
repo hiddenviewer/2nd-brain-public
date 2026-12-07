@@ -267,6 +267,40 @@
     "companies": []
   },
   {
+    "title": "Namespace의 MacBook 랙 운영과 macOS VM 이미지 배포",
+    "url": "https://news.hada.io/topic?id=36543",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-mac-macbook-macos-vm",
+    "tags": [
+      "macos",
+      "ios",
+      "ci",
+      "virtualization"
+    ],
+    "description": "- 수집 대상은 neo가 2026-11-04에 게시한 [GeekNews 요약](https://news.hada.io/topic?id=36543)이다. - Kirill Nikolaev가 2026-11-03에 발표한 Namespace의 [Mac at any scale](https://namespace.so/blog/mac-at-any-scale)과 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "Namespace의 MacBook 랙 운영과 macOS VM 이미지 배포",
+    "url": "https://namespace.so/blog/mac-at-any-scale",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-05-mac-macbook-macos-vm",
+    "tags": [
+      "macos",
+      "ios",
+      "ci",
+      "virtualization"
+    ],
+    "description": "- 수집 대상은 neo가 2026-11-04에 게시한 [GeekNews 요약](https://news.hada.io/topic?id=36543)이다. - Kirill Nikolaev가 2026-11-03에 발표한 Namespace의 [Mac at any scale](https://namespace.so/blog/mac-at-any-scale)과 대조했다.",
+    "companies": []
+  },
+  {
     "title": "네이버클라우드의 2028년 AI 팩토리 200MW 공급 목표와 운영 전략",
     "url": "https://zdnet.co.kr/view/?no=20261105104305",
     "category": "investing",
@@ -6179,22 +6213,6 @@
       "article"
     ],
     "description": "여러 시대와 플랫폼의 UI 스타일 가이드 69종을 모아 인터페이스 설계 원칙을 비교할 수 있는 아카이브를 소개한다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "대규모 Mac 인프라 운영: MacBook 랙과 macOS VM 배포",
-    "url": "https://news.hada.io/topic?id=36543",
-    "category": "apple",
-    "categoryLabel": "Apple",
-    "status": "pending",
-    "updated": "2026-11-04",
-    "sourceNote": "2026-11-05-mac-macbook-macos-vm",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Namespace는 Mac 공급 지연에 대응해 MacBook 랙을 구축하고, 가상화와 이미지 배포를 최적화해 iOS 빌드·테스트 인프라를 확장했다.",
     "companies": [],
     "captureRepair": {}
   },
