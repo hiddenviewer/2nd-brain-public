@@ -30691,18 +30691,20 @@
     ]
   },
   {
-    "title": "LS머트리얼즈, 美 AI 데이터센터 전력 시장 진입… 국내 UC업계 최대 물량 수주",
+    "title": "LS머트리얼즈의 미국 AI 데이터센터용 울트라커패시터 공급 계약",
     "url": "https://www.electimes.com/news/articleView.html?idxno=373336",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-13",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-10-14-ls-ai-uc",
     "tags": [
-      "inbox",
-      "article"
+      "ai-data-center",
+      "ultracapacitors",
+      "fuel-cell",
+      "supply-contract"
     ],
-    "description": "LS머트리얼즈가 미국 수소연료전지 기업과 약 5,150만 달러(약 690억 원) 규모의 AI 데이터센터(AIDC)용 울트라캐패시터(UC) 공급 계약을 맺고 북미 빅테크 전력 인프라 핵심 공급망에 진입했습니다.",
+    "description": "전기신문의 2026년 10월 13일 보도다. LS머트리얼즈는 싱가포르 유통사를 통해 미국 수소연료전지 제조기업의 AI 데이터센터용 울트라커패시터를 공급한다. 발주액은 688억 8,024만원이며 공급 일정은 2027년 4월~2028년 3월이다.",
     "companies": [
       {
         "id": "ls-materials",
@@ -30710,8 +30712,103 @@
         "ticker": "417200",
         "sector": "전자 축전기 제조업"
       }
+    ]
+  },
+  {
+    "title": "LS머트리얼즈의 미국 AI 데이터센터용 울트라커패시터 공급 계약",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261013900067",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-ls-ai-uc",
+    "tags": [
+      "ai-data-center",
+      "ultracapacitors",
+      "fuel-cell",
+      "supply-contract"
     ],
-    "captureRepair": {}
+    "description": "전기신문의 2026년 10월 13일 보도다. LS머트리얼즈는 싱가포르 유통사를 통해 미국 수소연료전지 제조기업의 AI 데이터센터용 울트라커패시터를 공급한다. 발주액은 688억 8,024만원이며 공급 일정은 2027년 4월~2028년 3월이다.",
+    "companies": [
+      {
+        "id": "ls-materials",
+        "label": "LS머트리얼즈",
+        "ticker": "417200",
+        "sector": "전자 축전기 제조업"
+      }
+    ]
+  },
+  {
+    "title": "LS머트리얼즈의 미국 AI 데이터센터용 울트라커패시터 공급 계약",
+    "url": "https://samara.kr/disclosure/20261013900067",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-ls-ai-uc",
+    "tags": [
+      "ai-data-center",
+      "ultracapacitors",
+      "fuel-cell",
+      "supply-contract"
+    ],
+    "description": "전기신문의 2026년 10월 13일 보도다. LS머트리얼즈는 싱가포르 유통사를 통해 미국 수소연료전지 제조기업의 AI 데이터센터용 울트라커패시터를 공급한다. 발주액은 688억 8,024만원이며 공급 일정은 2027년 4월~2028년 3월이다.",
+    "companies": [
+      {
+        "id": "ls-materials",
+        "label": "LS머트리얼즈",
+        "ticker": "417200",
+        "sector": "전자 축전기 제조업"
+      }
+    ]
+  },
+  {
+    "title": "LS머트리얼즈의 미국 AI 데이터센터용 울트라커패시터 공급 계약",
+    "url": "https://www.lsmaterials.co.kr/kr/pr_center/news_view.html?idx=fmf2",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-ls-ai-uc",
+    "tags": [
+      "ai-data-center",
+      "ultracapacitors",
+      "fuel-cell",
+      "supply-contract"
+    ],
+    "description": "전기신문의 2026년 10월 13일 보도다. LS머트리얼즈는 싱가포르 유통사를 통해 미국 수소연료전지 제조기업의 AI 데이터센터용 울트라커패시터를 공급한다. 발주액은 688억 8,024만원이며 공급 일정은 2027년 4월~2028년 3월이다.",
+    "companies": [
+      {
+        "id": "ls-materials",
+        "label": "LS머트리얼즈",
+        "ticker": "417200",
+        "sector": "전자 축전기 제조업"
+      }
+    ]
+  },
+  {
+    "title": "LS머트리얼즈의 미국 AI 데이터센터용 울트라커패시터 공급 계약",
+    "url": "https://news.lscns.com/ls%EB%A8%B8%ED%8A%B8%EB%A6%AC%EC%96%BC%EC%A6%88-%E7%BE%8E-%EC%88%98%EC%86%8C%EC%97%B0%EB%A3%8C%EC%A0%84%EC%A7%80-%EA%B8%B0%EC%97%85%EC%97%90-5%EC%B2%9C%EB%A7%8C-%EB%8B%AC%EB%9F%AC-uc-%EA%B3%B5%EA%B8%89/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-ls-ai-uc",
+    "tags": [
+      "ai-data-center",
+      "ultracapacitors",
+      "fuel-cell",
+      "supply-contract"
+    ],
+    "description": "전기신문의 2026년 10월 13일 보도다. LS머트리얼즈는 싱가포르 유통사를 통해 미국 수소연료전지 제조기업의 AI 데이터센터용 울트라커패시터를 공급한다. 발주액은 688억 8,024만원이며 공급 일정은 2027년 4월~2028년 3월이다.",
+    "companies": [
+      {
+        "id": "ls-materials",
+        "label": "LS머트리얼즈",
+        "ticker": "417200",
+        "sector": "전자 축전기 제조업"
+      }
+    ]
   },
   {
     "title": "LS전선·대한전선, 포설선 투자로 해상풍력·HVDC 수주 준비",
