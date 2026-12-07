@@ -20024,19 +20024,29 @@
     ]
   },
   {
-    "title": "LG그룹주, Nvidia·Microsoft 협력 기대에 반등",
+    "title": "LG그룹주 반등과 NVIDIA·Microsoft의 AI 협력",
     "url": "https://www.hankyung.com/article/2026092214766",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-22",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-23-lg-nvidia-microsoft",
     "tags": [
-      "inbox",
-      "article"
+      "lg",
+      "nvidia",
+      "microsoft",
+      "data-center",
+      "physical-ai",
+      "ax"
     ],
-    "description": "LG전자·LG이노텍 등 LG그룹주가 AI 데이터센터와 피지컬 AI 협력 기대감으로 4~6%대 상승했다는 기사다.",
+    "description": "김연지 기자의 2026년 9월 22일 한경닷컴 기사다. 수집본에는 제목과 설명이 주로 남아 있어 기사 전문에서 종가와 협력 범위를 다시 확인했다. [한국경제 기사](https://www.hankyung.com/article/2026092214766)",
     "companies": [
+      {
+        "id": "lg-cns",
+        "label": "LG씨엔에스",
+        "ticker": "064400",
+        "sector": "it-services"
+      },
       {
         "id": "lg-corp",
         "label": "LG",
@@ -20050,13 +20060,168 @@
         "sector": "electronics"
       },
       {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
         "id": "lg-innotek",
         "label": "LG이노텍",
         "ticker": "011070",
         "sector": "electronic-components"
       }
+    ]
+  },
+  {
+    "title": "LG그룹주 반등과 NVIDIA·Microsoft의 AI 협력",
+    "url": "https://lg.co.kr/media/release/30593",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-lg-nvidia-microsoft",
+    "tags": [
+      "lg",
+      "nvidia",
+      "microsoft",
+      "data-center",
+      "physical-ai",
+      "ax"
     ],
-    "captureRepair": {}
+    "description": "김연지 기자의 2026년 9월 22일 한경닷컴 기사다. 수집본에는 제목과 설명이 주로 남아 있어 기사 전문에서 종가와 협력 범위를 다시 확인했다. [한국경제 기사](https://www.hankyung.com/article/2026092214766)",
+    "companies": [
+      {
+        "id": "lg-cns",
+        "label": "LG씨엔에스",
+        "ticker": "064400",
+        "sector": "it-services"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "lg-innotek",
+        "label": "LG이노텍",
+        "ticker": "011070",
+        "sector": "electronic-components"
+      }
+    ]
+  },
+  {
+    "title": "LG그룹주 반등과 NVIDIA·Microsoft의 AI 협력",
+    "url": "https://www.lg.co.kr/media/release/30452",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-lg-nvidia-microsoft",
+    "tags": [
+      "lg",
+      "nvidia",
+      "microsoft",
+      "data-center",
+      "physical-ai",
+      "ax"
+    ],
+    "description": "김연지 기자의 2026년 9월 22일 한경닷컴 기사다. 수집본에는 제목과 설명이 주로 남아 있어 기사 전문에서 종가와 협력 범위를 다시 확인했다. [한국경제 기사](https://www.hankyung.com/article/2026092214766)",
+    "companies": [
+      {
+        "id": "lg-cns",
+        "label": "LG씨엔에스",
+        "ticker": "064400",
+        "sector": "it-services"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "lg-innotek",
+        "label": "LG이노텍",
+        "ticker": "011070",
+        "sector": "electronic-components"
+      }
+    ]
+  },
+  {
+    "title": "LG그룹주 반등과 NVIDIA·Microsoft의 AI 협력",
+    "url": "https://www.lg.co.kr/media/release/30698",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-lg-nvidia-microsoft",
+    "tags": [
+      "lg",
+      "nvidia",
+      "microsoft",
+      "data-center",
+      "physical-ai",
+      "ax"
+    ],
+    "description": "김연지 기자의 2026년 9월 22일 한경닷컴 기사다. 수집본에는 제목과 설명이 주로 남아 있어 기사 전문에서 종가와 협력 범위를 다시 확인했다. [한국경제 기사](https://www.hankyung.com/article/2026092214766)",
+    "companies": [
+      {
+        "id": "lg-cns",
+        "label": "LG씨엔에스",
+        "ticker": "064400",
+        "sector": "it-services"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "lg-innotek",
+        "label": "LG이노텍",
+        "ticker": "011070",
+        "sector": "electronic-components"
+      }
+    ]
   },
   {
     "title": "LG디스플레이, 게이밍 OLED 로드쇼서 최대 라인업과 차세대 기술 공개",
