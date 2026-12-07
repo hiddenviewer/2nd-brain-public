@@ -4204,35 +4204,6 @@
     "companies": []
   },
   {
-    "title": "LG전자 2.5㎿ CDU, NVIDIA DSX Ready 승인",
-    "url": "https://v.daum.net/v/9ZnsBlwaCU?f=p",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-22",
-    "sourceNote": "2026-09-23-lg-2-5-cdu-nvidia-dsx-ready",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "LG전자가 2.5㎿급 액체냉각 CDU로 NVIDIA AI Factory 규격 승인을 받아 AI 데이터센터 냉각 라인업을 확대했다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-electronics",
-        "label": "LG전자",
-        "ticker": "066570",
-        "sector": "electronics"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "LG전자, 가전 데이터 접근권한을 토큰으로 관리하는 거래 기술 추진",
     "url": "https://www.bonmedia.kr/news/articleView.html?idxno=8622",
     "category": "ai",
@@ -21216,6 +21187,161 @@
         "label": "LG유플러스",
         "ticker": "032640",
         "sector": "telecom"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 대용량 CDU, NVIDIA DSX Ready 승인",
+    "url": "https://v.daum.net/v/9ZnsBlwaCU?f=p",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-lg-2-5-cdu-nvidia-dsx-ready",
+    "tags": [
+      "lg-electronics",
+      "data-center",
+      "liquid-cooling",
+      "cdu",
+      "nvidia-dsx"
+    ],
+    "description": "이투데이 권태성 기자는 2026년 9월 22일 LG전자 대용량 액체냉각 CDU의 NVIDIA DSX Ready 승인을 보도했다. 기사에는 2.5MW로, LG전자 3분기 IR에는 2.6MW로 기록돼 있다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 대용량 CDU, NVIDIA DSX Ready 승인",
+    "url": "https://www.lge.co.kr/story/newsroom/236188",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-lg-2-5-cdu-nvidia-dsx-ready",
+    "tags": [
+      "lg-electronics",
+      "data-center",
+      "liquid-cooling",
+      "cdu",
+      "nvidia-dsx"
+    ],
+    "description": "이투데이 권태성 기자는 2026년 9월 22일 LG전자 대용량 액체냉각 CDU의 NVIDIA DSX Ready 승인을 보도했다. 기사에는 2.5MW로, LG전자 3분기 IR에는 2.6MW로 기록돼 있다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 대용량 CDU, NVIDIA DSX Ready 승인",
+    "url": "https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-lg-2-5-cdu-nvidia-dsx-ready",
+    "tags": [
+      "lg-electronics",
+      "data-center",
+      "liquid-cooling",
+      "cdu",
+      "nvidia-dsx"
+    ],
+    "description": "이투데이 권태성 기자는 2026년 9월 22일 LG전자 대용량 액체냉각 CDU의 NVIDIA DSX Ready 승인을 보도했다. 기사에는 2.5MW로, LG전자 3분기 IR에는 2.6MW로 기록돼 있다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 대용량 CDU, NVIDIA DSX Ready 승인",
+    "url": "https://lg.co.kr/media/release/30594",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-lg-2-5-cdu-nvidia-dsx-ready",
+    "tags": [
+      "lg-electronics",
+      "data-center",
+      "liquid-cooling",
+      "cdu",
+      "nvidia-dsx"
+    ],
+    "description": "이투데이 권태성 기자는 2026년 9월 22일 LG전자 대용량 액체냉각 CDU의 NVIDIA DSX Ready 승인을 보도했다. 기사에는 2.5MW로, LG전자 3분기 IR에는 2.6MW로 기록돼 있다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 대용량 CDU, NVIDIA DSX Ready 승인",
+    "url": "https://www.lge.co.kr/kr/upload/admin/investment/result/2026_Q3_Earnings_Release_of_LGE_EN.pdf#page=5",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-lg-2-5-cdu-nvidia-dsx-ready",
+    "tags": [
+      "lg-electronics",
+      "data-center",
+      "liquid-cooling",
+      "cdu",
+      "nvidia-dsx"
+    ],
+    "description": "이투데이 권태성 기자는 2026년 9월 22일 LG전자 대용량 액체냉각 CDU의 NVIDIA DSX Ready 승인을 보도했다. 기사에는 2.5MW로, LG전자 3분기 IR에는 2.6MW로 기록돼 있다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
       }
     ]
   },
