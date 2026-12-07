@@ -2459,6 +2459,40 @@
     "companies": []
   },
   {
+    "title": "Claude Code 주식 리포트 하네스의 단계별 검증",
+    "url": "https://yozm.wishket.com/magazine/detail/3930/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-stock-report-harness",
+    "tags": [
+      "claude-code",
+      "agent-harness",
+      "evaluation",
+      "hooks"
+    ],
+    "description": "2026-09-04 요즘IT에 실린 길벗의 《클로드 코드 제대로 시작하기》 발췌문이다. Planner–Generator–Evaluator 구조를 주식 리포트 생성에 적용한 사례를 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "Claude Code 주식 리포트 하네스의 단계별 검증",
+    "url": "https://github.com/wnghdcjfe/stock-report-harness",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-05-stock-report-harness",
+    "tags": [
+      "claude-code",
+      "agent-harness",
+      "evaluation",
+      "hooks"
+    ],
+    "description": "2026-09-04 요즘IT에 실린 길벗의 《클로드 코드 제대로 시작하기》 발췌문이다. Planner–Generator–Evaluator 구조를 주식 리포트 생성에 적용한 사례를 다룬다.",
+    "companies": []
+  },
+  {
     "title": "Claude Code 커스텀 도구 선택 가이드",
     "url": "https://yozm.wishket.com/magazine/detail/3777/",
     "category": "ai",
@@ -12659,22 +12693,6 @@
         "sector": "환경가전 제조·렌탈"
       }
     ]
-  },
-  {
-    "title": "클로드 코드 기반 주식 리포트 하네스 분석",
-    "url": "https://share.google/YwRM8wyvJDfjPF0jW",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-05",
-    "sourceNote": "2026-09-05-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "AI 에이전트가 장기 작업을 안정적으로 수행하도록 Planner-Generator-Evaluator 구조, 다단계 산출물, 4-way 리뷰, 훅 기반 가드레일을 결합한 주식 분석 리포트 자동화 사례를 설명한다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "테슬라 생태계 핵심 파트너로 부상한 LG에너지솔루션·삼성전기",
