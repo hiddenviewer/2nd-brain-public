@@ -7592,38 +7592,14 @@
     "category": "general",
     "categoryLabel": "기타",
     "status": "review",
-    "updated": "2026-09-27",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-27-youtube",
     "tags": [
-      "inbox",
       "youtube",
       "inaccessible"
     ],
-    "description": "게시물 본문에 접근하지 못해 내용을 요약할 수 없습니다.",
-    "companies": [],
-    "captureRepair": {
-      "status": "manual_review",
-      "reason": "empty_extraction",
-      "retry_attempted": true,
-      "retry_method": "curl-alt",
-      "retry_result": "failed",
-      "last_attempt_at": "2026-09-27T05:38:58.153836+00:00",
-      "operator_note": "원문 사전 추출 실패: HTML에서 제목/본문을 찾지 못했습니다.",
-      "attempts": [
-        {
-          "method": "curl",
-          "ok": false,
-          "reason": "empty_extraction",
-          "detail": "원문 사전 추출 실패: HTML에서 제목/본문을 찾지 못했습니다."
-        },
-        {
-          "method": "curl-alt",
-          "ok": false,
-          "reason": "empty_extraction",
-          "detail": "원문 사전 추출 실패: HTML에서 제목/본문을 찾지 못했습니다."
-        }
-      ]
-    }
+    "description": "YouTube 커뮤니티 게시물 링크다. 게시일과 주제는 확인되지 않았다.",
+    "companies": []
   },
   {
     "title": "‘화장품 TSMC’로 부상한 한국 ODM 기업들",
