@@ -4274,6 +4274,40 @@
     "captureRepair": {}
   },
   {
+    "title": "Stanford AI Index 2026 공식 중국어판 공개와 한국어판 파트너 물색",
+    "url": "https://zdnet.co.kr/view/?no=20260904190508",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ai-index",
+    "tags": [
+      "stanford-hai",
+      "ai-index",
+      "ai-research",
+      "translation"
+    ],
+    "description": "- 김미정 기자가 2026년 9월 5일 ZDNet Korea에 게재한 기사다. [기사 원문](https://zdnet.co.kr/view/?no=20260904190508) - AI Index는 AI 연구개발, 기술 성능, 경제, 정책 등을 다루는 Stanford HAI의 연례 보고서다. 공식 페이지에서 보고서와 공개 데이터에 접근할 수 있다. [2026 AI Index Report](htt",
+    "companies": []
+  },
+  {
+    "title": "Stanford AI Index 2026 공식 중국어판 공개와 한국어판 파트너 물색",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ai-index",
+    "tags": [
+      "stanford-hai",
+      "ai-index",
+      "ai-research",
+      "translation"
+    ],
+    "description": "- 김미정 기자가 2026년 9월 5일 ZDNet Korea에 게재한 기사다. [기사 원문](https://zdnet.co.kr/view/?no=20260904190508) - AI Index는 AI 연구개발, 기술 성능, 경제, 정책 등을 다루는 Stanford HAI의 연례 보고서다. 공식 페이지에서 보고서와 공개 데이터에 접근할 수 있다. [2026 AI Index Report](htt",
+    "companies": []
+  },
+  {
     "title": "supertree - 디시젼 트리 인터랙티브 시각화 도구",
     "url": "https://news.hada.io/topic?id=31025",
     "category": "ai",
@@ -16787,22 +16821,6 @@
         "sector": "건설, 원전 시공, 인프라"
       }
     ]
-  },
-  {
-    "title": "스탠퍼드대, AI Index 중국어판 첫 발간 및 한국어판 파트너 물색",
-    "url": "https://naver.me/Fhu1o1f1",
-    "category": "language",
-    "categoryLabel": "언어",
-    "status": "pending",
-    "updated": "2026-09-05",
-    "sourceNote": "2026-09-06-ai-index",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "스탠퍼드대학교가 AI Index Report의 첫 외국어판으로 중국어판을 발간했고, 한국어·일본어 등 추가 번역판 확대를 검토 중인 것으로 전해졌다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "대한항공, 태국을 시작으로 동남아 군용기 MRO 확장",
