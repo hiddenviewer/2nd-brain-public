@@ -1322,18 +1322,21 @@
     "captureRepair": {}
   },
   {
-    "title": "앤트로픽, Claude for Legal에 법무 업무용 Artifacts 갤러리 추가",
+    "title": "Claude for Legal의 법무용 Artifacts와 변호사 검토 흐름",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=216808",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-01",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-01-claude-for-legal-artifacts",
     "tags": [
-      "inbox",
-      "article"
+      "anthropic",
+      "claude",
+      "artifacts",
+      "legal-workflows",
+      "human-review"
     ],
-    "description": "앤트로픽이 계약 검토·법률 조사·규제 추적을 지원하는 Artifacts 갤러리를 공개했다. 법무팀의 초기 검토와 협업을 돕고 최종 판단은 변호사가 맡는다.",
+    "description": "2026년 11월 1일 수집한 AI타임스 기사 요약이다. 기사 본문과 발행일은 재열람으로 확인하지 못했다. 제품 발표일과 주요 기능은 앤트로픽의 2026년 10월 28일 발표 및 변경 기록과 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=216808), [앤트로픽 발표](https://claude.com/resour",
     "companies": [
       {
         "id": "anthropic",
@@ -1341,8 +1344,57 @@
         "ticker": "ANT",
         "sector": "생성형 AI 모델 및 서비스"
       }
+    ]
+  },
+  {
+    "title": "Claude for Legal의 법무용 Artifacts와 변호사 검토 흐름",
+    "url": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-01-claude-for-legal-artifacts",
+    "tags": [
+      "anthropic",
+      "claude",
+      "artifacts",
+      "legal-workflows",
+      "human-review"
     ],
-    "captureRepair": {}
+    "description": "2026년 11월 1일 수집한 AI타임스 기사 요약이다. 기사 본문과 발행일은 재열람으로 확인하지 못했다. 제품 발표일과 주요 기능은 앤트로픽의 2026년 10월 28일 발표 및 변경 기록과 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=216808), [앤트로픽 발표](https://claude.com/resour",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Claude for Legal의 법무용 Artifacts와 변호사 검토 흐름",
+    "url": "https://claude.com/changelog/artifacts-for-legal",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-01-claude-for-legal-artifacts",
+    "tags": [
+      "anthropic",
+      "claude",
+      "artifacts",
+      "legal-workflows",
+      "human-review"
+    ],
+    "description": "2026년 11월 1일 수집한 AI타임스 기사 요약이다. 기사 본문과 발행일은 재열람으로 확인하지 못했다. 제품 발표일과 주요 기능은 앤트로픽의 2026년 10월 28일 발표 및 변경 기록과 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=216808), [앤트로픽 발표](https://claude.com/resour",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
   },
   {
     "title": "앤트로픽, MCP로 업무 지침을 전달하는 Skills 기능 공개",

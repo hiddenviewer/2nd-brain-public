@@ -1221,14 +1221,15 @@
     "label": "앤트로픽",
     "ticker": "ANT",
     "sector": "생성형 AI 모델 및 서비스",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "high",
     "dartCorpCode": "",
     "naverFinanceUrl": "",
     "sources": [
       "2026-08-16-anthropic-q2-earnings-ipo",
       "2026-09-09-ipo",
-      "2026-10-08-api-90-claude-haiku-5-5"
+      "2026-10-08-api-90-claude-haiku-5-5",
+      "2026-11-01-claude-for-legal-artifacts"
     ],
     "aliases": [
       "anthropic",
