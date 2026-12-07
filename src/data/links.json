@@ -1814,6 +1814,12 @@
         "label": "SK",
         "ticker": "034730",
         "sector": "holding-company"
+      },
+      {
+        "id": "sk-telecom",
+        "label": "SK텔레콤",
+        "ticker": "017670",
+        "sector": "telecom"
       }
     ]
   },
@@ -8756,7 +8762,14 @@
       "article"
     ],
     "description": "AI 데이터센터와 재생에너지 확산에 따른 전력 인프라 투자 확대 속에서 대한전선이 창사 이래 처음 수주잔고 4조원을 넘기고 분기 최대 실적을 기록했다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ],
     "captureRepair": {}
   },
   {
@@ -18346,7 +18359,14 @@
       "article"
     ],
     "description": "LS전선과 대한전선이 생산설비와 포설선을 확충하며 해저케이블 제조부터 설치까지 수행할 역량을 강화하고 있다. 주요 목표는 해상풍력과 서해안 HVDC 사업이다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ],
     "captureRepair": {}
   },
   {
@@ -18622,6 +18642,12 @@
     "description": "- 한경닷컴 이수 기자, 2026-09-09. 하나증권 김홍식 연구원의 전망을 인용했다. [기사](https://www.hankyung.com/article/2026090925826). - 2026-09-11 KST 캡처에는 제목과 요약만 남아 있었다. 기사 본문을 대조해 전망의 전제와 목표주가를 확인했다. [[01-raw/articles/2026-09-11-sk-2032-1.md]].",
     "companies": [
       {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-telecom",
         "label": "SK텔레콤",
         "ticker": "017670",
@@ -18644,6 +18670,12 @@
     ],
     "description": "- 한경닷컴 이수 기자, 2026-09-09. 하나증권 김홍식 연구원의 전망을 인용했다. [기사](https://www.hankyung.com/article/2026090925826). - 2026-09-11 KST 캡처에는 제목과 요약만 남아 있었다. 기사 본문을 대조해 전망의 전제와 목표주가를 확인했다. [[01-raw/articles/2026-09-11-sk-2032-1.md]].",
     "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
       {
         "id": "sk-telecom",
         "label": "SK텔레콤",
