@@ -14356,22 +14356,6 @@
     ]
   },
   {
-    "title": "유진투자증권, 파두 목표가 11만원으로 상향",
-    "url": "https://biz.chosun.com/stock/stock_general/2026/09/23/PPXI66HXQ5GUNMIOVMCGV7QVUA/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-24",
-    "sourceNote": "2026-09-24-11",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "유진투자증권은 파두가 하이퍼스케일러향 enterprise SSD controller 출하 확대와 AI CapEx 증가의 수혜를 볼 것으로 평가했다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "육군 교육용 드론의 국산 배터리 채택 보도",
     "url": "https://www.thelec.kr/news/articleView.html?idxno=61763",
     "category": "investing",
@@ -15908,6 +15892,78 @@
     ],
     "description": "한국경제 기사 요약 메모다. 도널드 트럼프 미국 대통령이 철강·알루미늄·구리 관련 일부 수입품 관세를 조정하는 포고문에 서명했고, 미국산 금속 사용 비중이 높은 설비와 일부 농기계·산업장비에 한시적 우대 관세를 적용한다는 내용을 다룬다.",
     "companies": []
+  },
+  {
+    "title": "파두의 하이퍼스케일러향 SSD 컨트롤러 공급 확대 전망",
+    "url": "https://biz.chosun.com/stock/stock_general/2026/09/23/PPXI66HXQ5GUNMIOVMCGV7QVUA/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-fadu-enterprise-ssd-outlook",
+    "tags": [
+      "fadu",
+      "enterprise-ssd",
+      "hyperscalers",
+      "semiconductor"
+    ],
+    "description": "- 조선비즈의 2026년 9월 23일 기사로, 유진투자증권 손인준 연구원의 파두 분석을 소개한다. [기사 원문](https://biz.chosun.com/stock/stock_general/2026/09/23/PPXI66HXQ5GUNMIOVMCGV7QVUA/) - 9월 24일 수집본은 기사 서두에 근거했다. ingest 때 기사 전문을 열람했고, 목표가와 매수 의견 유지 여부를 유진투자증권의",
+    "companies": [
+      {
+        "id": "fadu",
+        "label": "파두",
+        "ticker": "440110",
+        "sector": "시스템 반도체 팹리스"
+      }
+    ]
+  },
+  {
+    "title": "파두의 하이퍼스케일러향 SSD 컨트롤러 공급 확대 전망",
+    "url": "https://www.eugenefn.com/common/files/amail/20261020_440110_sij_23.pdf#page=4",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-fadu-enterprise-ssd-outlook",
+    "tags": [
+      "fadu",
+      "enterprise-ssd",
+      "hyperscalers",
+      "semiconductor"
+    ],
+    "description": "- 조선비즈의 2026년 9월 23일 기사로, 유진투자증권 손인준 연구원의 파두 분석을 소개한다. [기사 원문](https://biz.chosun.com/stock/stock_general/2026/09/23/PPXI66HXQ5GUNMIOVMCGV7QVUA/) - 9월 24일 수집본은 기사 서두에 근거했다. ingest 때 기사 전문을 열람했고, 목표가와 매수 의견 유지 여부를 유진투자증권의",
+    "companies": [
+      {
+        "id": "fadu",
+        "label": "파두",
+        "ticker": "440110",
+        "sector": "시스템 반도체 팹리스"
+      }
+    ]
+  },
+  {
+    "title": "파두의 하이퍼스케일러향 SSD 컨트롤러 공급 확대 전망",
+    "url": "https://www.eugenefn.com/common/files/amail/20261020_440110_sij_23.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-fadu-enterprise-ssd-outlook",
+    "tags": [
+      "fadu",
+      "enterprise-ssd",
+      "hyperscalers",
+      "semiconductor"
+    ],
+    "description": "- 조선비즈의 2026년 9월 23일 기사로, 유진투자증권 손인준 연구원의 파두 분석을 소개한다. [기사 원문](https://biz.chosun.com/stock/stock_general/2026/09/23/PPXI66HXQ5GUNMIOVMCGV7QVUA/) - 9월 24일 수집본은 기사 서두에 근거했다. ingest 때 기사 전문을 열람했고, 목표가와 매수 의견 유지 여부를 유진투자증권의",
+    "companies": [
+      {
+        "id": "fadu",
+        "label": "파두",
+        "ticker": "440110",
+        "sector": "시스템 반도체 팹리스"
+      }
+    ]
   },
   {
     "title": "파마리서치, 수출 확대로 3분기 매출 1715억원 기록",
