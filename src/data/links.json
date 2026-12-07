@@ -18179,31 +18179,6 @@
   },
   {
     "title": "삼성SDI의 주피터파워향 ESS용 LFP 배터리 16GWh 공급 계약",
-    "url": "https://www.samsungsdi.com/sdi-now/sdi-news/5149.html",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-16-sdi-ess-lfp-16gwh",
-    "tags": [
-      "kr-stocks",
-      "samsung-sdi",
-      "battery",
-      "ess",
-      "lfp"
-    ],
-    "description": "- 디일렉의 2026-11-16 보도다. 수집본과 검색에 수록된 기사 본문을 같은 날 삼성SDI 발표와 대조했다. [디일렉 원문](https://www.thelec.kr/news/articleView.html?idxno=65454) · [수집 메타데이터](../../01-raw/articles/2026-11-16-sdi-ess-lfp-16gwh.metadata.json)",
-    "companies": [
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "삼성SDI의 주피터파워향 ESS용 LFP 배터리 16GWh 공급 계약",
     "url": "https://www.thelec.kr/news/articleView.html?idxno=65454",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -18217,7 +18192,7 @@
       "ess",
       "lfp"
     ],
-    "description": "- 디일렉의 2026-11-16 보도다. 수집본과 검색에 수록된 기사 본문을 같은 날 삼성SDI 발표와 대조했다. [디일렉 원문](https://www.thelec.kr/news/articleView.html?idxno=65454) · [수집 메타데이터](../../01-raw/articles/2026-11-16-sdi-ess-lfp-16gwh.metadata.json)",
+    "description": "디일렉의 2026-11-16 보도다. 삼성SDI 아메리카는 주피터파워에 2029년부터 3년간 인디애나주에서 생산한 ESS용 각형 LFP 배터리 16GWh를 공급한다. 기존 계약을 포함한 누적 수주량은 약 27GWh다.",
     "companies": [
       {
         "id": "samsung-sdi",
@@ -18242,7 +18217,7 @@
       "ess",
       "lfp"
     ],
-    "description": "- 디일렉의 2026-11-16 보도다. 수집본과 검색에 수록된 기사 본문을 같은 날 삼성SDI 발표와 대조했다. [디일렉 원문](https://www.thelec.kr/news/articleView.html?idxno=65454) · [수집 메타데이터](../../01-raw/articles/2026-11-16-sdi-ess-lfp-16gwh.metadata.json)",
+    "description": "디일렉의 2026-11-16 보도다. 삼성SDI 아메리카는 주피터파워에 2029년부터 3년간 인디애나주에서 생산한 ESS용 각형 LFP 배터리 16GWh를 공급한다. 기존 계약을 포함한 누적 수주량은 약 27GWh다.",
     "companies": [
       {
         "id": "samsung-sdi",
@@ -38384,6 +38359,45 @@
         "label": "포스코",
         "ticker": "비상장",
         "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "RE+ 2026의 삼성SDI·LG에너지솔루션 AI 데이터센터 전력 솔루션",
+    "url": "https://www.samsungsdi.com/sdi-now/sdi-news/5149.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-sdi-lg-ai",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "ups",
+      "bbu",
+      "ai-infrastructure"
+    ],
+    "description": "- 경향신문 박홍두 기자의 2026-11-15 사전 보도다. 11월 17~19일 미국 라스베이거스에서 열린 RE+ 2026을 다룬다. 전시 내용은 행사 기간에 나온 양사 발표와 대조했다. [경향신문 원문](https://www.khan.co.kr/article/202611151123001) · [수집 메타데이터](../../01-raw/articles/2026-11-15-sdi-lg-ai.m",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
       }
     ]
   },
