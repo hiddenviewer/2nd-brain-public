@@ -2312,16 +2312,51 @@
     "url": "https://news.hada.io/topic?id=34242",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-25",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-26-api-llm",
     "tags": [
-      "inbox",
-      "article"
+      "llm",
+      "model-selection",
+      "benchmarks",
+      "api-pricing"
     ],
-    "description": "Artificial Analysis 평가를 바탕으로 가격대별 고성능 LLM을 찾는 웹사이트다. 모델 선택의 출발점으로 유용하지만, 토큰 단가가 실제 작업 비용을 뜻하지는 않는다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "Best value LLM은 Artificial Analysis 점수와 API 비용을 비교해 모델 후보를 좁히는 도구다. 9월 수집본의 혼합 단가와 12월 화면에서 확인한 벤치마크 작업당 비용을 함께 살폈다. 한국시간 2026년 9월 26일에 수집한 GeekNews 기사와 12월 7일 도구 화면 및 개발 저장소를 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "API 예산별 LLM 성능·가격 비교 도구",
+    "url": "https://bestmodelforyourbudget.terrydjony.com/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-api-llm",
+    "tags": [
+      "llm",
+      "model-selection",
+      "benchmarks",
+      "api-pricing"
+    ],
+    "description": "Best value LLM은 Artificial Analysis 점수와 API 비용을 비교해 모델 후보를 좁히는 도구다. 9월 수집본의 혼합 단가와 12월 화면에서 확인한 벤치마크 작업당 비용을 함께 살폈다. 한국시간 2026년 9월 26일에 수집한 GeekNews 기사와 12월 7일 도구 화면 및 개발 저장소를 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "API 예산별 LLM 성능·가격 비교 도구",
+    "url": "https://github.com/terryds/bestvaluemodel#notes",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-api-llm",
+    "tags": [
+      "llm",
+      "model-selection",
+      "benchmarks",
+      "api-pricing"
+    ],
+    "description": "Best value LLM은 Artificial Analysis 점수와 API 비용을 비교해 모델 후보를 좁히는 도구다. 9월 수집본의 혼합 단가와 12월 화면에서 확인한 벤치마크 작업당 비용을 함께 살폈다. 한국시간 2026년 9월 26일에 수집한 GeekNews 기사와 12월 7일 도구 화면 및 개발 저장소를 대조했다.",
+    "companies": []
   },
   {
     "title": "Artificial Analysis 코딩 에이전트 벤치마크 공개",
