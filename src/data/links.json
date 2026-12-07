@@ -6844,25 +6844,22 @@
     "companies": []
   },
   {
-    "title": "'FMM 탈피' 경쟁 불붙는 OLED…삼성D·LGD·비전옥스 각축전",
+    "title": "FMM 없는 OLED 패터닝 경쟁과 대면적 양산 과제",
     "url": "https://www.hankooki.com/news/articleView.html?idxno=347819",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-11-08",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-08-fmm-oled-d-lgd",
     "tags": [
-      "inbox",
-      "article"
+      "oled",
+      "display",
+      "fmm",
+      "photolithography",
+      "manufacturing"
     ],
-    "description": "삼성디스플레이(MPO), LG디스플레이(FLiPP), 비전옥스(ViP)가 기존 파인메탈마스크(FMM)의 물리적·비용적 한계를 극복하기 위해 FMM-less 차세대 OLED 패터닝 기술 개발에 박차를 가하고 있으며, 향후 대면적 양산 수율과 생산성 확보가 경쟁력의 핵심 변수로 부상했다.",
+    "description": "- 데일리한국 이보미 기자의 산업 기사로, 한국디스플레이산업협회 스크랩에 2026-11-06자로 등재됐다. 2026-11-08 수집본과 동명 메타데이터를 사용했다. 기사 본문 재접근은 확인하지 못했다. [데일리한국 기사](https://www.hankooki.com/news/articleView.html?idxno=347819)",
     "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
       {
         "id": "lg-display",
         "label": "LG디스플레이",
@@ -6875,8 +6872,69 @@
         "ticker": "비상장",
         "sector": "display"
       }
+    ]
+  },
+  {
+    "title": "FMM 없는 OLED 패터닝 경쟁과 대면적 양산 과제",
+    "url": "https://www.lgdisplay.com/eng/company/media-center/latest-news?contentId=5569",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-fmm-oled-d-lgd",
+    "tags": [
+      "oled",
+      "display",
+      "fmm",
+      "photolithography",
+      "manufacturing"
     ],
-    "captureRepair": {}
+    "description": "- 데일리한국 이보미 기자의 산업 기사로, 한국디스플레이산업협회 스크랩에 2026-11-06자로 등재됐다. 2026-11-08 수집본과 동명 메타데이터를 사용했다. 기사 본문 재접근은 확인하지 못했다. [데일리한국 기사](https://www.hankooki.com/news/articleView.html?idxno=347819)",
+    "companies": [
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "FMM 없는 OLED 패터닝 경쟁과 대면적 양산 과제",
+    "url": "https://www.visionox.com/en/contents/190/666.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-fmm-oled-d-lgd",
+    "tags": [
+      "oled",
+      "display",
+      "fmm",
+      "photolithography",
+      "manufacturing"
+    ],
+    "description": "- 데일리한국 이보미 기자의 산업 기사로, 한국디스플레이산업협회 스크랩에 2026-11-06자로 등재됐다. 2026-11-08 수집본과 동명 메타데이터를 사용했다. 기사 본문 재접근은 확인하지 못했다. [데일리한국 기사](https://www.hankooki.com/news/articleView.html?idxno=347819)",
+    "companies": [
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      }
+    ]
   },
   {
     "title": "“심혈관 망가뜨릴지도”… 건강하려고 우유 대신 넣었던 ‘귀리 음료’",
