@@ -1,5 +1,29 @@
 [
   {
+    "title": "라이너 Pencil의 디자인 하네스와 기획·디자인·리뷰 분리",
+    "url": "https://liner.com/ko/blog/liner-pencil-design-harness",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-pencil",
+    "tags": [
+      "ai-agents",
+      "design-harness",
+      "design-md",
+      "figma-mcp"
+    ],
+    "description": "- Jerome Jeon이 2026년 9월 30일 라이너 블로그에 공개한 사내 개발 사례다. [라이너 Pencil 제작기](https://liner.com/ko/blog/liner-pencil-design-harness)",
+    "companies": [
+      {
+        "id": "liner",
+        "label": "라이너",
+        "ticker": "",
+        "sector": "응용 소프트웨어 개발 및 공급업"
+      }
+    ]
+  },
+  {
     "title": "에이전트 설계 용어 정리 — 워크플로우·하네스·Context/Memory·MCP/A2A",
     "url": "https://d2.naver.com/helloworld/8118359",
     "category": "ai",
@@ -5023,29 +5047,6 @@
     ],
     "description": "- 2026-08-22에 수집한 요즘IT 기사 캡처다. 기사 전문과 발행일은 확인하지 못했다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3903/) · [캡처 메타데이터](../../01-raw/articles/2026-08-22-orca-vs-paseo-vs.metadata.json)",
     "companies": []
-  },
-  {
-    "title": "Pencil 제작기: 디자인 시스템을 넘어 기획·디자인·리뷰를 연결하기",
-    "url": "https://liner.com/ko/blog/liner-pencil-design-harness",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-01",
-    "sourceNote": "2026-10-02-pencil",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Liner의 Pencil은 디자인 시스템만으로 보장하기 어려운 화면 완성도를 높이기 위해 기획·디자인·리뷰 skill을 연결한 Product Design 하네스다. 정적 JSON으로 반복적인 Figma 맥락 조회를 줄이고, Slack 기반 활용도 확장하려 한다.",
-    "companies": [
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "Prompt Master 소개와 핵심 기능 요약",
