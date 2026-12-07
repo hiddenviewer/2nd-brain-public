@@ -10206,6 +10206,12 @@
         "label": "네이버",
         "ticker": "035420",
         "sector": "internet-platform"
+      },
+      {
+        "id": "tmap-mobility",
+        "label": "티맵모빌리티",
+        "ticker": "비상장",
+        "sector": "mobility"
       }
     ]
   },
@@ -10231,6 +10237,12 @@
         "label": "네이버",
         "ticker": "035420",
         "sector": "internet-platform"
+      },
+      {
+        "id": "tmap-mobility",
+        "label": "티맵모빌리티",
+        "ticker": "비상장",
+        "sector": "mobility"
       }
     ]
   },
@@ -10256,6 +10268,12 @@
         "label": "네이버",
         "ticker": "035420",
         "sector": "internet-platform"
+      },
+      {
+        "id": "tmap-mobility",
+        "label": "티맵모빌리티",
+        "ticker": "비상장",
+        "sector": "mobility"
       }
     ]
   },
@@ -10281,6 +10299,12 @@
         "label": "네이버",
         "ticker": "035420",
         "sector": "internet-platform"
+      },
+      {
+        "id": "tmap-mobility",
+        "label": "티맵모빌리티",
+        "ticker": "비상장",
+        "sector": "mobility"
       }
     ]
   },
