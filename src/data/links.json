@@ -1445,29 +1445,6 @@
     "companies": []
   },
   {
-    "title": "클로드 페이블(Claude Fable) 5.1 등장: 주요 변화 및 에이전트 최적화 분석",
-    "url": "https://yozm.wishket.com/magazine/detail/3926/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-05",
-    "sourceNote": "2026-09-06-claude-fable-5-1",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "앤트로픽이 공개한 클로드 페이블 5.1은 기본 API 단가는 유지하되 캐시 읽기 비용을 75% 인하하여 에이전트 총비용을 최대 45% 절감하고, 불필요한 Opus 폴백 완화, 고객 클라우드 저장 기반 EFS 도입, 간결해진 글쓰기 스타일 등 실무 에이전트 워크플로 개선에 집중했습니다.",
-    "companies": [
-      {
-        "id": "anthropic",
-        "label": "앤트로픽",
-        "ticker": "ANT",
-        "sector": "생성형 AI 모델 및 서비스"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "하네스 엔지니어링 백과사전 02 목차",
     "url": "https://wikidocs.net/346094",
     "category": "ai",
@@ -2806,6 +2783,156 @@
       "safety"
     ],
     "description": "Tistory 글이 Claude Fable 5를 일반 공개된 Mythos-class 모델로 소개하며, 코딩 성능, 긴 컨텍스트, 상시 적응형 추론, 가격, 안전 필터와 데이터 보관 조건을 정리한 2차 기사 메모다.",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Claude Fable 5.1의 캐시 비용과 에이전트 운영 변화",
+    "url": "https://yozm.wishket.com/magazine/detail/3926/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-claude-fable-5-1",
+    "tags": [
+      "anthropic",
+      "claude-fable",
+      "prompt-caching",
+      "agent-cost",
+      "enterprise"
+    ],
+    "description": "- 요즘IT 기사 캡처를 2026년 9월 6일 한국시간에 수집했다. 기사 전문을 열람할 수 없어 보관된 발췌문을 읽고 가격과 평가 수치를 공식 자료와 대조했다. 동명 메타데이터는 01-raw/articles/2026-09-06-claude-fable-5-1.metadata.json에 보관한다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3926",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Claude Fable 5.1의 캐시 비용과 에이전트 운영 변화",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-claude-fable-5-1",
+    "tags": [
+      "anthropic",
+      "claude-fable",
+      "prompt-caching",
+      "agent-cost",
+      "enterprise"
+    ],
+    "description": "- 요즘IT 기사 캡처를 2026년 9월 6일 한국시간에 수집했다. 기사 전문을 열람할 수 없어 보관된 발췌문을 읽고 가격과 평가 수치를 공식 자료와 대조했다. 동명 메타데이터는 01-raw/articles/2026-09-06-claude-fable-5-1.metadata.json에 보관한다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3926",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Claude Fable 5.1의 캐시 비용과 에이전트 운영 변화",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-claude-fable-5-1",
+    "tags": [
+      "anthropic",
+      "claude-fable",
+      "prompt-caching",
+      "agent-cost",
+      "enterprise"
+    ],
+    "description": "- 요즘IT 기사 캡처를 2026년 9월 6일 한국시간에 수집했다. 기사 전문을 열람할 수 없어 보관된 발췌문을 읽고 가격과 평가 수치를 공식 자료와 대조했다. 동명 메타데이터는 01-raw/articles/2026-09-06-claude-fable-5-1.metadata.json에 보관한다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3926",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Claude Fable 5.1의 캐시 비용과 에이전트 운영 변화",
+    "url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-claude-fable-5-1",
+    "tags": [
+      "anthropic",
+      "claude-fable",
+      "prompt-caching",
+      "agent-cost",
+      "enterprise"
+    ],
+    "description": "- 요즘IT 기사 캡처를 2026년 9월 6일 한국시간에 수집했다. 기사 전문을 열람할 수 없어 보관된 발췌문을 읽고 가격과 평가 수치를 공식 자료와 대조했다. 동명 메타데이터는 01-raw/articles/2026-09-06-claude-fable-5-1.metadata.json에 보관한다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3926",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Claude Fable 5.1의 캐시 비용과 에이전트 운영 변화",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-claude-fable-5-1",
+    "tags": [
+      "anthropic",
+      "claude-fable",
+      "prompt-caching",
+      "agent-cost",
+      "enterprise"
+    ],
+    "description": "- 요즘IT 기사 캡처를 2026년 9월 6일 한국시간에 수집했다. 기사 전문을 열람할 수 없어 보관된 발췌문을 읽고 가격과 평가 수치를 공식 자료와 대조했다. 동명 메타데이터는 01-raw/articles/2026-09-06-claude-fable-5-1.metadata.json에 보관한다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3926",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Claude Fable 5.1의 캐시 비용과 에이전트 운영 변화",
+    "url": "https://arcprize.org/results",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-claude-fable-5-1",
+    "tags": [
+      "anthropic",
+      "claude-fable",
+      "prompt-caching",
+      "agent-cost",
+      "enterprise"
+    ],
+    "description": "- 요즘IT 기사 캡처를 2026년 9월 6일 한국시간에 수집했다. 기사 전문을 열람할 수 없어 보관된 발췌문을 읽고 가격과 평가 수치를 공식 자료와 대조했다. 동명 메타데이터는 01-raw/articles/2026-09-06-claude-fable-5-1.metadata.json에 보관한다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3926",
     "companies": [
       {
         "id": "anthropic",
