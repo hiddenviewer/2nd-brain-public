@@ -1516,6 +1516,31 @@
     ]
   },
   {
+    "title": "LG전자 목표주가 29만원의 가정과 AI 냉각·로봇 사업화",
+    "url": "https://www.hankyung.com/article/2026100291756",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-03-lg-29-ai",
+    "tags": [
+      "lg-electronics",
+      "valuation",
+      "aidc",
+      "cooling",
+      "robotics"
+    ],
+    "description": "2026년 10월 2일 신한투자증권은 AI 데이터센터 냉각과 로봇 사업화 기대를 반영해 LG전자 목표주가를 18만원에서 29만원으로 올렸다.",
+    "companies": [
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
     "title": "SK온의 LFP 양극재 조달 다변화와 국내 양산 원가",
     "url": "https://www.yeongnam.com/web/view.php?key=20260927029590246",
     "category": "investing",
@@ -24656,41 +24681,6 @@
         "sector": "electronics"
       }
     ]
-  },
-  {
-    "title": "LG전자 목표주가 29만원 제시…AI·로봇 중심 재평가",
-    "url": "https://www.hankyung.com/article/2026100291756",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-03",
-    "sourceNote": "2026-10-03-lg-29-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "한국경제 제목과 설명에 따르면 신한은 LG전자의 기업가치 평가 중심이 AI·로봇으로 이동한다며 목표주가를 29만원으로 상향했다. 본문이 확보되지 않아 세부 근거는 확인되지 않았다.",
-    "companies": [
-      {
-        "id": "dunamu",
-        "label": "두나무",
-        "ticker": "확인 필요",
-        "sector": "fintech-digital-assets"
-      },
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-electronics",
-        "label": "LG전자",
-        "ticker": "066570",
-        "sector": "electronics"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "LG전자 브라질 파라나 냉장고 공장 가동",
