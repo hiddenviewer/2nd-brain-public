@@ -35027,33 +35027,100 @@
     ]
   },
   {
-    "title": "LG전자 차량 통신제어 모듈, ASIL D 인증 획득",
+    "title": "LG전자 차량 통신제어 모듈의 ASIL D 인증과 제네시스 GV90 적용",
     "url": "https://www.ajunews.com/view/20261108095944166",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-08",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-08-lg-asil-d",
     "tags": [
-      "inbox",
-      "article"
+      "lg-electronics",
+      "automotive-electronics",
+      "functional-safety",
+      "iso-26262"
     ],
-    "description": "LG전자가 TÜV Rheinland로부터 차량 통신제어 모듈의 ISO 26262 최고 등급인 ASIL D 인증을 받았다. 기사에 따르면 해당 모듈은 제네시스 GV90에 적용됐다.",
+    "description": "- 2026-11-08 박진영 기자가 보도한 산업 기사다. 기사 원문과 LG전자 발표를 대조했다. [아주경제 기사](https://www.ajunews.com/view/20261108095944166)",
     "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
       {
         "id": "lg-electronics",
         "label": "LG전자",
         "ticker": "066570",
         "sector": "electronics"
       }
+    ]
+  },
+  {
+    "title": "LG전자 차량 통신제어 모듈의 ASIL D 인증과 제네시스 GV90 적용",
+    "url": "https://www.lge.co.kr/story/newsroom/236235",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-lg-asil-d",
+    "tags": [
+      "lg-electronics",
+      "automotive-electronics",
+      "functional-safety",
+      "iso-26262"
     ],
-    "captureRepair": {}
+    "description": "- 2026-11-08 박진영 기자가 보도한 산업 기사다. 기사 원문과 LG전자 발표를 대조했다. [아주경제 기사](https://www.ajunews.com/view/20261108095944166)",
+    "companies": [
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 차량 통신제어 모듈의 ASIL D 인증과 제네시스 GV90 적용",
+    "url": "https://lgcorp.com/media/release/30761",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-lg-asil-d",
+    "tags": [
+      "lg-electronics",
+      "automotive-electronics",
+      "functional-safety",
+      "iso-26262"
+    ],
+    "description": "- 2026-11-08 박진영 기자가 보도한 산업 기사다. 기사 원문과 LG전자 발표를 대조했다. [아주경제 기사](https://www.ajunews.com/view/20261108095944166)",
+    "companies": [
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 차량 통신제어 모듈의 ASIL D 인증과 제네시스 GV90 적용",
+    "url": "https://www.lgcorp.com/media/release/30662",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-lg-asil-d",
+    "tags": [
+      "lg-electronics",
+      "automotive-electronics",
+      "functional-safety",
+      "iso-26262"
+    ],
+    "description": "- 2026-11-08 박진영 기자가 보도한 산업 기사다. 기사 원문과 LG전자 발표를 대조했다. [아주경제 기사](https://www.ajunews.com/view/20261108095944166)",
+    "companies": [
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
   },
   {
     "title": "LG전자, 로봇 액추에이터 악시움 조기 양산",
