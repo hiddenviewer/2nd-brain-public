@@ -4087,20 +4087,72 @@
     "captureRepair": {}
   },
   {
-    "title": "Jev 사용 후기: 행동 선택을 위한 저비용 판단 모델",
+    "title": "Jev 사용 후기와 에이전트의 구조화된 판단",
     "url": "https://news.hada.io/topic?id=34115",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-22",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-23-jev",
     "tags": [
-      "inbox",
-      "article"
+      "jev",
+      "decision-ai",
+      "model-routing",
+      "classification"
     ],
-    "description": "Jev는 긴 생성형 답변보다 소프트웨어의 다음 행동 결정을 돕는 판단 반환 모델로 소개된다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "Panda Blog의 Jev 사용 후기를 GeekNews에서 2026년 9월 23일 한국 시간에 수집했다. 글은 소프트웨어가 반복적인 분류와 평가 결과를 받아 다음 행동을 정하는 방법을 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "Jev 사용 후기와 에이전트의 구조화된 판단",
+    "url": "https://mun-jeong-min.github.io/personal-blog/posts/jev-system-one-models.html",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-jev",
+    "tags": [
+      "jev",
+      "decision-ai",
+      "model-routing",
+      "classification"
+    ],
+    "description": "Panda Blog의 Jev 사용 후기를 GeekNews에서 2026년 9월 23일 한국 시간에 수집했다. 글은 소프트웨어가 반복적인 분류와 평가 결과를 받아 다음 행동을 정하는 방법을 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "Jev 사용 후기와 에이전트의 구조화된 판단",
+    "url": "https://docs.typesafe.ai/introduction",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-jev",
+    "tags": [
+      "jev",
+      "decision-ai",
+      "model-routing",
+      "classification"
+    ],
+    "description": "Panda Blog의 Jev 사용 후기를 GeekNews에서 2026년 9월 23일 한국 시간에 수집했다. 글은 소프트웨어가 반복적인 분류와 평가 결과를 받아 다음 행동을 정하는 방법을 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "Jev 사용 후기와 에이전트의 구조화된 판단",
+    "url": "https://docs.typesafe.ai/confidence",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-jev",
+    "tags": [
+      "jev",
+      "decision-ai",
+      "model-routing",
+      "classification"
+    ],
+    "description": "Panda Blog의 Jev 사용 후기를 GeekNews에서 2026년 9월 23일 한국 시간에 수집했다. 글은 소프트웨어가 반복적인 분류와 평가 결과를 받아 다음 행동을 정하는 방법을 다룬다.",
+    "companies": []
   },
   {
     "title": "JP모건, 미국 휴머노이드 생산 확대 전망…로보티즈 부품 공급사로 주목",
