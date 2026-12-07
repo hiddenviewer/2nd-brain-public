@@ -102,6 +102,78 @@
     "companies": []
   },
   {
+    "title": "네이버 N배송 판매자의 FBN 전환 지원과 물류 운영 확대",
+    "url": "https://www.etnews.com/20261008000146",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-n-fbn",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "fulfillment"
+    ],
+    "description": "전자신문 윤희석 기자가 2026-10-11 온라인에 보도했다. 10월 12일 지면에 실렸으며 한국시간 수집일은 10월 12일이다. 기사는 네이버의 판매자 전환 지원과 반품 운영 확대를 다룬다.",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 N배송 판매자의 FBN 전환 지원과 물류 운영 확대",
+    "url": "https://help.sell.smartstore.naver.com/faq/content.help?faqId=17953",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-n-fbn",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "fulfillment"
+    ],
+    "description": "전자신문 윤희석 기자가 2026-10-11 온라인에 보도했다. 10월 12일 지면에 실렸으며 한국시간 수집일은 10월 12일이다. 기사는 네이버의 판매자 전환 지원과 반품 운영 확대를 다룬다.",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 N배송 판매자의 FBN 전환 지원과 물류 운영 확대",
+    "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034879",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-n-fbn",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "fulfillment"
+    ],
+    "description": "전자신문 윤희석 기자가 2026-10-11 온라인에 보도했다. 10월 12일 지면에 실렸으며 한국시간 수집일은 10월 12일이다. 기사는 네이버의 판매자 전환 지원과 반품 운영 확대를 다룬다.",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
     "title": "두산그룹의 AI 데이터센터 공급망과 가스터빈·SMR 생산 확대",
     "url": "https://www.doosanenerbility.com/kr/about/news_board_view?id=21000800&page=0&pageSize=9",
     "category": "investing",
@@ -7627,29 +7699,6 @@
       "article"
     ],
     "description": "전자신문에 따르면 네이버는 연내 '네이버플러스 멤버십'을 '네이버 멤버십'으로 바꾸고, 공연·스포츠 등 오프라인 혜택과 '슈퍼 시리즈' 중심의 커머스 혜택 개편을 추진한다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
-    "title": "네이버, 비용 혜택으로 N배송 판매자의 FBN 전환 확대",
-    "url": "https://www.etnews.com/20261008000146",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-11",
-    "sourceNote": "2026-10-12-n-fbn",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "네이버가 FBN 전환 시 위약금 부담을 없애고 보관비·배송비 혜택, 가입 절차 간소화, 반품 처리 지원을 제공하며 직접 관리하는 물류 생태계를 확대한다.",
     "companies": [
       {
         "id": "naver",
