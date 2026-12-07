@@ -61519,13 +61519,14 @@
     "label": "포스코아르헨티나",
     "ticker": "null",
     "sector": "lithium",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "high",
     "dartCorpCode": "null",
     "naverFinanceUrl": "null",
     "sources": [
       "2026-08-30-posco-argentina-lithium-credit",
-      "2026-10-08-posco-argentina-lithium-plant"
+      "2026-10-08-posco-argentina-lithium-plant",
+      "2026-11-03-posco-holdings-steel-pricing-and-lithium"
     ],
     "aliases": [
       "posco-argentina",
@@ -63261,7 +63262,8 @@
       "2026-10-12-posco-triple-core",
       "2026-10-14-chinese-battery-material-sourcing",
       "2026-10-16-posco-holdings-q3-consensus",
-      "2026-11-03-2-500"
+      "2026-11-03-2-500",
+      "2026-11-03-posco-holdings-steel-pricing-and-lithium"
     ],
     "aliases": [
       "posco-holdings",
@@ -65051,7 +65053,8 @@
       "2026-08-09-posco-plate-countervailing-duty",
       "2026-09-21-china-steel-voluntary-production-cuts",
       "2026-10-08-k-gx",
-      "2026-10-12-posco-triple-core"
+      "2026-10-12-posco-triple-core",
+      "2026-11-03-posco-holdings-steel-pricing-and-lithium"
     ],
     "aliases": [
       "posco",

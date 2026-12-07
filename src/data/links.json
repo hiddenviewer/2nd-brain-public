@@ -7511,35 +7511,6 @@
     "captureRepair": {}
   },
   {
-    "title": "포스코홀딩스, 철강 가격 인상 추진…리튬 회복 기대 속 수익성 관리",
-    "url": "https://www.snmnews.com/news/articleView.html?idxno=576787",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-11-02",
-    "sourceNote": "2026-11-03-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "포스코홀딩스는 하반기 철강 판매가 추가 인상을 협상하고, 2027년 수요의 완만한 회복을 전망했다. 리튬은 공장별 수익성 차이가 크며, 고로 대보수와 탄소·통상 비용이 주요 변수다.",
-    "companies": [
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "혈관 건강에 도움 되는 음식 5가지",
     "url": "https://v.daum.net/v/20260708123108159",
     "category": "general",
@@ -23824,6 +23795,43 @@
         "label": "포스코인터내셔널",
         "ticker": "047050",
         "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스 3분기 콘퍼런스콜의 열연 가격 협상과 리튬 수익성",
+    "url": "https://www.snmnews.com/news/articleView.html?idxno=576787",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-posco-holdings-steel-pricing-and-lithium",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "steel",
+      "lithium",
+      "earnings-call"
+    ],
+    "description": "- 철강금속신문 윤철주 기자가 2026년 11월 2일 포스코홀딩스 3분기 콘퍼런스콜 질의응답을 정리했다. [철강금속신문 원문](https://www.snmnews.com/news/articleView.html?idxno=576787) - OpenDART와 회사의 분기보고서에서 2026년 3분기 연결 매출 19조 1,415억원, 영업이익 9,447억원, 순이익 3,798억원을 확인했다. 아래 ",
+    "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
       },
       {
         "id": "posco",
