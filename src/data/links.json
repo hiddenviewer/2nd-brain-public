@@ -4078,6 +4078,78 @@
     "companies": []
   },
   {
+    "title": "GitHub의 한국 제조업 영업 확대와 Copilot Fusion의 모델 조합",
+    "url": "https://www.etnews.com/20261101000002",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-02-github-ai",
+    "tags": [
+      "github-copilot",
+      "model-routing",
+      "enterprise-ai",
+      "manufacturing"
+    ],
+    "description": "전자신문 현대인 기자가 2026년 10월 28일 현지시간 GitHub Universe에서 셰린 네이피어 GitHub 아시아태평양 부사장을 인터뷰했다. 기사는 11월 1일 발행됐고 볼트 수집일은 한국 시간으로 11월 2일이다. [전자신문 인터뷰](https://www.etnews.com/20261101000002)",
+    "companies": [
+      {
+        "id": "kakao",
+        "label": "카카오",
+        "ticker": "035720",
+        "sector": "internet-platform"
+      },
+      {
+        "id": "kt",
+        "label": "케이티",
+        "ticker": "030200",
+        "sector": "telecommunications"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "GitHub의 한국 제조업 영업 확대와 Copilot Fusion의 모델 조합",
+    "url": "https://blog.github.com/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-02-github-ai",
+    "tags": [
+      "github-copilot",
+      "model-routing",
+      "enterprise-ai",
+      "manufacturing"
+    ],
+    "description": "전자신문 현대인 기자가 2026년 10월 28일 현지시간 GitHub Universe에서 셰린 네이피어 GitHub 아시아태평양 부사장을 인터뷰했다. 기사는 11월 1일 발행됐고 볼트 수집일은 한국 시간으로 11월 2일이다. [전자신문 인터뷰](https://www.etnews.com/20261101000002)",
+    "companies": [
+      {
+        "id": "kakao",
+        "label": "카카오",
+        "ticker": "035720",
+        "sector": "internet-platform"
+      },
+      {
+        "id": "kt",
+        "label": "케이티",
+        "ticker": "030200",
+        "sector": "telecommunications"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
     "title": "Google Agents CLI: 코딩 에이전트를 에이전트 빌더로 확장하는 Google의 메타 도구",
     "url": "https://news.hada.io/topic?id=28817",
     "category": "ai",
@@ -28527,22 +28599,6 @@
     ],
     "description": "- 글로벌이코노믹 신경원 기자의 2026-10-18 기사다. 초기 캡처에서 누락된 본문을 발행처의 데스크톱 주소에서 확인했다.",
     "companies": []
-  },
-  {
-    "title": "GitHub, 한국 반도체·자동차 산업의 AI 개발 수요 공략",
-    "url": "https://www.etnews.com/20261101000002",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-01",
-    "sourceNote": "2026-11-02-github-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "GitHub가 한국 제조업의 AI·소프트웨어 개발 수요를 겨냥해 전담 조직과 기업 영업을 확대하고, Copilot Fusion의 비용 최적화를 강조했다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "Goldman Sachs, KOSPI 12개월 목표치 12,000으로 재상향",
