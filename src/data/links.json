@@ -1,5 +1,47 @@
 [
   {
+    "title": "선박 엔진 공급 부족과 중국 조선소의 한국산 엔진 수요",
+    "url": "https://inews24.com/v/2010237",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-01-hd",
+    "tags": [
+      "shipbuilding",
+      "ship-engine",
+      "china",
+      "onsite-power"
+    ],
+    "description": "중국 조선소의 도크 증설에 현지 엔진 공급이 뒤처지면서 한국산 엔진 발주가 늘었다는 2026년 9월 30일 아이뉴스24 보도다. 업계 합산 수주 추정과 HD현대중공업의 발전엔진 설비투자를 정리했다.",
+    "companies": [
+      {
+        "id": "hanwha-engine",
+        "label": "한화엔진",
+        "ticker": "082740",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hd-hyundai-heavy-industries",
+        "label": "HD현대중공업",
+        "ticker": "329180",
+        "sector": "shipbuilding"
+      },
+      {
+        "id": "hd-hyundai-marine-engine",
+        "label": "HD현대마린엔진",
+        "ticker": "071970",
+        "sector": "ship-engine"
+      },
+      {
+        "id": "hd-hyundai-marine-solution",
+        "label": "HD현대마린솔루션",
+        "ticker": "443060",
+        "sector": "marine-services"
+      }
+    ]
+  },
+  {
     "title": "‘AI스러운’ 웹디자인을 줄이는 Muzli MCP",
     "url": "https://theladylearner.com/5065/",
     "category": "ai",
@@ -5839,47 +5881,6 @@
     ],
     "description": "라테 등에 우유 대신 건강 목적으로 선택하는 귀리 음료는 제품에 따라 당류·탄수화물 함량이 높고 혈당을 빠르게 올릴 수 있어, 과다 섭취 시 심혈관 건강에 부담을 줄 수 있으므로 영양성분표를 확인해 선택해야 한다는 내용의 기사입니다.",
     "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "[특징주] 선박 엔진 공급 부족 심화, 한화엔진·HD현대마린엔진·솔루션 강세",
-    "url": "https://v.daum.net/v/4oXWxRYCWl",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-30",
-    "sourceNote": "2026-10-01-hd",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "글로벌 선박 발주 증가와 엔진 공급 부족으로 국내 엔진 업계의 수주 호조가 이어지는 가운데, 중국 도크 증설 수요, 데이터센터 발전 엔진, 미국 전략상선단 확대 수혜 기대감이 맞물려 주요 조선 엔진 관련주가 강세를 보였다.",
-    "companies": [
-      {
-        "id": "hanwha-engine",
-        "label": "한화엔진",
-        "ticker": "082740",
-        "sector": "ship-engine"
-      },
-      {
-        "id": "hd-hyundai-marine-engine",
-        "label": "HD현대마린엔진",
-        "ticker": "071970",
-        "sector": "ship-engine"
-      },
-      {
-        "id": "hd-hyundai-marine-solution",
-        "label": "HD현대마린솔루션",
-        "ticker": "443060",
-        "sector": "marine-services"
-      },
-      {
-        "id": "hd-hyundai",
-        "label": "HD현대",
-        "ticker": "267250",
-        "sector": "holding-company"
-      }
-    ],
     "captureRepair": {}
   },
   {
