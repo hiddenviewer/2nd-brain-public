@@ -6617,22 +6617,6 @@
     "companies": []
   },
   {
-    "title": "미국 Utah City 개발사, 한국 건설사에 고층 주거·복합도시 협력 제안",
-    "url": "https://www.sedaily.com/article/20102261",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-18",
-    "sourceNote": "2026-10-18-utah-city",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "미국 플래그십컴퍼니즈가 Utah City 개발에 한국 건설사들의 참여를 제안했다. 고층 공동주택과 복합개발 경험이 강점으로 꼽히지만, 계약 체결과 사업성은 아직 확인되지 않았다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "뱅크오브아메리카의 2026년 4분기 미국 반도체 5종과 AI 데이터센터 전망",
     "url": "https://kr.investing.com/news/stock-market-news/article-2113164",
     "category": "general",
@@ -33503,6 +33487,126 @@
         "label": "현대건설",
         "ticker": "000720",
         "sector": "건설, 원전 시공, 인프라"
+      }
+    ]
+  },
+  {
+    "title": "Utah City의 한국 건설사 협력 제안과 포스코이앤씨의 검토",
+    "url": "https://www.sedaily.com/article/20102261",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-18-utah-city",
+    "tags": [
+      "construction",
+      "overseas-development",
+      "housing",
+      "transit-oriented-development"
+    ],
+    "description": "미국 개발사가 Utah City에 한국 건설사의 참여를 제안했다. 포스코이앤씨는 기술 협력과 노하우 이전 등을 검토하고 있다. 서울경제 한국어 기사 링크를 2026-10-18에 수집했다.",
+    "companies": [
+      {
+        "id": "daewoo-engineering-construction",
+        "label": "대우건설",
+        "ticker": "047040",
+        "sector": "건설, 토목, 플랜트"
+      },
+      {
+        "id": "posco-enc",
+        "label": "포스코이앤씨",
+        "ticker": "",
+        "sector": "종합건설 및 엔지니어링"
+      }
+    ]
+  },
+  {
+    "title": "Utah City의 한국 건설사 협력 제안과 포스코이앤씨의 검토",
+    "url": "https://en.sedaily.com/realestate/2026/10/15/us-developer-taps-korean-builders-high-rise-know-how-for",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-18-utah-city",
+    "tags": [
+      "construction",
+      "overseas-development",
+      "housing",
+      "transit-oriented-development"
+    ],
+    "description": "미국 개발사가 Utah City에 한국 건설사의 참여를 제안했다. 포스코이앤씨는 기술 협력과 노하우 이전 등을 검토하고 있다. 서울경제 한국어 기사 링크를 2026-10-18에 수집했다.",
+    "companies": [
+      {
+        "id": "daewoo-engineering-construction",
+        "label": "대우건설",
+        "ticker": "047040",
+        "sector": "건설, 토목, 플랜트"
+      },
+      {
+        "id": "posco-enc",
+        "label": "포스코이앤씨",
+        "ticker": "",
+        "sector": "종합건설 및 엔지니어링"
+      }
+    ]
+  },
+  {
+    "title": "Utah City의 한국 건설사 협력 제안과 포스코이앤씨의 검토",
+    "url": "https://en.sedaily.com/realestate/2026/10/16/us-developer-invites-korean-builders-to-25-billion-utah-new",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-18-utah-city",
+    "tags": [
+      "construction",
+      "overseas-development",
+      "housing",
+      "transit-oriented-development"
+    ],
+    "description": "미국 개발사가 Utah City에 한국 건설사의 참여를 제안했다. 포스코이앤씨는 기술 협력과 노하우 이전 등을 검토하고 있다. 서울경제 한국어 기사 링크를 2026-10-18에 수집했다.",
+    "companies": [
+      {
+        "id": "daewoo-engineering-construction",
+        "label": "대우건설",
+        "ticker": "047040",
+        "sector": "건설, 토목, 플랜트"
+      },
+      {
+        "id": "posco-enc",
+        "label": "포스코이앤씨",
+        "ticker": "",
+        "sector": "종합건설 및 엔지니어링"
+      }
+    ]
+  },
+  {
+    "title": "Utah City의 한국 건설사 협력 제안과 포스코이앤씨의 검토",
+    "url": "https://www.kpf.com/project/utah-city",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-18-utah-city",
+    "tags": [
+      "construction",
+      "overseas-development",
+      "housing",
+      "transit-oriented-development"
+    ],
+    "description": "미국 개발사가 Utah City에 한국 건설사의 참여를 제안했다. 포스코이앤씨는 기술 협력과 노하우 이전 등을 검토하고 있다. 서울경제 한국어 기사 링크를 2026-10-18에 수집했다.",
+    "companies": [
+      {
+        "id": "daewoo-engineering-construction",
+        "label": "대우건설",
+        "ticker": "047040",
+        "sector": "건설, 토목, 플랜트"
+      },
+      {
+        "id": "posco-enc",
+        "label": "포스코이앤씨",
+        "ticker": "",
+        "sector": "종합건설 및 엔지니어링"
       }
     ]
   },
