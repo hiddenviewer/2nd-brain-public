@@ -22687,29 +22687,25 @@
     "url": "https://v.daum.net/v/20260929060004738",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-30",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-10-01-lg",
     "tags": [
-      "inbox",
-      "article"
+      "lg-energy-solution",
+      "batteries",
+      "lithium",
+      "sale-and-leaseback",
+      "cash-flow"
     ],
-    "description": "기사에 따르면 LG에너지솔루션은 혼다 합작공장 건물 매각과 리튬 광산업체 지분 투자에서 큰 손실을 기록했다. 차입 부담과 적자가 이어지는 가운데 투자 효율화와 현금 창출이 과제로 제시됐다.",
+    "description": "- 2026-09-29 한스경제 박재형 기자의 기사다. 거래의 회계 분류와 상반기 순차입금은 회사 연결 검토보고서로, 시모어 공급 조건과 첫 광석 목표는 광산 개발사 공시로 대조했다. [한스경제 기사](https://v.daum.net/v/20260929060004738)",
     "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
       {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
         "ticker": "373220",
         "sector": "batteries"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
