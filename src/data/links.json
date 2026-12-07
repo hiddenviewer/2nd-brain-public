@@ -78,6 +78,30 @@
     "companies": []
   },
   {
+    "title": "국내 해상풍력 경쟁입찰 19개 사업의 터빈 채택과 저풍속형 8MW 개발",
+    "url": "https://v.daum.net/v/20261006085113713",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-07-540-19-7",
+    "tags": [
+      "offshore-wind",
+      "wind-turbines",
+      "competitive-bidding",
+      "doosan-enerbility"
+    ],
+    "description": "- 2026-10-06 시사저널 김현지 기자는 이헌승 의원실이 확보한 경쟁입찰 자료를 인용해 선정 사업 19개 중 국산 터빈 7개, 외산 8개, 외산 기반 국내 조립 4개로 집계됐다고 보도했다. [기사 원문](https://v.daum.net/v/20261006085113713)",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
     "title": "금융위의 종투사 중소형주 리서치 확대 방안",
     "url": "https://n.news.naver.com/article/009/0005742908",
     "category": "investing",
@@ -6253,22 +6277,6 @@
       "article"
     ],
     "description": "정부의 2035년 해상풍력 25GW 보급 목표를 달성하기 위해서는 서울 면적의 7.1배(4,340㎢)에 달하는 발전지구 지정과 함께 인허가 및 공사 기간을 1년 단축해야 한다는 분석이 나왔습니다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "540억원 투입한 국산 해상풍력 터빈, 낙찰 사업 채택은 19개 중 7개",
-    "url": "https://v.daum.net/v/20261006085113713",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-06",
-    "sourceNote": "2026-10-07-540-19-7",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "국내 저풍속 환경에 맞춘 8MW급 터빈 개발에 약 540억원을 투입했지만, 2022~2026년 선정된 해상풍력 사업 19개 중 12개는 외산 또는 외산 기반 국내 조립 터빈을 채택했다. 기사는 초대형화 정책의 경제성과 국내 산업 육성 효과를 재검토해야 한다고 지적한다.",
     "companies": [],
     "captureRepair": {}
   },
