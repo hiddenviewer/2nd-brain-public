@@ -1505,19 +1505,54 @@
   },
   {
     "title": "클로드 코덱스 스킬 가이드북",
-    "url": "https://share.google/MI09FZPlXhsSiH9CV",
+    "url": "https://wikidocs.net/book/21365",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-19",
-    "sourceNote": "2026-09-19-untitled",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-claude-codex-agent-guidebook",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "에이전트-스킬",
+      "claude-code",
+      "codex"
     ],
-    "description": "에이전트 스킬을 처음 접하는 사람이 개념을 이해하고, 스킬을 고르고 설치·활용할 수 있도록 한국어로 정리한 가이드북입니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "임정(BuildnWrite)이 위키독스에서 연재하는 한국어 에이전트 스킬 가이드북이다. 개념 장에서 스킬과 프로젝트 지침, 서브에이전트, MCP, 훅의 역할을 설명하고, 실습 장에서 Claude Code와 Codex의 사용법을 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "클로드 코덱스 스킬 가이드북",
+    "url": "https://wikidocs.net/blog/@buildnwrite/31591/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-claude-codex-agent-guidebook",
+    "tags": [
+      "ai-agents",
+      "에이전트-스킬",
+      "claude-code",
+      "codex"
+    ],
+    "description": "임정(BuildnWrite)이 위키독스에서 연재하는 한국어 에이전트 스킬 가이드북이다. 개념 장에서 스킬과 프로젝트 지침, 서브에이전트, MCP, 훅의 역할을 설명하고, 실습 장에서 Claude Code와 Codex의 사용법을 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "클로드 코덱스 스킬 가이드북",
+    "url": "https://buildnwrite.com/blog/claude-skill-selection-criteria/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-claude-codex-agent-guidebook",
+    "tags": [
+      "ai-agents",
+      "에이전트-스킬",
+      "claude-code",
+      "codex"
+    ],
+    "description": "임정(BuildnWrite)이 위키독스에서 연재하는 한국어 에이전트 스킬 가이드북이다. 개념 장에서 스킬과 프로젝트 지침, 서브에이전트, MCP, 훅의 역할을 설명하고, 실습 장에서 Claude Code와 Codex의 사용법을 다룬다.",
+    "companies": []
   },
   {
     "title": "클로드 코드 사용하기: HTML의 놀라운 효율성",
