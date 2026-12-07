@@ -1063,20 +1063,38 @@
     ]
   },
   {
-    "title": "에이전트와 함께 개발하기 위한 실용 원칙 | GeekNews",
+    "title": "에이전트와 함께 개발하기 위한 실용 원칙",
     "url": "https://news.hada.io/topic?id=36502",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-03",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-03-geeknews",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "orchestration",
+      "code-review",
+      "에이전트-스킬"
     ],
-    "description": "에이전트가 코드의 대부분을 작성하는 환경에서는 병목이 인간의 주의력으로 이동하므로, 작업 선별·결과 검증·품질 기준 교육과 성공한 절차의 스킬화 및 병렬 작업 관리가 핵심 원칙이 된다는 내용을 다룬 GeekNews 토픽입니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "GeekNews에서 neo가 2026년 11월 3일 Oncourse AI와 Caddie 팀의 개발 운영 사례를 소개했다. Harsha Garlapati, Shubhdeep Srivastava, Prasad Kompalli가 2026년 10월에 쓴 글로, 일부만 추출된 수집본을 게시물과 원문으로 보완했다.",
+    "companies": []
+  },
+  {
+    "title": "에이전트와 함께 개발하기 위한 실용 원칙",
+    "url": "https://usecaddie.app/blog/agents",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-geeknews",
+    "tags": [
+      "ai-agents",
+      "orchestration",
+      "code-review",
+      "에이전트-스킬"
+    ],
+    "description": "GeekNews에서 neo가 2026년 11월 3일 Oncourse AI와 Caddie 팀의 개발 운영 사례를 소개했다. Harsha Garlapati, Shubhdeep Srivastava, Prasad Kompalli가 2026년 10월에 쓴 글로, 일부만 추출된 수집본을 게시물과 원문으로 보완했다.",
+    "companies": []
   },
   {
     "title": "오픈AI Dots의 상시 업무 위임과 승인 경계",
