@@ -33,22 +33,6 @@
     "companies": []
   },
   {
-    "title": "2026년 AI·ML·데이터 엔지니어링 트렌드: 에이전트 운영과 추론 인프라",
-    "url": "https://news.hada.io/topic?id=36587",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-06",
-    "sourceNote": "2026-11-07-2026-ai-ml",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "InfoQ 보고서를 소개한 글로, AI의 중심이 질의응답에서 업무 실행 에이전트로 이동하고 조직의 관심이 프로덕션 운영·확장으로 옮겨가는 흐름을 다룬다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "게임 개발용 AI 하네스의 상태 재현과 독립 시뮬레이션",
     "url": "https://news.hada.io/topic?id=35355",
     "category": "ai",
@@ -4606,6 +4590,40 @@
       "multi-agent"
     ],
     "description": "Hacker News Korea 링크 큐레이션 성격의 2차 메모다. Claude Code용 플러그인이 도메인 설명만으로 에이전트 팀 구조와 스킬 문서를 자동 생성하고, 대표적인 다중 에이전트 아키텍처 패턴을 템플릿처럼 제공한다는 점을 소개한다.",
+    "companies": []
+  },
+  {
+    "title": "InfoQ 2026년 AI·ML·데이터 엔지니어링 동향과 에이전트 운영",
+    "url": "https://news.hada.io/topic?id=36587",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-2026-ai-ml",
+    "tags": [
+      "ai-agents",
+      "agent-evaluation",
+      "inference",
+      "data-engineering"
+    ],
+    "description": "InfoQ가 에이전트의 프로덕션 운영, 추론 인프라, 데이터 기술의 채택 단계를 정리한 연례 보고서다.",
+    "companies": []
+  },
+  {
+    "title": "InfoQ 2026년 AI·ML·데이터 엔지니어링 동향과 에이전트 운영",
+    "url": "https://www.infoq.com/articles/ai-ml-data-engineering-trends-2026/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-2026-ai-ml",
+    "tags": [
+      "ai-agents",
+      "agent-evaluation",
+      "inference",
+      "data-engineering"
+    ],
+    "description": "InfoQ가 에이전트의 프로덕션 운영, 추론 인프라, 데이터 기술의 채택 단계를 정리한 연례 보고서다.",
     "companies": []
   },
   {
