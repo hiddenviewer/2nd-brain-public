@@ -27842,6 +27842,31 @@
     ]
   },
   {
+    "title": "SK이노베이션 제품 마진 강세와 2026년 3분기 전망·실적",
+    "url": "https://www.asiae.co.kr/article/2026100616175203875",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-sk",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "refining",
+      "base-oil",
+      "earnings"
+    ],
+    "description": "아시아경제 김영원 기자가 2026년 10월 6일 황성현 유진투자증권 연구원의 실적 전망과 목표주가 변경을 보도했다. 아래 증권사 전망은 기사 본문에서 확인했다.",
+    "companies": [
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
     "title": "SK이노베이션 E&S의 아이파킹 지분 매각 추진",
     "url": "https://www.hankyung.com/article/2026100817641",
     "category": "investing",
@@ -28081,35 +28106,6 @@
         "label": "SK온",
         "ticker": "비상장",
         "sector": "batteries"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
-    "title": "SK이노베이션, 제품 마진 강세에 목표주가 상향",
-    "url": "https://www.asiae.co.kr/article/2026100616175203875",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-07",
-    "sourceNote": "2026-10-08-sk",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "유진투자증권은 제품 마진 강세와 실적 전망 개선을 반영해 SK이노베이션 목표주가를 17만5000원으로 높이고 매수 의견을 유지했다.",
-    "companies": [
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
-        "id": "sk-innovation",
-        "label": "SK이노베이션",
-        "ticker": "096770",
-        "sector": "에너지·정유·화학"
       }
     ],
     "captureRepair": {}
