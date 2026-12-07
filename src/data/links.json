@@ -1450,20 +1450,38 @@
     "companies": []
   },
   {
-    "title": "하이퍼하네스(HyperHarness): 사용자 히스토리로 개인화 에이전트 하네스를 생성하는 법을 학습하다",
+    "title": "HyperHarness의 공유 생성기와 사용자별 메모리 하네스",
     "url": "https://wikidocs.net/blog/@jaehong/38708/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-28",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-29-hyperharness",
     "tags": [
-      "inbox",
-      "article"
+      "harness",
+      "memory",
+      "personalization",
+      "evaluation"
     ],
-    "description": "노터데임대·UC 샌타바버라·마이크로소프트 연구진이 제안한 HyperHarness는 사용자마다 하네스를 개별 탐색하는 대신 공유 생성기를 학습해, 새 사용자의 히스토리만으로 전용 검색·답변 가이드 코드를 한 번에 생성하는 프레임워크다. 3개 벤치마크와 3개 모델 조합(9개 설정) 중 7개에서 1위를 기록했으며, 조건을 맞춘 MemoryCD 비교에서 답변 시점 토큰을 90.32% 줄이면서 동등한 성능을 냈다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "HyperHarness 연구는 여러 사용자에게 재사용할 생성기를 최적화한 뒤 새 사용자의 기록에서 개인화 검색·답변 가이드 코드를 만드는 방법을 평가한다.",
+    "companies": []
+  },
+  {
+    "title": "HyperHarness의 공유 생성기와 사용자별 메모리 하네스",
+    "url": "https://arxiv.org/html/2611.29062v1",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-hyperharness",
+    "tags": [
+      "harness",
+      "memory",
+      "personalization",
+      "evaluation"
+    ],
+    "description": "HyperHarness 연구는 여러 사용자에게 재사용할 생성기를 최적화한 뒤 새 사용자의 기록에서 개인화 검색·답변 가이드 코드를 만드는 방법을 평가한다.",
+    "companies": []
   },
   {
     "title": "Agent Learning Hub: AI 에이전트 빌더를 위한 단계별 학습 로드맵",
