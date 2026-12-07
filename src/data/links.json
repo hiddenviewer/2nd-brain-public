@@ -1258,6 +1258,120 @@
     "companies": []
   },
   {
+    "title": "LG전자 2026년 3분기 실적 전망과 AIDC 냉각 수주",
+    "url": "https://v.daum.net/v/3MHKnl8Bj1",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lg-24",
+    "tags": [
+      "lg-electronics",
+      "earnings",
+      "consensus",
+      "aidc",
+      "cooling",
+      "robotics"
+    ],
+    "description": "- 뉴스웨이 고지혜 기자의 2026년 10월 1일 실적 전망 기사다. 볼트 수집일은 10월 2일 KST다. [뉴스웨이 기사](https://v.daum.net/v/3MHKnl8Bj1)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 2026년 3분기 실적 전망과 AIDC 냉각 수주",
+    "url": "https://lg.co.kr/media/release/30725",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lg-24",
+    "tags": [
+      "lg-electronics",
+      "earnings",
+      "consensus",
+      "aidc",
+      "cooling",
+      "robotics"
+    ],
+    "description": "- 뉴스웨이 고지혜 기자의 2026년 10월 1일 실적 전망 기사다. 볼트 수집일은 10월 2일 KST다. [뉴스웨이 기사](https://v.daum.net/v/3MHKnl8Bj1)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자 2026년 3분기 실적 전망과 AIDC 냉각 수주",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000748",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lg-24",
+    "tags": [
+      "lg-electronics",
+      "earnings",
+      "consensus",
+      "aidc",
+      "cooling",
+      "robotics"
+    ],
+    "description": "- 뉴스웨이 고지혜 기자의 2026년 10월 1일 실적 전망 기사다. 볼트 수집일은 10월 2일 KST다. [뉴스웨이 기사](https://v.daum.net/v/3MHKnl8Bj1)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
     "title": "SK온의 LFP 양극재 조달 다변화와 국내 양산 원가",
     "url": "https://www.yeongnam.com/web/view.php?key=20260927029590246",
     "category": "investing",
@@ -24009,35 +24123,6 @@
       "article"
     ],
     "description": "LG전자가 TÜV Rheinland로부터 차량 통신제어 모듈의 ISO 26262 최고 등급인 ASIL D 인증을 받았다. 기사에 따르면 해당 모듈은 제네시스 GV90에 적용됐다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-electronics",
-        "label": "LG전자",
-        "ticker": "066570",
-        "sector": "electronics"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
-    "title": "LG전자, 가전·전장과 신사업 성장에 분기 매출 24조원 기대",
-    "url": "https://v.daum.net/v/3MHKnl8Bj1",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-01",
-    "sourceNote": "2026-10-02-lg-24",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "LG전자의 3분기 매출이 처음으로 24조원을 넘고 영업이익도 1조원대를 회복할 전망이다. 가전·전장·TV의 수익성 개선이 실적을 뒷받침하고, AIDC 냉각과 로봇은 향후 성장 기반으로 제시됐다.",
     "companies": [
       {
         "id": "lg-corp",
