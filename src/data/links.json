@@ -23865,30 +23865,33 @@
     "captureRepair": {}
   },
   {
-    "title": "LG엔솔·LS일렉트릭·LS전선...AI 인프라 뛰어드는 K기업",
+    "title": "AI 데이터센터 전력 공급망의 한국 기업 사례",
     "url": "https://v.daum.net/v/2de2kCfzTz",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-01",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-10-02-lg-ls-ls-ai-k",
     "tags": [
-      "inbox",
-      "article"
+      "ai-data-center",
+      "power-grid",
+      "dc-distribution",
+      "hvdc",
+      "ess"
     ],
-    "description": "국내 배터리 및 전력 설비 기업들이 급증하는 미국 AI 데이터센터 전력 수요와 대규모 송배전망 투자에 발맞춰 북미 현지 설비 증설, 차세대 직류(DC) 배전 및 HVDC 기술 공급, 배터리 공급망 선점에 적극 나서고 있습니다.",
+    "description": "- 매일경제 이진한·김정환 기자의 2026년 9월 30일 기사다. 2026년 10월 2일 KST 수집본과 동명 메타데이터를 함께 보관했다. [기사](https://v.daum.net/v/2de2kCfzTz) · [[01-raw/articles/2026-10-02-lg-ls-ls-ai-k.md|수집본]].",
     "companies": [
+      {
+        "id": "gaon-cable",
+        "label": "가온전선",
+        "ticker": "000500",
+        "sector": "기타 절연선 및 케이블 제조업"
+      },
       {
         "id": "hyosung-heavy-industries",
         "label": "효성중공업",
         "ticker": "298040",
         "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
-      },
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
       },
       {
         "id": "lg-energy-solution",
@@ -23907,9 +23910,234 @@
         "label": "LS일렉트릭",
         "ticker": "010120",
         "sector": "전기회로 개폐·보호장치 제조업"
+      },
+      {
+        "id": "ls-materials",
+        "label": "LS머트리얼즈",
+        "ticker": "417200",
+        "sector": "전자 축전기 제조업"
       }
+    ]
+  },
+  {
+    "title": "AI 데이터센터 전력 공급망의 한국 기업 사례",
+    "url": "https://lsholdings.com/ko/media/news/664f39647652356930595738796b4d5a546e43344c486d50576e646f34736a76",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lg-ls-ls-ai-k",
+    "tags": [
+      "ai-data-center",
+      "power-grid",
+      "dc-distribution",
+      "hvdc",
+      "ess"
     ],
-    "captureRepair": {}
+    "description": "- 매일경제 이진한·김정환 기자의 2026년 9월 30일 기사다. 2026년 10월 2일 KST 수집본과 동명 메타데이터를 함께 보관했다. [기사](https://v.daum.net/v/2de2kCfzTz) · [[01-raw/articles/2026-10-02-lg-ls-ls-ai-k.md|수집본]].",
+    "companies": [
+      {
+        "id": "gaon-cable",
+        "label": "가온전선",
+        "ticker": "000500",
+        "sector": "기타 절연선 및 케이블 제조업"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      },
+      {
+        "id": "ls-materials",
+        "label": "LS머트리얼즈",
+        "ticker": "417200",
+        "sector": "전자 축전기 제조업"
+      }
+    ]
+  },
+  {
+    "title": "AI 데이터센터 전력 공급망의 한국 기업 사례",
+    "url": "https://www.hyosungheavyindustries.com/resources/files/2024_Hyosung_Power_Technology_Magazine_vol.4_kor.pdf#page=8",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lg-ls-ls-ai-k",
+    "tags": [
+      "ai-data-center",
+      "power-grid",
+      "dc-distribution",
+      "hvdc",
+      "ess"
+    ],
+    "description": "- 매일경제 이진한·김정환 기자의 2026년 9월 30일 기사다. 2026년 10월 2일 KST 수집본과 동명 메타데이터를 함께 보관했다. [기사](https://v.daum.net/v/2de2kCfzTz) · [[01-raw/articles/2026-10-02-lg-ls-ls-ai-k.md|수집본]].",
+    "companies": [
+      {
+        "id": "gaon-cable",
+        "label": "가온전선",
+        "ticker": "000500",
+        "sector": "기타 절연선 및 케이블 제조업"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      },
+      {
+        "id": "ls-materials",
+        "label": "LS머트리얼즈",
+        "ticker": "417200",
+        "sector": "전자 축전기 제조업"
+      }
+    ]
+  },
+  {
+    "title": "AI 데이터센터 전력 공급망의 한국 기업 사례",
+    "url": "https://www.lsholdings.co.kr/ko/media/news/2b667a4f6362596d506f4f492f4f5932434331747341586c5736694a36484e4f",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lg-ls-ls-ai-k",
+    "tags": [
+      "ai-data-center",
+      "power-grid",
+      "dc-distribution",
+      "hvdc",
+      "ess"
+    ],
+    "description": "- 매일경제 이진한·김정환 기자의 2026년 9월 30일 기사다. 2026년 10월 2일 KST 수집본과 동명 메타데이터를 함께 보관했다. [기사](https://v.daum.net/v/2de2kCfzTz) · [[01-raw/articles/2026-10-02-lg-ls-ls-ai-k.md|수집본]].",
+    "companies": [
+      {
+        "id": "gaon-cable",
+        "label": "가온전선",
+        "ticker": "000500",
+        "sector": "기타 절연선 및 케이블 제조업"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      },
+      {
+        "id": "ls-materials",
+        "label": "LS머트리얼즈",
+        "ticker": "417200",
+        "sector": "전자 축전기 제조업"
+      }
+    ]
+  },
+  {
+    "title": "AI 데이터센터 전력 공급망의 한국 기업 사례",
+    "url": "https://www.lscns.co.kr/kr/pr/news_view.asp?idx=120456",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-02-lg-ls-ls-ai-k",
+    "tags": [
+      "ai-data-center",
+      "power-grid",
+      "dc-distribution",
+      "hvdc",
+      "ess"
+    ],
+    "description": "- 매일경제 이진한·김정환 기자의 2026년 9월 30일 기사다. 2026년 10월 2일 KST 수집본과 동명 메타데이터를 함께 보관했다. [기사](https://v.daum.net/v/2de2kCfzTz) · [[01-raw/articles/2026-10-02-lg-ls-ls-ai-k.md|수집본]].",
+    "companies": [
+      {
+        "id": "gaon-cable",
+        "label": "가온전선",
+        "ticker": "000500",
+        "sector": "기타 절연선 및 케이블 제조업"
+      },
+      {
+        "id": "hyosung-heavy-industries",
+        "label": "효성중공업",
+        "ticker": "298040",
+        "sector": "전동기·발전기 및 전기 변환·공급·제어 장치 제조업"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      },
+      {
+        "id": "ls-materials",
+        "label": "LS머트리얼즈",
+        "ticker": "417200",
+        "sector": "전자 축전기 제조업"
+      }
+    ]
   },
   {
     "title": "LG유플러스, 파주 AIDC로 국산 AI 데이터센터 표준화 추진",
