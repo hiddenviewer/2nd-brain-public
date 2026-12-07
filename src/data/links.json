@@ -1,5 +1,101 @@
 [
   {
+    "title": "iPhone Duo 내부 화면 균열과 Apple의 초기 교체 안내",
+    "url": "https://news.hada.io/topic?id=36142",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-28-apple-iphone-duo-applecare",
+    "tags": [
+      "apple",
+      "iphone-duo",
+      "applecare",
+      "repair"
+    ],
+    "description": "GeekNews의 xguru가 2026년 10월 28일 게시한 요약이다. 수집 당시 본문이 일부만 확보됐으며, ingest 때 GeekNews 본문과 연결된 9to5Mac 원문을 대조했다. [GeekNews 게시물](https://news.hada.io/topic?id=36142)",
+    "companies": [
+      {
+        "id": "apple-inc",
+        "label": "Apple Inc.",
+        "ticker": "",
+        "sector": ""
+      }
+    ]
+  },
+  {
+    "title": "iPhone Duo 내부 화면 균열과 Apple의 초기 교체 안내",
+    "url": "https://9to5mac.com/2026/10/26/apple-responds-to-reports-of-iphone-duos-inner-display-cracking/",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-28-apple-iphone-duo-applecare",
+    "tags": [
+      "apple",
+      "iphone-duo",
+      "applecare",
+      "repair"
+    ],
+    "description": "GeekNews의 xguru가 2026년 10월 28일 게시한 요약이다. 수집 당시 본문이 일부만 확보됐으며, ingest 때 GeekNews 본문과 연결된 9to5Mac 원문을 대조했다. [GeekNews 게시물](https://news.hada.io/topic?id=36142)",
+    "companies": [
+      {
+        "id": "apple-inc",
+        "label": "Apple Inc.",
+        "ticker": "",
+        "sector": ""
+      }
+    ]
+  },
+  {
+    "title": "iPhone Duo 내부 화면 균열과 Apple의 초기 교체 안내",
+    "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-28-apple-iphone-duo-applecare",
+    "tags": [
+      "apple",
+      "iphone-duo",
+      "applecare",
+      "repair"
+    ],
+    "description": "GeekNews의 xguru가 2026년 10월 28일 게시한 요약이다. 수집 당시 본문이 일부만 확보됐으며, ingest 때 GeekNews 본문과 연결된 9to5Mac 원문을 대조했다. [GeekNews 게시물](https://news.hada.io/topic?id=36142)",
+    "companies": [
+      {
+        "id": "apple-inc",
+        "label": "Apple Inc.",
+        "ticker": "",
+        "sector": ""
+      }
+    ]
+  },
+  {
+    "title": "iPhone Duo 내부 화면 균열과 Apple의 초기 교체 안내",
+    "url": "https://support.apple.com/en-gb/127682",
+    "category": "apple",
+    "categoryLabel": "Apple",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-28-apple-iphone-duo-applecare",
+    "tags": [
+      "apple",
+      "iphone-duo",
+      "applecare",
+      "repair"
+    ],
+    "description": "GeekNews의 xguru가 2026년 10월 28일 게시한 요약이다. 수집 당시 본문이 일부만 확보됐으며, ingest 때 GeekNews 본문과 연결된 9to5Mac 원문을 대조했다. [GeekNews 게시물](https://news.hada.io/topic?id=36142)",
+    "companies": [
+      {
+        "id": "apple-inc",
+        "label": "Apple Inc.",
+        "ticker": "",
+        "sector": ""
+      }
+    ]
+  },
+  {
     "title": "SK엔무브의 Group III 윤활기유 공급망과 2027~2028년 고객 전환 전망",
     "url": "https://www.buffettlab.co.kr/news/view.php?idx=57417",
     "category": "investing",
@@ -6425,22 +6521,6 @@
     ],
     "description": "Apple Newsroom의 2026 Apple 디자인 어워드 수상작 발표 자료다. Apple은 WWDC26을 앞두고 36개 최종 후보 중 6개 부문에서 앱 6개와 게임 6개, 총 12개 수상작을 선정했다.",
     "companies": []
-  },
-  {
-    "title": "Apple, iPhone Duo 내부 화면 균열 시 AppleCare+ 없이 교체 가능하다고 밝혀",
-    "url": "https://news.hada.io/topic?id=36142",
-    "category": "apple",
-    "categoryLabel": "Apple",
-    "status": "pending",
-    "updated": "2026-10-28",
-    "sourceNote": "2026-10-28-apple-iphone-duo-applecare",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "제공된 기사 설명에 따르면 Apple은 일부 iPhone Duo의 내부 화면 균열 문제를 인지했으며, AppleCare+ 없이도 교체받을 수 있다고 안내했다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "Foundation Models framework, 온디바이스·클라우드 LLM을 Swift API로 통합",

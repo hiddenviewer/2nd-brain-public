@@ -1398,7 +1398,7 @@
     "label": "Apple Inc.",
     "ticker": "",
     "sector": "",
-    "updated": "2026-07-26",
+    "updated": "2026-12-08",
     "confidence": "medium",
     "dartCorpCode": "",
     "naverFinanceUrl": "",
@@ -1410,7 +1410,8 @@
       "2026-06-09-apple-intelligence-siri-ai",
       "2026-06-09-wwdc-2026-gemini-siri-ai-tim-cook-ceo",
       "2026-07-09-xr",
-      "2026-07-25-iphone-18-oled-20"
+      "2026-07-25-iphone-18-oled-20",
+      "2026-10-28-apple-iphone-duo-applecare"
     ],
     "aliases": [
       "apple-inc",
