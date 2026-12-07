@@ -1204,23 +1204,17 @@
     "url": "https://news.hada.io/topic?id=34713",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-04",
-    "sourceNote": "2026-10-04-4",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-04-four-horsemen-of-agentic-coding",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "agentic-coding",
+      "code-review",
+      "team-collaboration"
     ],
-    "description": "에이전트 코딩은 뛰어난 생산성을 제공하지만, 슬롭·소외·숙련도 저하·팀 관계 약화라는 대가를 치르게 하며 개발자의 호기심, 장인정신, 동료 간 유대를 훼손할 수 있다는 비판적 고찰.",
-    "companies": [
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      }
-    ],
-    "captureRepair": {}
+    "description": "수집 대상은 2026년 10월 3일 GeekNews에 게시된 한국어 요약이다. Alex Martsinovich는 9월 29일 에세이에서 에이전트 코딩이 코드 가독성, 작업 소유감, 숙련 기회, 동료 간 교류에 미칠 수 있는 영향을 논했다.",
+    "companies": []
   },
   {
     "title": "에이전트 하네스 완전 해부",
