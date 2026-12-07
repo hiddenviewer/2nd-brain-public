@@ -410,29 +410,6 @@
     "captureRepair": {}
   },
   {
-    "title": "모건스탠리 \"美 전력난 예상보다 심각…스페이스X·발전설비주 수혜 전망\"",
-    "url": "https://v.daum.net/v/ZlSFoztWIf",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-22",
-    "sourceNote": "2026-09-23-x",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "AI 데이터센터 수요 급증으로 미국의 전력 부족이 예상보다 심각해지는 가운데, 모건스탠리는 전력 인프라 부지 보유 기업(파워드 셸), 현장 자가발전 설비 업체, 그리고 이동식 가스터빈사를 인수한 SpaceX가 주요 수혜를 입을 것으로 분석했습니다.",
-    "companies": [
-      {
-        "id": "apr",
-        "label": "에이피알",
-        "ticker": "278470",
-        "sector": "cosmetics-beauty-devices"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "모델보다 팀 문서가 중요했다: Third Brain 구축 경험",
     "url": "https://d2.naver.com/helloworld/2622882",
     "category": "ai",
@@ -6069,6 +6046,70 @@
         }
       ]
     }
+  },
+  {
+    "title": "모건스탠리의 미국 AI 데이터센터 전력 부족 전망",
+    "url": "https://v.daum.net/v/ZlSFoztWIf",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-us-data-center-power-shortfall",
+    "tags": [
+      "ai-data-centers",
+      "power-grid",
+      "onsite-power"
+    ],
+    "description": "이데일리 방성훈 기자가 2026-09-22 보도한 기사다. 마켓워치가 전한 스티븐 버드 모건스탠리 애널리스트의 9월 21일자 분석을 다룬다. 기사 본문은 확인했고 모건스탠리 보고서 원문과 산정 방식은 확인이 필요하다. [이데일리 기사](https://v.daum.net/v/ZlSFoztWIf)",
+    "companies": []
+  },
+  {
+    "title": "모건스탠리의 미국 AI 데이터센터 전력 부족 전망",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000050/cifr-20260930.htm",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-us-data-center-power-shortfall",
+    "tags": [
+      "ai-data-centers",
+      "power-grid",
+      "onsite-power"
+    ],
+    "description": "이데일리 방성훈 기자가 2026-09-22 보도한 기사다. 마켓워치가 전한 스티븐 버드 모건스탠리 애널리스트의 9월 21일자 분석을 다룬다. 기사 본문은 확인했고 모건스탠리 보고서 원문과 산정 방식은 확인이 필요하다. [이데일리 기사](https://v.daum.net/v/ZlSFoztWIf)",
+    "companies": []
+  },
+  {
+    "title": "모건스탠리의 미국 AI 데이터센터 전력 부족 전망",
+    "url": "https://www.ftc.gov/legal-library/browse/early-termination-notices/20261350",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-us-data-center-power-shortfall",
+    "tags": [
+      "ai-data-centers",
+      "power-grid",
+      "onsite-power"
+    ],
+    "description": "이데일리 방성훈 기자가 2026-09-22 보도한 기사다. 마켓워치가 전한 스티븐 버드 모건스탠리 애널리스트의 9월 21일자 분석을 다룬다. 기사 본문은 확인했고 모건스탠리 보고서 원문과 산정 방식은 확인이 필요하다. [이데일리 기사](https://v.daum.net/v/ZlSFoztWIf)",
+    "companies": []
+  },
+  {
+    "title": "모건스탠리의 미국 AI 데이터센터 전력 부족 전망",
+    "url": "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf#page=168",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-us-data-center-power-shortfall",
+    "tags": [
+      "ai-data-centers",
+      "power-grid",
+      "onsite-power"
+    ],
+    "description": "이데일리 방성훈 기자가 2026-09-22 보도한 기사다. 마켓워치가 전한 스티븐 버드 모건스탠리 애널리스트의 9월 21일자 분석을 다룬다. 기사 본문은 확인했고 모건스탠리 보고서 원문과 산정 방식은 확인이 필요하다. [이데일리 기사](https://v.daum.net/v/ZlSFoztWIf)",
+    "companies": []
   },
   {
     "title": "미국 Utah City 개발사, 한국 건설사에 고층 주거·복합도시 협력 제안",
