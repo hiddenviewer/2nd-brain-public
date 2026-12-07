@@ -1,5 +1,24 @@
 [
   {
+    "title": "에이전트 설계 용어 정리 — 워크플로우·하네스·Context/Memory·MCP/A2A",
+    "url": "https://d2.naver.com/helloworld/8118359",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-01-agent-design-terminology",
+    "tags": [
+      "agent-workflows",
+      "harness-engineering",
+      "context",
+      "memory",
+      "mcp",
+      "a2a"
+    ],
+    "description": "- 2026년 9월 30일 NAVER D2에 등록된 박슬기(NAVER 광고 프로덕트)의 발표 소개 글이다. [NAVER D2 게시물](https://d2.naver.com/helloworld/8118359) - NAVER D2 공식 YouTube 채널에서도 같은 제목의 발표 영상을 확인했다. [공식 발표 영상](https://www.youtube.com/watch?v=UjvgpPG1XTU)",
+    "companies": []
+  },
+  {
     "title": "선박 엔진 공급 부족과 중국 조선소의 한국산 엔진 수요",
     "url": "https://inews24.com/v/2010237",
     "category": "investing",
@@ -4091,29 +4110,6 @@
     ],
     "description": "에이전트가 JSON 형식 대신 일반 텍스트를 반환했습니다.",
     "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "https://d2.naver.com/helloworld/8118359",
-    "url": "https://d2.naver.com/helloworld/8118359",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-30",
-    "sourceNote": "2026-10-01-https-d2-naver-com-helloworld-8118359",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "에이전트가 JSON 형식 대신 일반 텍스트를 반환했습니다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ],
     "captureRepair": {}
   },
   {
