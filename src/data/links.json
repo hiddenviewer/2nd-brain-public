@@ -23049,29 +23049,26 @@
     "url": "https://www.sedaily.com/article/20096502",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-30",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-10-01-lg-gm-2028-lmr",
     "tags": [
-      "inbox",
-      "article"
+      "lg-energy-solution",
+      "gm",
+      "ultium-cells",
+      "batteries",
+      "lmr",
+      "ev"
     ],
-    "description": "LG에너지솔루션과 GM의 합작사 얼티엄셀즈가 테네시 공장에 각형 LMR 배터리 생산체계를 구축한다. LFP와 유사한 비용으로 약 33% 높은 에너지밀도를 구현하는 것이 목표다.",
+    "description": "- 2026-09-30 서울경제 유민환 기자 기사다. 수집본을 서울경제 영문판과 대조했다. 영문판 본문에는 얼티엄셀즈 발표일이 29일로 적혀 있고, 얼티엄셀즈 공식 뉴스룸의 게시일은 2026-09-28이다. [서울경제 영문판](https://en.sedaily.com/business/2026/09/30/lg-energy-solution-to-build-worlds-first-prismatic",
     "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
       {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
         "ticker": "373220",
         "sector": "batteries"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "LG에너지솔루션과 삼성SDI의 AI 데이터센터·ESS 경쟁",
