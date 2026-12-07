@@ -34613,6 +34613,81 @@
     ]
   },
   {
+    "title": "LG에너지솔루션 버테크의 북미 ESS 수요 전망과 데이터센터 인허가 변수",
+    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452369",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-lg-ess-ai",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "ai-infrastructure",
+      "lg-energy-solution"
+    ],
+    "description": "비즈니스포스트 이근호 기자의 2026-11-19 보도다. 미국 라스베이거스 RE+ 2026에서 진행한 Energy-Storage.news의 11월 18일자 인터뷰를 인용했다.",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션 버테크의 북미 ESS 수요 전망과 데이터센터 인허가 변수",
+    "url": "https://www.energy-storage.news/using-every-ounce-of-value-from-the-assets-lg-energy-solution-vertech-cpo-talks-data-centres-bess-and-software-integration-at-re-2026/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-lg-ess-ai",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "ai-infrastructure",
+      "lg-energy-solution"
+    ],
+    "description": "비즈니스포스트 이근호 기자의 2026-11-19 보도다. 미국 라스베이거스 RE+ 2026에서 진행한 Energy-Storage.news의 11월 18일자 인터뷰를 인용했다.",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션 버테크의 북미 ESS 수요 전망과 데이터센터 인허가 변수",
+    "url": "https://m.businesspost.co.kr/BP?command=mobile_view&num=452369",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-lg-ess-ai",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "ai-infrastructure",
+      "lg-energy-solution"
+    ],
+    "description": "비즈니스포스트 이근호 기자의 2026-11-19 보도다. 미국 라스베이거스 RE+ 2026에서 진행한 Energy-Storage.news의 11월 18일자 인터뷰를 인용했다.",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
     "title": "LG에너지솔루션 JF2 AC Link, NVIDIA DSX Ready BESS 자격 획득",
     "url": "https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling/",
     "category": "investing",
@@ -36830,35 +36905,6 @@
         "sector": "batteries"
       }
     ]
-  },
-  {
-    "title": "LG엔솔 미국 임원 ESS 수요에 자신감, \"AI 데이터센터 반대는 일부 지역 불과\"",
-    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452369",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-20",
-    "sourceNote": "2026-11-21-lg-ess-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "LG에너지솔루션의 미국 ESS 법인인 LG에너지솔루션버테크의 Tristan Doherty CPO가 RE+ 2026 현지 인터뷰에서 미국 내 AI 데이터센터 반대 움직임은 일부 지역에 국한된 현상일 뿐이라며 북미 ESS 수요 확보에 자신감을 드러낸 비즈니스포스트 보도다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "LG유플러스, 파주 AIDC로 국산 AI 데이터센터 표준화 추진",
