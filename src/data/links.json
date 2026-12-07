@@ -15070,18 +15070,20 @@
     ]
   },
   {
-    "title": "에코프로비엠, 9000억원 유상증자와 단기채무 부담의 엇갈림",
+    "title": "에코프로비엠 유상증자와 BNSI 투자·단기채무 부담",
     "url": "https://www.goodkyung.com/news/articleView.html?idxno=292138",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-09",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-10-10-9000",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "ecopro-bm",
+      "nickel",
+      "liquidity"
     ],
-    "description": "에코프로비엠이 약 9000억원의 유상증자 자금 대부분을 해외 니켈 제련소에 투자한다. 기사는 약 2조원의 단기채무와 투자 확대 사이의 유동성 부담을 지적하며 회사의 차입금 연장·사업 성장 계획을 함께 전한다.",
+    "description": "굿모닝경제는 에코프로비엠의 인도네시아 니켈 제련소 투자와 단기채무 부담을 짚었다. 2026년 10월 23일 증권발행실적보고서에 따르면 회사는 8,861억원을 조달해 7,650억원을 BNSI 투자에 배정했다.",
     "companies": [
       {
         "id": "ecopro-bm",
@@ -15089,8 +15091,7 @@
         "ticker": "247540",
         "sector": "battery materials"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "에코프로비엠·삼성SDI의 전고체 배터리 소재 공동개발과 2027년 상용화 목표",
