@@ -6453,22 +6453,6 @@
     "captureRepair": {}
   },
   {
-    "title": "중국 철강 45개 안팎 업체 자율 감산 선언",
-    "url": "https://v.daum.net/v/20260921060436886",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-21",
-    "sourceNote": "2026-09-21-45",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "중국 주요 철강사들이 생산량과 재고를 줄이겠다고 공동 선언하면서 국내 철강업계의 수익성 회복 기대가 커졌지만, 실제 감산 이행 여부는 불확실하다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "중국, 세포·유전자치료 핵심 공정 기술 수출금지 추진",
     "url": "https://www.edaily.co.kr/News/Read?newsId=02099206645613904",
     "category": "general",
@@ -14864,6 +14848,186 @@
         "label": "기아",
         "ticker": "000270",
         "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "중국 철강업계의 자율 감산 선언과 한국 철강 수입 변수",
+    "url": "https://v.daum.net/v/20260921060436886",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-21-china-steel-voluntary-production-cuts",
+    "tags": [
+      "kr-stocks",
+      "steel",
+      "china",
+      "supply"
+    ],
+    "description": "- 국민일보 허경구 기자의 2026년 9월 21일 기사다. 중국 철강업계의 생산·재고 조절 선언과 국내 철강업계의 반응을 다룬다. [기사 원문](https://v.daum.net/v/20260921060436886) - 수집본은 01-raw/articles/2026-09-21-45.md, 수집 기록은 01-raw/articles/2026-09-21-45.metadata.json에 있다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "중국 철강업계의 자율 감산 선언과 한국 철강 수입 변수",
+    "url": "https://news.smm.cn/news/A4LC2JSXHLO3I4EVF6OT2BJMN7JRJEB6DDRGBNQ",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-21-china-steel-voluntary-production-cuts",
+    "tags": [
+      "kr-stocks",
+      "steel",
+      "china",
+      "supply"
+    ],
+    "description": "- 국민일보 허경구 기자의 2026년 9월 21일 기사다. 중국 철강업계의 생산·재고 조절 선언과 국내 철강업계의 반응을 다룬다. [기사 원문](https://v.daum.net/v/20260921060436886) - 수집본은 01-raw/articles/2026-09-21-45.md, 수집 기록은 01-raw/articles/2026-09-21-45.metadata.json에 있다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "중국 철강업계의 자율 감산 선언과 한국 철강 수입 변수",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202609/t20260915_1965308.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-21-china-steel-voluntary-production-cuts",
+    "tags": [
+      "kr-stocks",
+      "steel",
+      "china",
+      "supply"
+    ],
+    "description": "- 국민일보 허경구 기자의 2026년 9월 21일 기사다. 중국 철강업계의 생산·재고 조절 선언과 국내 철강업계의 반응을 다룬다. [기사 원문](https://v.daum.net/v/20260921060436886) - 수집본은 01-raw/articles/2026-09-21-45.md, 수집 기록은 01-raw/articles/2026-09-21-45.metadata.json에 있다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "중국 철강업계의 자율 감산 선언과 한국 철강 수입 변수",
+    "url": "https://worldsteel.org/media/press-releases/2026/december-2025-crude-steel-production-2025-global-crude-steel-production/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-21-china-steel-voluntary-production-cuts",
+    "tags": [
+      "kr-stocks",
+      "steel",
+      "china",
+      "supply"
+    ],
+    "description": "- 국민일보 허경구 기자의 2026년 9월 21일 기사다. 중국 철강업계의 생산·재고 조절 선언과 국내 철강업계의 반응을 다룬다. [기사 원문](https://v.daum.net/v/20260921060436886) - 수집본은 01-raw/articles/2026-09-21-45.md, 수집 기록은 01-raw/articles/2026-09-21-45.metadata.json에 있다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "중국 철강업계의 자율 감산 선언과 한국 철강 수입 변수",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261019_1965617.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-21-china-steel-voluntary-production-cuts",
+    "tags": [
+      "kr-stocks",
+      "steel",
+      "china",
+      "supply"
+    ],
+    "description": "- 국민일보 허경구 기자의 2026년 9월 21일 기사다. 중국 철강업계의 생산·재고 조절 선언과 국내 철강업계의 반응을 다룬다. [기사 원문](https://v.daum.net/v/20260921060436886) - 수집본은 01-raw/articles/2026-09-21-45.md, 수집 기록은 01-raw/articles/2026-09-21-45.metadata.json에 있다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "중국 철강업계의 자율 감산 선언과 한국 철강 수입 변수",
+    "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-21-china-steel-voluntary-production-cuts",
+    "tags": [
+      "kr-stocks",
+      "steel",
+      "china",
+      "supply"
+    ],
+    "description": "- 국민일보 허경구 기자의 2026년 9월 21일 기사다. 중국 철강업계의 생산·재고 조절 선언과 국내 철강업계의 반응을 다룬다. [기사 원문](https://v.daum.net/v/20260921060436886) - 수집본은 01-raw/articles/2026-09-21-45.md, 수집 기록은 01-raw/articles/2026-09-21-45.metadata.json에 있다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
