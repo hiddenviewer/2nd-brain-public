@@ -49972,7 +49972,7 @@
     "label": "LG에너지솔루션",
     "ticker": "373220",
     "sector": "batteries",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "medium",
     "dartCorpCode": "01515323",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=373220",
@@ -49999,7 +49999,8 @@
       "2026-10-02-lg-46",
       "2026-10-02-lg-46100",
       "2026-10-02-lg-ls-ls-ai-k",
-      "2026-10-05-lg-ev"
+      "2026-10-05-lg-ev",
+      "2026-10-19-ai-bbu-sdi-lg"
     ],
     "aliases": [
       "lg-energy-solution",
@@ -69109,7 +69110,8 @@
       "2026-09-30-sdi",
       "2026-10-08-sdi-2027",
       "2026-10-13-2029-lfp",
-      "2026-10-15-sdi-ai-lfp"
+      "2026-10-15-sdi-ai-lfp",
+      "2026-10-19-ai-bbu-sdi-lg"
     ],
     "aliases": [
       "samsung-sdi",
