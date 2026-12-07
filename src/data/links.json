@@ -872,35 +872,6 @@
     ]
   },
   {
-    "title": "앤트로픽, API 비용 최대 90% 인하한 'Claude Haiku 5.5' 공개",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=216044",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-08",
-    "sourceNote": "2026-10-08-api-90-claude-haiku-5-5",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "앤트로픽이 전작 대비 API 가격을 최대 90% 낮추고 컨텍스트 창을 100만 토큰으로 확대한 경량 고성능 모델 'Claude Haiku 5.5'를 출시했습니다.",
-    "companies": [
-      {
-        "id": "anthropic",
-        "label": "앤트로픽",
-        "ticker": "ANT",
-        "sector": "생성형 AI 모델 및 서비스"
-      },
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "앤트로픽, Claude Code에 여러 도구를 묶어 실행하는 Code Mode 추가",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=217565",
     "category": "ai",
@@ -3310,6 +3281,30 @@
       "enterprise"
     ],
     "description": "- 요즘IT 기사 캡처를 2026년 9월 6일 한국시간에 수집했다. 기사 전문을 열람할 수 없어 보관된 발췌문을 읽고 가격과 평가 수치를 공식 자료와 대조했다. 동명 메타데이터는 01-raw/articles/2026-09-06-claude-fable-5-1.metadata.json에 보관한다. [요즘IT 기사](https://yozm.wishket.com/magazine/detail/3926",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Claude Haiku 5.5의 구간별 API 요금과 서브에이전트 비용",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=216044",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-api-90-claude-haiku-5-5",
+    "tags": [
+      "anthropic",
+      "claude-haiku",
+      "api-pricing",
+      "agent-cost"
+    ],
+    "description": "- 2026년 10월 8일 한국시간에 수집한 AI타임스 임대준 기자의 기사다. 수집본과 검색 발췌를 읽고, 가격과 평가 수치를 Anthropic 발표 및 Artificial Analysis의 측정과 대조했다.",
     "companies": [
       {
         "id": "anthropic",
