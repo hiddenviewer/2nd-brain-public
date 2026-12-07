@@ -2467,20 +2467,148 @@
     "companies": []
   },
   {
-    "title": "AI 에이전트 확산으로 인한 인터넷 트래픽 급증과 CDN 인프라 기업의 급성장",
+    "title": "AI 에이전트의 웹 요청 증가와 CDN 사업자의 대응",
     "url": "https://biz.chosun.com/it-science/ict/2026/10/11/QNDXTMB23VCDXOSDMW7RXVIOWA/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-11",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-10-12-ai-cdn",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "cdn",
+      "edge-inference",
+      "caching",
+      "web-traffic"
     ],
-    "description": "AI 에이전트와 봇 활동 증가로 인터넷 트래픽이 폭증하면서 웹 응답 지연을 줄이고 안정성을 확보해 주는 Cloudflare, Fastly, Akamai 등 CDN 인프라 기업들의 주가와 시장 수요가 급상승하고 있습니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 조선비즈 이재은 기자의 2026-10-11 기사다. 수집 시각은 2026-10-12 05:18 KST다. [기사 원문](https://biz.chosun.com/it-science/ict/2026/10/11/QNDXTMB23VCDXOSDMW7RXVIOWA/)",
+    "companies": []
+  },
+  {
+    "title": "AI 에이전트의 웹 요청 증가와 CDN 사업자의 대응",
+    "url": "https://blog.cloudflare.com/agentic-web/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-cdn",
+    "tags": [
+      "ai-agents",
+      "cdn",
+      "edge-inference",
+      "caching",
+      "web-traffic"
+    ],
+    "description": "- 조선비즈 이재은 기자의 2026-10-11 기사다. 수집 시각은 2026-10-12 05:18 KST다. [기사 원문](https://biz.chosun.com/it-science/ict/2026/10/11/QNDXTMB23VCDXOSDMW7RXVIOWA/)",
+    "companies": []
+  },
+  {
+    "title": "AI 에이전트의 웹 요청 증가와 CDN 사업자의 대응",
+    "url": "https://radar.cloudflare.com/year-in-review/2025",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-cdn",
+    "tags": [
+      "ai-agents",
+      "cdn",
+      "edge-inference",
+      "caching",
+      "web-traffic"
+    ],
+    "description": "- 조선비즈 이재은 기자의 2026-10-11 기사다. 수집 시각은 2026-10-12 05:18 KST다. [기사 원문](https://biz.chosun.com/it-science/ict/2026/10/11/QNDXTMB23VCDXOSDMW7RXVIOWA/)",
+    "companies": []
+  },
+  {
+    "title": "AI 에이전트의 웹 요청 증가와 CDN 사업자의 대응",
+    "url": "https://www.ir.akamai.com/news-releases/news-release-details/akamai-launches-ai-grid-intelligent-orchestration-distributed",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-cdn",
+    "tags": [
+      "ai-agents",
+      "cdn",
+      "edge-inference",
+      "caching",
+      "web-traffic"
+    ],
+    "description": "- 조선비즈 이재은 기자의 2026-10-11 기사다. 수집 시각은 2026-10-12 05:18 KST다. [기사 원문](https://biz.chosun.com/it-science/ict/2026/10/11/QNDXTMB23VCDXOSDMW7RXVIOWA/)",
+    "companies": []
+  },
+  {
+    "title": "AI 에이전트의 웹 요청 증가와 CDN 사업자의 대응",
+    "url": "https://developers.cloudflare.com/workers-ai/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-cdn",
+    "tags": [
+      "ai-agents",
+      "cdn",
+      "edge-inference",
+      "caching",
+      "web-traffic"
+    ],
+    "description": "- 조선비즈 이재은 기자의 2026-10-11 기사다. 수집 시각은 2026-10-12 05:18 KST다. [기사 원문](https://biz.chosun.com/it-science/ict/2026/10/11/QNDXTMB23VCDXOSDMW7RXVIOWA/)",
+    "companies": []
+  },
+  {
+    "title": "AI 에이전트의 웹 요청 증가와 CDN 사업자의 대응",
+    "url": "https://www.fastly.com/products/ai",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-cdn",
+    "tags": [
+      "ai-agents",
+      "cdn",
+      "edge-inference",
+      "caching",
+      "web-traffic"
+    ],
+    "description": "- 조선비즈 이재은 기자의 2026-10-11 기사다. 수집 시각은 2026-10-12 05:18 KST다. [기사 원문](https://biz.chosun.com/it-science/ict/2026/10/11/QNDXTMB23VCDXOSDMW7RXVIOWA/)",
+    "companies": []
+  },
+  {
+    "title": "AI 에이전트의 웹 요청 증가와 CDN 사업자의 대응",
+    "url": "https://www.marketsandmarkets.com/Market-Reports/content-delivery-networks-cdn-market-657.html",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-cdn",
+    "tags": [
+      "ai-agents",
+      "cdn",
+      "edge-inference",
+      "caching",
+      "web-traffic"
+    ],
+    "description": "- 조선비즈 이재은 기자의 2026-10-11 기사다. 수집 시각은 2026-10-12 05:18 KST다. [기사 원문](https://biz.chosun.com/it-science/ict/2026/10/11/QNDXTMB23VCDXOSDMW7RXVIOWA/)",
+    "companies": []
+  },
+  {
+    "title": "AI 에이전트의 웹 요청 증가와 CDN 사업자의 대응",
+    "url": "https://blog.cloudflare.com/workers-ai/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ai-cdn",
+    "tags": [
+      "ai-agents",
+      "cdn",
+      "edge-inference",
+      "caching",
+      "web-traffic"
+    ],
+    "description": "- 조선비즈 이재은 기자의 2026-10-11 기사다. 수집 시각은 2026-10-12 05:18 KST다. [기사 원문](https://biz.chosun.com/it-science/ict/2026/10/11/QNDXTMB23VCDXOSDMW7RXVIOWA/)",
+    "companies": []
   },
   {
     "title": "AI 엔지니어링의 새 기준으로 떠오른 하네스",
