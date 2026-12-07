@@ -5886,28 +5886,11 @@
         "sector": "fintech-digital-assets"
       },
       {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
-    "title": "네이버페이, 롯데카드 제치고 결제시장 빅5 진입",
-    "url": "https://www.hankyung.com/article/2026092190421",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-22",
-    "sourceNote": "2026-09-23-5",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "한국경제는 네이버페이가 1년 만에 롯데카드를 앞지르며 카드사 중심 결제시장 구도를 흔들었다고 보도했다.",
-    "companies": [
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
+      },
       {
         "id": "naver",
         "label": "네이버",
@@ -7931,6 +7914,12 @@
     "description": "네이버의 2026년 상반기 매출은 16.3% 증가했지만 영업비용이 더 빠르게 늘면서 영업이익률은 18.0%에서 16.0%로 낮아졌다. 인프라 투자와 사업결합에 따른 현금 유출도 확대됐다.",
     "companies": [
       {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
+      },
+      {
         "id": "naver",
         "label": "네이버",
         "ticker": "035420",
@@ -8282,6 +8271,12 @@
         "label": "두나무",
         "ticker": "확인 필요",
         "sector": "fintech-digital-assets"
+      },
+      {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
       },
       {
         "id": "naver",
@@ -8671,6 +8666,96 @@
         "label": "LG유플러스",
         "ticker": "032640",
         "sector": "telecom"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버페이, 2026년 2분기 결제 취급액에서 롯데카드 추월",
+    "url": "https://www.hankyung.com/article/2026092190421",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-naver-pay-lotte-card-payment-volume",
+    "tags": [
+      "naver",
+      "naver-financial",
+      "fintech",
+      "payments"
+    ],
+    "description": "- 한국경제의 2026년 9월 21일 기사다. 9월 23일 KST 수집본은 제목과 일부 설명만 확보했으며, 반영 과정에서 기사 검색 열람본과 같은 날 상세 기사로 수치와 비교 기간을 보완했다. [기사](https://www.hankyung.com/article/2026092190421) · [상세 기사](https://www.hankyung.com/article/2026092190151) ·",
+    "companies": [
+      {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버페이, 2026년 2분기 결제 취급액에서 롯데카드 추월",
+    "url": "https://www.hankyung.com/article/2026092190151",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-naver-pay-lotte-card-payment-volume",
+    "tags": [
+      "naver",
+      "naver-financial",
+      "fintech",
+      "payments"
+    ],
+    "description": "- 한국경제의 2026년 9월 21일 기사다. 9월 23일 KST 수집본은 제목과 일부 설명만 확보했으며, 반영 과정에서 기사 검색 열람본과 같은 날 상세 기사로 수치와 비교 기간을 보완했다. [기사](https://www.hankyung.com/article/2026092190421) · [상세 기사](https://www.hankyung.com/article/2026092190151) ·",
+    "companies": [
+      {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버페이, 2026년 2분기 결제 취급액에서 롯데카드 추월",
+    "url": "https://www.navercorp.com/api/article/read/5424bdee-8b0f-4f03-b38f-a308a9381eb9/3Q26_Naver_Earnings_KOR_vF.pdf#page=5",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-23-naver-pay-lotte-card-payment-volume",
+    "tags": [
+      "naver",
+      "naver-financial",
+      "fintech",
+      "payments"
+    ],
+    "description": "- 한국경제의 2026년 9월 21일 기사다. 9월 23일 KST 수집본은 제목과 일부 설명만 확보했으며, 반영 과정에서 기사 검색 열람본과 같은 날 상세 기사로 수치와 비교 기간을 보완했다. [기사](https://www.hankyung.com/article/2026092190421) · [상세 기사](https://www.hankyung.com/article/2026092190151) ·",
+    "companies": [
+      {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
       },
       {
         "id": "naver",
