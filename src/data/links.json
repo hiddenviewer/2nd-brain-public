@@ -38155,24 +38155,27 @@
     ]
   },
   {
-    "title": "SK이노베이션·SKIET 합병, 금감원 두 번째 정정 요구로 일정 지연",
+    "title": "SK이노베이션·SK아이이테크놀로지 합병 정정 요구와 후속 일정",
     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4443909",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-12",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-13-sk-skiet",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "sk-innovation",
+      "sk-ie-technology",
+      "merger",
+      "battery-separator"
     ],
-    "description": "금융감독원의 두 번째 증권신고서 정정 요구로 SK이노베이션과 SKIET의 합병 일정이 지연됐다. SK이노베이션은 재무 부담과 주주가치 희석 우려 속에서도 합병과 SK E&S RCPS 상환 등 리밸런싱을 추진한다.",
+    "description": "- 연합인포맥스 한종화 기자가 2026-11-10 보도했다. 원문 검색 결과에서 발행일과 차입금 만기 수치를 확인했다. 기사 본문 전체는 다시 열리지 않아 나머지 기사 내용은 보관된 캡처와 메타데이터를 기준으로 정리했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.html?idxno=4443909)",
     "companies": [
       {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
+        "id": "sk-ie-technology",
+        "label": "SK아이이테크놀로지",
+        "ticker": "361610",
+        "sector": "이차전지 소재·습식 분리막"
       },
       {
         "id": "sk-innovation",
@@ -38180,8 +38183,162 @@
         "ticker": "096770",
         "sector": "에너지·정유·화학"
       }
+    ]
+  },
+  {
+    "title": "SK이노베이션·SK아이이테크놀로지 합병 정정 요구와 후속 일정",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000288",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-13-sk-skiet",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "sk-ie-technology",
+      "merger",
+      "battery-separator"
     ],
-    "captureRepair": {}
+    "description": "- 연합인포맥스 한종화 기자가 2026-11-10 보도했다. 원문 검색 결과에서 발행일과 차입금 만기 수치를 확인했다. 기사 본문 전체는 다시 열리지 않아 나머지 기사 내용은 보관된 캡처와 메타데이터를 기준으로 정리했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.html?idxno=4443909)",
+    "companies": [
+      {
+        "id": "sk-ie-technology",
+        "label": "SK아이이테크놀로지",
+        "ticker": "361610",
+        "sector": "이차전지 소재·습식 분리막"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션·SK아이이테크놀로지 합병 정정 요구와 후속 일정",
+    "url": "https://samara.kr/disclosure/20261207000031",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-13-sk-skiet",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "sk-ie-technology",
+      "merger",
+      "battery-separator"
+    ],
+    "description": "- 연합인포맥스 한종화 기자가 2026-11-10 보도했다. 원문 검색 결과에서 발행일과 차입금 만기 수치를 확인했다. 기사 본문 전체는 다시 열리지 않아 나머지 기사 내용은 보관된 캡처와 메타데이터를 기준으로 정리했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.html?idxno=4443909)",
+    "companies": [
+      {
+        "id": "sk-ie-technology",
+        "label": "SK아이이테크놀로지",
+        "ticker": "361610",
+        "sector": "이차전지 소재·습식 분리막"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션·SK아이이테크놀로지 합병 정정 요구와 후속 일정",
+    "url": "https://www.skholdings.co.kr/_upload/ACTL/d6ea8ffd-7bf3-4a93-8bf4-dc74c30b424e.pdf#page=83",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-13-sk-skiet",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "sk-ie-technology",
+      "merger",
+      "battery-separator"
+    ],
+    "description": "- 연합인포맥스 한종화 기자가 2026-11-10 보도했다. 원문 검색 결과에서 발행일과 차입금 만기 수치를 확인했다. 기사 본문 전체는 다시 열리지 않아 나머지 기사 내용은 보관된 캡처와 메타데이터를 기준으로 정리했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.html?idxno=4443909)",
+    "companies": [
+      {
+        "id": "sk-ie-technology",
+        "label": "SK아이이테크놀로지",
+        "ticker": "361610",
+        "sector": "이차전지 소재·습식 분리막"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션·SK아이이테크놀로지 합병 정정 요구와 후속 일정",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000508",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-13-sk-skiet",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "sk-ie-technology",
+      "merger",
+      "battery-separator"
+    ],
+    "description": "- 연합인포맥스 한종화 기자가 2026-11-10 보도했다. 원문 검색 결과에서 발행일과 차입금 만기 수치를 확인했다. 기사 본문 전체는 다시 열리지 않아 나머지 기사 내용은 보관된 캡처와 메타데이터를 기준으로 정리했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.html?idxno=4443909)",
+    "companies": [
+      {
+        "id": "sk-ie-technology",
+        "label": "SK아이이테크놀로지",
+        "ticker": "361610",
+        "sector": "이차전지 소재·습식 분리막"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK이노베이션·SK아이이테크놀로지 합병 정정 요구와 후속 일정",
+    "url": "https://samara.kr/disclosure/20261207000045",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-13-sk-skiet",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "sk-ie-technology",
+      "merger",
+      "battery-separator"
+    ],
+    "description": "- 연합인포맥스 한종화 기자가 2026-11-10 보도했다. 원문 검색 결과에서 발행일과 차입금 만기 수치를 확인했다. 기사 본문 전체는 다시 열리지 않아 나머지 기사 내용은 보관된 캡처와 메타데이터를 기준으로 정리했다. [연합인포맥스 기사](https://news.einfomax.co.kr/news/articleView.html?idxno=4443909)",
+    "companies": [
+      {
+        "id": "sk-ie-technology",
+        "label": "SK아이이테크놀로지",
+        "ticker": "361610",
+        "sector": "이차전지 소재·습식 분리막"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
   },
   {
     "title": "SK텔레콤 데이터센터의 2032년 영업이익 1조원 시나리오",
