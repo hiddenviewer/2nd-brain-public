@@ -25374,20 +25374,54 @@
     ]
   },
   {
-    "title": "DB증권, 2027년 수출 호조로 달러-원 1,250원 가능성 전망",
+    "title": "DB증권의 2027년 달러-원 하락 전망과 장기 하단 1,250원",
     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4438671",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-12",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-10-13-db-2027-1-250",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "fx",
+      "exports",
+      "semiconductors",
+      "wgbi"
     ],
-    "description": "DB증권은 반도체 수출 호조와 외국인 국채 투자자금 유입이 달러-원 환율의 하락을 이끌 것으로 전망하며, 1차 목표 1,320원과 장기 하단 1,250원을 제시했다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "2026-10-12 연합인포맥스 윤시윤 기자가 문홍철 DB증권 애널리스트의 2027년 채권·FX 연간전망을 보도했다. 한국시간 수집일은 2026-10-13이다. 발행일과 환율 수준은 기사 검색본에서 확인했다. [연합인포맥스 보도](https://news.einfomax.co.kr/news/articleView.html?idxno=4438671)",
+    "companies": [
+      {
+        "id": "db-securities",
+        "label": "DB증권",
+        "ticker": "016610",
+        "sector": "증권 중개업"
+      }
+    ]
+  },
+  {
+    "title": "DB증권의 2027년 달러-원 하락 전망과 장기 하단 1,250원",
+    "url": "https://english.mofe.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6269",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-13-db-2027-1-250",
+    "tags": [
+      "kr-stocks",
+      "fx",
+      "exports",
+      "semiconductors",
+      "wgbi"
+    ],
+    "description": "2026-10-12 연합인포맥스 윤시윤 기자가 문홍철 DB증권 애널리스트의 2027년 채권·FX 연간전망을 보도했다. 한국시간 수집일은 2026-10-13이다. 발행일과 환율 수준은 기사 검색본에서 확인했다. [연합인포맥스 보도](https://news.einfomax.co.kr/news/articleView.html?idxno=4438671)",
+    "companies": [
+      {
+        "id": "db-securities",
+        "label": "DB증권",
+        "ticker": "016610",
+        "sector": "증권 중개업"
+      }
+    ]
   },
   {
     "title": "ESS 수주 확대가 국내 LFP 양극재 수요로 확산",
