@@ -18320,45 +18320,148 @@
     "companies": []
   },
   {
-    "title": "한미반도체, FC 본더 75 첫 출하로 AI 패키징 장비 확대",
+    "title": "한미반도체 FC 본더 75 첫 출하 발표와 2.5D 패키징 확대",
     "url": "https://v.daum.net/v/20260926143128411",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-26",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-27-fc-75-ai",
     "tags": [
-      "inbox",
-      "article"
+      "hanmi-semiconductor",
+      "semiconductor-equipment",
+      "advanced-packaging",
+      "hbm"
     ],
-    "description": "한미반도체가 대형 인터포저를 지원하는 FC 본더 75를 첫 출하하며 HBM 적층 장비에서 AI 시스템반도체 2.5D 패키징으로 사업 범위를 넓혔다.",
+    "description": "- 비즈워치 도다솔 기자의 2026-09-26 산업 기사다. 2026-09-27 한국시간에 수집했다. [비즈워치 원문](https://v.daum.net/v/20260926143128411)",
     "companies": [
       {
         "id": "hanmi-semiconductor",
         "label": "한미반도체",
         "ticker": "042700",
         "sector": "semiconductor-equipment"
-      },
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-electronics",
-        "label": "LG전자",
-        "ticker": "066570",
-        "sector": "electronics"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
       }
+    ]
+  },
+  {
+    "title": "한미반도체 FC 본더 75 첫 출하 발표와 2.5D 패키징 확대",
+    "url": "https://www.yna.co.kr/view/AKR20260922054000003",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-fc-75-ai",
+    "tags": [
+      "hanmi-semiconductor",
+      "semiconductor-equipment",
+      "advanced-packaging",
+      "hbm"
     ],
-    "captureRepair": {}
+    "description": "- 비즈워치 도다솔 기자의 2026-09-26 산업 기사다. 2026-09-27 한국시간에 수집했다. [비즈워치 원문](https://v.daum.net/v/20260926143128411)",
+    "companies": [
+      {
+        "id": "hanmi-semiconductor",
+        "label": "한미반도체",
+        "ticker": "042700",
+        "sector": "semiconductor-equipment"
+      }
+    ]
+  },
+  {
+    "title": "한미반도체 FC 본더 75 첫 출하 발표와 2.5D 패키징 확대",
+    "url": "https://kind.krx.co.kr/corpgeneral/irschedule.do?irSeq=45162&method=searchIRScheduleDetail",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-fc-75-ai",
+    "tags": [
+      "hanmi-semiconductor",
+      "semiconductor-equipment",
+      "advanced-packaging",
+      "hbm"
+    ],
+    "description": "- 비즈워치 도다솔 기자의 2026-09-26 산업 기사다. 2026-09-27 한국시간에 수집했다. [비즈워치 원문](https://v.daum.net/v/20260926143128411)",
+    "companies": [
+      {
+        "id": "hanmi-semiconductor",
+        "label": "한미반도체",
+        "ticker": "042700",
+        "sector": "semiconductor-equipment"
+      }
+    ]
+  },
+  {
+    "title": "한미반도체 FC 본더 75 첫 출하 발표와 2.5D 패키징 확대",
+    "url": "https://www.yna.co.kr/amp/view/AKR20261019034100003",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-fc-75-ai",
+    "tags": [
+      "hanmi-semiconductor",
+      "semiconductor-equipment",
+      "advanced-packaging",
+      "hbm"
+    ],
+    "description": "- 비즈워치 도다솔 기자의 2026-09-26 산업 기사다. 2026-09-27 한국시간에 수집했다. [비즈워치 원문](https://v.daum.net/v/20260926143128411)",
+    "companies": [
+      {
+        "id": "hanmi-semiconductor",
+        "label": "한미반도체",
+        "ticker": "042700",
+        "sector": "semiconductor-equipment"
+      }
+    ]
+  },
+  {
+    "title": "한미반도체 FC 본더 75 첫 출하 발표와 2.5D 패키징 확대",
+    "url": "https://m.etnews.com/20260626000131",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-fc-75-ai",
+    "tags": [
+      "hanmi-semiconductor",
+      "semiconductor-equipment",
+      "advanced-packaging",
+      "hbm"
+    ],
+    "description": "- 비즈워치 도다솔 기자의 2026-09-26 산업 기사다. 2026-09-27 한국시간에 수집했다. [비즈워치 원문](https://v.daum.net/v/20260926143128411)",
+    "companies": [
+      {
+        "id": "hanmi-semiconductor",
+        "label": "한미반도체",
+        "ticker": "042700",
+        "sector": "semiconductor-equipment"
+      }
+    ]
+  },
+  {
+    "title": "한미반도체 FC 본더 75 첫 출하 발표와 2.5D 패키징 확대",
+    "url": "https://www.yna.co.kr/view/AKR20260902074800003",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-fc-75-ai",
+    "tags": [
+      "hanmi-semiconductor",
+      "semiconductor-equipment",
+      "advanced-packaging",
+      "hbm"
+    ],
+    "description": "- 비즈워치 도다솔 기자의 2026-09-26 산업 기사다. 2026-09-27 한국시간에 수집했다. [비즈워치 원문](https://v.daum.net/v/20260926143128411)",
+    "companies": [
+      {
+        "id": "hanmi-semiconductor",
+        "label": "한미반도체",
+        "ticker": "042700",
+        "sector": "semiconductor-equipment"
+      }
+    ]
   },
   {
     "title": "한은, 미국 중간선거 결과별 금리·주가·달러 영향 분석",
