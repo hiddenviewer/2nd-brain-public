@@ -31794,6 +31794,18 @@
     "description": "연합인포맥스 한종화 기자가 2026년 10월 13일 보도한 SK이노베이션의 3분기 실적 전망이다. 증권사 7곳의 연결 실적 전망과 정유·윤활유·LNG·배터리 사업별 요인을 담았다.",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-innovation",
         "label": "SK이노베이션",
         "ticker": "096770",
@@ -31825,6 +31837,18 @@
     ],
     "description": "연합인포맥스 한종화 기자가 2026년 10월 13일 보도한 SK이노베이션의 3분기 실적 전망이다. 증권사 7곳의 연결 실적 전망과 정유·윤활유·LNG·배터리 사업별 요인을 담았다.",
     "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
       {
         "id": "sk-innovation",
         "label": "SK이노베이션",
