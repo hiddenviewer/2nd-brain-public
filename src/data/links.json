@@ -7276,20 +7276,68 @@
     "captureRepair": {}
   },
   {
-    "title": "국민참여성장펀드 2차 판매 예고",
+    "title": "국민참여성장펀드 2차 판매 계획과 모집 결과",
     "url": "https://www.hankyung.com/article/2026090820631",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-08",
-    "sourceNote": "2026-09-09-2",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-08-national-participation-growth-fund",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "policy-fund",
+      "kosdaq"
     ],
-    "description": "한국경제 기사 맥락상 6000억원 규모 국민참여성장펀드가 9월 30일부터 2차 판매에 들어가며, 근로소득 연 5000만원 이하 투자자 배정 비중이 확대될 예정입니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 한국경제 최석철 기자의 2026-09-08 기사다. 2026-09-09 한국시간에 수집한 캡처는 본문 추출이 불완전해 기사 원문과 금융위원회 발표를 다시 확인했다. 동명 메타데이터는 01-raw/articles/2026-09-09-2.metadata.json에 보관했다. [한국경제 기사](https://www.hankyung.com/article/2026090820631)",
+    "companies": []
+  },
+  {
+    "title": "국민참여성장펀드 2차 판매 계획과 모집 결과",
+    "url": "https://www.fsc.go.kr/no010101/87667",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-08-national-participation-growth-fund",
+    "tags": [
+      "kr-stocks",
+      "policy-fund",
+      "kosdaq"
+    ],
+    "description": "- 한국경제 최석철 기자의 2026-09-08 기사다. 2026-09-09 한국시간에 수집한 캡처는 본문 추출이 불완전해 기사 원문과 금융위원회 발표를 다시 확인했다. 동명 메타데이터는 01-raw/articles/2026-09-09-2.metadata.json에 보관했다. [한국경제 기사](https://www.hankyung.com/article/2026090820631)",
+    "companies": []
+  },
+  {
+    "title": "국민참여성장펀드 2차 판매 계획과 모집 결과",
+    "url": "https://www.fsc.go.kr/no010101/87766",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-08-national-participation-growth-fund",
+    "tags": [
+      "kr-stocks",
+      "policy-fund",
+      "kosdaq"
+    ],
+    "description": "- 한국경제 최석철 기자의 2026-09-08 기사다. 2026-09-09 한국시간에 수집한 캡처는 본문 추출이 불완전해 기사 원문과 금융위원회 발표를 다시 확인했다. 동명 메타데이터는 01-raw/articles/2026-09-09-2.metadata.json에 보관했다. [한국경제 기사](https://www.hankyung.com/article/2026090820631)",
+    "companies": []
+  },
+  {
+    "title": "국민참여성장펀드 2차 판매 계획과 모집 결과",
+    "url": "https://www.fsc.go.kr/no010101/87944",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-08-national-participation-growth-fund",
+    "tags": [
+      "kr-stocks",
+      "policy-fund",
+      "kosdaq"
+    ],
+    "description": "- 한국경제 최석철 기자의 2026-09-08 기사다. 2026-09-09 한국시간에 수집한 캡처는 본문 추출이 불완전해 기사 원문과 금융위원회 발표를 다시 확인했다. 동명 메타데이터는 01-raw/articles/2026-09-09-2.metadata.json에 보관했다. [한국경제 기사](https://www.hankyung.com/article/2026090820631)",
+    "companies": []
   },
   {
     "title": "금융위, 종투사 중소형주 리포트 최소 비율 도입 추진",
