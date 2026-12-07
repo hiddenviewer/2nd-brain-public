@@ -7546,35 +7546,6 @@
     "companies": []
   },
   {
-    "title": "정부, 국산 전기차 250만원 세제 지원안 예고",
-    "url": "https://www.hankyung.com/article/2026112007481",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-11-20",
-    "sourceNote": "2026-11-21-250",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "한국경제는 정부가 국산 전기차에 250만원 규모의 세제 혜택을 주는 방안을 이달 말 발표할 예정이라고 보도했다. 제공된 본문이 불충분해 세부 조건은 확인되지 않는다.",
-    "companies": [
-      {
-        "id": "hyundai-motor",
-        "label": "현대차",
-        "ticker": "005380",
-        "sector": "automotive"
-      },
-      {
-        "id": "kia",
-        "label": "기아",
-        "ticker": "000270",
-        "sector": "automotive"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "정세희 교수의 달리기 인터뷰와 사망 위험 연구",
     "url": "https://www.youtube.com/watch?v=NXvWMePx_HI",
     "category": "general",
@@ -22304,6 +22275,126 @@
         "label": "SK온",
         "ticker": "비상장",
         "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "전기차 국내생산 세액공제 추진과 대당 250만 원 보도",
+    "url": "https://www.hankyung.com/article/2026112007481",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-250",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "ev",
+      "industrial-policy"
+    ],
+    "description": "한국경제 양길성·김우섭 기자의 2026-11-20 기사다. 수집본에서 빠진 감면 방식과 추산 근거는 발행사 기사와 검색 색인에서 확인했다. [한국경제](https://www.hankyung.com/article/2026112007481) · [수집 메타데이터](../../01-raw/articles/2026-11-21-250.metadata.json)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "전기차 국내생산 세액공제 추진과 대당 250만 원 보도",
+    "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148976220",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-250",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "ev",
+      "industrial-policy"
+    ],
+    "description": "한국경제 양길성·김우섭 기자의 2026-11-20 기사다. 수집본에서 빠진 감면 방식과 추산 근거는 발행사 기사와 검색 색인에서 확인했다. [한국경제](https://www.hankyung.com/article/2026112007481) · [수집 메타데이터](../../01-raw/articles/2026-11-21-250.metadata.json)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "전기차 국내생산 세액공제 추진과 대당 250만 원 보도",
+    "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791880",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-250",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "ev",
+      "industrial-policy"
+    ],
+    "description": "한국경제 양길성·김우섭 기자의 2026-11-20 기사다. 수집본에서 빠진 감면 방식과 추산 근거는 발행사 기사와 검색 색인에서 확인했다. [한국경제](https://www.hankyung.com/article/2026112007481) · [수집 메타데이터](../../01-raw/articles/2026-11-21-250.metadata.json)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "전기차 국내생산 세액공제 추진과 대당 250만 원 보도",
+    "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148977114",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-250",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "ev",
+      "industrial-policy"
+    ],
+    "description": "한국경제 양길성·김우섭 기자의 2026-11-20 기사다. 수집본에서 빠진 감면 방식과 추산 근거는 발행사 기사와 검색 색인에서 확인했다. [한국경제](https://www.hankyung.com/article/2026112007481) · [수집 메타데이터](../../01-raw/articles/2026-11-21-250.metadata.json)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
       }
     ]
   },
