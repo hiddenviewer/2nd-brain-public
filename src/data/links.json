@@ -1629,29 +1629,6 @@
     "captureRepair": {}
   },
   {
-    "title": "현대차, NVIDIA 협력과 Atria AI로 자율주행 격차 축소 추진",
-    "url": "https://v.daum.net/v/GKMM5AUZlk",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-25",
-    "sourceNote": "2026-09-26-nvidia-atria-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "현대차그룹은 NVIDIA 기술로 양산 적용을 앞당기고 자체 Atria AI와 주행 데이터 학습 체계를 구축해 자율주행 경쟁력을 높일 계획이다. 핵심은 안전을 확보하면서 데이터 수집·학습·배포의 반복 속도를 높이는 것이다.",
-    "companies": [
-      {
-        "id": "hyundai-motor",
-        "label": "현대차",
-        "ticker": "005380",
-        "sector": "automotive"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "현대차·기아, 제조 AI 내재화와 자율운영공장 추진",
     "url": "https://www.hankyung.com/article/202610166310g",
     "category": "ai",
@@ -18601,26 +18578,61 @@
     ]
   },
   {
-    "title": "현대차그룹의 내연기관·하이브리드 주행보조 개발과 양산 로드맵",
+    "title": "현대차그룹의 NVIDIA·Atria AI 양산 로드맵과 주행 데이터 전략",
     "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-atria-ai-data-flywheel-seoul",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
     "updated": "2026-12-07",
-    "sourceNote": "2026-09-09-hyundai-ice-hybrid-driving-assistance",
+    "sourceNote": "2026-09-26-nvidia-atria-ai",
     "tags": [
       "kr-stocks",
       "automotive",
-      "hyundai",
       "sdv",
       "adas"
     ],
-    "description": "- 한국경제 김우섭·정상원 기자의 2026-09-08 기사다. 2026-09-09 KST 수집본은 일부 발췌이며, 9월 14일 수정된 원문과 현대차·현대차그룹 발표를 대조했다. [한국경제 원문](https://www.hankyung.com/article/2026090819621)",
+    "description": "- 이투데이 김채빈 기자가 2026년 9월 23일 보도했다. 9월 26일 KST 수집본의 양산 목표와 데이터 수집 현황을 기사 원문과 그룹의 9월 13일 발표에서 확인했다. [이투데이 기사](https://v.daum.net/v/GKMM5AUZlk) · [현대차그룹 발표](https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-atria",
     "companies": [
       {
         "id": "hyundai-motor",
         "label": "현대차",
         "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "현대차그룹의 NVIDIA·Atria AI 양산 로드맵과 주행 데이터 전략",
+    "url": "https://v.daum.net/v/GKMM5AUZlk",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-nvidia-atria-ai",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "sdv",
+      "adas"
+    ],
+    "description": "- 이투데이 김채빈 기자가 2026년 9월 23일 보도했다. 9월 26일 KST 수집본의 양산 목표와 데이터 수집 현황을 기사 원문과 그룹의 9월 13일 발표에서 확인했다. [이투데이 기사](https://v.daum.net/v/GKMM5AUZlk) · [현대차그룹 발표](https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-group-atria",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
         "sector": "automotive"
       }
     ]
