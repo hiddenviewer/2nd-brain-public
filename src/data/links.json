@@ -4305,29 +4305,51 @@
     "url": "https://news.hada.io/topic?id=35651",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-20",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-10-20-harness-engineering-101-python-300-ai",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "harness",
+      "python",
+      "learning"
     ],
-    "description": "외부 프레임워크나 SDK 없이 순수 Python 약 300줄로 AI 코딩 에이전트(하네스)를 바닥부터 구현하며 작동 원리를 배우는 16장 구성의 입문서 및 이에 대한 커뮤니티 논의 요약.",
-    "companies": [
-      {
-        "id": "anthropic",
-        "label": "앤트로픽",
-        "ticker": "ANT",
-        "sector": "생성형 AI 모델 및 서비스"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      }
+    "description": "GeekNews가 2026년 10월 20일 Isuru Wijesiri의 실습서 Harness Engineering 101을 소개했다. 대화 배열과 도구 호출 루프에서 시작해, 실행 중 겪는 실패를 하나씩 해결하는 방식으로 하네스를 확장한다.",
+    "companies": []
+  },
+  {
+    "title": "Harness Engineering 101 - Python 약 300줄로 배우는 AI 에이전트 구현",
+    "url": "https://github.com/IsuruMaduranga/harness-engineering-101",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-20-harness-engineering-101-python-300-ai",
+    "tags": [
+      "ai-agents",
+      "harness",
+      "python",
+      "learning"
     ],
-    "captureRepair": {}
+    "description": "GeekNews가 2026년 10월 20일 Isuru Wijesiri의 실습서 Harness Engineering 101을 소개했다. 대화 배열과 도구 호출 루프에서 시작해, 실행 중 겪는 실패를 하나씩 해결하는 방식으로 하네스를 확장한다.",
+    "companies": []
+  },
+  {
+    "title": "Harness Engineering 101 - Python 약 300줄로 배우는 AI 에이전트 구현",
+    "url": "https://github.com/IsuruMaduranga/harness-engineering-101/blob/main/src/16-epilogue-build-your-own.md",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-20-harness-engineering-101-python-300-ai",
+    "tags": [
+      "ai-agents",
+      "harness",
+      "python",
+      "learning"
+    ],
+    "description": "GeekNews가 2026년 10월 20일 Isuru Wijesiri의 실습서 Harness Engineering 101을 소개했다. 대화 배열과 도구 호출 루프에서 시작해, 실행 중 겪는 실패를 하나씩 해결하는 방식으로 하네스를 확장한다.",
+    "companies": []
   },
   {
     "title": "harness-lab 설치와 사용법 요약",
