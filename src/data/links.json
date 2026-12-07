@@ -958,6 +958,186 @@
     ]
   },
   {
+    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
+    "url": "https://www.mk.co.kr/news/business/12171311",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-hbf-ai",
+    "tags": [
+      "semiconductors",
+      "ai-inference",
+      "hbf",
+      "nand"
+    ],
+    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
+    "url": "https://news.skhynix.com/en/hbf-at-fms-2026/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-hbf-ai",
+    "tags": [
+      "semiconductors",
+      "ai-inference",
+      "hbf",
+      "nand"
+    ],
+    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
+    "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-03-Sandisk-and-sk-hynix-advance-global-standardization-of-hbf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-hbf-ai",
+    "tags": [
+      "semiconductors",
+      "ai-inference",
+      "hbf",
+      "nand"
+    ],
+    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
+    "url": "https://www.opencompute.org/documents/ocp-hbf-architecture-specification-v0-7-0-final-pdf/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-hbf-ai",
+    "tags": [
+      "semiconductors",
+      "ai-inference",
+      "hbf",
+      "nand"
+    ],
+    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
+    "url": "https://semiconductor.samsung.com/news-events/tech-blog/samsung-presents-its-vision-for-next-generation-ai-infrastructure-with-3d-memory-architecture-at-fms-2026/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-hbf-ai",
+    "tags": [
+      "semiconductors",
+      "ai-inference",
+      "hbf",
+      "nand"
+    ],
+    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "AI 추론용 HBF 규격과 SK하이닉스·삼성전자의 고성능 낸드 전략",
+    "url": "https://semiconductor.samsung.com/news-events/tech-blog/memory-innovation-powering-a-new-ai-infrastructure-cycle-ep2/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-hbf-ai",
+    "tags": [
+      "semiconductors",
+      "ai-inference",
+      "hbf",
+      "nand"
+    ],
+    "description": "- 매일경제 박소라 기자의 2026-10-08 기사다. 2026-10-12 한국 시간에 수집한 원본과 메타데이터를 보존하고, 데스크톱 기사 본문과 기업 발표로 세부 내용을 확인했다. [매일경제 기사](https://www.mk.co.kr/news/business/12171311)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      },
+      {
+        "id": "sk-hynix",
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
     "title": "HD현대마린솔루션의 골텐스 인수 계약과 엔진 정비망 확대",
     "url": "https://www.seoul.co.kr/news/economy/industry/2026/10/08/20261008500256",
     "category": "investing",
@@ -5516,41 +5696,6 @@
     ],
     "description": "Hacker News Korea 링크 큐레이션 성격의 2차 메모다. Claude Code용 플러그인이 도메인 설명만으로 에이전트 팀 구조와 스킬 문서를 자동 생성하고, 대표적인 다중 에이전트 아키텍처 패턴을 템플릿처럼 제공한다는 점을 소개한다.",
     "companies": []
-  },
-  {
-    "title": "HBF로 확장되는 AI 메모리 경쟁",
-    "url": "https://m.mk.co.kr/news/business/12171311",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-11",
-    "sourceNote": "2026-10-12-hbf-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "AI 추론의 용량·비용 부담을 줄일 HBF가 HBM의 보완재로 부상하며 낸드 업체들의 경쟁이 확대되고 있다.",
-    "companies": [
-      {
-        "id": "samsung-electronics",
-        "label": "삼성전자",
-        "ticker": "005930",
-        "sector": "semiconductors"
-      },
-      {
-        "id": "sk-hynix",
-        "label": "SK하이닉스",
-        "ticker": "000660",
-        "sector": "semiconductors"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "Jev 사용 후기와 에이전트의 구조화된 판단",
