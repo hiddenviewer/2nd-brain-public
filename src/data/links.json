@@ -16853,25 +16853,21 @@
     ]
   },
   {
-    "title": "삼성전기·LG이노텍 기판 이익 격차, AI·서버용 제품 비중이 갈랐다",
+    "title": "삼성전기·LG이노텍 기판 이익 격차와 AI·서버용 제품 비중",
     "url": "https://biz.chosun.com/it-science/ict/2026/11/20/Z7PMSZWUMBH27CVOFSE7UUZFFA/",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-20",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-21-lg-ai",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "semiconductor-substrates",
+      "fc-bga",
+      "ai-servers"
     ],
-    "description": "두 회사 모두 기판 생산라인 가동률이 90%를 넘었지만, AI·서버용 고부가 기판 비중이 높은 삼성전기의 누적 기판 영업이익이 LG이노텍의 약 2.7배를 기록했다.",
+    "description": "조선비즈 황민규 기자가 2026년 11월 20일 삼성전기와 LG이노텍의 1~9월 기판 영업이익과 제품 구성을 비교한 기사다.",
     "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
       {
         "id": "lg-innotek",
         "label": "LG이노텍",
@@ -16884,8 +16880,67 @@
         "ticker": "009150",
         "sector": "electronic-components"
       }
+    ]
+  },
+  {
+    "title": "삼성전기·LG이노텍 기판 이익 격차와 AI·서버용 제품 비중",
+    "url": "https://www.sem.samsung.com/kr/newsroom/news/view.do?id=10627",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-lg-ai",
+    "tags": [
+      "kr-stocks",
+      "semiconductor-substrates",
+      "fc-bga",
+      "ai-servers"
     ],
-    "captureRepair": {}
+    "description": "조선비즈 황민규 기자가 2026년 11월 20일 삼성전기와 LG이노텍의 1~9월 기판 영업이익과 제품 구성을 비교한 기사다.",
+    "companies": [
+      {
+        "id": "lg-innotek",
+        "label": "LG이노텍",
+        "ticker": "011070",
+        "sector": "electronic-components"
+      },
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
+  },
+  {
+    "title": "삼성전기·LG이노텍 기판 이익 격차와 AI·서버용 제품 비중",
+    "url": "https://www.lg.co.kr/media/release/30719",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-lg-ai",
+    "tags": [
+      "kr-stocks",
+      "semiconductor-substrates",
+      "fc-bga",
+      "ai-servers"
+    ],
+    "description": "조선비즈 황민규 기자가 2026년 11월 20일 삼성전기와 LG이노텍의 1~9월 기판 영업이익과 제품 구성을 비교한 기사다.",
+    "companies": [
+      {
+        "id": "lg-innotek",
+        "label": "LG이노텍",
+        "ticker": "011070",
+        "sector": "electronic-components"
+      },
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
   },
   {
     "title": "삼성전기의 AI 서버용 MLCC 장기공급계약 확대 전망",
