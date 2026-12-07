@@ -10360,88 +10360,55 @@
     ]
   },
   {
-    "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
-    "url": "https://news.samsungsdi.com/global/press/view?seq=470",
+    "title": "북타입 폴더블폰 확대와 덕산네오룩스의 OLED 소재 수요",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=62171",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
     "updated": "2026-12-07",
-    "sourceNote": "2026-09-05-lfp-sdi-sk",
+    "sourceNote": "2026-09-13-oled",
     "tags": [
       "kr-stocks",
-      "battery",
-      "lfp",
-      "ess"
+      "oled",
+      "foldable",
+      "display-materials"
     ],
-    "description": "- 디지털데일리 고성현 기자가 2026-09-04 발행했다. 2026-09-05 KST에 수집한 캡처와 메타데이터를 기사 전재본과 대조했다. [디지털데일리 기사](https://v.daum.net/v/20260904171809792)",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
+    "description": "- 2026-09-11 디일렉 기사. 2026-09-13 수집본과 메타데이터를 바탕으로 요약했으며, 검색에 노출된 원문 일부와 회사 IR을 대조했다. 기사 전문은 직접 열리지 않았다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=62171)",
+    "companies": []
   },
   {
-    "title": "북미 ESS용 LFP 양산 경쟁과 삼성SDI·SK온의 추격",
-    "url": "https://news.samsungsdi.com/global/press/view?seq=390",
+    "title": "북타입 폴더블폰 확대와 덕산네오룩스의 OLED 소재 수요",
+    "url": "https://kind.krx.co.kr/external/dst/irReference/19013/dsnl_ir_2Q26_KR%28F%29.pdf#page=12",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
     "updated": "2026-12-07",
-    "sourceNote": "2026-09-05-lfp-sdi-sk",
+    "sourceNote": "2026-09-13-oled",
     "tags": [
       "kr-stocks",
-      "battery",
-      "lfp",
-      "ess"
+      "oled",
+      "foldable",
+      "display-materials"
     ],
-    "description": "- 디지털데일리 고성현 기자가 2026-09-04 발행했다. 2026-09-05 KST에 수집한 캡처와 메타데이터를 기사 전재본과 대조했다. [디지털데일리 기사](https://v.daum.net/v/20260904171809792)",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
+    "description": "- 2026-09-11 디일렉 기사. 2026-09-13 수집본과 메타데이터를 바탕으로 요약했으며, 검색에 노출된 원문 일부와 회사 IR을 대조했다. 기사 전문은 직접 열리지 않았다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=62171)",
+    "companies": []
+  },
+  {
+    "title": "북타입 폴더블폰 확대와 덕산네오룩스의 OLED 소재 수요",
+    "url": "https://opendart.fss.or.kr/xbrl/viewer/main.do?rcpNo=20260813001263",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-oled",
+    "tags": [
+      "kr-stocks",
+      "oled",
+      "foldable",
+      "display-materials"
+    ],
+    "description": "- 2026-09-11 디일렉 기사. 2026-09-13 수집본과 메타데이터를 바탕으로 요약했으며, 검색에 노출된 원문 일부와 회사 IR을 대조했다. 기사 전문은 직접 열리지 않았다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=62171)",
+    "companies": []
   },
   {
     "title": "삼성·SK AI 데이터센터 투자 기대와 한국판 스타게이트 전망",
@@ -11459,30 +11426,6 @@
   {
     "title": "삼성SDI, GM 합작공장을 북미 ESS 거점으로 전환",
     "url": "https://www.huffingtonpost.kr/article/259554",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-11-30",
-    "sourceNote": "2026-08-15-sdi-ess",
-    "tags": [
-      "kr-stocks",
-      "samsung-sdi",
-      "batteries",
-      "ess"
-    ],
-    "description": "- [허프포스트코리아 기사](https://www.huffingtonpost.kr/article/259554) 캡처. 2026-08-15 KST에 수집했다. 원문 URL은 본문을 제공하지 않아 정확한 발행일과 작성자는 확인이 필요하다. - 원본과 함께 01-raw/articles/2026-08-15-sdi-ess.metadata.json을 보관했다.",
-    "companies": [
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "삼성SDI, GM 합작공장을 북미 ESS 거점으로 전환",
-    "url": "https://news.samsungsdi.com/global/press/view?seq=444",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -14470,22 +14413,6 @@
         "sector": "steel"
       }
     ],
-    "captureRepair": {}
-  },
-  {
-    "title": "폴더블폰 OLED 소재 수요 증가로 덕산네오룩스 실적 기대 확대",
-    "url": "https://www.thelec.kr/news/articleView.html?idxno=62171",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-13",
-    "sourceNote": "2026-09-13-oled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "북타입 폴더블폰 확대가 OLED 소재 사용량과 공급 품목 증가로 이어지며 덕산네오룩스의 매출 성장 기대를 키우고 있다.",
-    "companies": [],
     "captureRepair": {}
   },
   {
@@ -17611,37 +17538,6 @@
   },
   {
     "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
-    "url": "https://www.lgensol.com/en/company/newsroom-detail?seq=8779",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-13-lg-ess-5-lfp",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "ess",
-      "lfp",
-      "lg-energy-solution"
-    ],
-    "description": "- 신아일보 우현명 기자가 2026-09-12 발행한 LG에너지솔루션 중심의 기획 기사다. 2026-09-13 수집한 [메타데이터](../../01-raw/articles/2026-09-13-lg-ess-5-lfp.metadata.json)와 캡처를 기사 전문과 대조했다. [신아일보 기사](https://v.daum.net/v/20260912050503578)",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
     "url": "https://v.daum.net/v/20260912050503578",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -17766,69 +17662,7 @@
   },
   {
     "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
-    "url": "https://news.lgensol.com/company-news/press-releases/4978/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-13-lg-ess-5-lfp",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "ess",
-      "lfp",
-      "lg-energy-solution"
-    ],
-    "description": "- 신아일보 우현명 기자가 2026-09-12 발행한 LG에너지솔루션 중심의 기획 기사다. 2026-09-13 수집한 [메타데이터](../../01-raw/articles/2026-09-13-lg-ess-5-lfp.metadata.json)와 캡처를 기사 전문과 대조했다. [신아일보 기사](https://v.daum.net/v/20260912050503578)",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
     "url": "https://dteenergy.com/us/en/newsroom/2026/DTE-Energy-invests-in-Michigan-made-battery-storage-systems%2C-advancing-clean-energy-goals-and-spurring-billions-in-economic-growth-across-the-state.html",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-13-lg-ess-5-lfp",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "ess",
-      "lfp",
-      "lg-energy-solution"
-    ],
-    "description": "- 신아일보 우현명 기자가 2026-09-12 발행한 LG에너지솔루션 중심의 기획 기사다. 2026-09-13 수집한 [메타데이터](../../01-raw/articles/2026-09-13-lg-ess-5-lfp.metadata.json)와 캡처를 기사 전문과 대조했다. [신아일보 기사](https://v.daum.net/v/20260912050503578)",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "LG에너지솔루션, 북미 ESS 5대 거점과 LFP 양산 역량 강화",
-    "url": "https://cypresscreekenergy.com/news/steel-river-groundbreaking/",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -18004,6 +17838,246 @@
   },
   {
     "title": "LG에너지솔루션과 삼성SDI의 AI 데이터센터·ESS 경쟁",
+    "url": "https://news.samsungsdi.com/global/press/view?seq=444",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-vs-sdi-ai-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "ups",
+      "ai-infrastructure",
+      "lg-energy-solution",
+      "samsung-sdi"
+    ],
+    "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션과 삼성SDI의 AI 데이터센터·ESS 경쟁",
+    "url": "https://news.samsungsdi.com/global/press/view?seq=470",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-vs-sdi-ai-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "ups",
+      "ai-infrastructure",
+      "lg-energy-solution",
+      "samsung-sdi"
+    ],
+    "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션과 삼성SDI의 AI 데이터센터·ESS 경쟁",
+    "url": "https://www.lgensol.com/en/company/newsroom-detail?seq=8779",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-vs-sdi-ai-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "ups",
+      "ai-infrastructure",
+      "lg-energy-solution",
+      "samsung-sdi"
+    ],
+    "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션과 삼성SDI의 AI 데이터센터·ESS 경쟁",
+    "url": "https://news.samsungsdi.com/global/press/view?seq=390",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-vs-sdi-ai-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "ups",
+      "ai-infrastructure",
+      "lg-energy-solution",
+      "samsung-sdi"
+    ],
+    "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션과 삼성SDI의 AI 데이터센터·ESS 경쟁",
+    "url": "https://news.lgensol.com/company-news/press-releases/4978/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-vs-sdi-ai-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "ups",
+      "ai-infrastructure",
+      "lg-energy-solution",
+      "samsung-sdi"
+    ],
+    "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션과 삼성SDI의 AI 데이터센터·ESS 경쟁",
+    "url": "https://cypresscreekenergy.com/news/steel-river-groundbreaking/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-lg-vs-sdi-ai-ess",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "ups",
+      "ai-infrastructure",
+      "lg-energy-solution",
+      "samsung-sdi"
+    ],
+    "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션과 삼성SDI의 AI 데이터센터·ESS 경쟁",
     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -18022,6 +18096,12 @@
     ],
     "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
@@ -18057,6 +18137,12 @@
     "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
         "ticker": "373220",
@@ -18090,6 +18176,12 @@
     ],
     "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
@@ -18125,6 +18217,12 @@
     "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
         "ticker": "373220",
@@ -18158,6 +18256,12 @@
     ],
     "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
@@ -18193,6 +18297,12 @@
     "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
         "ticker": "373220",
@@ -18226,6 +18336,12 @@
     ],
     "description": "- 신아일보 우현명 기자의 2026-09-11 비교 기사다. LG에너지솔루션의 북미 LFP·시스템 통합과 삼성SDI의 각형 ESS·UPS 사업을 다룬다. - 기사 전문과 발행일은 다음 전재본에서 확인했다. 수집일은 2026-09-13이다. [신아일보 기사](https://www.shinailbo.co.kr/news/articleView.html?idxno=5060660), [다음 전재본](h",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
