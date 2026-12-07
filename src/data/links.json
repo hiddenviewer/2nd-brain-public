@@ -25742,19 +25742,27 @@
     ]
   },
   {
-    "title": "POSCO홀딩스, 철강 수익성 개선으로 실적 회복 기대",
+    "title": "POSCO홀딩스 2026년 3분기 철강 수익성 전망과 실제 실적",
     "url": "http://www.ksdaily.co.kr/news/articleView.html?idxno=110984",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-01",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-10-02-posco",
     "tags": [
-      "inbox",
-      "article"
+      "posco-holdings",
+      "steel",
+      "lithium",
+      "earnings"
     ],
-    "description": "신한투자증권은 철강 수익성 개선과 원료비 절감 효과를 근거로 POSCO홀딩스의 매수 의견과 목표주가 49만 원을 유지했다. 리튬 사업은 법인별로 실적 차이가 예상된다.",
+    "description": "신한투자증권의 2026년 3분기 연결 영업이익 전망은 8,045억원이었다. 실제 영업이익은 약 9,447억원으로 철강 수익성 개선이 연결 증익으로 이어졌다.",
     "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "비상장",
+        "sector": "lithium"
+      },
       {
         "id": "posco-holdings",
         "label": "포스코홀딩스",
@@ -25767,8 +25775,7 @@
         "ticker": "비상장",
         "sector": "steel"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "SK온의 엘앤에프 ESS용 LFP 양극재 공급 계약",
