@@ -119,6 +119,29 @@
     ]
   },
   {
+    "title": "삼성전자 2027년 HBM4 가격 협상과 파운드리 베이스 다이",
+    "url": "https://www.g-enews.com/article/Global-Biz/2026/10/202610031136088018fbbec65dfb_1",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-05-samsung-hbm4-pricing-and-foundry",
+    "tags": [
+      "samsung-electronics",
+      "hbm4",
+      "foundry"
+    ],
+    "description": "- 2026년 10월 3일 김주원 기자의 글로벌이코노믹 기사다. 10월 5일 수집본에는 본문이 없었고, 위키 작성 시 발행처에서 본문을 확인했다. [글로벌이코노믹 기사](https://www.g-enews.com/article/Global-Biz/2026/10/202610031136088018fbbec65dfb_1)",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
     "title": "선박 엔진 공급 부족과 중국 조선소의 한국산 엔진 수요",
     "url": "https://inews24.com/v/2010237",
     "category": "investing",
@@ -4432,22 +4455,6 @@
         "sector": "holding-company"
       }
     ],
-    "captureRepair": {}
-  },
-  {
-    "title": "http://m.g-enews.com/article/Global-Biz/2026/10/202610031136088018fbbec65dfb_1",
-    "url": "http://m.g-enews.com/article/Global-Biz/2026/10/202610031136088018fbbec65dfb_1",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-05",
-    "sourceNote": "2026-10-05-http-m-g-enews-com-article-global-biz-2026-10-202610031136088018fbbec65dfb-1",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "에이전트가 JSON 형식 대신 일반 텍스트를 반환했습니다.",
-    "companies": [],
     "captureRepair": {}
   },
   {
