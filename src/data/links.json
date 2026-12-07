@@ -1103,18 +1103,20 @@
     "captureRepair": {}
   },
   {
-    "title": "엘앤에프·포스코퓨처엠, SK온 공급 계약으로 비중국 LFP 시장 공략",
+    "title": "SK온의 LFP 양극재 조달 다변화와 국내 양산 원가",
     "url": "https://www.yeongnam.com/web/view.php?key=20260927029590246",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-28",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-29-sk-lfp",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "lfp",
+      "ess",
+      "cathode-materials"
     ],
-    "description": "영남일보는 엘앤에프와 포스코퓨처엠이 SK온과 대규모 LFP 양극재 공급 계약을 맺고, ESS 수요 확대와 비중국 공급망 구축에 대응하고 있다고 보도했다. 낮은 마진과 환경 처리 비용은 과제로 제시했다.",
+    "description": "- 영남일보 이동현 기자의 2026-09-27 기사다. 한국시간 2026-09-29에 수집했으며 기사 원문과 두 공급사의 발표를 대조했다. [영남일보 원문](https://www.yeongnam.com/web/view.php?key=20260927029590246) · [수집 메타데이터](../../01-raw/articles/2026-09-29-sk-lfp.metadata.json)",
     "companies": [
       {
         "id": "l-and-f",
@@ -1129,25 +1131,12 @@
         "sector": "이차전지 양·음극재 및 내화물 제조"
       },
       {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
         "id": "sk-on",
         "label": "SK온",
         "ticker": "비상장",
         "sector": "batteries"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "여러 팀의 시스템을 이해하기 위한 AI 집단 지성 구축하기",
