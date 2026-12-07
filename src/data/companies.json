@@ -32007,7 +32007,8 @@
       "2026-09-26-nvidia-atria-ai",
       "2026-09-26-v-ai",
       "2026-10-05-genesis-gv80-hybrid",
-      "2026-10-15-hyundai-pune-plant"
+      "2026-10-15-hyundai-pune-plant",
+      "2026-10-18-ai"
     ],
     "aliases": [
       "hyundai-motor",
@@ -35779,7 +35780,7 @@
     "label": "기아",
     "ticker": "000270",
     "sector": "automotive",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "medium",
     "dartCorpCode": "00106641",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=000270",
@@ -35787,7 +35788,8 @@
       "2026-08-02-hyundai-kia-europe-ev-sales",
       "2026-08-23-factorial-solid-state-battery-manufacturing",
       "2026-09-11-hyundai-group-ex-china-ev-deliveries",
-      "2026-09-26-nvidia-atria-ai"
+      "2026-09-26-nvidia-atria-ai",
+      "2026-10-18-ai"
     ],
     "aliases": [
       "kia",
