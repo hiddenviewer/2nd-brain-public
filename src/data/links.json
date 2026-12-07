@@ -3616,20 +3616,72 @@
     ]
   },
   {
-    "title": "Claude Code의 에이전트 상태 요약 호출과 토큰 사용 논란",
+    "title": "Claude Code의 백그라운드 에이전트 상태 요약과 토큰 비용",
     "url": "https://news.hada.io/topic?id=36213",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-31",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-10-31-claude-code",
     "tags": [
-      "inbox",
-      "article"
+      "claude-code",
+      "subagents",
+      "telemetry",
+      "cost"
     ],
-    "description": "제공된 GeekNews 발췌는 Claude Code가 약 30초마다 백그라운드 에이전트의 전체 대화를 모델에 보내 상태 요약을 생성하며, 이 과정이 전체 토큰의 약 15~20%를 사용한다는 분석을 소개한다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "2026년 10월 29일 neo가 게시한 GeekNews 요약으로, Flamerix AI가 백그라운드 에이전트 상태 요약의 모델 호출과 비용을 분석한 글을 소개한다. 10월 31일에는 일부 내용만 수집됐으며, ingest 시 게시물과 Gist 전문을 대조했다. [GeekNews 게시물](https://news.hada.io/topic?id=36213), [Flamerix AI 분석](http",
+    "companies": []
+  },
+  {
+    "title": "Claude Code의 백그라운드 에이전트 상태 요약과 토큰 비용",
+    "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-31-claude-code",
+    "tags": [
+      "claude-code",
+      "subagents",
+      "telemetry",
+      "cost"
+    ],
+    "description": "2026년 10월 29일 neo가 게시한 GeekNews 요약으로, Flamerix AI가 백그라운드 에이전트 상태 요약의 모델 호출과 비용을 분석한 글을 소개한다. 10월 31일에는 일부 내용만 수집됐으며, ingest 시 게시물과 Gist 전문을 대조했다. [GeekNews 게시물](https://news.hada.io/topic?id=36213), [Flamerix AI 분석](http",
+    "companies": []
+  },
+  {
+    "title": "Claude Code의 백그라운드 에이전트 상태 요약과 토큰 비용",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21323",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-31-claude-code",
+    "tags": [
+      "claude-code",
+      "subagents",
+      "telemetry",
+      "cost"
+    ],
+    "description": "2026년 10월 29일 neo가 게시한 GeekNews 요약으로, Flamerix AI가 백그라운드 에이전트 상태 요약의 모델 호출과 비용을 분석한 글을 소개한다. 10월 31일에는 일부 내용만 수집됐으며, ingest 시 게시물과 Gist 전문을 대조했다. [GeekNews 게시물](https://news.hada.io/topic?id=36213), [Flamerix AI 분석](http",
+    "companies": []
+  },
+  {
+    "title": "Claude Code의 백그라운드 에이전트 상태 요약과 토큰 비용",
+    "url": "https://code.claude.com/docs/en/monitoring-usage",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-31-claude-code",
+    "tags": [
+      "claude-code",
+      "subagents",
+      "telemetry",
+      "cost"
+    ],
+    "description": "2026년 10월 29일 neo가 게시한 GeekNews 요약으로, Flamerix AI가 백그라운드 에이전트 상태 요약의 모델 호출과 비용을 분석한 글을 소개한다. 10월 31일에는 일부 내용만 수집됐으며, ingest 시 게시물과 Gist 전문을 대조했다. [GeekNews 게시물](https://news.hada.io/topic?id=36213), [Flamerix AI 분석](http",
+    "companies": []
   },
   {
     "title": "Claude Code의 Dynamic Workflows 도입",
