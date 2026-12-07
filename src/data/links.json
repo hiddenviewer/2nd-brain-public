@@ -4814,27 +4814,20 @@
     "companies": []
   },
   {
-    "title": "MIT 테크놀로지 리뷰 Vol.28: AI가 다음 AI를 만드는 시대",
+    "title": "MIT 테크놀로지 리뷰 코리아 Vol.28: AI 연구개발 자동화와 인간 연구자의 역할",
     "url": "https://www.technologyreview.kr/special/vol28/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-01",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-10-02-mit-vol-28-ai-ai",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "ai-research",
+      "research-automation"
     ],
-    "description": "2026년 9·10월호는 AI가 코드 작성과 실험을 넘어 AI 시스템 자체를 설계·개선하는 흐름과 그 한계, 인간 연구자의 역할 변화를 다룬다.",
-    "companies": [
-      {
-        "id": "korea-aerospace-industries",
-        "label": "한국항공우주산업",
-        "ticker": "047810",
-        "sector": "aerospace-defense"
-      }
-    ],
-    "captureRepair": {}
+    "description": "MIT 테크놀로지 리뷰 코리아 2026년 9·10월호의 공개 특집 소개다. AI 연구개발에 코드 자기 수정, 경험 기반 학습, 시스템 설계·최적화를 적용하는 연구를 소개한다.",
+    "companies": []
   },
   {
     "title": "Open Design: Claude Design의 제약을 보완하는 오픈소스 AI 디자인 도구",
