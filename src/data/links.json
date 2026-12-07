@@ -22522,18 +22522,21 @@
     "captureRepair": {}
   },
   {
-    "title": "파마리서치, 화장품 해외 성장 지속 전망…4분기 의료기기 회복 기대",
+    "title": "파마리서치 2026년 3분기 화장품 성장과 4분기 의료기기 회복 전망",
     "url": "https://naver.me/xB7Knrfh",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-01",
-    "sourceNote": "2026-11-01-4",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-01-pharma-research-cosmetics-and-medical-devices",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "pharma-research",
+      "cosmetics",
+      "medical-devices",
+      "earnings"
     ],
-    "description": "교보증권은 파마리서치의 해외 판매 채널 확대에 따른 화장품 사업 성장을 전망했다. 기사 제목은 4분기 의료기기 사업 회복 기대도 제시한다.",
+    "description": "교보증권은 북미·동남아 유통 확대를 근거로 파마리서치의 2026년 3분기 화장품 매출을 682억원으로 추정했다. 이후 회사 발표에서 확인된 화장품 매출은 619.9억원으로 전년 동기 대비 76% 증가했다. 4분기 의료기기 회복은 실적 발표 전 전망이다.",
     "companies": [
       {
         "id": "pharma-research",
@@ -22541,8 +22544,7 @@
         "ticker": "214450",
         "sector": "pharmaceuticals-aesthetics"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "포스코-GS, AI 데이터센터 맞손…철강·건설 역량 결집",
@@ -35330,5 +35332,80 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "파마리서치 2026년 3분기 화장품 성장과 4분기 의료기기 회복 전망",
+    "url": "https://t.me/s/KyoboRSC?before=5221",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-01-pharma-research-cosmetics-and-medical-devices",
+    "tags": [
+      "kr-stocks",
+      "pharma-research",
+      "cosmetics",
+      "medical-devices",
+      "earnings"
+    ],
+    "description": "교보증권은 북미·동남아 유통 확대를 근거로 파마리서치의 2026년 3분기 화장품 매출을 682억원으로 추정했다. 이후 회사 발표에서 확인된 화장품 매출은 619.9억원으로 전년 동기 대비 76% 증가했다. 4분기 의료기기 회복은 실적 발표 전 전망이다.",
+    "companies": [
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      }
+    ]
+  },
+  {
+    "title": "파마리서치 2026년 3분기 화장품 성장과 4분기 의료기기 회복 전망",
+    "url": "https://www.pharmaresearch.com/file_download.php?filename=9652930150.pdf&filepath=data&origin_filename=IR+BOOK_%ED%8C%8C%EB%A7%88%EB%A6%AC%EC%84%9C%EC%B9%98_3Q26%28%EC%9E%A0%EC%A0%95%29.pdf#page=3",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-01-pharma-research-cosmetics-and-medical-devices",
+    "tags": [
+      "kr-stocks",
+      "pharma-research",
+      "cosmetics",
+      "medical-devices",
+      "earnings"
+    ],
+    "description": "교보증권은 북미·동남아 유통 확대를 근거로 파마리서치의 2026년 3분기 화장품 매출을 682억원으로 추정했다. 이후 회사 발표에서 확인된 화장품 매출은 619.9억원으로 전년 동기 대비 76% 증가했다. 4분기 의료기기 회복은 실적 발표 전 전망이다.",
+    "companies": [
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      }
+    ]
+  },
+  {
+    "title": "파마리서치 2026년 3분기 화장품 성장과 4분기 의료기기 회복 전망",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001686",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-01-pharma-research-cosmetics-and-medical-devices",
+    "tags": [
+      "kr-stocks",
+      "pharma-research",
+      "cosmetics",
+      "medical-devices",
+      "earnings"
+    ],
+    "description": "교보증권은 북미·동남아 유통 확대를 근거로 파마리서치의 2026년 3분기 화장품 매출을 682억원으로 추정했다. 이후 회사 발표에서 확인된 화장품 매출은 619.9억원으로 전년 동기 대비 76% 증가했다. 4분기 의료기기 회복은 실적 발표 전 전망이다.",
+    "companies": [
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      }
+    ]
   }
 ]
