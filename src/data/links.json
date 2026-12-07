@@ -277,29 +277,6 @@
     "companies": []
   },
   {
-    "title": "모델보다 팀 문서가 중요했다: Third Brain 구축 경험",
-    "url": "https://d2.naver.com/helloworld/2622882",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-20",
-    "sourceNote": "2026-11-21-third-brain",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "팀 위키를 AI가 읽고 쓰는 공유 지식층으로 운영하며, AI 답변 품질의 문제를 팀 문서의 부재에서 찾은 경험을 소개한다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "새로운 MCP 로드맵: 집중 개발을 위한 5가지 핵심 영역",
     "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports",
     "category": "ai",
@@ -6242,6 +6219,22 @@
       "decision-ai"
     ],
     "description": "『Jev 따라하기』 01-3절은 문의 분류와 다단계 산술의 응답 시간을 비교하고, 빠른 분류에 별도의 판단 모델을 쓰는 구조를 제안한다.",
+    "companies": []
+  },
+  {
+    "title": "Third Brain으로 팀 위키를 AI의 공유 지식층으로 운영한 사례",
+    "url": "https://d2.naver.com/helloworld/2622882",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-third-brain",
+    "tags": [
+      "agent-memory",
+      "team-wiki",
+      "knowledge-management"
+    ],
+    "description": "NAVER 테크 플랫폼의 이권재·김보규가 팀 위키를 AI의 공유 지식층으로 운영한 경험을 소개한 NAVER Engineering Day 10th 세션이다. NAVER D2 등록일은 2026-11-19다.",
     "companies": []
   },
   {
