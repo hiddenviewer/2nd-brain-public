@@ -14273,22 +14273,6 @@
     "companies": []
   },
   {
-    "title": "한국거래소, 14일부터 오후 8시까지 애프터마켓 운영",
-    "url": "https://v.daum.net/v/2CuQD0CEi4",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-10",
-    "sourceNote": "2026-09-11-14-8",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "한국거래소가 정규시장 종료 후 실시간 주식 거래가 가능한 애프터마켓을 도입한다. 운영 시간은 오후 4시부터 8시까지이며, 기존 시간 외 단일가 매매는 폐지된다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "한국거래소, 뉴욕서 코스닥 IPO 유치 설명회 추진",
     "url": "https://v.daum.net/v/U9gcwvmjWi",
     "category": "investing",
@@ -14301,8 +14285,153 @@
       "article"
     ],
     "description": "한국거래소가 2026년 10월 뉴욕에서 한인 기업들을 대상으로 코스닥 IPO 세일즈에 나선다.",
-    "companies": [],
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ],
     "captureRepair": {}
+  },
+  {
+    "title": "한국거래소의 2026년 9월 애프터마켓 개장",
+    "url": "https://v.daum.net/v/2CuQD0CEi4",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-11-krx-after-market",
+    "tags": [
+      "kr-stocks",
+      "krx",
+      "after-market"
+    ],
+    "description": "- 2026-09-11 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 수집한 Daum 주소는 열리지 않아 동일 제목의 MBC 구민지 기자 2026-09-09 기사와 9월 14일 개장 보도, 한국거래소의 시장별 제도 안내를 대조했다. [수집 링크](https://v.daum.net/v/2CuQD0CEi4) · [MBC 기사](https://imnews.imbc.com/news/20",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
+    "title": "한국거래소의 2026년 9월 애프터마켓 개장",
+    "url": "https://imnews.imbc.com/news/2026/econo/article/6850715_36933.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-11-krx-after-market",
+    "tags": [
+      "kr-stocks",
+      "krx",
+      "after-market"
+    ],
+    "description": "- 2026-09-11 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 수집한 Daum 주소는 열리지 않아 동일 제목의 MBC 구민지 기자 2026-09-09 기사와 9월 14일 개장 보도, 한국거래소의 시장별 제도 안내를 대조했다. [수집 링크](https://v.daum.net/v/2CuQD0CEi4) · [MBC 기사](https://imnews.imbc.com/news/20",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
+    "title": "한국거래소의 2026년 9월 애프터마켓 개장",
+    "url": "https://www.ktv.go.kr/news/major/view?content_id=760926",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-11-krx-after-market",
+    "tags": [
+      "kr-stocks",
+      "krx",
+      "after-market"
+    ],
+    "description": "- 2026-09-11 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 수집한 Daum 주소는 열리지 않아 동일 제목의 MBC 구민지 기자 2026-09-09 기사와 9월 14일 개장 보도, 한국거래소의 시장별 제도 안내를 대조했다. [수집 링크](https://v.daum.net/v/2CuQD0CEi4) · [MBC 기사](https://imnews.imbc.com/news/20",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
+    "title": "한국거래소의 2026년 9월 애프터마켓 개장",
+    "url": "https://regulation.krx.co.kr/contents/RGL/03/03010301/RGL03010301.jsp",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-11-krx-after-market",
+    "tags": [
+      "kr-stocks",
+      "krx",
+      "after-market"
+    ],
+    "description": "- 2026-09-11 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 수집한 Daum 주소는 열리지 않아 동일 제목의 MBC 구민지 기자 2026-09-09 기사와 9월 14일 개장 보도, 한국거래소의 시장별 제도 안내를 대조했다. [수집 링크](https://v.daum.net/v/2CuQD0CEi4) · [MBC 기사](https://imnews.imbc.com/news/20",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
+    "title": "한국거래소의 2026년 9월 애프터마켓 개장",
+    "url": "https://regulation.krx.co.kr/contents/RGL/03/03020302/RGL03020302.jsp",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-11-krx-after-market",
+    "tags": [
+      "kr-stocks",
+      "krx",
+      "after-market"
+    ],
+    "description": "- 2026-09-11 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 수집한 Daum 주소는 열리지 않아 동일 제목의 MBC 구민지 기자 2026-09-09 기사와 9월 14일 개장 보도, 한국거래소의 시장별 제도 안내를 대조했다. [수집 링크](https://v.daum.net/v/2CuQD0CEi4) · [MBC 기사](https://imnews.imbc.com/news/20",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
+    "title": "한국거래소의 2026년 9월 애프터마켓 개장",
+    "url": "https://www.yna.co.kr/amp/view/AKR20260909138600008",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-11-krx-after-market",
+    "tags": [
+      "kr-stocks",
+      "krx",
+      "after-market"
+    ],
+    "description": "- 2026-09-11 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 수집한 Daum 주소는 열리지 않아 동일 제목의 MBC 구민지 기자 2026-09-09 기사와 9월 14일 개장 보도, 한국거래소의 시장별 제도 안내를 대조했다. [수집 링크](https://v.daum.net/v/2CuQD0CEi4) · [MBC 기사](https://imnews.imbc.com/news/20",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
   },
   {
     "title": "한국산 철강·알루미늄 파생상품 관세 15% 인하",
