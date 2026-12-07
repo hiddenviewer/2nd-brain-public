@@ -1176,22 +1176,6 @@
     "captureRepair": {}
   },
   {
-    "title": "여러 팀의 시스템을 이해하기 위한 AI 집단 지성 구축하기",
-    "url": "https://news.hada.io/topic?id=34920",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-08",
-    "sourceNote": "2026-10-08-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "SumUp에서 수십 개 서비스와 66개 저장소에 걸친 대규모 시스템 맥락을 파악하기 위해, 기술 스택이 아닌 비즈니스 도메인 단위로 AGENTS.md를 구성하고 주 에이전트·하위 에이전트 협업 및 주간 맥락 갱신 파이프라인을 구축한 사례입니다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "오픈AI Dots의 상시 업무 위임과 승인 경계",
     "url": "https://www.mk.co.kr/news/it/12164277",
     "category": "ai",
@@ -5008,6 +4992,23 @@
       "translation"
     ],
     "description": "Team Attention이 Stanford CS146S 강좌의 읽기 자료를 한국어로 제공하는 번역 프로젝트다. 이 강좌는 AI 코딩 에이전트와 함께 소프트웨어를 계획하고 구현하고 검증하는 흐름을 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "SumUp의 여러 팀에 걸친 시스템 조사와 조직 지식 갱신",
+    "url": "https://news.hada.io/topic?id=34920",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-sumup-cross-domain-agents",
+    "tags": [
+      "ai-agents",
+      "multi-agent",
+      "context-engineering",
+      "organizational-knowledge"
+    ],
+    "description": "- 2026년 10월 7일 GeekNews에 게시된 한국어 요약을 10월 8일에 수집했다. [GeekNews 게시물](https://news.hada.io/topic?id=34920) - SumUp에서 이 시스템을 구축한 Candost의 글로 구현 범위와 검토 절차를 대조했다. [작성자 원문](https://candost.blog/surfacing-org-knowledge-with-ai-ag",
     "companies": []
   },
   {
