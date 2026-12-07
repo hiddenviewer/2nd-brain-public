@@ -22653,14 +22653,16 @@
     "url": "https://www.mediapen.com/news/view/1125999",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-26",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-27-lg-420mwh-ess",
     "tags": [
-      "inbox",
-      "article"
+      "lg-energy-solution",
+      "ess",
+      "bess",
+      "estonia"
     ],
-    "description": "LG에너지솔루션이 에스토니아의 420MWh 규모 BESS에 배터리 저장장비를 공급한다. 기사 제목에 따르면 해당 사업은 기사 작성월에 착공한다.",
+    "description": "- 2026-09-25 미디어펜 편집국 기사다. 수집 당시 캡처는 제목과 일부 설명에 한정돼 ‘이달’의 연월을 확인할 수 없었다. 기사 본문과 2026-09-23 투자사 발표를 대조해 2026년 9월 착공 계획을 확인했다. [미디어펜 원문](https://www.mediapen.com/news/view/1125999) · [Taaleri Energia 발표](https://www.sttinf",
     "companies": [
       {
         "id": "lg-corp",
@@ -22674,8 +22676,97 @@
         "ticker": "373220",
         "sector": "batteries"
       }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션, 에스토니아 420MWh ESS 사업에 배터리 공급",
+    "url": "https://www.sttinfo.fi/tiedote/72350420/taaleri-solarwind-iii-invests-in-a-192-mw-420-mwh-battery-energy-storage-system-in-estonia?lang=en&publisherId=69819295",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-lg-420mwh-ess",
+    "tags": [
+      "lg-energy-solution",
+      "ess",
+      "bess",
+      "estonia"
     ],
-    "captureRepair": {}
+    "description": "- 2026-09-25 미디어펜 편집국 기사다. 수집 당시 캡처는 제목과 일부 설명에 한정돼 ‘이달’의 연월을 확인할 수 없었다. 기사 본문과 2026-09-23 투자사 발표를 대조해 2026년 9월 착공 계획을 확인했다. [미디어펜 원문](https://www.mediapen.com/news/view/1125999) · [Taaleri Energia 발표](https://www.sttinf",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션, 에스토니아 420MWh ESS 사업에 배터리 공급",
+    "url": "https://en.evecon.ee/evecon-and-corsica-sole-sold-an-energy-storage-project-battery-project-to-taaleri-energia-and-kjk-capital/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-lg-420mwh-ess",
+    "tags": [
+      "lg-energy-solution",
+      "ess",
+      "bess",
+      "estonia"
+    ],
+    "description": "- 2026-09-25 미디어펜 편집국 기사다. 수집 당시 캡처는 제목과 일부 설명에 한정돼 ‘이달’의 연월을 확인할 수 없었다. 기사 본문과 2026-09-23 투자사 발표를 대조해 2026년 9월 착공 계획을 확인했다. [미디어펜 원문](https://www.mediapen.com/news/view/1125999) · [Taaleri Energia 발표](https://www.sttinf",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션, 에스토니아 420MWh ESS 사업에 배터리 공급",
+    "url": "https://afry.com/en/newsroom/news/afry-support-construction-raudsepa-bess-project-in-estonia",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-lg-420mwh-ess",
+    "tags": [
+      "lg-energy-solution",
+      "ess",
+      "bess",
+      "estonia"
+    ],
+    "description": "- 2026-09-25 미디어펜 편집국 기사다. 수집 당시 캡처는 제목과 일부 설명에 한정돼 ‘이달’의 연월을 확인할 수 없었다. 기사 본문과 2026-09-23 투자사 발표를 대조해 2026년 9월 착공 계획을 확인했다. [미디어펜 원문](https://www.mediapen.com/news/view/1125999) · [Taaleri Energia 발표](https://www.sttinf",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "LG에너지솔루션, 올해 매출 성장률 목표 35~40%로 상향",
