@@ -8928,20 +8928,94 @@
     "companies": []
   },
   {
-    "title": "Ripple의 월가 진출과 XRP 재평가 기대를 다룬 기사",
-    "url": "http://m.g-enews.com/article/Securities/2026/10/202610101149141227e250e8e188_1",
+    "title": "Ripple Prime의 기관 금융 확대와 XRP 재평가 전망",
+    "url": "https://m.g-enews.com/article/Securities/2026/10/202610101149141227e250e8e188_1",
     "category": "general",
     "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-11",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-10-12-ripple-xrp",
     "tags": [
-      "inbox",
-      "article"
+      "ripple",
+      "xrp",
+      "prime-brokerage",
+      "etf",
+      "digital-assets"
     ],
-    "description": "제공된 기사 소개는 Ripple의 전통 금융 진출이 XRP 가격 재평가 기대를 키운다고 전한다. 제목은 1.49달러 돌파를 랠리 조건으로 제시하지만, 본문이 없어 근거는 확인할 수 없다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 글로벌이코노믹 이인수 기자의 2026-10-10 기사다. 2026-10-12 05:15 KST 수집본에는 도입부만 남아 있어 ingest 중 기사 본문을 다시 확인했다. [기사 원문](https://m.g-enews.com/article/Securities/2026/10/202610101149141227e250e8e188_1)",
+    "companies": []
+  },
+  {
+    "title": "Ripple Prime의 기관 금융 확대와 XRP 재평가 전망",
+    "url": "https://ripple.com/insights/ripple-closes-hidden-road-acquisition/",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ripple-xrp",
+    "tags": [
+      "ripple",
+      "xrp",
+      "prime-brokerage",
+      "etf",
+      "digital-assets"
+    ],
+    "description": "- 글로벌이코노믹 이인수 기자의 2026-10-10 기사다. 2026-10-12 05:15 KST 수집본에는 도입부만 남아 있어 ingest 중 기사 본문을 다시 확인했다. [기사 원문](https://m.g-enews.com/article/Securities/2026/10/202610101149141227e250e8e188_1)",
+    "companies": []
+  },
+  {
+    "title": "Ripple Prime의 기관 금융 확대와 XRP 재평가 전망",
+    "url": "https://ripple.com/ripple-press/ripple-and-brevan-howard-deepen-relationship/",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ripple-xrp",
+    "tags": [
+      "ripple",
+      "xrp",
+      "prime-brokerage",
+      "etf",
+      "digital-assets"
+    ],
+    "description": "- 글로벌이코노믹 이인수 기자의 2026-10-10 기사다. 2026-10-12 05:15 KST 수집본에는 도입부만 남아 있어 ingest 중 기사 본문을 다시 확인했다. [기사 원문](https://m.g-enews.com/article/Securities/2026/10/202610101149141227e250e8e188_1)",
+    "companies": []
+  },
+  {
+    "title": "Ripple Prime의 기관 금융 확대와 XRP 재평가 전망",
+    "url": "https://timestabloid.com/wall-street-journal-drops-bombshell-article-on-ripple-xrp-expansion/",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ripple-xrp",
+    "tags": [
+      "ripple",
+      "xrp",
+      "prime-brokerage",
+      "etf",
+      "digital-assets"
+    ],
+    "description": "- 글로벌이코노믹 이인수 기자의 2026-10-10 기사다. 2026-10-12 05:15 KST 수집본에는 도입부만 남아 있어 ingest 중 기사 본문을 다시 확인했다. [기사 원문](https://m.g-enews.com/article/Securities/2026/10/202610101149141227e250e8e188_1)",
+    "companies": []
+  },
+  {
+    "title": "Ripple Prime의 기관 금융 확대와 XRP 재평가 전망",
+    "url": "https://ripple.com/solutions/stablecoin/",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-ripple-xrp",
+    "tags": [
+      "ripple",
+      "xrp",
+      "prime-brokerage",
+      "etf",
+      "digital-assets"
+    ],
+    "description": "- 글로벌이코노믹 이인수 기자의 2026-10-10 기사다. 2026-10-12 05:15 KST 수집본에는 도입부만 남아 있어 ingest 중 기사 본문을 다시 확인했다. [기사 원문](https://m.g-enews.com/article/Securities/2026/10/202610101149141227e250e8e188_1)",
+    "companies": []
   },
   {
     "title": "SK어스온, 베트남 15-1/05 광구 원유 생산 개시",
