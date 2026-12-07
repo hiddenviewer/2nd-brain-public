@@ -27870,6 +27870,30 @@
     ]
   },
   {
+    "title": "SK이노베이션 바로사 LNG 이익 전망과 신한투자증권의 목표주가 수정",
+    "url": "https://www.mt.co.kr/stock/2026/10/08/2026100808574781118",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-09-sk-lng-20",
+    "tags": [
+      "kr-stocks",
+      "sk-innovation",
+      "lng",
+      "earnings"
+    ],
+    "description": "- 머니투데이 김나경 기자의 2026년 10월 8일 기사다. 신한투자증권 이진명·김명주 연구원의 다윈 LNG 탐방 보고서를 인용했다. 10월 9일 수집본을 기사 본문과 증권사 공개 요약으로 대조했다. [머니투데이 기사](https://www.mt.co.kr/stock/2026/10/08/2026100808574781118) · [신한투자증권 10월 8일 공개 요약](https://t.me/s",
+    "companies": [
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
     "title": "SK이노베이션 제품 마진 강세와 2026년 3분기 전망·실적",
     "url": "https://www.asiae.co.kr/article/2026100616175203875",
     "category": "investing",
@@ -28073,35 +28097,6 @@
         "sector": "에너지·정유·화학"
       }
     ]
-  },
-  {
-    "title": "SK이노베이션, 바로사 LNG 이익 기대로 목표주가 20% 상향",
-    "url": "https://www.mt.co.kr/stock/2026/10/08/2026100808574781118",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-09",
-    "sourceNote": "2026-10-09-sk-lng-20",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "신한투자증권은 바로사 LNG 도입에 따른 E&S 이익 확대와 정유·윤활유 호조를 반영해 SK이노베이션 목표주가를 24만원으로 높이고 매수 의견을 유지했다.",
-    "companies": [
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
-        "id": "sk-innovation",
-        "label": "SK이노베이션",
-        "ticker": "096770",
-        "sector": "에너지·정유·화학"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "SK이노베이션, 유가 상승과 신규 LNG 공급원 확보로 3분기 호실적 전망",
