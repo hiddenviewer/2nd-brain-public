@@ -22726,6 +22726,12 @@
         "sector": "batteries"
       },
       {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
         "id": "ls-electric",
         "label": "LS일렉트릭",
         "ticker": "010120",
@@ -23410,14 +23416,16 @@
     "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=423923",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-25",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-26-ls-hvdc",
     "tags": [
-      "inbox",
-      "article"
+      "submarine-cables",
+      "hvdc",
+      "offshore-wind",
+      "cable-laying-vessels"
     ],
-    "description": "LS전선과 대한전선이 생산설비와 포설선을 확충하며 해저케이블 제조부터 설치까지 수행할 역량을 강화하고 있다. 주요 목표는 해상풍력과 서해안 HVDC 사업이다.",
+    "description": "- 시사저널e 정용석 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. 수집 메타데이터에 없던 발행일은 기사 원문에서 확인했다. [기사](https://www.sisajournal-e.com/news/articleView.html?idxno=423923) · [[01-raw/articles/2026-09-26-ls-hvdc.md",
     "companies": [
       {
         "id": "korea-electric-power-corporation",
@@ -23426,13 +23434,414 @@
         "sector": "전기 판매, 송배전 및 발전"
       },
       {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-corp",
+        "label": "LS(엘에스)",
+        "ticker": "006260",
+        "sector": "지주회사"
+      },
+      {
+        "id": "ls-marine-solution",
+        "label": "LS마린솔루션",
+        "ticker": "060370",
+        "sector": "전기 및 통신 공사업"
+      },
+      {
         "id": "taihan-cable-and-solution",
         "label": "대한전선",
         "ticker": "001440",
         "sector": "power-cables"
       }
+    ]
+  },
+  {
+    "title": "LS전선·대한전선, 포설선 투자로 해상풍력·HVDC 수주 준비",
+    "url": "https://lscns.co.kr/kr/pr/news_view.asp?idx=119069",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-ls-hvdc",
+    "tags": [
+      "submarine-cables",
+      "hvdc",
+      "offshore-wind",
+      "cable-laying-vessels"
     ],
-    "captureRepair": {}
+    "description": "- 시사저널e 정용석 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. 수집 메타데이터에 없던 발행일은 기사 원문에서 확인했다. [기사](https://www.sisajournal-e.com/news/articleView.html?idxno=423923) · [[01-raw/articles/2026-09-26-ls-hvdc.md",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-corp",
+        "label": "LS(엘에스)",
+        "ticker": "006260",
+        "sector": "지주회사"
+      },
+      {
+        "id": "ls-marine-solution",
+        "label": "LS마린솔루션",
+        "ticker": "060370",
+        "sector": "전기 및 통신 공사업"
+      },
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ]
+  },
+  {
+    "title": "LS전선·대한전선, 포설선 투자로 해상풍력·HVDC 수주 준비",
+    "url": "https://www.lscns.co.kr/kr/pr/news_view.asp?idx=120218",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-ls-hvdc",
+    "tags": [
+      "submarine-cables",
+      "hvdc",
+      "offshore-wind",
+      "cable-laying-vessels"
+    ],
+    "description": "- 시사저널e 정용석 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. 수집 메타데이터에 없던 발행일은 기사 원문에서 확인했다. [기사](https://www.sisajournal-e.com/news/articleView.html?idxno=423923) · [[01-raw/articles/2026-09-26-ls-hvdc.md",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-corp",
+        "label": "LS(엘에스)",
+        "ticker": "006260",
+        "sector": "지주회사"
+      },
+      {
+        "id": "ls-marine-solution",
+        "label": "LS마린솔루션",
+        "ticker": "060370",
+        "sector": "전기 및 통신 공사업"
+      },
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ]
+  },
+  {
+    "title": "LS전선·대한전선, 포설선 투자로 해상풍력·HVDC 수주 준비",
+    "url": "https://www.lscns.co.kr/kr/pr/news_view.asp?idx=120141",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-ls-hvdc",
+    "tags": [
+      "submarine-cables",
+      "hvdc",
+      "offshore-wind",
+      "cable-laying-vessels"
+    ],
+    "description": "- 시사저널e 정용석 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. 수집 메타데이터에 없던 발행일은 기사 원문에서 확인했다. [기사](https://www.sisajournal-e.com/news/articleView.html?idxno=423923) · [[01-raw/articles/2026-09-26-ls-hvdc.md",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-corp",
+        "label": "LS(엘에스)",
+        "ticker": "006260",
+        "sector": "지주회사"
+      },
+      {
+        "id": "ls-marine-solution",
+        "label": "LS마린솔루션",
+        "ticker": "060370",
+        "sector": "전기 및 통신 공사업"
+      },
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ]
+  },
+  {
+    "title": "LS전선·대한전선, 포설선 투자로 해상풍력·HVDC 수주 준비",
+    "url": "https://www.taihan.com/news/pr/releaseDetail?idx=427",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-ls-hvdc",
+    "tags": [
+      "submarine-cables",
+      "hvdc",
+      "offshore-wind",
+      "cable-laying-vessels"
+    ],
+    "description": "- 시사저널e 정용석 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. 수집 메타데이터에 없던 발행일은 기사 원문에서 확인했다. [기사](https://www.sisajournal-e.com/news/articleView.html?idxno=423923) · [[01-raw/articles/2026-09-26-ls-hvdc.md",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-corp",
+        "label": "LS(엘에스)",
+        "ticker": "006260",
+        "sector": "지주회사"
+      },
+      {
+        "id": "ls-marine-solution",
+        "label": "LS마린솔루션",
+        "ticker": "060370",
+        "sector": "전기 및 통신 공사업"
+      },
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ]
+  },
+  {
+    "title": "LS전선·대한전선, 포설선 투자로 해상풍력·HVDC 수주 준비",
+    "url": "https://www.taihan.com/business/product/productDetail?idx=73",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-ls-hvdc",
+    "tags": [
+      "submarine-cables",
+      "hvdc",
+      "offshore-wind",
+      "cable-laying-vessels"
+    ],
+    "description": "- 시사저널e 정용석 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. 수집 메타데이터에 없던 발행일은 기사 원문에서 확인했다. [기사](https://www.sisajournal-e.com/news/articleView.html?idxno=423923) · [[01-raw/articles/2026-09-26-ls-hvdc.md",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-corp",
+        "label": "LS(엘에스)",
+        "ticker": "006260",
+        "sector": "지주회사"
+      },
+      {
+        "id": "ls-marine-solution",
+        "label": "LS마린솔루션",
+        "ticker": "060370",
+        "sector": "전기 및 통신 공사업"
+      },
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ]
+  },
+  {
+    "title": "LS전선·대한전선, 포설선 투자로 해상풍력·HVDC 수주 준비",
+    "url": "https://www.taihan.com/news/pr/releaseDetail?idx=400",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-ls-hvdc",
+    "tags": [
+      "submarine-cables",
+      "hvdc",
+      "offshore-wind",
+      "cable-laying-vessels"
+    ],
+    "description": "- 시사저널e 정용석 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. 수집 메타데이터에 없던 발행일은 기사 원문에서 확인했다. [기사](https://www.sisajournal-e.com/news/articleView.html?idxno=423923) · [[01-raw/articles/2026-09-26-ls-hvdc.md",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-corp",
+        "label": "LS(엘에스)",
+        "ticker": "006260",
+        "sector": "지주회사"
+      },
+      {
+        "id": "ls-marine-solution",
+        "label": "LS마린솔루션",
+        "ticker": "060370",
+        "sector": "전기 및 통신 공사업"
+      },
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ]
+  },
+  {
+    "title": "LS전선·대한전선, 포설선 투자로 해상풍력·HVDC 수주 준비",
+    "url": "https://www.lscns.co.kr/kr/pr/news_view.asp?idx=120430",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-ls-hvdc",
+    "tags": [
+      "submarine-cables",
+      "hvdc",
+      "offshore-wind",
+      "cable-laying-vessels"
+    ],
+    "description": "- 시사저널e 정용석 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. 수집 메타데이터에 없던 발행일은 기사 원문에서 확인했다. [기사](https://www.sisajournal-e.com/news/articleView.html?idxno=423923) · [[01-raw/articles/2026-09-26-ls-hvdc.md",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-corp",
+        "label": "LS(엘에스)",
+        "ticker": "006260",
+        "sector": "지주회사"
+      },
+      {
+        "id": "ls-marine-solution",
+        "label": "LS마린솔루션",
+        "ticker": "060370",
+        "sector": "전기 및 통신 공사업"
+      },
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ]
+  },
+  {
+    "title": "LS전선·대한전선, 포설선 투자로 해상풍력·HVDC 수주 준비",
+    "url": "https://www.lscns.co.kr/kr/pr/news_view.asp?idx=120592",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-26-ls-hvdc",
+    "tags": [
+      "submarine-cables",
+      "hvdc",
+      "offshore-wind",
+      "cable-laying-vessels"
+    ],
+    "description": "- 시사저널e 정용석 기자가 2026년 9월 25일 보도했다. 9월 26일 KST에 수집한 마크다운과 동명 메타데이터를 함께 보존했다. 수집 메타데이터에 없던 발행일은 기사 원문에서 확인했다. [기사](https://www.sisajournal-e.com/news/articleView.html?idxno=423923) · [[01-raw/articles/2026-09-26-ls-hvdc.md",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      },
+      {
+        "id": "ls-cable-and-system",
+        "label": "LS전선",
+        "ticker": "",
+        "sector": "전선 및 케이블 제조"
+      },
+      {
+        "id": "ls-corp",
+        "label": "LS(엘에스)",
+        "ticker": "006260",
+        "sector": "지주회사"
+      },
+      {
+        "id": "ls-marine-solution",
+        "label": "LS마린솔루션",
+        "ticker": "060370",
+        "sector": "전기 및 통신 공사업"
+      },
+      {
+        "id": "taihan-cable-and-solution",
+        "label": "대한전선",
+        "ticker": "001440",
+        "sector": "power-cables"
+      }
+    ]
   },
   {
     "title": "OECD의 2026년 9월 한국 성장률 전망 상향",
