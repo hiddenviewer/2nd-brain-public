@@ -2359,6 +2359,24 @@
     "companies": []
   },
   {
+    "title": "Atlas의 Git 커밋과 에이전트 세션 연결",
+    "url": "https://news.hada.io/topic?id=34344",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-29-atlas",
+    "tags": [
+      "atlas",
+      "git",
+      "multi-agent",
+      "session-capture",
+      "acp"
+    ],
+    "description": "Atlas는 여러 코딩 에이전트를 병렬로 실행하고 Git 커밋에서 작업 요청과 도구 호출 기록을 되짚을 수 있는 데스크톱 도구다. GeekNews의 xguru가 2026년 9월 27일에 소개했으며 볼트에는 한국 시간 9월 29일에 수집됐다.",
+    "companies": []
+  },
+  {
     "title": "Atlassian의 DESIGN.md 공개 - 이식 가능한 디자인 컨텍스트 실전 테스트 교훈",
     "url": "https://news.hada.io/topic?id=30990",
     "category": "ai",
@@ -5458,22 +5476,6 @@
       "article"
     ],
     "description": "제공된 기사 설명에 따르면 Apple은 일부 iPhone Duo의 내부 화면 균열 문제를 인지했으며, AppleCare+ 없이도 교체받을 수 있다고 안내했다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "Atlas - 코딩 에이전트를 위한 소스 관리 및 멀티 에이전트 데스크톱 도구",
-    "url": "https://news.hada.io/topic?id=34344",
-    "category": "apple",
-    "categoryLabel": "Apple",
-    "status": "pending",
-    "updated": "2026-09-28",
-    "sourceNote": "2026-09-29-atlas",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Atlas는 단순 코드 변경뿐만 아니라 에이전트의 요청, 도구 사용 내역, 작업 맥락 및 실패 기록을 Git 커밋에 연결해 추적하는 데스크톱 개발 도구입니다. Claude Code, Codex, ACP 호환 에이전트를 병렬 실행하고 세션 맥락을 상호 공유할 수 있도록 지원합니다.",
     "companies": [],
     "captureRepair": {}
   },
