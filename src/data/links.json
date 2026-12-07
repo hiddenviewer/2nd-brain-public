@@ -15170,18 +15170,21 @@
     "captureRepair": {}
   },
   {
-    "title": "에코프로비엠·삼성SDI, 전고체 배터리 소재 협력으로 2027년 상용화 추진",
+    "title": "에코프로비엠·삼성SDI의 전고체 배터리 소재 공동개발과 2027년 상용화 목표",
     "url": "https://www.ddaily.co.kr/page/view/2026100610221788926",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-07",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-10-08-sdi-2027",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "batteries",
+      "solid-state-batteries",
+      "cathode",
+      "solid-electrolyte"
     ],
-    "description": "에코프로비엠과 삼성SDI가 황화물계 전고체 배터리 소재 개발 MOU를 체결하고, 2027년 상용화를 목표로 연구개발과 양산 준비를 추진한다.",
+    "description": "- 2026-10-06 디지털데일리 기사는 양사의 전고체 배터리 소재 공동개발과 2027년 상용화 목표를 다뤘다. - 기사 페이지에 직접 접근할 수 없어, 10월 6일의 업무협약 발표를 담은 에코프로의 10월 7일 게시물로 핵심 내용을 확인했다. [디지털데일리 기사](https://www.ddaily.co.kr/page/view/2026100610221788926) · [수집 메타데이터](.",
     "companies": [
       {
         "id": "ecopro-bm",
@@ -15195,8 +15198,7 @@
         "ticker": "006400",
         "sector": "batteries"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "에코프로비엠의 삼성SDI 경유 독일 전기차 양극재 공급 확대",
