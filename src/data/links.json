@@ -6204,29 +6204,6 @@
     "captureRepair": {}
   },
   {
-    "title": "중국 외 전기차 시장 30.5% 성장…현대차그룹 4위",
-    "url": "https://www.m-i.kr/news/articleView.html?idxno=1412643",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-10",
-    "sourceNote": "2026-09-11-30-5-4",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "올해 1∼7월 중국 제외 글로벌 전기차 인도량은 543만4000대로 30.5% 증가했으며, 현대차그룹은 44만1000대로 4위를 기록했다.",
-    "companies": [
-      {
-        "id": "hyundai-motor",
-        "label": "현대차",
-        "ticker": "005380",
-        "sector": "automotive"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "중국 철강 45개 안팎 업체 자율 감산 선언",
     "url": "https://v.daum.net/v/20260921060436886",
     "category": "general",
@@ -13334,6 +13311,66 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "중국 제외 전기차 시장 30.5% 성장과 현대차그룹 4위",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=1412643",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-11-hyundai-group-ex-china-ev-deliveries",
+    "tags": [
+      "automotive",
+      "ev",
+      "market-share",
+      "hyundai-motor-group"
+    ],
+    "description": "- 매일일보 김현우 기자의 2026-09-10 보도. 12월 7일 검색 색인에서 기사 본문을 확인했다. [매일일보 기사](https://www.m-i.kr/news/articleView.html?idxno=1412643) - 수치와 집계 범위는 같은 날 공개된 SNE리서치 발표와 대조했다. 동명 메타데이터에는 캡처 시의 요약과 확인 한계가 남아 있다. [SNE리서치 발표](https://ww",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "중국 제외 전기차 시장 30.5% 성장과 현대차그룹 4위",
+    "url": "https://www.sneresearch.com/en/insight/release_view/732/page/0",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-11-hyundai-group-ex-china-ev-deliveries",
+    "tags": [
+      "automotive",
+      "ev",
+      "market-share",
+      "hyundai-motor-group"
+    ],
+    "description": "- 매일일보 김현우 기자의 2026-09-10 보도. 12월 7일 검색 색인에서 기사 본문을 확인했다. [매일일보 기사](https://www.m-i.kr/news/articleView.html?idxno=1412643) - 수치와 집계 범위는 같은 날 공개된 SNE리서치 발표와 대조했다. 동명 메타데이터에는 캡처 시의 요약과 확인 한계가 남아 있다. [SNE리서치 발표](https://ww",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      },
+      {
+        "id": "kia",
+        "label": "기아",
+        "ticker": "000270",
+        "sector": "automotive"
+      }
+    ]
   },
   {
     "title": "중국 BOE, 8.6세대 OLED 양산 일정 앞당김",
