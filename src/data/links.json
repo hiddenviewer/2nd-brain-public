@@ -4622,6 +4622,74 @@
     "companies": []
   },
   {
+    "title": "Stanford CS146S 한국어판 | The Modern Software Developer",
+    "url": "https://kr.themodernsoftware.dev/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-cs146s-korean-edition-the-modern-software-developer",
+    "tags": [
+      "cs146s",
+      "coding-agents",
+      "curriculum",
+      "translation"
+    ],
+    "description": "Team Attention이 Stanford CS146S 강좌의 읽기 자료를 한국어로 제공하는 번역 프로젝트다. 이 강좌는 AI 코딩 에이전트와 함께 소프트웨어를 계획하고 구현하고 검증하는 흐름을 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "Stanford CS146S 한국어판 | The Modern Software Developer",
+    "url": "https://github.com/team-attention/stanford-cs146s-kr/blob/main/README.md",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-cs146s-korean-edition-the-modern-software-developer",
+    "tags": [
+      "cs146s",
+      "coding-agents",
+      "curriculum",
+      "translation"
+    ],
+    "description": "Team Attention이 Stanford CS146S 강좌의 읽기 자료를 한국어로 제공하는 번역 프로젝트다. 이 강좌는 AI 코딩 에이전트와 함께 소프트웨어를 계획하고 구현하고 검증하는 흐름을 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "Stanford CS146S 한국어판 | The Modern Software Developer",
+    "url": "https://themodernsoftware.dev/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-cs146s-korean-edition-the-modern-software-developer",
+    "tags": [
+      "cs146s",
+      "coding-agents",
+      "curriculum",
+      "translation"
+    ],
+    "description": "Team Attention이 Stanford CS146S 강좌의 읽기 자료를 한국어로 제공하는 번역 프로젝트다. 이 강좌는 AI 코딩 에이전트와 함께 소프트웨어를 계획하고 구현하고 검증하는 흐름을 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "Stanford CS146S 한국어판 | The Modern Software Developer",
+    "url": "https://themodernsoftware.dev/fall2025",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-cs146s-korean-edition-the-modern-software-developer",
+    "tags": [
+      "cs146s",
+      "coding-agents",
+      "curriculum",
+      "translation"
+    ],
+    "description": "Team Attention이 Stanford CS146S 강좌의 읽기 자료를 한국어로 제공하는 번역 프로젝트다. 이 강좌는 AI 코딩 에이전트와 함께 소프트웨어를 계획하고 구현하고 검증하는 흐름을 다룬다.",
+    "companies": []
+  },
+  {
     "title": "supertree - 디시젼 트리 인터랙티브 시각화 도구",
     "url": "https://news.hada.io/topic?id=31025",
     "category": "ai",
@@ -6671,22 +6739,6 @@
     ],
     "description": "GeekNews에 공유된 Coursera 기반 University of London 컴퓨터과학 학사 과정 후기 요약 메모다. 21년 경력의 소프트웨어 개발자/MLE가 학위 없이 경력을 쌓아오다 해외 취업 비자와 지식 공백 문제를 해결하기 위해 온라인 CS 학위를 병행했고, 3년 9개월 만에 마쳤다는 경험담을 다룬다.",
     "companies": []
-  },
-  {
-    "title": "CS146S Korean Edition | The Modern Software Developer",
-    "url": "https://kr.themodernsoftware.dev/",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-18",
-    "sourceNote": "2026-09-19-cs146s-korean-edition-the-modern-software-developer",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Stanford CS146S 'The Modern Software Developer' 강좌의 한국어 버전을 소개하는 article 링크로 보입니다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "EU, 중국 위험서 벗어난다… '공급망 다각화법' 12월 전격 도입 - 글로벌이코노믹",
