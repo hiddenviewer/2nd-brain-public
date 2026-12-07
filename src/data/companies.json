@@ -40167,14 +40167,15 @@
     "label": "한국거래소",
     "ticker": "",
     "sector": "증권 및 파생상품 거래소",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "confidence": "medium",
     "dartCorpCode": "00536383",
     "naverFinanceUrl": "",
     "sources": [
       "2026-09-11-krx-after-market",
       "2026-09-19-ipo",
-      "2026-09-25-kosdaq-delisting-and-konex-transfer"
+      "2026-09-25-kosdaq-delisting-and-konex-transfer",
+      "2026-10-25-pbr-62"
     ],
     "aliases": [
       "korea-exchange",

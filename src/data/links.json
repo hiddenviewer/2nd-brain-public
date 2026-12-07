@@ -7095,22 +7095,6 @@
     "companies": []
   },
   {
-    "title": "저PBR 명단 공개 앞두고 상장사 62곳 개선계획 제출",
-    "url": "https://www.chosun.com/economy/stock-finance/2026/10/25/AFKJRKVUHRGMLIEJHA5F6QMPYA/",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-25",
-    "sourceNote": "2026-10-25-pbr-62",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "저평가 상장사 명단 공개를 앞두고 62개 기업이 기업가치 개선계획을 제출했으며, 이들의 평균 PBR은 약 0.3배였다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "주말마다 늦잠 자는 사람 주목…심장 건강에 중요한 수면 규칙성",
     "url": "https://naver.me/5kPc1QXw",
     "category": "general",
@@ -19516,6 +19500,102 @@
     ]
   },
   {
+    "title": "저PBR 개선계획 공시 62곳과 한국거래소 첫 공표",
+    "url": "https://www.chosun.com/economy/stock-finance/2026/10/25/AFKJRKVUHRGMLIEJHA5F6QMPYA/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-25-pbr-62",
+    "tags": [
+      "kr-stocks",
+      "pbr",
+      "value-up",
+      "shareholder-returns"
+    ],
+    "description": "2026년 10월 22일까지 62개 상장사가 PBR 개선계획을 공시했다. 이들의 평균 PBR은 보도 기준 약 0.3배였다. 한국거래소는 11월 2일 저PBR 기업 151곳을 처음 공표했다.",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
+    "title": "저PBR 개선계획 공시 62곳과 한국거래소 첫 공표",
+    "url": "https://www.fsc.go.kr/no010101/87419",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-25-pbr-62",
+    "tags": [
+      "kr-stocks",
+      "pbr",
+      "value-up",
+      "shareholder-returns"
+    ],
+    "description": "2026년 10월 22일까지 62개 상장사가 PBR 개선계획을 공시했다. 이들의 평균 PBR은 보도 기준 약 0.3배였다. 한국거래소는 11월 2일 저PBR 기업 151곳을 처음 공표했다.",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
+    "title": "저PBR 개선계획 공시 62곳과 한국거래소 첫 공표",
+    "url": "https://kind.krx.co.kr/valueup/lowpbr.do?method=valueupLowpbrMain",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-25-pbr-62",
+    "tags": [
+      "kr-stocks",
+      "pbr",
+      "value-up",
+      "shareholder-returns"
+    ],
+    "description": "2026년 10월 22일까지 62개 상장사가 PBR 개선계획을 공시했다. 이들의 평균 PBR은 보도 기준 약 0.3배였다. 한국거래소는 11월 2일 저PBR 기업 151곳을 처음 공표했다.",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
+    "title": "저PBR 개선계획 공시 62곳과 한국거래소 첫 공표",
+    "url": "https://file.alphasquare.co.kr/media/pdfs/market-report/%EA%B8%B0%ED%83%80_ESG_20261103%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf#page=2",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-25-pbr-62",
+    "tags": [
+      "kr-stocks",
+      "pbr",
+      "value-up",
+      "shareholder-returns"
+    ],
+    "description": "2026년 10월 22일까지 62개 상장사가 PBR 개선계획을 공시했다. 이들의 평균 PBR은 보도 기준 약 0.3배였다. 한국거래소는 11월 2일 저PBR 기업 151곳을 처음 공표했다.",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
     "title": "제1회 해상풍력발전위원회와 정부 주도 계획입지 전환",
     "url": "https://www.etoday.co.kr/news/view/2621096",
     "category": "investing",
@@ -21689,7 +21769,7 @@
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
-    "updated": "2026-06-29",
+    "updated": "2026-12-08",
     "sourceNote": "2026-06-29-pbr",
     "tags": [
       "kr-stocks",
