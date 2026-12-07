@@ -4819,35 +4819,6 @@
     "companies": []
   },
   {
-    "title": "LG전자, 가전 데이터 접근권한을 토큰으로 관리하는 거래 기술 추진",
-    "url": "https://www.bonmedia.kr/news/articleView.html?idxno=8622",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-11",
-    "sourceNote": "2026-10-11-lg",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "LG전자가 가전 이용 데이터를 선별 등록하고 접근권한을 토큰으로 통제하는 블록체인 기술을 특허 출원했다. 데이터 거래와 보상 모델의 가능성을 제시하지만 실제 서비스 도입은 확인되지 않았다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-electronics",
-        "label": "LG전자",
-        "ticker": "066570",
-        "sector": "electronics"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "LLM 사용량과 업무 강도에 따른 자동 작업 분배와 모니터링",
     "url": "https://www.valley.town/space/@jangdt/articles/6adca30356371576de244cf4",
     "category": "ai",
@@ -28418,6 +28389,56 @@
         "ticker": "003550",
         "sector": "holding-company"
       },
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자의 가전 이용 데이터 거래와 토큰 기반 접근권한 특허 출원",
+    "url": "https://www.bonmedia.kr/news/articleView.html?idxno=8622",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-lg",
+    "tags": [
+      "kr-stocks",
+      "lg-electronics",
+      "home-appliances",
+      "data-governance",
+      "patents"
+    ],
+    "description": "2026-10-11 수집한 본미디어 기사는 가전 이용 기록에 대한 접근권한을 토큰으로 관리하는 LG전자의 미국 특허 출원을 다룬다. 기사 본문에 직접 접근할 수 없어 수집본을 공개특허 사본과 대조했다.",
+    "companies": [
+      {
+        "id": "lg-electronics",
+        "label": "LG전자",
+        "ticker": "066570",
+        "sector": "electronics"
+      }
+    ]
+  },
+  {
+    "title": "LG전자의 가전 이용 데이터 거래와 토큰 기반 접근권한 특허 출원",
+    "url": "https://patents.justia.com/patent/20260278604",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-lg",
+    "tags": [
+      "kr-stocks",
+      "lg-electronics",
+      "home-appliances",
+      "data-governance",
+      "patents"
+    ],
+    "description": "2026-10-11 수집한 본미디어 기사는 가전 이용 기록에 대한 접근권한을 토큰으로 관리하는 LG전자의 미국 특허 출원을 다룬다. 기사 본문에 직접 접근할 수 없어 수집본을 공개특허 사본과 대조했다.",
+    "companies": [
       {
         "id": "lg-electronics",
         "label": "LG전자",
