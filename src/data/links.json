@@ -5936,22 +5936,6 @@
     "captureRepair": {}
   },
   {
-    "title": "신형 Polestar 4 SUV와 기존 쿠페의 차이 및 경쟁 모델 비교",
-    "url": "https://m.kbchachacha.com/public/web/magazine/detail.kbc?magazineSeq=54633",
-    "category": "apple",
-    "categoryLabel": "Apple",
-    "status": "pending",
-    "updated": "2026-10-20",
-    "sourceNote": "2026-10-21-polestar-4-suv",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "신형 Polestar 4 SUV의 뒷유리·적재 공간 변화와 경쟁 모델 비교를 다루는 기사이나, 본문을 확보하지 못해 구체적인 내용은 확인할 수 없습니다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "애플, Apple Intelligence 기반 차세대 Siri AI 공개",
     "url": "https://news.hada.io/topic?id=30313",
     "category": "apple",
@@ -22779,6 +22763,126 @@
     "description": "폴스타코리아가 폴스타 4의 평균 3개월 이상 출고 대기와 약 1500명의 대기 수요에 대응해 내년 배정 물량 일부의 조기 도입을 검토한다.",
     "companies": [],
     "captureRepair": {}
+  },
+  {
+    "title": "폴스타 4 SUV의 뒷유리·적재 공간과 르노코리아 부산 생산",
+    "url": "https://m.kbchachacha.com/public/web/magazine/detail.kbc?magazineSeq=54633",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-21-polestar-4-suv",
+    "tags": [
+      "electric-vehicles",
+      "contract-manufacturing",
+      "polestar",
+      "renault-korea"
+    ],
+    "description": "KB차차차 매거진 기사 링크를 2026-10-21 02:45 KST에 수집했다. 기사 본문은 열리지 않아 발행일과 작성자는 미확인이다. 제목과 설명은 뒷유리·적재 공간과 마칸·모델 Y 비교를 예고한다. 차체별 적재 용량과 르노코리아 부산 생산은 폴스타 공식 자료에서 확인했다.",
+    "companies": [
+      {
+        "id": "renault-korea",
+        "label": "르노코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      }
+    ]
+  },
+  {
+    "title": "폴스타 4 SUV의 뒷유리·적재 공간과 르노코리아 부산 생산",
+    "url": "https://investors.polestar.com/news-releases/news-release-details/polestar-expands-best-selling-model-line-new-polestar-4-suv-sale",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-21-polestar-4-suv",
+    "tags": [
+      "electric-vehicles",
+      "contract-manufacturing",
+      "polestar",
+      "renault-korea"
+    ],
+    "description": "KB차차차 매거진 기사 링크를 2026-10-21 02:45 KST에 수집했다. 기사 본문은 열리지 않아 발행일과 작성자는 미확인이다. 제목과 설명은 뒷유리·적재 공간과 마칸·모델 Y 비교를 예고한다. 차체별 적재 용량과 르노코리아 부산 생산은 폴스타 공식 자료에서 확인했다.",
+    "companies": [
+      {
+        "id": "renault-korea",
+        "label": "르노코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      }
+    ]
+  },
+  {
+    "title": "폴스타 4 SUV의 뒷유리·적재 공간과 르노코리아 부산 생산",
+    "url": "https://www.polestar.com/uk/support/polestar-4/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-21-polestar-4-suv",
+    "tags": [
+      "electric-vehicles",
+      "contract-manufacturing",
+      "polestar",
+      "renault-korea"
+    ],
+    "description": "KB차차차 매거진 기사 링크를 2026-10-21 02:45 KST에 수집했다. 기사 본문은 열리지 않아 발행일과 작성자는 미확인이다. 제목과 설명은 뒷유리·적재 공간과 마칸·모델 Y 비교를 예고한다. 차체별 적재 용량과 르노코리아 부산 생산은 폴스타 공식 자료에서 확인했다.",
+    "companies": [
+      {
+        "id": "renault-korea",
+        "label": "르노코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      }
+    ]
+  },
+  {
+    "title": "폴스타 4 SUV의 뒷유리·적재 공간과 르노코리아 부산 생산",
+    "url": "https://investors.polestar.com/static-files/dc8f993c-ad52-4ed3-baf9-550e6ebedf26#page=48",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-21-polestar-4-suv",
+    "tags": [
+      "electric-vehicles",
+      "contract-manufacturing",
+      "polestar",
+      "renault-korea"
+    ],
+    "description": "KB차차차 매거진 기사 링크를 2026-10-21 02:45 KST에 수집했다. 기사 본문은 열리지 않아 발행일과 작성자는 미확인이다. 제목과 설명은 뒷유리·적재 공간과 마칸·모델 Y 비교를 예고한다. 차체별 적재 용량과 르노코리아 부산 생산은 폴스타 공식 자료에서 확인했다.",
+    "companies": [
+      {
+        "id": "renault-korea",
+        "label": "르노코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      }
+    ]
+  },
+  {
+    "title": "폴스타 4 SUV의 뒷유리·적재 공간과 르노코리아 부산 생산",
+    "url": "https://investors.polestar.com/static-files/4e43fc44-6eeb-4ee5-b3d0-56bf14d0c957#page=9",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-21-polestar-4-suv",
+    "tags": [
+      "electric-vehicles",
+      "contract-manufacturing",
+      "polestar",
+      "renault-korea"
+    ],
+    "description": "KB차차차 매거진 기사 링크를 2026-10-21 02:45 KST에 수집했다. 기사 본문은 열리지 않아 발행일과 작성자는 미확인이다. 제목과 설명은 뒷유리·적재 공간과 마칸·모델 Y 비교를 예고한다. 차체별 적재 용량과 르노코리아 부산 생산은 폴스타 공식 자료에서 확인했다.",
+    "companies": [
+      {
+        "id": "renault-korea",
+        "label": "르노코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      }
+    ]
   },
   {
     "title": "하동 LNG EPC 수주와 한미 원전 협력",
