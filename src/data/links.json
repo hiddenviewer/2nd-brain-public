@@ -13170,6 +13170,12 @@
         "sector": "자료 처리업, AI 데이터센터 개발"
       },
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "gs-engineering-construction",
         "label": "GS건설",
         "ticker": "006360",
@@ -13204,6 +13210,12 @@
         "label": "동해에이아이제3캠퍼스",
         "ticker": "",
         "sector": "자료 처리업, AI 데이터센터 개발"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
       },
       {
         "id": "gs-engineering-construction",
@@ -18503,6 +18515,12 @@
         "label": "에코프로",
         "ticker": "086520",
         "sector": "holding-company"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
       }
     ]
   },
@@ -18540,6 +18558,12 @@
         "label": "에코프로",
         "ticker": "086520",
         "sector": "holding-company"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
       }
     ]
   },
@@ -18577,6 +18601,12 @@
         "label": "에코프로",
         "ticker": "086520",
         "sector": "holding-company"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
       }
     ]
   },
@@ -18614,6 +18644,12 @@
         "label": "에코프로",
         "ticker": "086520",
         "sector": "holding-company"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
       }
     ]
   },
@@ -18638,6 +18674,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -18662,6 +18704,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -18686,6 +18734,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -18710,6 +18764,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -18734,6 +18794,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -18758,6 +18824,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -18784,6 +18856,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -18810,6 +18888,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -18835,6 +18919,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       },
       {
         "id": "samsung-sdi",
@@ -18868,6 +18958,12 @@
         "sector": "battery materials"
       },
       {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
+      },
+      {
         "id": "samsung-sdi",
         "label": "삼성SDI",
         "ticker": "006400",
@@ -18897,6 +18993,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       },
       {
         "id": "samsung-sdi",
@@ -18930,6 +19032,12 @@
         "sector": "battery materials"
       },
       {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
+      },
+      {
         "id": "samsung-sdi",
         "label": "삼성SDI",
         "ticker": "006400",
@@ -18958,6 +19066,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       },
       {
         "id": "samsung-sdi",
@@ -18990,6 +19104,12 @@
         "sector": "battery materials"
       },
       {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
+      },
+      {
         "id": "samsung-sdi",
         "label": "삼성SDI",
         "ticker": "006400",
@@ -19018,6 +19138,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       },
       {
         "id": "samsung-sdi",
@@ -19050,6 +19176,12 @@
         "sector": "battery materials"
       },
       {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
+      },
+      {
         "id": "samsung-sdi",
         "label": "삼성SDI",
         "ticker": "006400",
@@ -19079,6 +19211,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -19104,6 +19242,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -19129,6 +19273,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -19156,6 +19306,12 @@
         "label": "에코프로에이치엔",
         "ticker": "383310",
         "sector": "environmental-materials-and-semiconductor-emissions-equipment"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -19181,6 +19337,12 @@
         "label": "에코프로에이치엔",
         "ticker": "383310",
         "sector": "environmental-materials-and-semiconductor-emissions-equipment"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -19206,6 +19368,12 @@
         "label": "에코프로에이치엔",
         "ticker": "383310",
         "sector": "environmental-materials-and-semiconductor-emissions-equipment"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
@@ -21008,6 +21176,12 @@
         "sector": "battery materials"
       },
       {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
+      },
+      {
         "id": "enchem",
         "label": "엔켐",
         "ticker": "348370",
@@ -21067,6 +21241,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       },
       {
         "id": "enchem",
@@ -21130,6 +21310,12 @@
         "sector": "battery materials"
       },
       {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
+      },
+      {
         "id": "enchem",
         "label": "엔켐",
         "ticker": "348370",
@@ -21189,6 +21375,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       },
       {
         "id": "enchem",
@@ -24829,48 +25021,72 @@
     ]
   },
   {
-    "title": "폴스타 4 출고 대기 장기화…2027년 물량 조기 도입 검토",
-    "url": "https://www.newsis.com/view/NISX20261105_0003856770",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-06",
-    "sourceNote": "2026-11-07-4-2027",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "폴스타코리아가 폴스타 4의 평균 3개월 이상 출고 대기와 약 1500명의 대기 수요에 대응해 내년 배정 물량 일부의 조기 도입을 검토한다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "폴스타 4 SUV의 뒷유리·적재 공간과 르노코리아 부산 생산",
-    "url": "https://m.kbchachacha.com/public/web/magazine/detail.kbc?magazineSeq=54633",
+    "title": "폴스타 4 쿠페 출고 대기와 2027년 배정 물량 조기 도입 검토",
+    "url": "https://investors.polestar.com/news-releases/news-release-details/polestar-expands-best-selling-model-line-new-polestar-4-suv-sale",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
     "updated": "2026-12-08",
-    "sourceNote": "2026-10-21-polestar-4-suv",
+    "sourceNote": "2026-11-07-polestar-4-korea-delivery-wait",
     "tags": [
       "electric-vehicles",
-      "contract-manufacturing",
       "polestar",
-      "renault-korea"
+      "korea-auto-sales"
     ],
-    "description": "KB차차차 매거진 기사 링크를 2026-10-21 02:45 KST에 수집했다. 기사 본문은 열리지 않아 발행일과 작성자는 미확인이다. 제목과 설명은 뒷유리·적재 공간과 마칸·모델 Y 비교를 예고한다. 차체별 적재 용량과 르노코리아 부산 생산은 폴스타 공식 자료에서 확인했다.",
-    "companies": [
-      {
-        "id": "renault-korea",
-        "label": "르노코리아",
-        "ticker": "",
-        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
-      }
-    ]
+    "description": "뉴시스 남주현 기자가 2026-11-05 16:29 KST에 보도한 기사다. 원문에서 회사 설명과 한국수입자동차협회(KAIDA) 등록 통계 인용을 확인했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261105_0003856770)",
+    "companies": []
+  },
+  {
+    "title": "폴스타 4 쿠페 출고 대기와 2027년 배정 물량 조기 도입 검토",
+    "url": "https://www.newsis.com/view/NISX20261105_0003856770",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-polestar-4-korea-delivery-wait",
+    "tags": [
+      "electric-vehicles",
+      "polestar",
+      "korea-auto-sales"
+    ],
+    "description": "뉴시스 남주현 기자가 2026-11-05 16:29 KST에 보도한 기사다. 원문에서 회사 설명과 한국수입자동차협회(KAIDA) 등록 통계 인용을 확인했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261105_0003856770)",
+    "companies": []
+  },
+  {
+    "title": "폴스타 4 쿠페 출고 대기와 2027년 배정 물량 조기 도입 검토",
+    "url": "https://www.polestar.com/kr/news/my27-polestar-4",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-polestar-4-korea-delivery-wait",
+    "tags": [
+      "electric-vehicles",
+      "polestar",
+      "korea-auto-sales"
+    ],
+    "description": "뉴시스 남주현 기자가 2026-11-05 16:29 KST에 보도한 기사다. 원문에서 회사 설명과 한국수입자동차협회(KAIDA) 등록 통계 인용을 확인했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261105_0003856770)",
+    "companies": []
+  },
+  {
+    "title": "폴스타 4 쿠페 출고 대기와 2027년 배정 물량 조기 도입 검토",
+    "url": "https://www.polestar.com/kr/polestar-4-models/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-polestar-4-korea-delivery-wait",
+    "tags": [
+      "electric-vehicles",
+      "polestar",
+      "korea-auto-sales"
+    ],
+    "description": "뉴시스 남주현 기자가 2026-11-05 16:29 KST에 보도한 기사다. 원문에서 회사 설명과 한국수입자동차협회(KAIDA) 등록 통계 인용을 확인했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261105_0003856770)",
+    "companies": []
   },
   {
     "title": "폴스타 4 SUV의 뒷유리·적재 공간과 르노코리아 부산 생산",
-    "url": "https://investors.polestar.com/news-releases/news-release-details/polestar-expands-best-selling-model-line-new-polestar-4-suv-sale",
+    "url": "https://m.kbchachacha.com/public/web/magazine/detail.kbc?magazineSeq=54633",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -29294,6 +29510,12 @@
         "label": "에코프로비엠",
         "ticker": "247540",
         "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
       }
     ]
   },
