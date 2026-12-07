@@ -1,5 +1,101 @@
 [
   {
+    "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
+    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=448545",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-lng",
+    "tags": [
+      "kr-stocks",
+      "lng",
+      "natural-gas",
+      "energy-security"
+    ],
+    "description": "- 비즈니스포스트는 유럽의 낮은 천연가스 재고와 중동산 LNG 공급 차질이 한국의 대체 물량 조달에 부담을 줄 수 있다고 보도했다. [기사 주소](https://www.businesspost.co.kr/BP?command=article_view&num=448545) - 2026-10-11 수집본은 제목과 요약을 담고 있다. 동일 기사 번호의 검색 색인에서 도입부를 확인했다. 기사 본문과 발행",
+    "companies": [
+      {
+        "id": "korea-gas-corporation",
+        "label": "한국가스공사",
+        "ticker": "036460",
+        "sector": "연료용 가스 제조 및 배관공급업"
+      }
+    ]
+  },
+  {
+    "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
+    "url": "https://www.iea.org/files/42bb838f-d20d-4815-8554-32146033967d/GlobalGasSecurityReview2026.pdf#page=61",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-lng",
+    "tags": [
+      "kr-stocks",
+      "lng",
+      "natural-gas",
+      "energy-security"
+    ],
+    "description": "- 비즈니스포스트는 유럽의 낮은 천연가스 재고와 중동산 LNG 공급 차질이 한국의 대체 물량 조달에 부담을 줄 수 있다고 보도했다. [기사 주소](https://www.businesspost.co.kr/BP?command=article_view&num=448545) - 2026-10-11 수집본은 제목과 요약을 담고 있다. 동일 기사 번호의 검색 색인에서 도입부를 확인했다. 기사 본문과 발행",
+    "companies": [
+      {
+        "id": "korea-gas-corporation",
+        "label": "한국가스공사",
+        "ticker": "036460",
+        "sector": "연료용 가스 제조 및 배관공급업"
+      }
+    ]
+  },
+  {
+    "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
+    "url": "https://www.kogas.or.kr/site/koGas/bbs/View.do?Key=1010202000000&boardIdx=46725&cbIdx=41",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-lng",
+    "tags": [
+      "kr-stocks",
+      "lng",
+      "natural-gas",
+      "energy-security"
+    ],
+    "description": "- 비즈니스포스트는 유럽의 낮은 천연가스 재고와 중동산 LNG 공급 차질이 한국의 대체 물량 조달에 부담을 줄 수 있다고 보도했다. [기사 주소](https://www.businesspost.co.kr/BP?command=article_view&num=448545) - 2026-10-11 수집본은 제목과 요약을 담고 있다. 동일 기사 번호의 검색 색인에서 도입부를 확인했다. 기사 본문과 발행",
+    "companies": [
+      {
+        "id": "korea-gas-corporation",
+        "label": "한국가스공사",
+        "ticker": "036460",
+        "sector": "연료용 가스 제조 및 배관공급업"
+      }
+    ]
+  },
+  {
+    "title": "유럽 가스 재고와 한국의 LNG 조달 경쟁",
+    "url": "https://www.kogas.or.kr/site/koGas/bbs/View.do?Key=1010202000000&boardIdx=47472&cbIdx=41",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-11-lng",
+    "tags": [
+      "kr-stocks",
+      "lng",
+      "natural-gas",
+      "energy-security"
+    ],
+    "description": "- 비즈니스포스트는 유럽의 낮은 천연가스 재고와 중동산 LNG 공급 차질이 한국의 대체 물량 조달에 부담을 줄 수 있다고 보도했다. [기사 주소](https://www.businesspost.co.kr/BP?command=article_view&num=448545) - 2026-10-11 수집본은 제목과 요약을 담고 있다. 동일 기사 번호의 검색 색인에서 도입부를 확인했다. 기사 본문과 발행",
+    "companies": [
+      {
+        "id": "korea-gas-corporation",
+        "label": "한국가스공사",
+        "ticker": "036460",
+        "sector": "연료용 가스 제조 및 배관공급업"
+      }
+    ]
+  },
+  {
     "title": "AI 부품·전력기기 확보 경쟁과 장기공급계약 확대",
     "url": "https://sem.samsung.com/global/about-us/investor-relations/disclosure/view.do?id=330",
     "category": "investing",
@@ -7051,22 +7147,6 @@
       "article"
     ],
     "description": "기사는 정유시설 피해와 정기보수 지연으로 디젤 공급난이 2027년 중반까지 이어질 수 있다고 보도한다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
-    "title": "유럽 LNG 확보 경쟁, 한국 물량 확보의 변수",
-    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=448545",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-11",
-    "sourceNote": "2026-10-11-lng",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "제공된 제목은 유럽의 낮은 가스 재고와 LNG 확보 경쟁이 한국의 물량 확보에 변수로 작용한다는 내용을 담고 있다. 본문은 확인하지 못했다.",
     "companies": [],
     "captureRepair": {}
   },
