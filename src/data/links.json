@@ -7106,20 +7106,123 @@
     "companies": []
   },
   {
-    "title": "Cloudflare, 모든 요금제에 Vary 기반 캐시 지원 추가",
+    "title": "Cloudflare Cache Rules의 Vary 기반 캐시",
     "url": "https://news.hada.io/topic?id=34282",
     "category": "general",
     "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-26",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-27-cloudflare-vary",
     "tags": [
-      "inbox",
-      "article"
+      "http",
+      "cdn",
+      "caching",
+      "cloudflare"
     ],
-    "description": "Cloudflare가 Cache Rules에 Vary 지원을 추가했다. 같은 URL의 언어·콘텐츠 형식별 응답을 구분해 캐시하면서, 헤더 정규화로 불필요한 캐시 분산을 줄일 수 있다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- GeekNews 수집본은 2026년 9월 27일(KST)에 보관했다. Cloudflare 기술 블로그 원문은 9월 22일에 발행됐고, 전 요금제 제공을 명시한 공식 변경 기록은 7월 2일자다. [GeekNews 글](https://news.hada.io/topic?id=34282) · [Cloudflare 기술 블로그](https://blog.cloudflare.com/vary-suppo",
+    "companies": []
+  },
+  {
+    "title": "Cloudflare Cache Rules의 Vary 기반 캐시",
+    "url": "https://blog.cloudflare.com/vary-support/",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-cloudflare-vary",
+    "tags": [
+      "http",
+      "cdn",
+      "caching",
+      "cloudflare"
+    ],
+    "description": "- GeekNews 수집본은 2026년 9월 27일(KST)에 보관했다. Cloudflare 기술 블로그 원문은 9월 22일에 발행됐고, 전 요금제 제공을 명시한 공식 변경 기록은 7월 2일자다. [GeekNews 글](https://news.hada.io/topic?id=34282) · [Cloudflare 기술 블로그](https://blog.cloudflare.com/vary-suppo",
+    "companies": []
+  },
+  {
+    "title": "Cloudflare Cache Rules의 Vary 기반 캐시",
+    "url": "https://developers.cloudflare.com/cache/changelog/#2026-07-02",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-cloudflare-vary",
+    "tags": [
+      "http",
+      "cdn",
+      "caching",
+      "cloudflare"
+    ],
+    "description": "- GeekNews 수집본은 2026년 9월 27일(KST)에 보관했다. Cloudflare 기술 블로그 원문은 9월 22일에 발행됐고, 전 요금제 제공을 명시한 공식 변경 기록은 7월 2일자다. [GeekNews 글](https://news.hada.io/topic?id=34282) · [Cloudflare 기술 블로그](https://blog.cloudflare.com/vary-suppo",
+    "companies": []
+  },
+  {
+    "title": "Cloudflare Cache Rules의 Vary 기반 캐시",
+    "url": "https://developers.cloudflare.com/cache/concepts/vary/#actions",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-cloudflare-vary",
+    "tags": [
+      "http",
+      "cdn",
+      "caching",
+      "cloudflare"
+    ],
+    "description": "- GeekNews 수집본은 2026년 9월 27일(KST)에 보관했다. Cloudflare 기술 블로그 원문은 9월 22일에 발행됐고, 전 요금제 제공을 명시한 공식 변경 기록은 7월 2일자다. [GeekNews 글](https://news.hada.io/topic?id=34282) · [Cloudflare 기술 블로그](https://blog.cloudflare.com/vary-suppo",
+    "companies": []
+  },
+  {
+    "title": "Cloudflare Cache Rules의 Vary 기반 캐시",
+    "url": "https://developers.cloudflare.com/cache/concepts/vary/#origin-request-headers",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-cloudflare-vary",
+    "tags": [
+      "http",
+      "cdn",
+      "caching",
+      "cloudflare"
+    ],
+    "description": "- GeekNews 수집본은 2026년 9월 27일(KST)에 보관했다. Cloudflare 기술 블로그 원문은 9월 22일에 발행됐고, 전 요금제 제공을 명시한 공식 변경 기록은 7월 2일자다. [GeekNews 글](https://news.hada.io/topic?id=34282) · [Cloudflare 기술 블로그](https://blog.cloudflare.com/vary-suppo",
+    "companies": []
+  },
+  {
+    "title": "Cloudflare Cache Rules의 Vary 기반 캐시",
+    "url": "https://developers.cloudflare.com/cache/concepts/vary/#accept-language",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-cloudflare-vary",
+    "tags": [
+      "http",
+      "cdn",
+      "caching",
+      "cloudflare"
+    ],
+    "description": "- GeekNews 수집본은 2026년 9월 27일(KST)에 보관했다. Cloudflare 기술 블로그 원문은 9월 22일에 발행됐고, 전 요금제 제공을 명시한 공식 변경 기록은 7월 2일자다. [GeekNews 글](https://news.hada.io/topic?id=34282) · [Cloudflare 기술 블로그](https://blog.cloudflare.com/vary-suppo",
+    "companies": []
+  },
+  {
+    "title": "Cloudflare Cache Rules의 Vary 기반 캐시",
+    "url": "https://developers.cloudflare.com/cache/concepts/vary/#purge-behavior",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-cloudflare-vary",
+    "tags": [
+      "http",
+      "cdn",
+      "caching",
+      "cloudflare"
+    ],
+    "description": "- GeekNews 수집본은 2026년 9월 27일(KST)에 보관했다. Cloudflare 기술 블로그 원문은 9월 22일에 발행됐고, 전 요금제 제공을 명시한 공식 변경 기록은 7월 2일자다. [GeekNews 글](https://news.hada.io/topic?id=34282) · [Cloudflare 기술 블로그](https://blog.cloudflare.com/vary-suppo",
+    "companies": []
   },
   {
     "title": "Coursera로 컴퓨터 과학 학위 마치기",
