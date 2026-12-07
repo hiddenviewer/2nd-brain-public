@@ -6282,29 +6282,6 @@
     "captureRepair": {}
   },
   {
-    "title": "현대차, IONIQ 3 유럽 사전 예약 시작",
-    "url": "https://auto.danawa.com/news/?Work=detail&no=6054814&Tab=N1",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-05",
-    "sourceNote": "2026-09-06-ioniq-3",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "현대자동차가 소형 전기 해치백 IONIQ 3의 영국·유럽 주문을 시작하며 4000만 원대 가격과 최대 496km WLTP 주행거리를 앞세워 대중형 전기차 시장 공략에 나섰다.",
-    "companies": [
-      {
-        "id": "hyundai-motor",
-        "label": "현대차",
-        "ticker": "005380",
-        "sector": "automotive"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "혈관 건강에 도움 되는 음식 5가지",
     "url": "https://v.daum.net/v/20260708123108159",
     "category": "general",
@@ -14096,6 +14073,206 @@
     "description": "한국환경연구원(KEI)은 해상풍력의 발전제약과 중복 투자를 줄이려면 입지 선정부터 발전단지·해저케이블·공동접속설비·양육점을 통합 계획하고, 발전과 송전의 준공 일정을 조율해야 한다고 제안했다.",
     "companies": [],
     "captureRepair": {}
+  },
+  {
+    "title": "현대차 아이오닉 3 유럽 주문 개시와 대중형 전기차 전략",
+    "url": "https://auto.danawa.com/news/?Work=detail&no=6054814&Tab=N1",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ioniq-3",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "ev",
+      "europe",
+      "hyundai"
+    ],
+    "description": "- 오토헤럴드 김훈기 기자의 2026-09-03 기사다. 2026-09-06 KST에 수집한 다나와 캡처와 동명 메타데이터를 발행사 원문 및 현대차 발표와 대조했다. [다나와 전재](https://auto.danawa.com/news/?Work=detail&no=6054814&Tab=N1), [오토헤럴드 원문](https://www.autoherald.co.kr/news/articleView",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "현대차 아이오닉 3 유럽 주문 개시와 대중형 전기차 전략",
+    "url": "https://www.autoherald.co.kr/news/articleView.html?idxno=61520",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ioniq-3",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "ev",
+      "europe",
+      "hyundai"
+    ],
+    "description": "- 오토헤럴드 김훈기 기자의 2026-09-03 기사다. 2026-09-06 KST에 수집한 다나와 캡처와 동명 메타데이터를 발행사 원문 및 현대차 발표와 대조했다. [다나와 전재](https://auto.danawa.com/news/?Work=detail&no=6054814&Tab=N1), [오토헤럴드 원문](https://www.autoherald.co.kr/news/articleView",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "현대차 아이오닉 3 유럽 주문 개시와 대중형 전기차 전략",
+    "url": "https://www.hyundai.news/uk/articles/press-releases/ioniq-3-uk-pricing-august-2026.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ioniq-3",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "ev",
+      "europe",
+      "hyundai"
+    ],
+    "description": "- 오토헤럴드 김훈기 기자의 2026-09-03 기사다. 2026-09-06 KST에 수집한 다나와 캡처와 동명 메타데이터를 발행사 원문 및 현대차 발표와 대조했다. [다나와 전재](https://auto.danawa.com/news/?Work=detail&no=6054814&Tab=N1), [오토헤럴드 원문](https://www.autoherald.co.kr/news/articleView",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "현대차 아이오닉 3 유럽 주문 개시와 대중형 전기차 전략",
+    "url": "https://www.hyundai.com/nl/nl/kennisbank/nieuwe-ev-2026.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ioniq-3",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "ev",
+      "europe",
+      "hyundai"
+    ],
+    "description": "- 오토헤럴드 김훈기 기자의 2026-09-03 기사다. 2026-09-06 KST에 수집한 다나와 캡처와 동명 메타데이터를 발행사 원문 및 현대차 발표와 대조했다. [다나와 전재](https://auto.danawa.com/news/?Work=detail&no=6054814&Tab=N1), [오토헤럴드 원문](https://www.autoherald.co.kr/news/articleView",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "현대차 아이오닉 3 유럽 주문 개시와 대중형 전기차 전략",
+    "url": "https://www.hyundai.news/de/articles/press-releases/hyundai-ioniq-3-ab-sofort-bestellbar--elektrischer-aero-hatchbac.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ioniq-3",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "ev",
+      "europe",
+      "hyundai"
+    ],
+    "description": "- 오토헤럴드 김훈기 기자의 2026-09-03 기사다. 2026-09-06 KST에 수집한 다나와 캡처와 동명 메타데이터를 발행사 원문 및 현대차 발표와 대조했다. [다나와 전재](https://auto.danawa.com/news/?Work=detail&no=6054814&Tab=N1), [오토헤럴드 원문](https://www.autoherald.co.kr/news/articleView",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "현대차 아이오닉 3 유럽 주문 개시와 대중형 전기차 전략",
+    "url": "https://www.hyundai.news/fr/articles/press-releases/20260902---hyundai-ouvre-les-commandes-de-ioniq-3-en-france-et-d.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ioniq-3",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "ev",
+      "europe",
+      "hyundai"
+    ],
+    "description": "- 오토헤럴드 김훈기 기자의 2026-09-03 기사다. 2026-09-06 KST에 수집한 다나와 캡처와 동명 메타데이터를 발행사 원문 및 현대차 발표와 대조했다. [다나와 전재](https://auto.danawa.com/news/?Work=detail&no=6054814&Tab=N1), [오토헤럴드 원문](https://www.autoherald.co.kr/news/articleView",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "현대차 아이오닉 3 유럽 주문 개시와 대중형 전기차 전략",
+    "url": "https://www.hyundaimotorgroup.com/en/news/hyundai-ioniq3-named-european-car-of-the-year-2027-finalist",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ioniq-3",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "ev",
+      "europe",
+      "hyundai"
+    ],
+    "description": "- 오토헤럴드 김훈기 기자의 2026-09-03 기사다. 2026-09-06 KST에 수집한 다나와 캡처와 동명 메타데이터를 발행사 원문 및 현대차 발표와 대조했다. [다나와 전재](https://auto.danawa.com/news/?Work=detail&no=6054814&Tab=N1), [오토헤럴드 원문](https://www.autoherald.co.kr/news/articleView",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "현대차 아이오닉 3 유럽 주문 개시와 대중형 전기차 전략",
+    "url": "https://www.hyundai.news/eu/articles/press-releases/ioniq-3-hmtr-production-start.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-06-ioniq-3",
+    "tags": [
+      "kr-stocks",
+      "automotive",
+      "ev",
+      "europe",
+      "hyundai"
+    ],
+    "description": "- 오토헤럴드 김훈기 기자의 2026-09-03 기사다. 2026-09-06 KST에 수집한 다나와 캡처와 동명 메타데이터를 발행사 원문 및 현대차 발표와 대조했다. [다나와 전재](https://auto.danawa.com/news/?Work=detail&no=6054814&Tab=N1), [오토헤럴드 원문](https://www.autoherald.co.kr/news/articleView",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
   },
   {
     "title": "현대차, 인도 푸네공장 준공으로 연 100만대에 가까운 생산능력 확보",
