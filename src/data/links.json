@@ -7821,35 +7821,6 @@
     "companies": []
   },
   {
-    "title": "포스코, 美 셰일가스전 7400억원에 인수",
-    "url": "https://naver.me/5yhu8Wrn",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-11-24",
-    "sourceNote": "2026-11-25-7400",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "포스코그룹(포스코인터내셔널)이 약 7400억원(약 5억 5000만 달러)을 투입해 미국 펜실베이니아주 셰일가스전을 인수했다. 지난 7월 발표한 철강·리튬·에너지 3대 핵심 축의 ‘트리플 코어(Triple Core)’ 전략 이후 에너지자원 분야에서 거둔 첫 성과다.",
-    "companies": [
-      {
-        "id": "posco-international",
-        "label": "포스코인터내셔널",
-        "ticker": "047050",
-        "sector": "상품 중개업 · 종합상사 및 에너지"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "혈관 건강에 도움 되는 음식 5가지",
     "url": "https://v.daum.net/v/20260708123108159",
     "category": "general",
@@ -26153,6 +26124,99 @@
         "label": "포스코",
         "ticker": "비상장",
         "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코인터내셔널의 미국 마셀러스 셰일가스 비운영 지분 인수",
+    "url": "https://www.kmib.co.kr/article/20261124502088",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-25-7400",
+    "tags": [
+      "kr-stocks",
+      "posco-international",
+      "posco-holdings",
+      "natural-gas",
+      "lng"
+    ],
+    "description": "국민일보의 2026-11-25 보도다. 포스코인터내셔널은 5억 5,000만 달러에 Chord Energy 측의 마셀러스 비운영 지분 전량을 인수했다. 운영은 현지 업체가 맡고 포스코인터내셔널은 지분 몫의 가스를 판매한다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      }
+    ]
+  },
+  {
+    "title": "포스코인터내셔널의 미국 마셀러스 셰일가스 비운영 지분 인수",
+    "url": "https://ir.chordenergy.com/2026-11-20-Chord-Energy-Completes-Divestiture-of-Non-Operated-Marcellus-Assets",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-25-7400",
+    "tags": [
+      "kr-stocks",
+      "posco-international",
+      "posco-holdings",
+      "natural-gas",
+      "lng"
+    ],
+    "description": "국민일보의 2026-11-25 보도다. 포스코인터내셔널은 5억 5,000만 달러에 Chord Energy 측의 마셀러스 비운영 지분 전량을 인수했다. 운영은 현지 업체가 맡고 포스코인터내셔널은 지분 몫의 가스를 판매한다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
+      }
+    ]
+  },
+  {
+    "title": "포스코인터내셔널의 미국 마셀러스 셰일가스 비운영 지분 인수",
+    "url": "https://newsroom.posco.com/en/posco-groups-first-energy-resource-investment-under-its-triple-core-strategy-bears-fruit-with-completion-of-u-s-appalachian-shale-gas-field-acquisition/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-25-7400",
+    "tags": [
+      "kr-stocks",
+      "posco-international",
+      "posco-holdings",
+      "natural-gas",
+      "lng"
+    ],
+    "description": "국민일보의 2026-11-25 보도다. 포스코인터내셔널은 5억 5,000만 달러에 Chord Energy 측의 마셀러스 비운영 지분 전량을 인수했다. 운영은 현지 업체가 맡고 포스코인터내셔널은 지분 몫의 가스를 판매한다.",
+    "companies": [
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco-international",
+        "label": "포스코인터내셔널",
+        "ticker": "047050",
+        "sector": "상품 중개업 · 종합상사 및 에너지"
       }
     ]
   },
