@@ -6296,29 +6296,6 @@
     "captureRepair": {}
   },
   {
-    "title": "中·日 수소트럭 경쟁 가속과 한국의 추격 과제",
-    "url": "https://naver.me/GjyqcJXk",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-17",
-    "sourceNote": "2026-09-17-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "중국과 일본이 수소트럭 기술·공급망 경쟁을 키우는 가운데, 현대차는 실주행 성과를 냈지만 내수 기반과 인프라 부족이 약점으로 지적된다.",
-    "companies": [
-      {
-        "id": "hyundai-motor",
-        "label": "현대차",
-        "ticker": "005380",
-        "sector": "automotive"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "중국 철강 45개 안팎 업체 자율 감산 선언",
     "url": "https://v.daum.net/v/20260921060436886",
     "category": "general",
@@ -13642,6 +13619,150 @@
         "label": "SK하이닉스",
         "ticker": "000660",
         "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "중·일 수소트럭 경쟁과 현대차의 엑시언트 운행 실적",
+    "url": "https://naver.me/GjyqcJXk",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-17-hyundai-hydrogen-trucks",
+    "tags": [
+      "hyundai-motor",
+      "hydrogen",
+      "commercial-vehicles",
+      "fuel-cell"
+    ],
+    "description": "- 조선일보 조재현 기자의 2026-09-17 기사다. 네이버 단축 링크는 수집 경로로 보존했고, 기사 전문은 다음 전재본에서 확인했다. 동명 메타데이터에는 수집 당시 기사 일부만 확인한 경위가 남아 있다. [조선일보 기사 전재본](https://v.daum.net/v/QShxNGhDXy)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "중·일 수소트럭 경쟁과 현대차의 엑시언트 운행 실적",
+    "url": "https://v.daum.net/v/QShxNGhDXy",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-17-hyundai-hydrogen-trucks",
+    "tags": [
+      "hyundai-motor",
+      "hydrogen",
+      "commercial-vehicles",
+      "fuel-cell"
+    ],
+    "description": "- 조선일보 조재현 기자의 2026-09-17 기사다. 네이버 단축 링크는 수집 경로로 보존했고, 기사 전문은 다음 전재본에서 확인했다. 동명 메타데이터에는 수집 당시 기사 일부만 확인한 경위가 남아 있다. [조선일보 기사 전재본](https://v.daum.net/v/QShxNGhDXy)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "중·일 수소트럭 경쟁과 현대차의 엑시언트 운행 실적",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor%E2%80%99s-xcient-fuel-cell-truck-fleet-achieves-20-million-kilometer-milestone-in-europe-0000001121",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-17-hyundai-hydrogen-trucks",
+    "tags": [
+      "hyundai-motor",
+      "hydrogen",
+      "commercial-vehicles",
+      "fuel-cell"
+    ],
+    "description": "- 조선일보 조재현 기자의 2026-09-17 기사다. 네이버 단축 링크는 수집 경로로 보존했고, 기사 전문은 다음 전재본에서 확인했다. 동명 메타데이터에는 수집 당시 기사 일부만 확인한 경위가 남아 있다. [조선일보 기사 전재본](https://v.daum.net/v/QShxNGhDXy)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "중·일 수소트럭 경쟁과 현대차의 엑시언트 운행 실적",
+    "url": "https://newsroom.toyota.eu/toyota-expands-hydrogen-fuel-cell-technology-for-heavy-duty-transport/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-17-hyundai-hydrogen-trucks",
+    "tags": [
+      "hyundai-motor",
+      "hydrogen",
+      "commercial-vehicles",
+      "fuel-cell"
+    ],
+    "description": "- 조선일보 조재현 기자의 2026-09-17 기사다. 네이버 단축 링크는 수집 경로로 보존했고, 기사 전문은 다음 전재본에서 확인했다. 동명 메타데이터에는 수집 당시 기사 일부만 확인한 경위가 남아 있다. [조선일보 기사 전재본](https://v.daum.net/v/QShxNGhDXy)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "중·일 수소트럭 경쟁과 현대차의 엑시언트 운행 실적",
+    "url": "https://www.dongfeng-global.com/news/112",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-17-hyundai-hydrogen-trucks",
+    "tags": [
+      "hyundai-motor",
+      "hydrogen",
+      "commercial-vehicles",
+      "fuel-cell"
+    ],
+    "description": "- 조선일보 조재현 기자의 2026-09-17 기사다. 네이버 단축 링크는 수집 경로로 보존했고, 기사 전문은 다음 전재본에서 확인했다. 동명 메타데이터에는 수집 당시 기사 일부만 확인한 경위가 남아 있다. [조선일보 기사 전재본](https://v.daum.net/v/QShxNGhDXy)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
+      }
+    ]
+  },
+  {
+    "title": "중·일 수소트럭 경쟁과 현대차의 엑시언트 운행 실적",
+    "url": "https://www.fotonmotor.com/news/foton-showcases-its-full-product-portfolio-in-hannover.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-17-hyundai-hydrogen-trucks",
+    "tags": [
+      "hyundai-motor",
+      "hydrogen",
+      "commercial-vehicles",
+      "fuel-cell"
+    ],
+    "description": "- 조선일보 조재현 기자의 2026-09-17 기사다. 네이버 단축 링크는 수집 경로로 보존했고, 기사 전문은 다음 전재본에서 확인했다. 동명 메타데이터에는 수집 당시 기사 일부만 확인한 경위가 남아 있다. [조선일보 기사 전재본](https://v.daum.net/v/QShxNGhDXy)",
+    "companies": [
+      {
+        "id": "hyundai-motor",
+        "label": "현대차",
+        "ticker": "005380",
+        "sector": "automotive"
       }
     ]
   },
