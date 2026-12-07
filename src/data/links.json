@@ -11447,19 +11447,34 @@
     "captureRepair": {}
   },
   {
-    "title": "포스코홀딩스, 아르헨티나 리튬사업에 1조원 유동성 확보",
+    "title": "포스코홀딩스 아르헨티나 리튬 사업의 7억 달러 차입한도",
     "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202608281238486910711",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-08-29",
-    "sourceNote": "2026-08-30-1",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-posco-argentina-lithium-credit",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "posco-holdings",
+      "lithium",
+      "argentina",
+      "project-finance"
     ],
-    "description": "포스코홀딩스의 아르헨티나 리튬 생산법인 포스코아르헨티나가 IDB Invest로부터 7억달러 규모 단기 차입한도를 승인받아 리튬사업 운영자금과 확장 여력을 확보했다.",
+    "description": "- 대한경제 심화영 기자의 2026년 8월 28일 보도. 2026년 8월 30일 한국 시간에 수집했다. [대한경제 원문](https://m.dnews.co.kr/m_home/view.jsp?idxno=202608281238486910711)",
     "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
       {
         "id": "posco-holdings",
         "label": "POSCO홀딩스",
@@ -11472,8 +11487,179 @@
         "ticker": "비상장",
         "sector": "steel"
       }
+    ]
+  },
+  {
+    "title": "포스코홀딩스 아르헨티나 리튬 사업의 7억 달러 차입한도",
+    "url": "https://idbinvest.org/en/projects/sal-de-oro-supporting-expansion-lithium-production-argentina",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-posco-argentina-lithium-credit",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "lithium",
+      "argentina",
+      "project-finance"
     ],
-    "captureRepair": {}
+    "description": "- 대한경제 심화영 기자의 2026년 8월 28일 보도. 2026년 8월 30일 한국 시간에 수집했다. [대한경제 원문](https://m.dnews.co.kr/m_home/view.jsp?idxno=202608281238486910711)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "POSCO홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스 아르헨티나 리튬 사업의 7억 달러 차입한도",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000957",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-posco-argentina-lithium-credit",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "lithium",
+      "argentina",
+      "project-finance"
+    ],
+    "description": "- 대한경제 심화영 기자의 2026년 8월 28일 보도. 2026년 8월 30일 한국 시간에 수집했다. [대한경제 원문](https://m.dnews.co.kr/m_home/view.jsp?idxno=202608281238486910711)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "POSCO홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스 아르헨티나 리튬 사업의 7억 달러 차입한도",
+    "url": "https://www.sec.gov/Archives/edgar/data/889132/000119312526442812/d191175d6k.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-posco-argentina-lithium-credit",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "lithium",
+      "argentina",
+      "project-finance"
+    ],
+    "description": "- 대한경제 심화영 기자의 2026년 8월 28일 보도. 2026년 8월 30일 한국 시간에 수집했다. [대한경제 원문](https://m.dnews.co.kr/m_home/view.jsp?idxno=202608281238486910711)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "POSCO홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코홀딩스 아르헨티나 리튬 사업의 7억 달러 차입한도",
+    "url": "https://newsroom.posco.com/en/posco-holdings-completes-upstream-process-of-second-brine-lithium-plant-in-argentina-laying-foundation-for-50000-ton-production-system-8-years-after-salt-lake-acquisition/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-08-30-posco-argentina-lithium-credit",
+    "tags": [
+      "kr-stocks",
+      "posco-holdings",
+      "lithium",
+      "argentina",
+      "project-finance"
+    ],
+    "description": "- 대한경제 심화영 기자의 2026년 8월 28일 보도. 2026년 8월 30일 한국 시간에 수집했다. [대한경제 원문](https://m.dnews.co.kr/m_home/view.jsp?idxno=202608281238486910711)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "POSCO홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
   },
   {
     "title": "포스코홀딩스, 지분 유동화 재원 중 약 2,500억원 연내 자사주 매입·소각 계획",
