@@ -12346,33 +12346,29 @@
     ]
   },
   {
-    "title": "삼성전자 목표주가 전망 엇갈려…유안타증권 63만원 제시",
+    "title": "삼성전자 목표주가 63만원과 27만원을 가른 메모리 수급 전망",
     "url": "https://www.edaily.co.kr/News/Read?newsId=02023766645583728&mediaCodeNo=257",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-25",
-    "sourceNote": "2026-09-26-63",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-25-samsung-electronics-memory-cycle-targets",
     "tags": [
-      "inbox",
-      "article"
+      "samsung-electronics",
+      "memory",
+      "dram",
+      "hbm",
+      "valuation"
     ],
-    "description": "제공된 기사 설명에 따르면 유안타증권은 AI 메모리 수요와 공급 부족을 근거로 삼성전자 목표주가를 63만원으로 제시했다. BNK투자증권은 대조적인 전망을 내놨으나, 본문이 없어 구체적인 수치와 근거는 확인되지 않는다.",
+    "description": "- 이데일리 김소연 기자가 2026년 9월 25일 두 증권사의 삼성전자 보고서를 비교했다. 최초 수집일은 한국시간 2026년 9월 26일이다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=02023766645583728&mediaCodeNo=257)",
     "companies": [
       {
         "id": "samsung-electronics",
         "label": "삼성전자",
         "ticker": "005930",
         "sector": "semiconductors"
-      },
-      {
-        "id": "yuanta-securities-korea",
-        "label": "유안타증권",
-        "ticker": "003470",
-        "sector": "증권 중개업"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "삼성전자 OpenAI용 HBM4 공급 보도",
