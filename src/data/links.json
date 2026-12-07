@@ -7797,29 +7797,6 @@
     "companies": []
   },
   {
-    "title": "SK어스온, 베트남 15-1/05 광구 원유 생산 개시",
-    "url": "https://www.thelec.kr/news/articleView.html?idxno=63598",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-15",
-    "sourceNote": "2026-10-16-sk-15-1-05",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "SK어스온이 베트남 황금낙타 구조에서 원유 생산을 시작했다. 추가 개발 후 광구 전체 생산량은 하루 최대 2만5000배럴로 전망된다.",
-    "companies": [
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "SpaceX 우주 데이터센터 위성 100만기 승인 주장과 남은 과제",
     "url": "https://m.blog.naver.com/PostView.naver?blogId=ranto28&logNo=224494575952&proxyReferer=https%3A%2F%2Fwww.google.com%2F&trackingCode=external",
     "category": "general",
@@ -32153,6 +32130,161 @@
         "label": "포스코",
         "ticker": "비상장",
         "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "SK어스온 베트남 15-1/05 광구 황금낙타 첫 원유 생산",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=63598",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-sk-15-1-05",
+    "tags": [
+      "kr-stocks",
+      "sk-earthon",
+      "sk-innovation",
+      "upstream",
+      "vietnam"
+    ],
+    "description": "- 디일렉 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 디일렉 기사 원문에 접근하지 못해 발행일과 작성자는 확인이 필요하다. 사건과 주요 수치는 SK이노베이션 발표와 광구 운영사 공시를 대조했다. [SK이노베이션 2026년 10월 13일 발표](https://askinno.com/archives/172149) · [Murphy Oil 2026년",
+    "companies": [
+      {
+        "id": "sk-earthon",
+        "label": "SK어스온",
+        "ticker": "null",
+        "sector": "원유 및 천연가스 채굴업"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK어스온 베트남 15-1/05 광구 황금낙타 첫 원유 생산",
+    "url": "https://askinno.com/archives/172149",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-sk-15-1-05",
+    "tags": [
+      "kr-stocks",
+      "sk-earthon",
+      "sk-innovation",
+      "upstream",
+      "vietnam"
+    ],
+    "description": "- 디일렉 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 디일렉 기사 원문에 접근하지 못해 발행일과 작성자는 확인이 필요하다. 사건과 주요 수치는 SK이노베이션 발표와 광구 운영사 공시를 대조했다. [SK이노베이션 2026년 10월 13일 발표](https://askinno.com/archives/172149) · [Murphy Oil 2026년",
+    "companies": [
+      {
+        "id": "sk-earthon",
+        "label": "SK어스온",
+        "ticker": "null",
+        "sector": "원유 및 천연가스 채굴업"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK어스온 베트남 15-1/05 광구 황금낙타 첫 원유 생산",
+    "url": "https://ir.murphyoilcorp.com/node/24191/ixbrl-viewer",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-sk-15-1-05",
+    "tags": [
+      "kr-stocks",
+      "sk-earthon",
+      "sk-innovation",
+      "upstream",
+      "vietnam"
+    ],
+    "description": "- 디일렉 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 디일렉 기사 원문에 접근하지 못해 발행일과 작성자는 확인이 필요하다. 사건과 주요 수치는 SK이노베이션 발표와 광구 운영사 공시를 대조했다. [SK이노베이션 2026년 10월 13일 발표](https://askinno.com/archives/172149) · [Murphy Oil 2026년",
+    "companies": [
+      {
+        "id": "sk-earthon",
+        "label": "SK어스온",
+        "ticker": "null",
+        "sector": "원유 및 천연가스 채굴업"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK어스온 베트남 15-1/05 광구 황금낙타 첫 원유 생산",
+    "url": "https://ir.murphyoilcorp.com/static-files/42db8380-5668-45d1-99c2-fdce530c9a8d#page=12",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-sk-15-1-05",
+    "tags": [
+      "kr-stocks",
+      "sk-earthon",
+      "sk-innovation",
+      "upstream",
+      "vietnam"
+    ],
+    "description": "- 디일렉 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 디일렉 기사 원문에 접근하지 못해 발행일과 작성자는 확인이 필요하다. 사건과 주요 수치는 SK이노베이션 발표와 광구 운영사 공시를 대조했다. [SK이노베이션 2026년 10월 13일 발표](https://askinno.com/archives/172149) · [Murphy Oil 2026년",
+    "companies": [
+      {
+        "id": "sk-earthon",
+        "label": "SK어스온",
+        "ticker": "null",
+        "sector": "원유 및 천연가스 채굴업"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
+      }
+    ]
+  },
+  {
+    "title": "SK어스온 베트남 15-1/05 광구 황금낙타 첫 원유 생산",
+    "url": "https://ir.murphyoilcorp.com/static-files/8180f7a6-e425-4af5-ac06-99fff6c8fda1#page=10",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-16-sk-15-1-05",
+    "tags": [
+      "kr-stocks",
+      "sk-earthon",
+      "sk-innovation",
+      "upstream",
+      "vietnam"
+    ],
+    "description": "- 디일렉 기사 수집본과 동명 메타데이터를 사용했다. 2026년 10월 16일은 한국 시간 수집일이다. 디일렉 기사 원문에 접근하지 못해 발행일과 작성자는 확인이 필요하다. 사건과 주요 수치는 SK이노베이션 발표와 광구 운영사 공시를 대조했다. [SK이노베이션 2026년 10월 13일 발표](https://askinno.com/archives/172149) · [Murphy Oil 2026년",
+    "companies": [
+      {
+        "id": "sk-earthon",
+        "label": "SK어스온",
+        "ticker": "null",
+        "sector": "원유 및 천연가스 채굴업"
+      },
+      {
+        "id": "sk-innovation",
+        "label": "SK이노베이션",
+        "ticker": "096770",
+        "sector": "에너지·정유·화학"
       }
     ]
   },
