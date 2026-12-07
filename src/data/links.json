@@ -15478,29 +15478,6 @@
     "companies": []
   },
   {
-    "title": "한국거래소, 뉴욕서 코스닥 IPO 유치 설명회 추진",
-    "url": "https://v.daum.net/v/U9gcwvmjWi",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-19",
-    "sourceNote": "2026-09-19-ipo",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "한국거래소가 2026년 10월 뉴욕에서 한인 기업들을 대상으로 코스닥 IPO 세일즈에 나선다.",
-    "companies": [
-      {
-        "id": "korea-exchange",
-        "label": "한국거래소",
-        "ticker": "",
-        "sector": "증권 및 파생상품 거래소"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "한국거래소의 2026년 9월 애프터마켓 개장",
     "url": "https://v.daum.net/v/2CuQD0CEi4",
     "category": "investing",
@@ -15629,6 +15606,78 @@
       "after-market"
     ],
     "description": "- 2026-09-11 한국시간에 수집한 기사 캡처와 동명 메타데이터를 보관했다. 수집한 Daum 주소는 열리지 않아 동일 제목의 MBC 구민지 기자 2026-09-09 기사와 9월 14일 개장 보도, 한국거래소의 시장별 제도 안내를 대조했다. [수집 링크](https://v.daum.net/v/2CuQD0CEi4) · [MBC 기사](https://imnews.imbc.com/news/20",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
+    "title": "한국거래소의 뉴욕 코스닥 IPO 유치 설명회",
+    "url": "https://v.daum.net/v/U9gcwvmjWi",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-ipo",
+    "tags": [
+      "kr-stocks",
+      "krx",
+      "kosdaq",
+      "ipo"
+    ],
+    "description": "- 서울경제는 한국거래소의 뉴욕 코스닥 상장 유치 계획을 보도했다. 금융위원회는 10월 후속 자료에서 현지 스타트업과 투자자를 대상으로 설명회를 열었다고 밝혔다. - 서울경제 시그널 권순철 기자의 2026-09-18 최초 보도다. Daum 전재본은 2026-09-19에 게시됐다. 최초 수집 주소는 열리지 않아 같은 기사의 전재본으로 본문을 확인했다. [Daum 전재본](https://v.da",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
+    "title": "한국거래소의 뉴욕 코스닥 IPO 유치 설명회",
+    "url": "https://v.daum.net/v/20260919000749409",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-ipo",
+    "tags": [
+      "kr-stocks",
+      "krx",
+      "kosdaq",
+      "ipo"
+    ],
+    "description": "- 서울경제는 한국거래소의 뉴욕 코스닥 상장 유치 계획을 보도했다. 금융위원회는 10월 후속 자료에서 현지 스타트업과 투자자를 대상으로 설명회를 열었다고 밝혔다. - 서울경제 시그널 권순철 기자의 2026-09-18 최초 보도다. Daum 전재본은 2026-09-19에 게시됐다. 최초 수집 주소는 열리지 않아 같은 기사의 전재본으로 본문을 확인했다. [Daum 전재본](https://v.da",
+    "companies": [
+      {
+        "id": "korea-exchange",
+        "label": "한국거래소",
+        "ticker": "",
+        "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
+    "title": "한국거래소의 뉴욕 코스닥 IPO 유치 설명회",
+    "url": "https://www.fsc.go.kr/no010101/87924",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-ipo",
+    "tags": [
+      "kr-stocks",
+      "krx",
+      "kosdaq",
+      "ipo"
+    ],
+    "description": "- 서울경제는 한국거래소의 뉴욕 코스닥 상장 유치 계획을 보도했다. 금융위원회는 10월 후속 자료에서 현지 스타트업과 투자자를 대상으로 설명회를 열었다고 밝혔다. - 서울경제 시그널 권순철 기자의 2026-09-18 최초 보도다. Daum 전재본은 2026-09-19에 게시됐다. 최초 수집 주소는 열리지 않아 같은 기사의 전재본으로 본문을 확인했다. [Daum 전재본](https://v.da",
     "companies": [
       {
         "id": "korea-exchange",
