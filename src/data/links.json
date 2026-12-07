@@ -818,29 +818,6 @@
     ]
   },
   {
-    "title": "앤트로픽, 장기 개발 관리 에이전트 Claude Code Projects 공개",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=215430",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-19",
-    "sourceNote": "2026-09-20-claude-code-projects",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Anthropic이 여러 AI 작업 세션을 병렬 조율하고 프로젝트 맥락을 장기 기억하는 Claude Code Projects를 베타로 공개했다.",
-    "companies": [
-      {
-        "id": "anthropic",
-        "label": "앤트로픽",
-        "ticker": "ANT",
-        "sector": "생성형 AI 모델 및 서비스"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "앤트로픽, API 비용 최대 90% 인하한 'Claude Haiku 5.5' 공개",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=216044",
     "category": "ai",
@@ -2727,6 +2704,57 @@
       "translation"
     ],
     "description": "Claude Code Harness 분석 자료를 한국어로 번역·재구성한 웹 문서를 소개하는 요약 메모다. 원저작 자체보다 이를 한국어 학습 자료로 재패키징했다는 점이 핵심이다.",
+    "companies": []
+  },
+  {
+    "title": "Claude Code Projects의 병렬 스레드와 공유 메모리",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=215430",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-claude-code-projects",
+    "tags": [
+      "claude-code",
+      "orchestration",
+      "cloud-sessions",
+      "shared-memory"
+    ],
+    "description": "- 2026년 9월 18일 업데이트된 것으로 수집된 AI타임스의 9월 베타 공개 보도다. 위키 작성 시 기사 전문은 열리지 않아 보관된 요약과 메타데이터를 Anthropic의 9월 17일 발표와 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=215430) · [Anthropic 초기 발표](https://claude",
+    "companies": []
+  },
+  {
+    "title": "Claude Code Projects의 병렬 스레드와 공유 메모리",
+    "url": "https://claude.com/resources/articles/projects-redesigned",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-claude-code-projects",
+    "tags": [
+      "claude-code",
+      "orchestration",
+      "cloud-sessions",
+      "shared-memory"
+    ],
+    "description": "- 2026년 9월 18일 업데이트된 것으로 수집된 AI타임스의 9월 베타 공개 보도다. 위키 작성 시 기사 전문은 열리지 않아 보관된 요약과 메타데이터를 Anthropic의 9월 17일 발표와 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=215430) · [Anthropic 초기 발표](https://claude",
+    "companies": []
+  },
+  {
+    "title": "Claude Code Projects의 병렬 스레드와 공유 메모리",
+    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-claude-code-projects",
+    "tags": [
+      "claude-code",
+      "orchestration",
+      "cloud-sessions",
+      "shared-memory"
+    ],
+    "description": "- 2026년 9월 18일 업데이트된 것으로 수집된 AI타임스의 9월 베타 공개 보도다. 위키 작성 시 기사 전문은 열리지 않아 보관된 요약과 메타데이터를 Anthropic의 9월 17일 발표와 대조했다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=215430) · [Anthropic 초기 발표](https://claude",
     "companies": []
   },
   {
