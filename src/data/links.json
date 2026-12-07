@@ -3202,22 +3202,6 @@
     "companies": []
   },
   {
-    "title": "CS146S: The Modern Software Developer 한국어 자료 공개",
-    "url": "https://news.hada.io/topic?id=25897",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-18",
-    "sourceNote": "2026-09-19-cs146s-the-modern-software-developer",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "스탠포드 CS146S 강좌의 공식 한국어 버전으로, AI 기반 현대 소프트웨어 개발 워크플로우와 Coding Agent 활용을 다루는 10주 과정 자료가 소개됐다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "DESIGN.md 소개: AI 생성 UI를 위한 새로운 오픈 표준",
     "url": "https://youtu.be/W1gWIQp9k1Y?si=0a8Zm_qCVcD-jH40",
     "category": "ai",
@@ -3403,6 +3387,23 @@
       "harness"
     ],
     "description": "GeekNews에 공유된 Flutter/Flame 게임 출시용 Claude Code 플러그인 소개 메모다. 아이디어 발상부터 기획, 구현, QA, 광고 설정, 빌드, 스크린샷, App Store 제출까지의 흐름을 Claude Code 하네스로 절차화한 오픈소스 프로젝트로 정리한다.",
+    "companies": []
+  },
+  {
+    "title": "GeekNews의 Stanford CS146S 한국어판 소개",
+    "url": "https://news.hada.io/topic?id=25897",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-19-cs146s-the-modern-software-developer",
+    "tags": [
+      "cs146s",
+      "coding-agents",
+      "curriculum",
+      "translation"
+    ],
+    "description": "GeekNews가 Stanford CS146S의 한국어 읽기 자료와 코딩 에이전트, AI IDE, 테스트, 배포를 다루는 10주 과정을 소개한다.",
     "companies": []
   },
   {
