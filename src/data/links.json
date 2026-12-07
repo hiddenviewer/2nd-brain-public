@@ -117,20 +117,72 @@
     "companies": []
   },
   {
-    "title": "과기정통부, AI 에이전트에 제로트러스트 적용하는 안내서 발간",
+    "title": "에이전틱 AI 제로트러스트 안내서의 행위 검증과 위험 기반 승인",
     "url": "https://www.boannews.com/news/articleView.html?idxno=147070",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-08",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-08-ai",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "zero-trust",
+      "security",
+      "harness"
     ],
-    "description": "과학기술정보통신부가 AI 에이전트의 자율 행위를 검증하고 위험에 따라 인간 승인이나 사전 승인 정책을 적용하는 보안 안내서를 마련했다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 보안뉴스의 2026-11-06 기사 수집본이다. 기사 본문에 다시 접근할 수 없어 수집본의 요지를 공식 게시물과 과기정통부 주간동향에서 대조했다. [보안뉴스 기사](https://www.boannews.com/news/articleView.html?idxno=147070) · [KISA 안내서 게시물](https://www.kisa.or.kr/2060204/form?page=1&postS",
+    "companies": []
+  },
+  {
+    "title": "에이전틱 AI 제로트러스트 안내서의 행위 검증과 위험 기반 승인",
+    "url": "https://www.kisa.or.kr/2060204/form?page=1&postSeq=25",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-ai",
+    "tags": [
+      "ai-agents",
+      "zero-trust",
+      "security",
+      "harness"
+    ],
+    "description": "- 보안뉴스의 2026-11-06 기사 수집본이다. 기사 본문에 다시 접근할 수 없어 수집본의 요지를 공식 게시물과 과기정통부 주간동향에서 대조했다. [보안뉴스 기사](https://www.boannews.com/news/articleView.html?idxno=147070) · [KISA 안내서 게시물](https://www.kisa.or.kr/2060204/form?page=1&postS",
+    "companies": []
+  },
+  {
+    "title": "에이전틱 AI 제로트러스트 안내서의 행위 검증과 위험 기반 승인",
+    "url": "https://www.kistep.re.kr/boardDownload.es?bid=0067&list_no=94937&seq=1#page=69",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-ai",
+    "tags": [
+      "ai-agents",
+      "zero-trust",
+      "security",
+      "harness"
+    ],
+    "description": "- 보안뉴스의 2026-11-06 기사 수집본이다. 기사 본문에 다시 접근할 수 없어 수집본의 요지를 공식 게시물과 과기정통부 주간동향에서 대조했다. [보안뉴스 기사](https://www.boannews.com/news/articleView.html?idxno=147070) · [KISA 안내서 게시물](https://www.kisa.or.kr/2060204/form?page=1&postS",
+    "companies": []
+  },
+  {
+    "title": "에이전틱 AI 제로트러스트 안내서의 행위 검증과 위험 기반 승인",
+    "url": "https://www.korea.kr/archive/expDocView.do?docId=41939&group=S",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-ai",
+    "tags": [
+      "ai-agents",
+      "zero-trust",
+      "security",
+      "harness"
+    ],
+    "description": "- 보안뉴스의 2026-11-06 기사 수집본이다. 기사 본문에 다시 접근할 수 없어 수집본의 요지를 공식 게시물과 과기정통부 주간동향에서 대조했다. [보안뉴스 기사](https://www.boannews.com/news/articleView.html?idxno=147070) · [KISA 안내서 게시물](https://www.kisa.or.kr/2060204/form?page=1&postS",
+    "companies": []
   },
   {
     "title": "구글 Harness², 모델 재학습 없이 에이전트 실행 환경 개선",
