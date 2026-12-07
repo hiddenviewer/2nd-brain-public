@@ -34812,7 +34812,8 @@
       "2026-04-22-naver-kakao-renewable-ppa",
       "2026-07-18-running-market-naver-kakao",
       "2026-09-27-lg-ai",
-      "2026-11-02-github-ai"
+      "2026-11-02-github-ai",
+      "2026-11-13-google-maps-korea-map-export"
     ],
     "aliases": [
       "kakao",
@@ -59364,7 +59365,8 @@
       "2026-10-13-446",
       "2026-11-05-2028-200mw-ai",
       "2026-11-11-naver-membership-rebrand",
-      "2026-11-12-naver-financial-dunamu-merger-review"
+      "2026-11-12-naver-financial-dunamu-merger-review",
+      "2026-11-13-google-maps-korea-map-export"
     ],
     "aliases": [
       "naver",
@@ -88898,7 +88900,8 @@
     "dartCorpCode": "01523386",
     "naverFinanceUrl": "",
     "sources": [
-      "2026-10-13-446"
+      "2026-10-13-446",
+      "2026-11-13-google-maps-korea-map-export"
     ],
     "aliases": [
       "tmap-mobility",
