@@ -7002,22 +7002,6 @@
     "captureRepair": {}
   },
   {
-    "title": "하반기 해상풍력 2GW 이상 입찰 전망…국내 기술·안보 평가 강화",
-    "url": "https://www.electimes.com/news/articleView.html?idxno=373354",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-13",
-    "sourceNote": "2026-10-14-2gw",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "2026년 하반기 해상풍력 입찰은 사업비 10~18조원 규모로 예상된다. 터빈의 국내 기술·권한 확보와 인재양성·선박 정보보안 평가가 강화되며, 입찰 용량과 상한가격은 아직 확정되지 않았다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "혈관 건강에 도움 되는 음식 5가지",
     "url": "https://v.daum.net/v/20260708123108159",
     "category": "general",
@@ -8062,6 +8046,156 @@
         "label": "자이에스앤디",
         "ticker": "317400",
         "sector": "construction-housing-home-solution"
+      }
+    ]
+  },
+  {
+    "title": "2026년 하반기 해상풍력 입찰의 터빈 기술·권한 평가와 2.2GW 공고",
+    "url": "https://www.electimes.com/news/articleView.html?idxno=373354",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-2gw",
+    "tags": [
+      "offshore-wind",
+      "competitive-bidding",
+      "supply-chain",
+      "technology-transfer"
+    ],
+    "description": "- 전기신문 김진후 기자가 2026-10-13 종합설명회를 보도했다. 수집본과 기사 검색본을 사용했으며, 설명회 자료 게시와 이후 공고 조건을 한국에너지공단 자료로 대조했다. [전기신문 기사](https://www.electimes.com/news/articleView.html?idxno=373354) · [설명회 자료](https://www.knrec.or.kr/biz/pds/businot",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "unison",
+        "label": "유니슨",
+        "ticker": "018000",
+        "sector": "풍력발전기, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "2026년 하반기 해상풍력 입찰의 터빈 기술·권한 평가와 2.2GW 공고",
+    "url": "https://www.knrec.or.kr/biz/pds/businoti/view.do?no=7203",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-2gw",
+    "tags": [
+      "offshore-wind",
+      "competitive-bidding",
+      "supply-chain",
+      "technology-transfer"
+    ],
+    "description": "- 전기신문 김진후 기자가 2026-10-13 종합설명회를 보도했다. 수집본과 기사 검색본을 사용했으며, 설명회 자료 게시와 이후 공고 조건을 한국에너지공단 자료로 대조했다. [전기신문 기사](https://www.electimes.com/news/articleView.html?idxno=373354) · [설명회 자료](https://www.knrec.or.kr/biz/pds/businot",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "unison",
+        "label": "유니슨",
+        "ticker": "018000",
+        "sector": "풍력발전기, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "2026년 하반기 해상풍력 입찰의 터빈 기술·권한 평가와 2.2GW 공고",
+    "url": "https://www.energy.or.kr/energy_issue/mail_vol305/pdf/issue_408_03_01.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-2gw",
+    "tags": [
+      "offshore-wind",
+      "competitive-bidding",
+      "supply-chain",
+      "technology-transfer"
+    ],
+    "description": "- 전기신문 김진후 기자가 2026-10-13 종합설명회를 보도했다. 수집본과 기사 검색본을 사용했으며, 설명회 자료 게시와 이후 공고 조건을 한국에너지공단 자료로 대조했다. [전기신문 기사](https://www.electimes.com/news/articleView.html?idxno=373354) · [설명회 자료](https://www.knrec.or.kr/biz/pds/businot",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "unison",
+        "label": "유니슨",
+        "ticker": "018000",
+        "sector": "풍력발전기, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "2026년 하반기 해상풍력 입찰의 터빈 기술·권한 평가와 2.2GW 공고",
+    "url": "https://www.knrec.or.kr/biz/pds/businoti/view.do?no=7243",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-2gw",
+    "tags": [
+      "offshore-wind",
+      "competitive-bidding",
+      "supply-chain",
+      "technology-transfer"
+    ],
+    "description": "- 전기신문 김진후 기자가 2026-10-13 종합설명회를 보도했다. 수집본과 기사 검색본을 사용했으며, 설명회 자료 게시와 이후 공고 조건을 한국에너지공단 자료로 대조했다. [전기신문 기사](https://www.electimes.com/news/articleView.html?idxno=373354) · [설명회 자료](https://www.knrec.or.kr/biz/pds/businot",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "unison",
+        "label": "유니슨",
+        "ticker": "018000",
+        "sector": "풍력발전기, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "2026년 하반기 해상풍력 입찰의 터빈 기술·권한 평가와 2.2GW 공고",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787209",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-14-2gw",
+    "tags": [
+      "offshore-wind",
+      "competitive-bidding",
+      "supply-chain",
+      "technology-transfer"
+    ],
+    "description": "- 전기신문 김진후 기자가 2026-10-13 종합설명회를 보도했다. 수집본과 기사 검색본을 사용했으며, 설명회 자료 게시와 이후 공고 조건을 한국에너지공단 자료로 대조했다. [전기신문 기사](https://www.electimes.com/news/articleView.html?idxno=373354) · [설명회 자료](https://www.knrec.or.kr/biz/pds/businot",
+    "companies": [
+      {
+        "id": "doosan-enerbility",
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "sector": "발전설비, 원전, 해상풍력 터빈"
+      },
+      {
+        "id": "unison",
+        "label": "유니슨",
+        "ticker": "018000",
+        "sector": "풍력발전기, 해상풍력 터빈"
       }
     ]
   },
