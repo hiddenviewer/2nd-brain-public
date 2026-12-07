@@ -18074,41 +18074,6 @@
     ]
   },
   {
-    "title": "삼성SDI·LG에너지솔루션, 미국산 배터리로 AI 데이터센터 전력 시장 공략",
-    "url": "https://www.khan.co.kr/article/202611151123001",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-15",
-    "sourceNote": "2026-11-15-sdi-lg-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "삼성SDI와 LG에너지솔루션이 RE+ 2026에서 미국 현지 생산 ESS와 백업 전원 제품을 선보이며 북미 AI 데이터센터 시장을 공략한다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "삼성SDI·LG에너지솔루션의 AI 데이터센터용 BBU 제품과 양산 계획",
     "url": "https://www.samsungsdi.co.kr/sdi-now/sdi-news/5021.html",
     "category": "investing",
@@ -18228,45 +18193,6 @@
   {
     "title": "삼성SDI·LG에너지솔루션의 AI 데이터센터용 BBU 제품과 양산 계획",
     "url": "https://news.lgensol.com/company-news/supplementary-stories/5090/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-19-ai-bbu-sdi-lg",
-    "tags": [
-      "samsung-sdi",
-      "lg-energy-solution",
-      "batteries",
-      "bbu",
-      "ups",
-      "lfp",
-      "ai-infrastructure"
-    ],
-    "description": "아시아투데이 김아윤 기자의 2026년 10월 18일 기사다. 전기차 시장 성장 둔화 속에서 두 회사가 데이터센터용 백업 전원과 저장장치로 수요처를 넓히는 전략을 다룬다. 제목과 설명만 담긴 수집본을 기사 전문과 대조했다. [아시아투데이 기사](https://www.asiatoday.co.kr/kn/view.php?key=20261018010005652) · [수집 메타데이터](../../01",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "삼성SDI·LG에너지솔루션의 AI 데이터센터용 BBU 제품과 양산 계획",
-    "url": "https://news.lgensol.com/company-news/press-releases/5631/",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
@@ -33468,43 +33394,6 @@
   },
   {
     "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
-    "url": "https://www.samsungsdi.com/sdi-now/sdi-news/5149.html",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-06-k-3-ess",
-    "tags": [
-      "kr-stocks",
-      "battery",
-      "lfp",
-      "ess",
-      "us"
-    ],
-    "description": "- 아이뉴스24 황세웅 기자가 2026-09-06 발행했다. 같은 날 수집한 캡처와 메타데이터를 기사 전문과 대조했다. [아이뉴스24 기사](https://v.daum.net/v/20260906060212878)",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "K배터리 3사의 북미 ESS 전환과 미국 공급망 규제",
     "url": "https://v.daum.net/v/20260906060212878",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -38348,6 +38237,201 @@
         "label": "포스코",
         "ticker": "비상장",
         "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "RE+ 2026의 삼성SDI·LG에너지솔루션 AI 데이터센터 전력 솔루션",
+    "url": "https://www.samsungsdi.com/sdi-now/sdi-news/5149.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-sdi-lg-ai",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "ups",
+      "bbu",
+      "ai-infrastructure"
+    ],
+    "description": "- 경향신문 박홍두 기자의 2026-11-15 사전 보도다. 11월 17~19일 미국 라스베이거스에서 열린 RE+ 2026을 다룬다. 전시 내용은 행사 기간에 나온 양사 발표와 대조했다. [경향신문 원문](https://www.khan.co.kr/article/202611151123001) · [수집 메타데이터](../../01-raw/articles/2026-11-15-sdi-lg-ai.m",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "RE+ 2026의 삼성SDI·LG에너지솔루션 AI 데이터센터 전력 솔루션",
+    "url": "https://news.lgensol.com/company-news/press-releases/5631/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-sdi-lg-ai",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "ups",
+      "bbu",
+      "ai-infrastructure"
+    ],
+    "description": "- 경향신문 박홍두 기자의 2026-11-15 사전 보도다. 11월 17~19일 미국 라스베이거스에서 열린 RE+ 2026을 다룬다. 전시 내용은 행사 기간에 나온 양사 발표와 대조했다. [경향신문 원문](https://www.khan.co.kr/article/202611151123001) · [수집 메타데이터](../../01-raw/articles/2026-11-15-sdi-lg-ai.m",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "RE+ 2026의 삼성SDI·LG에너지솔루션 AI 데이터센터 전력 솔루션",
+    "url": "https://www.khan.co.kr/article/202611151123001",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-sdi-lg-ai",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "ups",
+      "bbu",
+      "ai-infrastructure"
+    ],
+    "description": "- 경향신문 박홍두 기자의 2026-11-15 사전 보도다. 11월 17~19일 미국 라스베이거스에서 열린 RE+ 2026을 다룬다. 전시 내용은 행사 기간에 나온 양사 발표와 대조했다. [경향신문 원문](https://www.khan.co.kr/article/202611151123001) · [수집 메타데이터](../../01-raw/articles/2026-11-15-sdi-lg-ai.m",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "RE+ 2026의 삼성SDI·LG에너지솔루션 AI 데이터센터 전력 솔루션",
+    "url": "https://news.samsungsdi.com/global/articleView?seq=479",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-sdi-lg-ai",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "ups",
+      "bbu",
+      "ai-infrastructure"
+    ],
+    "description": "- 경향신문 박홍두 기자의 2026-11-15 사전 보도다. 11월 17~19일 미국 라스베이거스에서 열린 RE+ 2026을 다룬다. 전시 내용은 행사 기간에 나온 양사 발표와 대조했다. [경향신문 원문](https://www.khan.co.kr/article/202611151123001) · [수집 메타데이터](../../01-raw/articles/2026-11-15-sdi-lg-ai.m",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "RE+ 2026의 삼성SDI·LG에너지솔루션 AI 데이터센터 전력 솔루션",
+    "url": "https://lg.co.kr/media/release/30785",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-sdi-lg-ai",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "ess",
+      "lfp",
+      "ups",
+      "bbu",
+      "ai-infrastructure"
+    ],
+    "description": "- 경향신문 박홍두 기자의 2026-11-15 사전 보도다. 11월 17~19일 미국 라스베이거스에서 열린 RE+ 2026을 다룬다. 전시 내용은 행사 기간에 나온 양사 발표와 대조했다. [경향신문 원문](https://www.khan.co.kr/article/202611151123001) · [수집 메타데이터](../../01-raw/articles/2026-11-15-sdi-lg-ai.m",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
       }
     ]
   },
