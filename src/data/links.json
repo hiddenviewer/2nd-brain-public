@@ -4892,20 +4892,21 @@
     "companies": []
   },
   {
-    "title": "LLM 사용량과 업무 강도에 따른 자동 작업 분배와 모니터링",
+    "title": "LLM 사용 한도와 작업 강도에 따른 자동 분배와 모니터링",
     "url": "https://www.valley.town/space/@jangdt/articles/6adca30356371576de244cf4",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-10-26",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-10-27-llm",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "orchestration",
+      "usage-limits",
+      "monitoring"
     ],
-    "description": "여러 LLM의 사용 한도 소진으로 작업과 사이트 운영이 중단되자, 작성자는 작업을 자동 분배하고 사용량을 추적하는 오케스트레이터와 뷰어를 만들었다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "Valley AI의 @jangdt가 사용 한도와 작업 강도에 따라 실행 대상을 선택하고 사용량을 추적한 사례다. 2026년 10월 27일(KST)에 수집했다. 원문 재열람이 제한돼 수집 마크다운과 동명 메타데이터를 근거로 정리했으며, 게시일은 확인되지 않았다.",
+    "companies": []
   },
   {
     "title": "LLM 시대의 확장 가능한 소프트웨어",
