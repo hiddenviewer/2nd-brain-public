@@ -717,29 +717,6 @@
     ]
   },
   {
-    "title": "앤트로픽, Claude Code에 여러 도구를 묶어 실행하는 Code Mode 추가",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217565",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-20",
-    "sourceNote": "2026-11-21-claude-code-code-mode",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Claude Code의 실험 기능 Code Mode는 여러 도구를 JavaScript로 연결하고 중간 결과를 내부 처리해 모델 호출과 토큰 사용을 줄이는 방식이다.",
-    "companies": [
-      {
-        "id": "anthropic",
-        "label": "앤트로픽",
-        "ticker": "ANT",
-        "sector": "생성형 AI 모델 및 서비스"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "앤트로픽, MCP로 업무 지침을 전달하는 Skills 기능 공개",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=217847",
     "category": "ai",
@@ -2915,6 +2892,57 @@
       "collaboration"
     ],
     "description": "Anthropic의 Claude Code 공식 한국어 문서 중 Artifacts 페이지를 요약한 source다. Claude Code CLI 세션의 결과물을 claude.ai의 조직 내부 비공개 URL에서 인터랙티브 정적 웹 페이지로 공유하는 베타 기능을 설명한다.",
+    "companies": []
+  },
+  {
+    "title": "Claude Code Code Mode의 도구 호출 묶음과 권한 검증",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217565",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-claude-code-code-mode",
+    "tags": [
+      "claude-code",
+      "code-mode",
+      "tool-use",
+      "permissions"
+    ],
+    "description": "AI타임스 박찬 기자가 Claude Code에서 도구 호출을 JavaScript로 묶고 중간 결과를 줄이는 실험 기능을 소개했다. 파일명의 2026-11-21은 한국 시간 기준 수집일이다.",
+    "companies": []
+  },
+  {
+    "title": "Claude Code Code Mode의 도구 호출 묶음과 권한 검증",
+    "url": "https://code.claude.com/docs/en/code-mode",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-claude-code-code-mode",
+    "tags": [
+      "claude-code",
+      "code-mode",
+      "tool-use",
+      "permissions"
+    ],
+    "description": "AI타임스 박찬 기자가 Claude Code에서 도구 호출을 JavaScript로 묶고 중간 결과를 줄이는 실험 기능을 소개했다. 파일명의 2026-11-21은 한국 시간 기준 수집일이다.",
+    "companies": []
+  },
+  {
+    "title": "Claude Code Code Mode의 도구 호출 묶음과 권한 검증",
+    "url": "https://claude.com/changelog/claude-code-code-mode",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-21-claude-code-code-mode",
+    "tags": [
+      "claude-code",
+      "code-mode",
+      "tool-use",
+      "permissions"
+    ],
+    "description": "AI타임스 박찬 기자가 Claude Code에서 도구 호출을 JavaScript로 묶고 중간 결과를 줄이는 실험 기능을 소개했다. 파일명의 2026-11-21은 한국 시간 기준 수집일이다.",
     "companies": []
   },
   {
