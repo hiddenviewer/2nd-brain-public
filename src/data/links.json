@@ -19573,18 +19573,20 @@
     "captureRepair": {}
   },
   {
-    "title": "AI 서버 확대로 고용량 MLCC 수요 증가…삼성전기·무라타 공급 확대",
+    "title": "AI 서버용 고용량 MLCC 수요와 삼성전기·무라타의 증산",
     "url": "https://www.ddaily.co.kr/page/view/2026092313310699525",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-26",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-27-ai-mlcc",
     "tags": [
-      "inbox",
-      "article"
+      "mlcc",
+      "ai-servers",
+      "electronic-components",
+      "supply-contracts"
     ],
-    "description": "AI 가속기의 전력 소비 증가로 고용량·고신뢰성 MLCC 수요가 커지고 있다. 삼성전기는 장기공급계약과 생산 확대를 추진하고, 무라타 등 경쟁사도 고사양 제품 증산에 나섰다.",
+    "description": "- 디지털데일리 고성현 기자의 산업 기사로, 2026-09-27 한국시간에 수집했다. 언론사 원문에 직접 접속할 수 없어 9월 25일 발행일과 기자명은 재게시본에서 확인했다. [디지털데일리 기사](https://www.ddaily.co.kr/page/view/2026092313310699525)",
     "companies": [
       {
         "id": "samsung-electro-mechanics",
@@ -19592,8 +19594,127 @@
         "ticker": "009150",
         "sector": "electronic-components"
       }
+    ]
+  },
+  {
+    "title": "AI 서버용 고용량 MLCC 수요와 삼성전기·무라타의 증산",
+    "url": "https://www.trendforce.com/presscenter/news/20260617-13105.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-ai-mlcc",
+    "tags": [
+      "mlcc",
+      "ai-servers",
+      "electronic-components",
+      "supply-contracts"
     ],
-    "captureRepair": {}
+    "description": "- 디지털데일리 고성현 기자의 산업 기사로, 2026-09-27 한국시간에 수집했다. 언론사 원문에 직접 접속할 수 없어 9월 25일 발행일과 기자명은 재게시본에서 확인했다. [디지털데일리 기사](https://www.ddaily.co.kr/page/view/2026092313310699525)",
+    "companies": [
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
+  },
+  {
+    "title": "AI 서버용 고용량 MLCC 수요와 삼성전기·무라타의 증산",
+    "url": "https://www.samsungsem.com/kr/newsroom/news/view.do?id=10501",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-ai-mlcc",
+    "tags": [
+      "mlcc",
+      "ai-servers",
+      "electronic-components",
+      "supply-contracts"
+    ],
+    "description": "- 디지털데일리 고성현 기자의 산업 기사로, 2026-09-27 한국시간에 수집했다. 언론사 원문에 직접 접속할 수 없어 9월 25일 발행일과 기자명은 재게시본에서 확인했다. [디지털데일리 기사](https://www.ddaily.co.kr/page/view/2026092313310699525)",
+    "companies": [
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
+  },
+  {
+    "title": "AI 서버용 고용량 MLCC 수요와 삼성전기·무라타의 증산",
+    "url": "https://sem.samsung.com/global/about-us/investor-relations/disclosure/view.do?id=333",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-ai-mlcc",
+    "tags": [
+      "mlcc",
+      "ai-servers",
+      "electronic-components",
+      "supply-contracts"
+    ],
+    "description": "- 디지털데일리 고성현 기자의 산업 기사로, 2026-09-27 한국시간에 수집했다. 언론사 원문에 직접 접속할 수 없어 9월 25일 발행일과 기자명은 재게시본에서 확인했다. [디지털데일리 기사](https://www.ddaily.co.kr/page/view/2026092313310699525)",
+    "companies": [
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
+  },
+  {
+    "title": "AI 서버용 고용량 MLCC 수요와 삼성전기·무라타의 증산",
+    "url": "https://corporate.murata.com/en-eu/newsroom/news/company/general/2026/0403",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-ai-mlcc",
+    "tags": [
+      "mlcc",
+      "ai-servers",
+      "electronic-components",
+      "supply-contracts"
+    ],
+    "description": "- 디지털데일리 고성현 기자의 산업 기사로, 2026-09-27 한국시간에 수집했다. 언론사 원문에 직접 접속할 수 없어 9월 25일 발행일과 기자명은 재게시본에서 확인했다. [디지털데일리 기사](https://www.ddaily.co.kr/page/view/2026092313310699525)",
+    "companies": [
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
+  },
+  {
+    "title": "AI 서버용 고용량 MLCC 수요와 삼성전기·무라타의 증산",
+    "url": "https://corporate.murata.com/en-us/newsroom/news/company/general/2026/1030c",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-27-ai-mlcc",
+    "tags": [
+      "mlcc",
+      "ai-servers",
+      "electronic-components",
+      "supply-contracts"
+    ],
+    "description": "- 디지털데일리 고성현 기자의 산업 기사로, 2026-09-27 한국시간에 수집했다. 언론사 원문에 직접 접속할 수 없어 9월 25일 발행일과 기자명은 재게시본에서 확인했다. [디지털데일리 기사](https://www.ddaily.co.kr/page/view/2026092313310699525)",
+    "companies": [
+      {
+        "id": "samsung-electro-mechanics",
+        "label": "삼성전기",
+        "ticker": "009150",
+        "sector": "electronic-components"
+      }
+    ]
   },
   {
     "title": "AI 에이전트 제품 설계를 위한 15가지 사고 도구",
