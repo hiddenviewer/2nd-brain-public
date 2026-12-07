@@ -37,6 +37,23 @@
     "companies": []
   },
   {
+    "title": "금융위의 종투사 중소형주 리서치 확대 방안",
+    "url": "https://n.news.naver.com/article/009/0005742908",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-01-small-cap-research-coverage",
+    "tags": [
+      "kr-stocks",
+      "kosdaq",
+      "small-cap",
+      "research-coverage"
+    ],
+    "description": "- 매일경제 신윤재 기자의 2026-10-01 기사다. 발행처 지면 기사와 금융위원회의 제2차 금투업권 모험자본 역량강화 협의체 자료를 대조했다. 회의는 9월 30일 열렸다. [매일경제 기사](https://www.mk.co.kr/news/stock/12166398) · [금융위원회 발표](https://www.fsc.go.kr/no010101/87831)",
+    "companies": []
+  },
+  {
     "title": "선박 엔진 공급 부족과 중국 조선소의 한국산 엔진 수요",
     "url": "https://inews24.com/v/2010237",
     "category": "investing",
@@ -8437,22 +8454,6 @@
     ],
     "description": "- 한국경제 최석철 기자의 2026-09-08 기사다. 2026-09-09 한국시간에 수집한 캡처는 본문 추출이 불완전해 기사 원문과 금융위원회 발표를 다시 확인했다. 동명 메타데이터는 01-raw/articles/2026-09-09-2.metadata.json에 보관했다. [한국경제 기사](https://www.hankyung.com/article/2026090820631)",
     "companies": []
-  },
-  {
-    "title": "금융위, 종투사 중소형주 리포트 최소 비율 도입 추진",
-    "url": "https://n.news.naver.com/article/009/0005742908",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-01",
-    "sourceNote": "2026-10-01-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "금융위가 대형주 중심의 증권사 리서치를 개선하기 위해 중소형주 보고서 최소 비율과 모험자본 공급 인센티브를 추진한다. 기사에 제시된 비율은 논의 중인 예시다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "기아, EU 규제 대응해 유럽 판매 전기차 현지생산 대폭 확대 추진",
