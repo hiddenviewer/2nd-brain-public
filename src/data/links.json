@@ -8329,27 +8329,189 @@
     "captureRepair": {}
   },
   {
-    "title": "포스코, 철강·리튬·에너지 중심의 성장 전략 추진",
+    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
     "url": "https://www.hankyung.com/article/2026101139801",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-10-11",
-    "sourceNote": "2026-10-12-untitled",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-posco-triple-core",
     "tags": [
-      "inbox",
-      "article"
+      "posco",
+      "steel",
+      "lithium",
+      "energy",
+      "capital-allocation"
     ],
-    "description": "포스코는 철강·리튬·에너지를 핵심 사업축으로 삼고 2035년 영업이익 13조원을 목표로 제시했다. 기사 본문이 확보되지 않아 제목과 설명 기준으로 요약했다.",
+    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
     "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
       {
         "id": "posco",
         "label": "포스코",
         "ticker": "비상장",
         "sector": "steel"
       }
+    ]
+  },
+  {
+    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
+    "url": "https://newsroom.posco.com/kr/%ED%8F%AC%EC%8A%A4%EC%BD%94%EA%B7%B8%EB%A3%B9-%EC%9E%A5%EC%9D%B8%ED%99%94-%ED%9A%8C%EC%9E%A5-%EC%B2%A0%EA%B0%95-%EB%84%98%EC%96%B4-%EB%A6%AC%ED%8A%AC%C2%B7%EC%97%90%EB%84%88%EC%A7%80%EA%B9%8C/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-posco-triple-core",
+    "tags": [
+      "posco",
+      "steel",
+      "lithium",
+      "energy",
+      "capital-allocation"
     ],
-    "captureRepair": {}
+    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
+    "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
+    "url": "https://www.posco-inc.com/hs91a1-homepage/attach/download/f7b74b6b-f45e-4b7b-a7f0-3797fb498137",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-posco-triple-core",
+    "tags": [
+      "posco",
+      "steel",
+      "lithium",
+      "energy",
+      "capital-allocation"
+    ],
+    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
+    "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
+    "url": "https://newsroom.posco.com/kr/%ED%8F%AC%EC%8A%A4%EC%BD%94-%EA%B5%AD%EB%82%B4-%EC%B5%9C%EB%8C%80-%EA%B7%9C%EB%AA%A8-%EC%A0%84%EA%B8%B0%EB%A1%9C-%EC%A4%80%EA%B3%B5%EC%9C%BC%EB%A1%9C-%ED%83%88%ED%83%84%EC%86%8C-%EC%83%9D%EC%82%B0/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-posco-triple-core",
+    "tags": [
+      "posco",
+      "steel",
+      "lithium",
+      "energy",
+      "capital-allocation"
+    ],
+    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
+    "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코그룹의 철강·리튬·에너지 전략과 2035년 목표",
+    "url": "https://www.posco-inc.com/hs91a1-homepage/attach/download/f7b74b6b-f45e-4b7b-a7f0-3797fb498137#page=29",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-10-12-posco-triple-core",
+    "tags": [
+      "posco",
+      "steel",
+      "lithium",
+      "energy",
+      "capital-allocation"
+    ],
+    "description": "- 한국경제 강해령 기자의 2026-10-11 기사다. 수집본에는 제목과 설명만 담겼고, ingest 과정에서 기사 본문을 열어 7월 당시의 공식 발표 및 IR 자료와 대조했다. [한국경제 기사](https://www.hankyung.com/article/2026101139801)",
+    "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
   },
   {
     "title": "포스코그룹, CATL과 2026~2028년 리튬 공급계약 체결",
