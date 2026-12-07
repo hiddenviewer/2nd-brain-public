@@ -14927,16 +14927,183 @@
     "url": "https://www.yna.co.kr/view/AKR20261106170700003",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-11-08",
-    "sourceNote": "2026-11-08-k",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-us-midterms-battery-solar-policy",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "ess",
+      "lfp",
+      "solar",
+      "us-policy"
     ],
-    "description": "기사는 미국 민주당의 중간선거 승리로 한국 배터리·태양광 기업의 수혜 기대가 커졌다고 전한다. 다만 실제 정책 변화는 대통령 거부권과 데이터센터 규제 방향에 달려 있다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
+    "companies": [
+      {
+        "id": "hanwha-solutions",
+        "label": "한화솔루션",
+        "ticker": "009830",
+        "sector": "solar"
+      },
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "oci-holdings",
+        "label": "OCI홀딩스",
+        "ticker": "010060",
+        "sector": "solar"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "미국 중간선거 이후 K배터리·태양광 지원 확대 기대와 변수",
+    "url": "https://www.hanwha.com/newsroom/news/press-releases/qcells-begins-solar-cell-manufacturing-at-americas-first-and-only-vertically-integrated-solar-factory-in-cartersville-georgia.do",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-us-midterms-battery-solar-policy",
+    "tags": [
+      "kr-stocks",
+      "ess",
+      "lfp",
+      "solar",
+      "us-policy"
+    ],
+    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
+    "companies": [
+      {
+        "id": "hanwha-solutions",
+        "label": "한화솔루션",
+        "ticker": "009830",
+        "sector": "solar"
+      }
+    ]
+  },
+  {
+    "title": "미국 중간선거 이후 K배터리·태양광 지원 확대 기대와 변수",
+    "url": "https://www.oci-holdings.co.kr/en/business/green-energy",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-us-midterms-battery-solar-policy",
+    "tags": [
+      "kr-stocks",
+      "ess",
+      "lfp",
+      "solar",
+      "us-policy"
+    ],
+    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
+    "companies": [
+      {
+        "id": "oci-holdings",
+        "label": "OCI홀딩스",
+        "ticker": "010060",
+        "sector": "solar"
+      }
+    ]
+  },
+  {
+    "title": "미국 중간선거 이후 K배터리·태양광 지원 확대 기대와 변수",
+    "url": "https://apnews.com/article/ef6199e25927a9ac9f4c18eae0e497cd",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-us-midterms-battery-solar-policy",
+    "tags": [
+      "kr-stocks",
+      "ess",
+      "lfp",
+      "solar",
+      "us-policy"
+    ],
+    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
+    "companies": []
+  },
+  {
+    "title": "미국 중간선거 이후 K배터리·태양광 지원 확대 기대와 변수",
+    "url": "https://constitution.congress.gov/browse/article-1/section-7/clause-2/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-us-midterms-battery-solar-policy",
+    "tags": [
+      "kr-stocks",
+      "ess",
+      "lfp",
+      "solar",
+      "us-policy"
+    ],
+    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
+    "companies": []
+  },
+  {
+    "title": "미국 중간선거 이후 K배터리·태양광 지원 확대 기대와 변수",
+    "url": "https://www.irs.gov/irb/2025-36_IRB",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-us-midterms-battery-solar-policy",
+    "tags": [
+      "kr-stocks",
+      "ess",
+      "lfp",
+      "solar",
+      "us-policy"
+    ],
+    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
+    "companies": []
+  },
+  {
+    "title": "미국 중간선거 이후 K배터리·태양광 지원 확대 기대와 변수",
+    "url": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-certain-energy-tax-credits-regarding-material-assistance-provided-by-prohibited-foreign-entities-under-the-one-big-beautiful-bill",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-us-midterms-battery-solar-policy",
+    "tags": [
+      "kr-stocks",
+      "ess",
+      "lfp",
+      "solar",
+      "us-policy"
+    ],
+    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
+    "companies": []
   },
   {
     "title": "미국 ESS 출하와 K-배터리 2026년 3분기 실적 전망",
