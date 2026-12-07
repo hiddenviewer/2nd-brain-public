@@ -18383,27 +18383,50 @@
     "captureRepair": {}
   },
   {
-    "title": "SK텔레콤, 2032년 데이터센터 이익 1조 전망-하나",
+    "title": "SK텔레콤 데이터센터의 2032년 영업이익 1조원 시나리오",
     "url": "https://www.hankyung.com/article/2026090925826",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-09-10",
+    "status": "public",
+    "updated": "2026-12-07",
     "sourceNote": "2026-09-11-sk-2032-1",
     "tags": [
-      "inbox",
-      "article"
+      "sk-telecom",
+      "ai-data-center",
+      "telecom"
     ],
-    "description": "하나증권이 SK텔레콤의 데이터센터 사업 이익이 2032년 1조원 수준에 이를 수 있다고 전망한 기사로 보이나, 제공된 본문 추출이 매우 제한적입니다.",
+    "description": "- 한경닷컴 이수 기자, 2026-09-09. 하나증권 김홍식 연구원의 전망을 인용했다. [기사](https://www.hankyung.com/article/2026090925826). - 2026-09-11 KST 캡처에는 제목과 요약만 남아 있었다. 기사 본문을 대조해 전망의 전제와 목표주가를 확인했다. [[01-raw/articles/2026-09-11-sk-2032-1.md]].",
     "companies": [
       {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
+        "id": "sk-telecom",
+        "label": "SK텔레콤",
+        "ticker": "017670",
+        "sector": "telecom"
       }
+    ]
+  },
+  {
+    "title": "SK텔레콤 데이터센터의 2032년 영업이익 1조원 시나리오",
+    "url": "https://news.sktelecom.com/229987",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-11-sk-2032-1",
+    "tags": [
+      "sk-telecom",
+      "ai-data-center",
+      "telecom"
     ],
-    "captureRepair": {}
+    "description": "- 한경닷컴 이수 기자, 2026-09-09. 하나증권 김홍식 연구원의 전망을 인용했다. [기사](https://www.hankyung.com/article/2026090925826). - 2026-09-11 KST 캡처에는 제목과 요약만 남아 있었다. 기사 본문을 대조해 전망의 전제와 목표주가를 확인했다. [[01-raw/articles/2026-09-11-sk-2032-1.md]].",
+    "companies": [
+      {
+        "id": "sk-telecom",
+        "label": "SK텔레콤",
+        "ticker": "017670",
+        "sector": "telecom"
+      }
+    ]
   },
   {
     "title": "SMR 상업화 착공과 한국 원전 공급망 기대",
