@@ -11168,7 +11168,20 @@
       "semiconductor-capex"
     ],
     "description": "- 블로터 이가영 기자의 기사. 2026-08-29 캡처에서 잘렸던 SK 관련 문장을 다음에 전재된 전문으로 확인했다. [수집 링크](https://naver.me/F3Emtzn4) · [블로터 기사 전문](https://v.daum.net/v/7nAygwztYu)",
-    "companies": []
+    "companies": [
+      {
+        "id": "coway-entech",
+        "label": "코웨이엔텍",
+        "ticker": "",
+        "sector": "산업용 수처리 설비"
+      },
+      {
+        "id": "coway",
+        "label": "코웨이",
+        "ticker": "021240",
+        "sector": "환경가전 제조·렌탈"
+      }
+    ]
   },
   {
     "title": "코웨이엔텍의 산업용 수처리 성장과 반도체 설비투자",
@@ -11186,7 +11199,20 @@
       "semiconductor-capex"
     ],
     "description": "- 블로터 이가영 기자의 기사. 2026-08-29 캡처에서 잘렸던 SK 관련 문장을 다음에 전재된 전문으로 확인했다. [수집 링크](https://naver.me/F3Emtzn4) · [블로터 기사 전문](https://v.daum.net/v/7nAygwztYu)",
-    "companies": []
+    "companies": [
+      {
+        "id": "coway-entech",
+        "label": "코웨이엔텍",
+        "ticker": "",
+        "sector": "산업용 수처리 설비"
+      },
+      {
+        "id": "coway",
+        "label": "코웨이",
+        "ticker": "021240",
+        "sector": "환경가전 제조·렌탈"
+      }
+    ]
   },
   {
     "title": "코웨이엔텍의 산업용 수처리 성장과 반도체 설비투자",
@@ -11204,7 +11230,20 @@
       "semiconductor-capex"
     ],
     "description": "- 블로터 이가영 기자의 기사. 2026-08-29 캡처에서 잘렸던 SK 관련 문장을 다음에 전재된 전문으로 확인했다. [수집 링크](https://naver.me/F3Emtzn4) · [블로터 기사 전문](https://v.daum.net/v/7nAygwztYu)",
-    "companies": []
+    "companies": [
+      {
+        "id": "coway-entech",
+        "label": "코웨이엔텍",
+        "ticker": "",
+        "sector": "산업용 수처리 설비"
+      },
+      {
+        "id": "coway",
+        "label": "코웨이",
+        "ticker": "021240",
+        "sector": "환경가전 제조·렌탈"
+      }
+    ]
   },
   {
     "title": "클로드 코드 기반 주식 리포트 하네스 분석",
