@@ -5945,29 +5945,6 @@
     ]
   },
   {
-    "title": "에코프로비엠 헝가리 NCA 라인 가동정지 및 시정 조치 보도",
-    "url": "http://m.g-enews.com/article/Global-Biz/2026/09/2026091217344412fbbec65dfb_1",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-09-13",
-    "sourceNote": "2026-09-13-nca",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "헝가리 산업안전 당국이 에코프로비엠 데브레첸 공장 NCA 제조동에 대해 안전 보고서 불이행을 이유로 가동정지와 벌금을 부과했으며, 보도 제목상 보수 마무리 등 시정 조치가 완료된 것으로 보인다.",
-    "companies": [
-      {
-        "id": "ecopro-bm",
-        "label": "에코프로비엠",
-        "ticker": "247540",
-        "sector": "battery materials"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "엔지니어링 리더의 하루는 보이지 않는 조율의 연속",
     "url": "https://news.hada.io/topic?id=32376",
     "category": "general",
@@ -12206,6 +12183,110 @@
       }
     ],
     "captureRepair": {}
+  },
+  {
+    "title": "에코프로비엠 헝가리 NCA 제조동 가동정지와 시정 조치",
+    "url": "https://m.g-enews.com/article/Global-Biz/2026/09/2026091217344412fbbec65dfb_1",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-nca",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "cathode",
+      "nca",
+      "hungary",
+      "ecopro-bm"
+    ],
+    "description": "- 글로벌이코노믹 김주원 기자의 2026-09-12 보도다. 2026-09-13 수집본은 제목과 발췌에 기반한 부분 캡처였으며, ingest 시 기사 전문과 처분 결정문을 대조했다. [기사 원문](https://m.g-enews.com/article/Global-Biz/2026/09/2026091217344412fbbec65dfb_1), [수집 메타데이터](../../01-raw/articl",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠 헝가리 NCA 제조동 가동정지와 시정 조치",
+    "url": "https://www.kormanyhivatalok.hu/system/files/dokumentum/hajdu-bihar/2026-09/613_2_2026_ecopro-bm-hungary-zrt._felfuggesztes_birsag_alairt.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-nca",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "cathode",
+      "nca",
+      "hungary",
+      "ecopro-bm"
+    ],
+    "description": "- 글로벌이코노믹 김주원 기자의 2026-09-12 보도다. 2026-09-13 수집본은 제목과 발췌에 기반한 부분 캡처였으며, ingest 시 기사 전문과 처분 결정문을 대조했다. [기사 원문](https://m.g-enews.com/article/Global-Biz/2026/09/2026091217344412fbbec65dfb_1), [수집 메타데이터](../../01-raw/articl",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠 헝가리 NCA 제조동 가동정지와 시정 조치",
+    "url": "https://www.ecopro.co.kr/sub0401/view/page/1/view/id/1370/sub020104/id/2221",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-nca",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "cathode",
+      "nca",
+      "hungary",
+      "ecopro-bm"
+    ],
+    "description": "- 글로벌이코노믹 김주원 기자의 2026-09-12 보도다. 2026-09-13 수집본은 제목과 발췌에 기반한 부분 캡처였으며, ingest 시 기사 전문과 처분 결정문을 대조했다. [기사 원문](https://m.g-enews.com/article/Global-Biz/2026/09/2026091217344412fbbec65dfb_1), [수집 메타데이터](../../01-raw/articl",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠 헝가리 NCA 제조동 가동정지와 시정 조치",
+    "url": "https://www.roic.ai/quote/KRX-247540/transcripts/2026-year/3-quarter",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-13-nca",
+    "tags": [
+      "kr-stocks",
+      "battery",
+      "cathode",
+      "nca",
+      "hungary",
+      "ecopro-bm"
+    ],
+    "description": "- 글로벌이코노믹 김주원 기자의 2026-09-12 보도다. 2026-09-13 수집본은 제목과 발췌에 기반한 부분 캡처였으며, ingest 시 기사 전문과 처분 결정문을 대조했다. [기사 원문](https://m.g-enews.com/article/Global-Biz/2026/09/2026091217344412fbbec65dfb_1), [수집 메타데이터](../../01-raw/articl",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      }
+    ]
   },
   {
     "title": "에코프로비엠, 9000억원 유상증자와 단기채무 부담의 엇갈림",
