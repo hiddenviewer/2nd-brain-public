@@ -7215,27 +7215,41 @@
     "captureRepair": {}
   },
   {
-    "title": "자이에스앤디, 수주잔고 6조원에도 수익성 회복 지연",
+    "title": "자이에스앤디 2026년 3분기 수주잔고와 수익성 회복 지연",
     "url": "https://naver.me/I5wx4Nd0",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-11-02",
-    "sourceNote": "2026-11-03-6",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-xi-snd-backlog-and-profitability",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "xi-snd",
+      "construction",
+      "data-centers",
+      "earnings"
     ],
-    "description": "자이에스앤디가 데이터센터와 주택사업을 통해 6조원 이상의 수주잔고를 확보했지만, 건축부문의 낮은 수익성과 데이터센터 이익 반영 시차로 수익성 회복은 더딘 상황이다.",
+    "description": "- 블로터 김호연 기자의 2026년 11월 2일 기사다. 수집 주소는 직접 열리지 않았으며 다음에 게재된 기사 전문을 확인했다. [블로터 기사 전문](https://v.daum.net/v/6HFXQJFYB2)",
     "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "xi-cna",
+        "label": "자이씨앤에이",
+        "ticker": "",
+        "sector": "industrial-plant-data-center-epc"
+      },
       {
         "id": "xi-snd",
         "label": "자이에스앤디",
         "ticker": "317400",
         "sector": "construction-housing-home-solution"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "재생에너지 PF의 핵심은 안정적 매출과 명확한 위험분담",
@@ -19564,6 +19578,80 @@
         "label": "SK하이닉스",
         "ticker": "000660",
         "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "자이에스앤디 2026년 3분기 수주잔고와 수익성 회복 지연",
+    "url": "https://v.daum.net/v/6HFXQJFYB2",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-xi-snd-backlog-and-profitability",
+    "tags": [
+      "kr-stocks",
+      "xi-snd",
+      "construction",
+      "data-centers",
+      "earnings"
+    ],
+    "description": "- 블로터 김호연 기자의 2026년 11월 2일 기사다. 수집 주소는 직접 열리지 않았으며 다음에 게재된 기사 전문을 확인했다. [블로터 기사 전문](https://v.daum.net/v/6HFXQJFYB2)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "xi-cna",
+        "label": "자이씨앤에이",
+        "ticker": "",
+        "sector": "industrial-plant-data-center-epc"
+      },
+      {
+        "id": "xi-snd",
+        "label": "자이에스앤디",
+        "ticker": "317400",
+        "sector": "construction-housing-home-solution"
+      }
+    ]
+  },
+  {
+    "title": "자이에스앤디 2026년 3분기 수주잔고와 수익성 회복 지연",
+    "url": "https://www.gongsifactory.com/disclosures/5138/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-03-xi-snd-backlog-and-profitability",
+    "tags": [
+      "kr-stocks",
+      "xi-snd",
+      "construction",
+      "data-centers",
+      "earnings"
+    ],
+    "description": "- 블로터 김호연 기자의 2026년 11월 2일 기사다. 수집 주소는 직접 열리지 않았으며 다음에 게재된 기사 전문을 확인했다. [블로터 기사 전문](https://v.daum.net/v/6HFXQJFYB2)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "xi-cna",
+        "label": "자이씨앤에이",
+        "ticker": "",
+        "sector": "industrial-plant-data-center-epc"
+      },
+      {
+        "id": "xi-snd",
+        "label": "자이에스앤디",
+        "ticker": "317400",
+        "sector": "construction-housing-home-solution"
       }
     ]
   },
