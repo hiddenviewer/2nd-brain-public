@@ -97,6 +97,40 @@
     "captureRepair": {}
   },
   {
+    "title": "공유 코드베이스에서 유닛 테스트가 변경을 지키는 방식",
+    "url": "https://news.hada.io/topic?id=33940",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-unit-tests-as-change-guardrails",
+    "tags": [
+      "unit-testing",
+      "regression-testing",
+      "ci",
+      "coding-agents"
+    ],
+    "description": "- 2026년 9월 18일자 저자 블로그 글이다. 9월 20일에 수집한 GeekNews 요약을 저자 원문과 대조했다. [저자 원문](https://yosefk.com/blog/unit-tests-mark-territory-more-than-squash-bugs.html) · [GeekNews 요약](https://news.hada.io/topic?id=33940)",
+    "companies": []
+  },
+  {
+    "title": "공유 코드베이스에서 유닛 테스트가 변경을 지키는 방식",
+    "url": "https://yosefk.com/blog/unit-tests-mark-territory-more-than-squash-bugs.html",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-09-20-unit-tests-as-change-guardrails",
+    "tags": [
+      "unit-testing",
+      "regression-testing",
+      "ci",
+      "coding-agents"
+    ],
+    "description": "- 2026년 9월 18일자 저자 블로그 글이다. 9월 20일에 수집한 GeekNews 요약을 저자 원문과 대조했다. [저자 원문](https://yosefk.com/blog/unit-tests-mark-territory-more-than-squash-bugs.html) · [GeekNews 요약](https://news.hada.io/topic?id=33940)",
+    "companies": []
+  },
+  {
     "title": "과기정통부, AI 에이전트에 제로트러스트 적용하는 안내서 발간",
     "url": "https://www.boannews.com/news/articleView.html?idxno=147070",
     "category": "ai",
@@ -1299,22 +1333,6 @@
     ],
     "description": "GeekNews에 공유된 Safari MCP 서버 소개 메모다. AI 코딩 에이전트를 실제 Safari 창에 연결해 DOM, 네트워크, 콘솔, 스크린샷, 렌더링 상태를 확인하며 웹 개발과 디버깅을 돕는 도구로 설명한다.",
     "companies": []
-  },
-  {
-    "title": "유닛 테스트는 버그 탐지보다 코드 영역 표시 역할에 가깝다",
-    "url": "https://news.hada.io/topic?id=33940",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-09-20",
-    "sourceNote": "2026-09-20-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "이 글은 유닛 테스트가 복잡한 버그를 잘 잡기보다, 공유 코드베이스에서 의도한 동작을 보호하고 변경 경계를 표시하는 사회적 장치로 보편화됐다고 해석한다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "이번 주에 살펴볼 만한 AI/ML 논문 모음",
