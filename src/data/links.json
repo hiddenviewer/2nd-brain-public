@@ -18694,33 +18694,34 @@
     "captureRepair": {}
   },
   {
-    "title": "포스코, 아르헨티나 리튬 2공장 준공…연산 4만8000t 능력 확보",
+    "title": "포스코아르헨티나 리튬 2공장 상공정 준공과 율촌 정제 계획",
     "url": "https://www.chosun.com/economy/industry-company/2026/10/07/LDOUPGGVNFDTDLTFZHW4N3LLHM/",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-10-07",
-    "sourceNote": "2026-10-08-2-4-8000t",
+    "status": "public",
+    "updated": "2026-12-07",
+    "sourceNote": "2026-10-08-posco-argentina-lithium-plant",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "posco-holdings",
+      "posco-argentina",
+      "lithium"
     ],
-    "description": "포스코홀딩스가 아르헨티나 염수리튬 2공장을 준공해 현지 생산 능력을 연 4만8000t으로 확대했다. 생산 원료는 국내에서 수산화리튬으로 정제된다.",
+    "description": "포스코아르헨티나는 2026년 10월 6일 염수리튬 2공장 상공정을 준공했다. 현지 1·2공장 합산 설비능력은 연 4만 8,000톤이다. 수산화리튬 연 5만 톤 체제는 율촌 하공정 가동을 전제로 한다.",
     "companies": [
+      {
+        "id": "posco-argentina",
+        "label": "포스코아르헨티나",
+        "ticker": "null",
+        "sector": "lithium"
+      },
       {
         "id": "posco-holdings",
         "label": "포스코홀딩스",
         "ticker": "005490",
         "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "포스코퓨처엠의 SK온향 1조742억 원 LFP 양극재 공급 계약",
