@@ -1,646 +1,5 @@
 [
   {
-    "title": "포스코·GS의 AI 데이터센터 협약과 초기 설계 단계 철강 공급",
-    "url": "https://www.dailian.co.kr/news/view/1713854/%ED%8F%AC%EC%8A%A4%EC%BD%94-GS-AI-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EB%A7%9E%EC%86%90%EC%B2%A0%EA%B0%95-2026",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-12-gs-ai",
-    "tags": [
-      "posco",
-      "gs-holdings",
-      "gs-engineering-construction",
-      "ai-infrastructure",
-      "data-center",
-      "steel"
-    ],
-    "description": "- 데일리안 이소영 기자가 2026-11-11 보도했고, 한국시간 2026-11-12에 수집했다. 수집본은 제목과 요약에 한정되어 있어 동일 제목의 데일리안 기사와 양사 발표로 보완했다.",
-    "companies": [
-      {
-        "id": "gs-engineering-construction",
-        "label": "GS건설",
-        "ticker": "006360",
-        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
-      },
-      {
-        "id": "gs-holdings",
-        "label": "㈜GS",
-        "ticker": "078930",
-        "sector": "지주회사, 에너지·발전, 유통"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "포스코·GS의 AI 데이터센터 협약과 초기 설계 단계 철강 공급",
-    "url": "https://www.gs.co.kr/ko/news/view?bbsSq=930",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-12-gs-ai",
-    "tags": [
-      "posco",
-      "gs-holdings",
-      "gs-engineering-construction",
-      "ai-infrastructure",
-      "data-center",
-      "steel"
-    ],
-    "description": "- 데일리안 이소영 기자가 2026-11-11 보도했고, 한국시간 2026-11-12에 수집했다. 수집본은 제목과 요약에 한정되어 있어 동일 제목의 데일리안 기사와 양사 발표로 보완했다.",
-    "companies": [
-      {
-        "id": "gs-engineering-construction",
-        "label": "GS건설",
-        "ticker": "006360",
-        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
-      },
-      {
-        "id": "gs-holdings",
-        "label": "㈜GS",
-        "ticker": "078930",
-        "sector": "지주회사, 에너지·발전, 유통"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "포스코·GS의 AI 데이터센터 협약과 초기 설계 단계 철강 공급",
-    "url": "https://www.posco.co.kr/homepage/docs/kor7/jsp/prcenter/press/s91c600110v.jsp?%3FonPage=1&idx=3758",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-12-gs-ai",
-    "tags": [
-      "posco",
-      "gs-holdings",
-      "gs-engineering-construction",
-      "ai-infrastructure",
-      "data-center",
-      "steel"
-    ],
-    "description": "- 데일리안 이소영 기자가 2026-11-11 보도했고, 한국시간 2026-11-12에 수집했다. 수집본은 제목과 요약에 한정되어 있어 동일 제목의 데일리안 기사와 양사 발표로 보완했다.",
-    "companies": [
-      {
-        "id": "gs-engineering-construction",
-        "label": "GS건설",
-        "ticker": "006360",
-        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
-      },
-      {
-        "id": "gs-holdings",
-        "label": "㈜GS",
-        "ticker": "078930",
-        "sector": "지주회사, 에너지·발전, 유통"
-      },
-      {
-        "id": "posco-holdings",
-        "label": "포스코홀딩스",
-        "ticker": "005490",
-        "sector": "steel"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "BMW의 Gen6 배터리 공급망 다변화와 삼성SDI·LG에너지솔루션",
-    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=451639",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-sdi-bmw-lg",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "ev",
-      "bmw",
-      "samsung-sdi",
-      "lg-energy-solution"
-    ],
-    "description": "BMW는 유럽산 Gen6 셀 공급사로 삼성SDI를, 미국산 Gen6 셀 공급사로 LG에너지솔루션을 추가했다. 비즈니스포스트는 지역별 경쟁 구도와 BMW 내 삼성SDI의 공급 비중 변화를 분석했다.",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "BMW의 Gen6 배터리 공급망 다변화와 삼성SDI·LG에너지솔루션",
-    "url": "https://m.businesspost.co.kr/BP?command=mobile_view&num=451639",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-sdi-bmw-lg",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "ev",
-      "bmw",
-      "samsung-sdi",
-      "lg-energy-solution"
-    ],
-    "description": "BMW는 유럽산 Gen6 셀 공급사로 삼성SDI를, 미국산 Gen6 셀 공급사로 LG에너지솔루션을 추가했다. 비즈니스포스트는 지역별 경쟁 구도와 BMW 내 삼성SDI의 공급 비중 변화를 분석했다.",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "BMW의 Gen6 배터리 공급망 다변화와 삼성SDI·LG에너지솔루션",
-    "url": "https://www.press.bmwgroup.com/global/article/attachment/T0456164EN/645706#page=20",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-sdi-bmw-lg",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "ev",
-      "bmw",
-      "samsung-sdi",
-      "lg-energy-solution"
-    ],
-    "description": "BMW는 유럽산 Gen6 셀 공급사로 삼성SDI를, 미국산 Gen6 셀 공급사로 LG에너지솔루션을 추가했다. 비즈니스포스트는 지역별 경쟁 구도와 BMW 내 삼성SDI의 공급 비중 변화를 분석했다.",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "BMW의 Gen6 배터리 공급망 다변화와 삼성SDI·LG에너지솔루션",
-    "url": "https://newsroom.bmwgroup.com/global/statement-dr-milan-nedeljkovic-chairman-of-the-board-of-management-of-bmw-ag-conference-call-quarterly-report-to-30-september-2026/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-sdi-bmw-lg",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "ev",
-      "bmw",
-      "samsung-sdi",
-      "lg-energy-solution"
-    ],
-    "description": "BMW는 유럽산 Gen6 셀 공급사로 삼성SDI를, 미국산 Gen6 셀 공급사로 LG에너지솔루션을 추가했다. 비즈니스포스트는 지역별 경쟁 구도와 BMW 내 삼성SDI의 공급 비중 변화를 분석했다.",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "LLM 시대의 확장 가능한 소프트웨어",
-    "url": "https://news.hada.io/topic?id=36837",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-llm",
-    "tags": [
-      "ai-agents",
-      "extensibility",
-      "sandboxing"
-    ],
-    "description": "xguru가 2026-11-09에 올린 GeekNews 소개 글이다. 제목과 설명만 담긴 수집본을 GeekNews 본문과 Jeremy Morrell의 2026-08-18 원문으로 보완했다.",
-    "companies": []
-  },
-  {
-    "title": "LLM 시대의 확장 가능한 소프트웨어",
-    "url": "https://jeremymorrell.dev/blog/extensible-software-in-the-age-of-llms/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-llm",
-    "tags": [
-      "ai-agents",
-      "extensibility",
-      "sandboxing"
-    ],
-    "description": "xguru가 2026-11-09에 올린 GeekNews 소개 글이다. 제목과 설명만 담긴 수집본을 GeekNews 본문과 Jeremy Morrell의 2026-08-18 원문으로 보완했다.",
-    "companies": []
-  },
-  {
-    "title": "LG에너지솔루션 Re.Pulse의 사용 후 배터리 진단과 CES 2027 혁신상",
-    "url": "https://www.thelec.kr/news/articleView.html?idxno=65153",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-lg-10-ces-2027",
-    "tags": [
-      "kr-stocks",
-      "lg-energy-solution",
-      "battery-diagnostics",
-      "baas",
-      "ces"
-    ],
-    "description": "- 2026-11-11 수집한 디일렉 국문 기사 요약이다. 국문 원문에 재접근하지 못해 기사 발행일은 미확인으로 두고, 디일렉 영문 기사와 2026-11-10 회사 발표, CTA 수상 목록을 대조했다. 수집 메타데이터는 01-raw/articles/2026-11-11-lg-10-ces-2027.metadata.json에 보관했다. [디일렉 영문 기사](https://www.thelec.net",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "LG에너지솔루션 Re.Pulse의 사용 후 배터리 진단과 CES 2027 혁신상",
-    "url": "https://www.thelec.net/news/articleView.html?idxno=15454",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-lg-10-ces-2027",
-    "tags": [
-      "kr-stocks",
-      "lg-energy-solution",
-      "battery-diagnostics",
-      "baas",
-      "ces"
-    ],
-    "description": "- 2026-11-11 수집한 디일렉 국문 기사 요약이다. 국문 원문에 재접근하지 못해 기사 발행일은 미확인으로 두고, 디일렉 영문 기사와 2026-11-10 회사 발표, CTA 수상 목록을 대조했다. 수집 메타데이터는 01-raw/articles/2026-11-11-lg-10-ces-2027.metadata.json에 보관했다. [디일렉 영문 기사](https://www.thelec.net",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "LG에너지솔루션 Re.Pulse의 사용 후 배터리 진단과 CES 2027 혁신상",
-    "url": "https://www.lg.co.kr/media/release/30762",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-lg-10-ces-2027",
-    "tags": [
-      "kr-stocks",
-      "lg-energy-solution",
-      "battery-diagnostics",
-      "baas",
-      "ces"
-    ],
-    "description": "- 2026-11-11 수집한 디일렉 국문 기사 요약이다. 국문 원문에 재접근하지 못해 기사 발행일은 미확인으로 두고, 디일렉 영문 기사와 2026-11-10 회사 발표, CTA 수상 목록을 대조했다. 수집 메타데이터는 01-raw/articles/2026-11-11-lg-10-ces-2027.metadata.json에 보관했다. [디일렉 영문 기사](https://www.thelec.net",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "LG에너지솔루션 Re.Pulse의 사용 후 배터리 진단과 CES 2027 혁신상",
-    "url": "https://www.ces.tech/ces-innovation-awards/2027/repulse-second-life-battery-diagnostic-system/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-lg-10-ces-2027",
-    "tags": [
-      "kr-stocks",
-      "lg-energy-solution",
-      "battery-diagnostics",
-      "baas",
-      "ces"
-    ],
-    "description": "- 2026-11-11 수집한 디일렉 국문 기사 요약이다. 국문 원문에 재접근하지 못해 기사 발행일은 미확인으로 두고, 디일렉 영문 기사와 2026-11-10 회사 발표, CTA 수상 목록을 대조했다. 수집 메타데이터는 01-raw/articles/2026-11-11-lg-10-ces-2027.metadata.json에 보관했다. [디일렉 영문 기사](https://www.thelec.net",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "미국 배터리 공급망 자립 전략과 LG에너지솔루션·삼성SDI의 과제",
-    "url": "https://theguru.co.kr/mobile/article.html?no=109347",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-us-battery-supply-chain-strategy",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "ess",
-      "us-policy",
-      "supply-chain"
-    ],
-    "description": "미국 에너지부는 2030년까지 미국 내 배터리 공급망 통합, 2035년까지 배터리 기술·제조 주도권 확보를 목표로 제시했다. 더구루는 두 한국 배터리사의 시장 확대 가능성을 보도했다.",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "미국 배터리 공급망 자립 전략과 LG에너지솔루션·삼성SDI의 과제",
-    "url": "https://kr.investing.com/news/stock-market-news/article-2163150",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-us-battery-supply-chain-strategy",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "ess",
-      "us-policy",
-      "supply-chain"
-    ],
-    "description": "미국 에너지부는 2030년까지 미국 내 배터리 공급망 통합, 2035년까지 배터리 기술·제조 주도권 확보를 목표로 제시했다. 더구루는 두 한국 배터리사의 시장 확대 가능성을 보도했다.",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "미국 배터리 공급망 자립 전략과 LG에너지솔루션·삼성SDI의 과제",
-    "url": "https://www.energy.gov/cmei/articles/does-office-critical-minerals-and-energy-innovation-unveils-new-strategy-and",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-us-battery-supply-chain-strategy",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "ess",
-      "us-policy",
-      "supply-chain"
-    ],
-    "description": "미국 에너지부는 2030년까지 미국 내 배터리 공급망 통합, 2035년까지 배터리 기술·제조 주도권 확보를 목표로 제시했다. 더구루는 두 한국 배터리사의 시장 확대 가능성을 보도했다.",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "미국 배터리 공급망 자립 전략과 LG에너지솔루션·삼성SDI의 과제",
-    "url": "https://www.energy.gov/sites/default/files/2026-10/national-strategy-for-american-leadership-in-batteries_102826.pdf",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-us-battery-supply-chain-strategy",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "ess",
-      "us-policy",
-      "supply-chain"
-    ],
-    "description": "미국 에너지부는 2030년까지 미국 내 배터리 공급망 통합, 2035년까지 배터리 기술·제조 주도권 확보를 목표로 제시했다. 더구루는 두 한국 배터리사의 시장 확대 가능성을 보도했다.",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "네이버 멤버십 리브랜딩과 오프라인 혜택 확대",
-    "url": "https://www.etnews.com/20261110000305",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-naver-membership-rebrand",
-    "tags": [
-      "kr-stocks",
-      "naver",
-      "commerce",
-      "membership",
-      "npay"
-    ],
-    "description": "- 변상근 기자가 2026-11-10 전자신문에 게재한 기사다. 11월 11일 수집한 공유 링크와 동명 메타데이터는 01-raw/articles/에 보관했다. [전자신문 원문](https://www.etnews.com/20261110000305)",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ]
-  },
-  {
-    "title": "네이버 멤버십 명칭 변경 및 이용약관 개정 공지",
-    "url": "https://help.naver.com/service/23168/contents/25702?lang=ko&osType=COMMONOS",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-naver-membership-rebrand",
-    "tags": [
-      "kr-stocks",
-      "naver",
-      "commerce",
-      "membership",
-      "npay"
-    ],
-    "description": "- 변상근 기자가 2026-11-10 전자신문에 게재한 기사다. 11월 11일 수집한 공유 링크와 동명 메타데이터는 01-raw/articles/에 보관했다. [전자신문 원문](https://www.etnews.com/20261110000305)",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ]
-  },
-  {
-    "title": "네이버 멤버십 12월 1일 개편과 스무살클럽 출시",
-    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034932",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-naver-membership-rebrand",
-    "tags": [
-      "kr-stocks",
-      "naver",
-      "commerce",
-      "membership",
-      "npay"
-    ],
-    "description": "- 변상근 기자가 2026-11-10 전자신문에 게재한 기사다. 11월 11일 수집한 공유 링크와 동명 메타데이터는 01-raw/articles/에 보관했다. [전자신문 원문](https://www.etnews.com/20261110000305)",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ]
-  },
-  {
-    "title": "네이버와 인스파이어의 아레나 명명권 계약",
-    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034784",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-naver-membership-rebrand",
-    "tags": [
-      "kr-stocks",
-      "naver",
-      "commerce",
-      "membership",
-      "npay"
-    ],
-    "description": "- 변상근 기자가 2026-11-10 전자신문에 게재한 기사다. 11월 11일 수집한 공유 링크와 동명 메타데이터는 01-raw/articles/에 보관했다. [전자신문 원문](https://www.etnews.com/20261110000305)",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ]
-  },
-  {
-    "title": "네이버 멤버십 오프라인 행사 넾페스타",
-    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034806",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-11-naver-membership-rebrand",
-    "tags": [
-      "kr-stocks",
-      "naver",
-      "commerce",
-      "membership",
-      "npay"
-    ],
-    "description": "- 변상근 기자가 2026-11-10 전자신문에 게재한 기사다. 11월 11일 수집한 공유 링크와 동명 메타데이터는 01-raw/articles/에 보관했다. [전자신문 원문](https://www.etnews.com/20261110000305)",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ]
-  },
-  {
     "title": "‘AI스러운’ 웹디자인을 줄이는 Muzli MCP",
     "url": "https://theladylearner.com/5065/",
     "category": "ai",
@@ -755,74 +114,6 @@
       "coding-agents"
     ],
     "description": "- 2026년 9월 18일자 저자 블로그 글이다. 9월 20일에 수집한 GeekNews 요약을 저자 원문과 대조했다. [저자 원문](https://yosefk.com/blog/unit-tests-mark-territory-more-than-squash-bugs.html) · [GeekNews 요약](https://news.hada.io/topic?id=33940)",
-    "companies": []
-  },
-  {
-    "title": "에이전틱 AI 제로트러스트 안내서의 행위 검증과 위험 기반 승인",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147070",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-ai",
-    "tags": [
-      "ai-agents",
-      "zero-trust",
-      "security",
-      "harness"
-    ],
-    "description": "- 보안뉴스의 2026-11-06 기사 수집본이다. 기사 본문에 다시 접근할 수 없어 수집본의 요지를 공식 게시물과 과기정통부 주간동향에서 대조했다. [보안뉴스 기사](https://www.boannews.com/news/articleView.html?idxno=147070) · [KISA 안내서 게시물](https://www.kisa.or.kr/2060204/form?page=1&postS",
-    "companies": []
-  },
-  {
-    "title": "에이전틱 AI 제로트러스트 안내서의 행위 검증과 위험 기반 승인",
-    "url": "https://www.kisa.or.kr/2060204/form?page=1&postSeq=25",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-ai",
-    "tags": [
-      "ai-agents",
-      "zero-trust",
-      "security",
-      "harness"
-    ],
-    "description": "- 보안뉴스의 2026-11-06 기사 수집본이다. 기사 본문에 다시 접근할 수 없어 수집본의 요지를 공식 게시물과 과기정통부 주간동향에서 대조했다. [보안뉴스 기사](https://www.boannews.com/news/articleView.html?idxno=147070) · [KISA 안내서 게시물](https://www.kisa.or.kr/2060204/form?page=1&postS",
-    "companies": []
-  },
-  {
-    "title": "에이전틱 AI 제로트러스트 안내서의 행위 검증과 위험 기반 승인",
-    "url": "https://www.kistep.re.kr/boardDownload.es?bid=0067&list_no=94937&seq=1#page=69",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-ai",
-    "tags": [
-      "ai-agents",
-      "zero-trust",
-      "security",
-      "harness"
-    ],
-    "description": "- 보안뉴스의 2026-11-06 기사 수집본이다. 기사 본문에 다시 접근할 수 없어 수집본의 요지를 공식 게시물과 과기정통부 주간동향에서 대조했다. [보안뉴스 기사](https://www.boannews.com/news/articleView.html?idxno=147070) · [KISA 안내서 게시물](https://www.kisa.or.kr/2060204/form?page=1&postS",
-    "companies": []
-  },
-  {
-    "title": "에이전틱 AI 제로트러스트 안내서의 행위 검증과 위험 기반 승인",
-    "url": "https://www.korea.kr/archive/expDocView.do?docId=41939&group=S",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-ai",
-    "tags": [
-      "ai-agents",
-      "zero-trust",
-      "security",
-      "harness"
-    ],
-    "description": "- 보안뉴스의 2026-11-06 기사 수집본이다. 기사 본문에 다시 접근할 수 없어 수집본의 요지를 공식 게시물과 과기정통부 주간동향에서 대조했다. [보안뉴스 기사](https://www.boannews.com/news/articleView.html?idxno=147070) · [KISA 안내서 게시물](https://www.kisa.or.kr/2060204/form?page=1&postS",
     "companies": []
   },
   {
@@ -1619,40 +910,6 @@
     "companies": []
   },
   {
-    "title": "Gemini 4 Hydrogen과 Google Antigravity의 동적 모델 전환",
-    "url": "https://blog.google/intl/ko-kr/company-news/technology/introducing-gemini-4-hydrogen-kr/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-15-gemini-4-hydrogen",
-    "tags": [
-      "gemini",
-      "antigravity",
-      "orchestration",
-      "model-routing"
-    ],
-    "description": "Google DeepMind의 Koray Kavukcuoglu가 2026-11-12에 공개한 제품 발표다. Gemini 4 Hydrogen은 일상적인 코딩과 빠른 에이전트 실행에 초점을 두며, Antigravity의 Orchestrator는 같은 세션에서 Carbon과 Hydrogen을 전환한다.",
-    "companies": []
-  },
-  {
-    "title": "Gemini 4 Hydrogen과 Google Antigravity의 동적 모델 전환",
-    "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-15-gemini-4-hydrogen",
-    "tags": [
-      "gemini",
-      "antigravity",
-      "orchestration",
-      "model-routing"
-    ],
-    "description": "Google DeepMind의 Koray Kavukcuoglu가 2026-11-12에 공개한 제품 발표다. Gemini 4 Hydrogen은 일상적인 코딩과 빠른 에이전트 실행에 초점을 두며, Antigravity의 Orchestrator는 같은 세션에서 Carbon과 Hydrogen을 전환한다.",
-    "companies": []
-  },
-  {
     "title": "에이전트 코딩의 묵시록 4기사",
     "url": "https://news.hada.io/topic?id=34713",
     "category": "ai",
@@ -1743,6 +1000,74 @@
       "에이전트-스킬"
     ],
     "description": "GeekNews에서 neo가 2026년 11월 3일 Oncourse AI와 Caddie 팀의 개발 운영 사례를 소개했다. Harsha Garlapati, Shubhdeep Srivastava, Prasad Kompalli가 2026년 10월에 쓴 글로, 일부만 추출된 수집본을 게시물과 원문으로 보완했다.",
+    "companies": []
+  },
+  {
+    "title": "에이전틱 AI 제로트러스트 안내서의 행위 검증과 위험 기반 승인",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147070",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-ai",
+    "tags": [
+      "ai-agents",
+      "zero-trust",
+      "security",
+      "harness"
+    ],
+    "description": "- 보안뉴스의 2026-11-06 기사 수집본이다. 기사 본문에 다시 접근할 수 없어 수집본의 요지를 공식 게시물과 과기정통부 주간동향에서 대조했다. [보안뉴스 기사](https://www.boannews.com/news/articleView.html?idxno=147070) · [KISA 안내서 게시물](https://www.kisa.or.kr/2060204/form?page=1&postS",
+    "companies": []
+  },
+  {
+    "title": "에이전틱 AI 제로트러스트 안내서의 행위 검증과 위험 기반 승인",
+    "url": "https://www.kisa.or.kr/2060204/form?page=1&postSeq=25",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-ai",
+    "tags": [
+      "ai-agents",
+      "zero-trust",
+      "security",
+      "harness"
+    ],
+    "description": "- 보안뉴스의 2026-11-06 기사 수집본이다. 기사 본문에 다시 접근할 수 없어 수집본의 요지를 공식 게시물과 과기정통부 주간동향에서 대조했다. [보안뉴스 기사](https://www.boannews.com/news/articleView.html?idxno=147070) · [KISA 안내서 게시물](https://www.kisa.or.kr/2060204/form?page=1&postS",
+    "companies": []
+  },
+  {
+    "title": "에이전틱 AI 제로트러스트 안내서의 행위 검증과 위험 기반 승인",
+    "url": "https://www.kistep.re.kr/boardDownload.es?bid=0067&list_no=94937&seq=1#page=69",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-ai",
+    "tags": [
+      "ai-agents",
+      "zero-trust",
+      "security",
+      "harness"
+    ],
+    "description": "- 보안뉴스의 2026-11-06 기사 수집본이다. 기사 본문에 다시 접근할 수 없어 수집본의 요지를 공식 게시물과 과기정통부 주간동향에서 대조했다. [보안뉴스 기사](https://www.boannews.com/news/articleView.html?idxno=147070) · [KISA 안내서 게시물](https://www.kisa.or.kr/2060204/form?page=1&postS",
+    "companies": []
+  },
+  {
+    "title": "에이전틱 AI 제로트러스트 안내서의 행위 검증과 위험 기반 승인",
+    "url": "https://www.korea.kr/archive/expDocView.do?docId=41939&group=S",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-ai",
+    "tags": [
+      "ai-agents",
+      "zero-trust",
+      "security",
+      "harness"
+    ],
+    "description": "- 보안뉴스의 2026-11-06 기사 수집본이다. 기사 본문에 다시 접근할 수 없어 수집본의 요지를 공식 게시물과 과기정통부 주간동향에서 대조했다. [보안뉴스 기사](https://www.boannews.com/news/articleView.html?idxno=147070) · [KISA 안내서 게시물](https://www.kisa.or.kr/2060204/form?page=1&postS",
     "companies": []
   },
   {
@@ -4711,6 +4036,54 @@
     "companies": []
   },
   {
+    "title": "Gemini 4 Hydrogen과 Google Antigravity의 동적 모델 전환",
+    "url": "https://blog.google/intl/ko-kr/company-news/technology/introducing-gemini-4-hydrogen-kr/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-gemini-4-hydrogen",
+    "tags": [
+      "gemini",
+      "antigravity",
+      "orchestration",
+      "model-routing"
+    ],
+    "description": "Google DeepMind의 Koray Kavukcuoglu가 2026-11-12에 공개한 제품 발표다. Gemini 4 Hydrogen은 일상적인 코딩과 빠른 에이전트 실행에 초점을 두며, Antigravity의 Orchestrator는 같은 세션에서 Carbon과 Hydrogen을 전환한다.",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
+    "title": "Gemini 4 Hydrogen과 Google Antigravity의 동적 모델 전환",
+    "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-gemini-4-hydrogen",
+    "tags": [
+      "gemini",
+      "antigravity",
+      "orchestration",
+      "model-routing"
+    ],
+    "description": "Google DeepMind의 Koray Kavukcuoglu가 2026-11-12에 공개한 제품 발표다. Gemini 4 Hydrogen은 일상적인 코딩과 빠른 에이전트 실행에 초점을 두며, Antigravity의 Orchestrator는 같은 세션에서 Carbon과 Hydrogen을 전환한다.",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ]
+  },
+  {
     "title": "Gemini 앱에서 문서·시트·프레젠테이션 등 파일을 바로 생성하는 기능 공개",
     "url": "https://news.hada.io/topic?id=29044",
     "category": "ai",
@@ -4872,7 +4245,20 @@
       "git-worktree"
     ],
     "description": "- 2026년 11월 8일 한국 시간에 수집한 Mezha 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 배포 일정은 Google 공식 문서로 대조했다. [Mezha 기사](https://mezha.net/ko/news/mezha-855abf095054e25ec7050b25_google-antigravity-update-brings-a-redesign/), [Google 릴리스 ",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "kt",
+        "label": "케이티",
+        "ticker": "030200",
+        "sector": "telecommunications"
+      }
+    ]
   },
   {
     "title": "Google Antigravity 2.29의 Gemini Live 음성 모드와 클라우드 원격 에이전트",
@@ -4890,7 +4276,20 @@
       "git-worktree"
     ],
     "description": "- 2026년 11월 8일 한국 시간에 수집한 Mezha 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 배포 일정은 Google 공식 문서로 대조했다. [Mezha 기사](https://mezha.net/ko/news/mezha-855abf095054e25ec7050b25_google-antigravity-update-brings-a-redesign/), [Google 릴리스 ",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "kt",
+        "label": "케이티",
+        "ticker": "030200",
+        "sector": "telecommunications"
+      }
+    ]
   },
   {
     "title": "Google Antigravity 2.29의 Gemini Live 음성 모드와 클라우드 원격 에이전트",
@@ -4908,7 +4307,20 @@
       "git-worktree"
     ],
     "description": "- 2026년 11월 8일 한국 시간에 수집한 Mezha 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 배포 일정은 Google 공식 문서로 대조했다. [Mezha 기사](https://mezha.net/ko/news/mezha-855abf095054e25ec7050b25_google-antigravity-update-brings-a-redesign/), [Google 릴리스 ",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "kt",
+        "label": "케이티",
+        "ticker": "030200",
+        "sector": "telecommunications"
+      }
+    ]
   },
   {
     "title": "Google Antigravity 2.29의 Gemini Live 음성 모드와 클라우드 원격 에이전트",
@@ -4926,7 +4338,20 @@
       "git-worktree"
     ],
     "description": "- 2026년 11월 8일 한국 시간에 수집한 Mezha 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 배포 일정은 Google 공식 문서로 대조했다. [Mezha 기사](https://mezha.net/ko/news/mezha-855abf095054e25ec7050b25_google-antigravity-update-brings-a-redesign/), [Google 릴리스 ",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "kt",
+        "label": "케이티",
+        "ticker": "030200",
+        "sector": "telecommunications"
+      }
+    ]
   },
   {
     "title": "Google Antigravity 2.29의 Gemini Live 음성 모드와 클라우드 원격 에이전트",
@@ -4944,7 +4369,20 @@
       "git-worktree"
     ],
     "description": "- 2026년 11월 8일 한국 시간에 수집한 Mezha 기사 메모다. 기사 전문과 발행일은 확인하지 못했다. 기능과 배포 일정은 Google 공식 문서로 대조했다. [Mezha 기사](https://mezha.net/ko/news/mezha-855abf095054e25ec7050b25_google-antigravity-update-brings-a-redesign/), [Google 릴리스 ",
-    "companies": []
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      },
+      {
+        "id": "kt",
+        "label": "케이티",
+        "ticker": "030200",
+        "sector": "telecommunications"
+      }
+    ]
   },
   {
     "title": "Google I/O 2026 주요 발표 12가지 키노트 모아보기",
@@ -5483,22 +4921,6 @@
     "companies": []
   },
   {
-    "title": "JP모건, 미국 휴머노이드 생산 확대 전망…로보티즈 부품 공급사로 주목",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217376",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-11-15",
-    "sourceNote": "2026-11-15-jp",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "JP모건은 미국 휴머노이드 생산량이 2030년 30만~40만대에 이를 것으로 전망하며, 초기 수혜가 로보티즈 등 핵심 부품업체에 집중될 것으로 분석했다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "Karpathy 관찰을 바탕으로 Claude Code의 동작을 개선하는 단일 CLAUDE.md 가이드 소개",
     "url": "https://discuss.pytorch.kr/t/karpathy-inspired-claude-code-guidelines-andrej-karpathy-llm-claude-code/9912",
     "category": "ai",
@@ -5530,6 +4952,54 @@
       "monitoring"
     ],
     "description": "Valley AI의 @jangdt가 사용 한도와 작업 강도에 따라 실행 대상을 선택하고 사용량을 추적한 사례다. 2026년 10월 27일(KST)에 수집했다. 원문 재열람이 제한돼 수집 마크다운과 동명 메타데이터를 근거로 정리했으며, 게시일은 확인되지 않았다.",
+    "companies": []
+  },
+  {
+    "title": "LLM 시대의 확장 가능한 소프트웨어",
+    "url": "https://news.hada.io/topic?id=36837",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-llm",
+    "tags": [
+      "ai-agents",
+      "extensibility",
+      "sandboxing"
+    ],
+    "description": "xguru가 2026-11-09에 올린 GeekNews 소개 글이다. 제목과 설명만 담긴 수집본을 GeekNews 본문과 Jeremy Morrell의 2026-08-18 원문으로 보완했다.",
+    "companies": []
+  },
+  {
+    "title": "LLM 시대의 확장 가능한 소프트웨어",
+    "url": "https://news.hada.io/topic?go=comments&id=36837",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-llm",
+    "tags": [
+      "ai-agents",
+      "extensibility",
+      "sandboxing"
+    ],
+    "description": "xguru가 2026-11-09에 올린 GeekNews 소개 글이다. 제목과 설명만 담긴 수집본을 GeekNews 본문과 Jeremy Morrell의 2026-08-18 원문으로 보완했다.",
+    "companies": []
+  },
+  {
+    "title": "LLM 시대의 확장 가능한 소프트웨어",
+    "url": "https://jeremymorrell.dev/blog/extensible-software-in-the-age-of-llms/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-llm",
+    "tags": [
+      "ai-agents",
+      "extensibility",
+      "sandboxing"
+    ],
+    "description": "xguru가 2026-11-09에 올린 GeekNews 소개 글이다. 제목과 설명만 담긴 수집본을 GeekNews 본문과 Jeremy Morrell의 2026-08-18 원문으로 보완했다.",
     "companies": []
   },
   {
@@ -7158,7 +6628,14 @@
       "private-cloud-compute"
     ],
     "description": "neo가 2026-11-13 GeekNews에 게시한 Apple 개발자 문서 소개다. 2026-11-15 수집본을 Apple 개발자 문서와 WWDC26 세션으로 대조했다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "device",
+        "label": "디바이스",
+        "ticker": "187870",
+        "sector": "display-semiconductor-equipment"
+      }
+    ]
   },
   {
     "title": "Foundation Models framework의 온디바이스·클라우드 모델 통합과 Dynamic Profiles",
@@ -7176,7 +6653,14 @@
       "private-cloud-compute"
     ],
     "description": "neo가 2026-11-13 GeekNews에 게시한 Apple 개발자 문서 소개다. 2026-11-15 수집본을 Apple 개발자 문서와 WWDC26 세션으로 대조했다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "device",
+        "label": "디바이스",
+        "ticker": "187870",
+        "sector": "display-semiconductor-equipment"
+      }
+    ]
   },
   {
     "title": "Foundation Models framework의 온디바이스·클라우드 모델 통합과 Dynamic Profiles",
@@ -7194,7 +6678,14 @@
       "private-cloud-compute"
     ],
     "description": "neo가 2026-11-13 GeekNews에 게시한 Apple 개발자 문서 소개다. 2026-11-15 수집본을 Apple 개발자 문서와 WWDC26 세션으로 대조했다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "device",
+        "label": "디바이스",
+        "ticker": "187870",
+        "sector": "display-semiconductor-equipment"
+      }
+    ]
   },
   {
     "title": "Foundation Models framework의 온디바이스·클라우드 모델 통합과 Dynamic Profiles",
@@ -7212,7 +6703,14 @@
       "private-cloud-compute"
     ],
     "description": "neo가 2026-11-13 GeekNews에 게시한 Apple 개발자 문서 소개다. 2026-11-15 수집본을 Apple 개발자 문서와 WWDC26 세션으로 대조했다.",
-    "companies": []
+    "companies": [
+      {
+        "id": "device",
+        "label": "디바이스",
+        "ticker": "187870",
+        "sector": "display-semiconductor-equipment"
+      }
+    ]
   },
   {
     "title": "Homebrew 7의 macOS 지원 정책과 패키지 점검",
@@ -7613,99 +7111,6 @@
     "companies": []
   },
   {
-    "title": "FMM 없는 OLED 패터닝 경쟁과 대면적 양산 과제",
-    "url": "https://www.hankooki.com/news/articleView.html?idxno=347819",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-fmm-oled-d-lgd",
-    "tags": [
-      "oled",
-      "display",
-      "fmm",
-      "photolithography",
-      "manufacturing"
-    ],
-    "description": "- 데일리한국 이보미 기자의 산업 기사로, 한국디스플레이산업협회 스크랩에 2026-11-06자로 등재됐다. 2026-11-08 수집본과 동명 메타데이터를 사용했다. 기사 본문 재접근은 확인하지 못했다. [데일리한국 기사](https://www.hankooki.com/news/articleView.html?idxno=347819)",
-    "companies": [
-      {
-        "id": "lg-display",
-        "label": "LG디스플레이",
-        "ticker": "034220",
-        "sector": "display"
-      },
-      {
-        "id": "samsung-display",
-        "label": "삼성디스플레이",
-        "ticker": "비상장",
-        "sector": "display"
-      }
-    ]
-  },
-  {
-    "title": "FMM 없는 OLED 패터닝 경쟁과 대면적 양산 과제",
-    "url": "https://www.lgdisplay.com/eng/company/media-center/latest-news?contentId=5569",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-fmm-oled-d-lgd",
-    "tags": [
-      "oled",
-      "display",
-      "fmm",
-      "photolithography",
-      "manufacturing"
-    ],
-    "description": "- 데일리한국 이보미 기자의 산업 기사로, 한국디스플레이산업협회 스크랩에 2026-11-06자로 등재됐다. 2026-11-08 수집본과 동명 메타데이터를 사용했다. 기사 본문 재접근은 확인하지 못했다. [데일리한국 기사](https://www.hankooki.com/news/articleView.html?idxno=347819)",
-    "companies": [
-      {
-        "id": "lg-display",
-        "label": "LG디스플레이",
-        "ticker": "034220",
-        "sector": "display"
-      },
-      {
-        "id": "samsung-display",
-        "label": "삼성디스플레이",
-        "ticker": "비상장",
-        "sector": "display"
-      }
-    ]
-  },
-  {
-    "title": "FMM 없는 OLED 패터닝 경쟁과 대면적 양산 과제",
-    "url": "https://www.visionox.com/en/contents/190/666.html",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-fmm-oled-d-lgd",
-    "tags": [
-      "oled",
-      "display",
-      "fmm",
-      "photolithography",
-      "manufacturing"
-    ],
-    "description": "- 데일리한국 이보미 기자의 산업 기사로, 한국디스플레이산업협회 스크랩에 2026-11-06자로 등재됐다. 2026-11-08 수집본과 동명 메타데이터를 사용했다. 기사 본문 재접근은 확인하지 못했다. [데일리한국 기사](https://www.hankooki.com/news/articleView.html?idxno=347819)",
-    "companies": [
-      {
-        "id": "lg-display",
-        "label": "LG디스플레이",
-        "ticker": "034220",
-        "sector": "display"
-      },
-      {
-        "id": "samsung-display",
-        "label": "삼성디스플레이",
-        "ticker": "비상장",
-        "sector": "display"
-      }
-    ]
-  },
-  {
     "title": "“심혈관 망가뜨릴지도”… 건강하려고 우유 대신 넣었던 ‘귀리 음료’",
     "url": "https://naver.me/5Ol2PlA1",
     "category": "general",
@@ -7769,117 +7174,6 @@
     ],
     "description": "GeekNews의 darjeeling이 2026년 11월 1일 Gergely Orosz의 글을 요약했다. 원문은 2022년 1월 18일 발행됐으며, 볼트 수집일은 한국 시간으로 2026년 11월 2일이다. [GeekNews 게시물과 댓글](https://news.hada.io/topic?id=36367) · [The Pragmatic Engineer 원문](https://newsletter.",
     "companies": []
-  },
-  {
-    "title": "구글의 한국 정밀지도 국외반출 보안조건 이행 점검",
-    "url": "https://www.newsis.com/view/NISX20261113_0003866964",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-13-google-maps-korea-map-export",
-    "tags": [
-      "kr-stocks",
-      "maps",
-      "navigation",
-      "spatial-data",
-      "regulation"
-    ],
-    "description": "뉴시스 윤정민·변해정 기자의 2026-11-13 보도다. 수집본은 제목과 일부 설명을 담고 있다. 같은 제목과 기자명의 뉴시스 원문을 찾아 2월 허가 결정과 11월 협의체 발표를 대조했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261113_0003866964)",
-    "companies": [
-      {
-        "id": "kakao",
-        "label": "카카오",
-        "ticker": "035720",
-        "sector": "internet-platform"
-      },
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      },
-      {
-        "id": "tmap-mobility",
-        "label": "티맵모빌리티",
-        "ticker": "비상장",
-        "sector": "mobility"
-      }
-    ]
-  },
-  {
-    "title": "구글의 한국 정밀지도 국외반출 보안조건 이행 점검",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95091751",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-13-google-maps-korea-map-export",
-    "tags": [
-      "kr-stocks",
-      "maps",
-      "navigation",
-      "spatial-data",
-      "regulation"
-    ],
-    "description": "뉴시스 윤정민·변해정 기자의 2026-11-13 보도다. 수집본은 제목과 일부 설명을 담고 있다. 같은 제목과 기자명의 뉴시스 원문을 찾아 2월 허가 결정과 11월 협의체 발표를 대조했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261113_0003866964)",
-    "companies": [
-      {
-        "id": "kakao",
-        "label": "카카오",
-        "ticker": "035720",
-        "sector": "internet-platform"
-      },
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      },
-      {
-        "id": "tmap-mobility",
-        "label": "티맵모빌리티",
-        "ticker": "비상장",
-        "sector": "mobility"
-      }
-    ]
-  },
-  {
-    "title": "구글의 한국 정밀지도 국외반출 보안조건 이행 점검",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_72/dtl.jsp?id=95092596",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-13-google-maps-korea-map-export",
-    "tags": [
-      "kr-stocks",
-      "maps",
-      "navigation",
-      "spatial-data",
-      "regulation"
-    ],
-    "description": "뉴시스 윤정민·변해정 기자의 2026-11-13 보도다. 수집본은 제목과 일부 설명을 담고 있다. 같은 제목과 기자명의 뉴시스 원문을 찾아 2월 허가 결정과 11월 협의체 발표를 대조했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261113_0003866964)",
-    "companies": [
-      {
-        "id": "kakao",
-        "label": "카카오",
-        "ticker": "035720",
-        "sector": "internet-platform"
-      },
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      },
-      {
-        "id": "tmap-mobility",
-        "label": "티맵모빌리티",
-        "ticker": "비상장",
-        "sector": "mobility"
-      }
-    ]
   },
   {
     "title": "모건스탠리의 미국 AI 데이터센터 전력 부족 전망",
@@ -10731,6 +10025,117 @@
     "captureRepair": {}
   },
   {
+    "title": "구글의 한국 정밀지도 국외반출 보안조건 이행 점검",
+    "url": "https://www.newsis.com/view/NISX20261113_0003866964",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-13-google-maps-korea-map-export",
+    "tags": [
+      "kr-stocks",
+      "maps",
+      "navigation",
+      "spatial-data",
+      "regulation"
+    ],
+    "description": "뉴시스 윤정민·변해정 기자의 2026-11-13 보도다. 수집본은 제목과 일부 설명을 담고 있다. 같은 제목과 기자명의 뉴시스 원문을 찾아 2월 허가 결정과 11월 협의체 발표를 대조했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261113_0003866964)",
+    "companies": [
+      {
+        "id": "kakao",
+        "label": "카카오",
+        "ticker": "035720",
+        "sector": "internet-platform"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      },
+      {
+        "id": "tmap-mobility",
+        "label": "티맵모빌리티",
+        "ticker": "비상장",
+        "sector": "mobility"
+      }
+    ]
+  },
+  {
+    "title": "구글의 한국 정밀지도 국외반출 보안조건 이행 점검",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95091751",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-13-google-maps-korea-map-export",
+    "tags": [
+      "kr-stocks",
+      "maps",
+      "navigation",
+      "spatial-data",
+      "regulation"
+    ],
+    "description": "뉴시스 윤정민·변해정 기자의 2026-11-13 보도다. 수집본은 제목과 일부 설명을 담고 있다. 같은 제목과 기자명의 뉴시스 원문을 찾아 2월 허가 결정과 11월 협의체 발표를 대조했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261113_0003866964)",
+    "companies": [
+      {
+        "id": "kakao",
+        "label": "카카오",
+        "ticker": "035720",
+        "sector": "internet-platform"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      },
+      {
+        "id": "tmap-mobility",
+        "label": "티맵모빌리티",
+        "ticker": "비상장",
+        "sector": "mobility"
+      }
+    ]
+  },
+  {
+    "title": "구글의 한국 정밀지도 국외반출 보안조건 이행 점검",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_72/dtl.jsp?id=95092596",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-13-google-maps-korea-map-export",
+    "tags": [
+      "kr-stocks",
+      "maps",
+      "navigation",
+      "spatial-data",
+      "regulation"
+    ],
+    "description": "뉴시스 윤정민·변해정 기자의 2026-11-13 보도다. 수집본은 제목과 일부 설명을 담고 있다. 같은 제목과 기자명의 뉴시스 원문을 찾아 2월 허가 결정과 11월 협의체 발표를 대조했다. [뉴시스 원문](https://www.newsis.com/view/NISX20261113_0003866964)",
+    "companies": [
+      {
+        "id": "kakao",
+        "label": "카카오",
+        "ticker": "035720",
+        "sector": "internet-platform"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      },
+      {
+        "id": "tmap-mobility",
+        "label": "티맵모빌리티",
+        "ticker": "비상장",
+        "sector": "mobility"
+      }
+    ]
+  },
+  {
     "title": "구리 최고가와 전력망 수요가 LS 그룹주 급등을 견인",
     "url": "https://v.daum.net/v/20260909112348129",
     "category": "investing",
@@ -11746,6 +11151,161 @@
     ],
     "description": "- 조선비즈 심민관 기자가 2026-08-20 발행한 기사다. 2026-08-22 수집본과 메타데이터를 01-raw/articles/에 보존했다. 수집 당시에는 발췌문만 확보했고, 이번에는 AMP 본문과 공시를 대조했다. [조선비즈 AMP 본문](https://biz.chosun.com/it-science/ict/2026/08/20/7S23NQSBLZCLDNNLEJYUENKZOY/?outpu",
     "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 멤버십 리브랜딩과 오프라인 혜택 확대",
+    "url": "https://www.etnews.com/20261110000305",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-naver-membership-rebrand",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "membership",
+      "npay"
+    ],
+    "description": "- 변상근 기자가 2026-11-10 전자신문에 게재한 기사다. 11월 11일 수집한 공유 링크와 동명 메타데이터는 01-raw/articles/에 보관했다. [전자신문 원문](https://www.etnews.com/20261110000305)",
+    "companies": [
+      {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 멤버십 리브랜딩과 오프라인 혜택 확대",
+    "url": "https://help.naver.com/service/23168/contents/25702?lang=ko&osType=COMMONOS",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-naver-membership-rebrand",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "membership",
+      "npay"
+    ],
+    "description": "- 변상근 기자가 2026-11-10 전자신문에 게재한 기사다. 11월 11일 수집한 공유 링크와 동명 메타데이터는 01-raw/articles/에 보관했다. [전자신문 원문](https://www.etnews.com/20261110000305)",
+    "companies": [
+      {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 멤버십 리브랜딩과 오프라인 혜택 확대",
+    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034932",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-naver-membership-rebrand",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "membership",
+      "npay"
+    ],
+    "description": "- 변상근 기자가 2026-11-10 전자신문에 게재한 기사다. 11월 11일 수집한 공유 링크와 동명 메타데이터는 01-raw/articles/에 보관했다. [전자신문 원문](https://www.etnews.com/20261110000305)",
+    "companies": [
+      {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 멤버십 리브랜딩과 오프라인 혜택 확대",
+    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034784",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-naver-membership-rebrand",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "membership",
+      "npay"
+    ],
+    "description": "- 변상근 기자가 2026-11-10 전자신문에 게재한 기사다. 11월 11일 수집한 공유 링크와 동명 메타데이터는 01-raw/articles/에 보관했다. [전자신문 원문](https://www.etnews.com/20261110000305)",
+    "companies": [
+      {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버 멤버십 리브랜딩과 오프라인 혜택 확대",
+    "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034806",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-naver-membership-rebrand",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "commerce",
+      "membership",
+      "npay"
+    ],
+    "description": "- 변상근 기자가 2026-11-10 전자신문에 게재한 기사다. 11월 11일 수집한 공유 링크와 동명 메타데이터는 01-raw/articles/에 보관했다. [전자신문 원문](https://www.etnews.com/20261110000305)",
+    "companies": [
+      {
+        "id": "naver-financial",
+        "label": "네이버파이낸셜",
+        "ticker": "",
+        "sector": "금융 지원 서비스업"
+      },
       {
         "id": "naver",
         "label": "네이버",
@@ -15468,6 +15028,154 @@
     ]
   },
   {
+    "title": "미국 배터리 공급망 자립 전략과 LG에너지솔루션·삼성SDI의 과제",
+    "url": "https://theguru.co.kr/mobile/article.html?no=109347",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-us-battery-supply-chain-strategy",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "us-policy",
+      "supply-chain"
+    ],
+    "description": "- 더구루 길소연 기자의 기사다. 2026년 11월 6일자 재게재본을 DOE 원문과 대조했다. 수집 메타데이터는 01-raw/articles/2026-11-08-untitled.metadata.json에 보관했다. [더구루 재게재본](https://kr.investing.com/news/stock-market-news/article-2163150), [DOE 발표](https://www.en",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "미국 배터리 공급망 자립 전략과 LG에너지솔루션·삼성SDI의 과제",
+    "url": "https://kr.investing.com/news/stock-market-news/article-2163150",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-us-battery-supply-chain-strategy",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "us-policy",
+      "supply-chain"
+    ],
+    "description": "- 더구루 길소연 기자의 기사다. 2026년 11월 6일자 재게재본을 DOE 원문과 대조했다. 수집 메타데이터는 01-raw/articles/2026-11-08-untitled.metadata.json에 보관했다. [더구루 재게재본](https://kr.investing.com/news/stock-market-news/article-2163150), [DOE 발표](https://www.en",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "미국 배터리 공급망 자립 전략과 LG에너지솔루션·삼성SDI의 과제",
+    "url": "https://www.energy.gov/cmei/articles/does-office-critical-minerals-and-energy-innovation-unveils-new-strategy-and",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-us-battery-supply-chain-strategy",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "us-policy",
+      "supply-chain"
+    ],
+    "description": "- 더구루 길소연 기자의 기사다. 2026년 11월 6일자 재게재본을 DOE 원문과 대조했다. 수집 메타데이터는 01-raw/articles/2026-11-08-untitled.metadata.json에 보관했다. [더구루 재게재본](https://kr.investing.com/news/stock-market-news/article-2163150), [DOE 발표](https://www.en",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "미국 배터리 공급망 자립 전략과 LG에너지솔루션·삼성SDI의 과제",
+    "url": "https://www.energy.gov/sites/default/files/2026-10/national-strategy-for-american-leadership-in-batteries_102826.pdf",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-us-battery-supply-chain-strategy",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "us-policy",
+      "supply-chain"
+    ],
+    "description": "- 더구루 길소연 기자의 기사다. 2026년 11월 6일자 재게재본을 DOE 원문과 대조했다. 수집 메타데이터는 01-raw/articles/2026-11-08-untitled.metadata.json에 보관했다. [더구루 재게재본](https://kr.investing.com/news/stock-market-news/article-2163150), [DOE 발표](https://www.en",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
     "title": "미국 송전망 공급망 규제와 한국 전력기기 3사",
     "url": "https://www.bloter.net/news/articleView.html?idxno=672091",
     "category": "investing",
@@ -15776,7 +15484,7 @@
       "solar",
       "us-policy"
     ],
-    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
+    "description": "- 연합뉴스 임성호 기자의 2026년 11월 8일 05시 31분 송고 기사다. 동명 수집 메타데이터는 01-raw/articles/2026-11-08-k.metadata.json에 보관했다. [연합뉴스 원문](https://www.yna.co.kr/view/AKR20261106170700003)",
     "companies": [
       {
         "id": "hanwha-solutions",
@@ -15809,6 +15517,12 @@
         "sector": "이차전지 양·음극재 및 내화물 제조"
       },
       {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
         "id": "samsung-sdi",
         "label": "삼성SDI",
         "ticker": "006400",
@@ -15837,13 +15551,55 @@
       "solar",
       "us-policy"
     ],
-    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
+    "description": "- 연합뉴스 임성호 기자의 2026년 11월 8일 05시 31분 송고 기사다. 동명 수집 메타데이터는 01-raw/articles/2026-11-08-k.metadata.json에 보관했다. [연합뉴스 원문](https://www.yna.co.kr/view/AKR20261106170700003)",
     "companies": [
       {
         "id": "hanwha-solutions",
         "label": "한화솔루션",
         "ticker": "009830",
         "sector": "solar"
+      },
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "oci-holdings",
+        "label": "OCI홀딩스",
+        "ticker": "010060",
+        "sector": "solar"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
       }
     ]
   },
@@ -15862,13 +15618,55 @@
       "solar",
       "us-policy"
     ],
-    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
+    "description": "- 연합뉴스 임성호 기자의 2026년 11월 8일 05시 31분 송고 기사다. 동명 수집 메타데이터는 01-raw/articles/2026-11-08-k.metadata.json에 보관했다. [연합뉴스 원문](https://www.yna.co.kr/view/AKR20261106170700003)",
     "companies": [
+      {
+        "id": "hanwha-solutions",
+        "label": "한화솔루션",
+        "ticker": "009830",
+        "sector": "solar"
+      },
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
       {
         "id": "oci-holdings",
         "label": "OCI홀딩스",
         "ticker": "010060",
         "sector": "solar"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
       }
     ]
   },
@@ -15887,8 +15685,57 @@
       "solar",
       "us-policy"
     ],
-    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
-    "companies": []
+    "description": "- 연합뉴스 임성호 기자의 2026년 11월 8일 05시 31분 송고 기사다. 동명 수집 메타데이터는 01-raw/articles/2026-11-08-k.metadata.json에 보관했다. [연합뉴스 원문](https://www.yna.co.kr/view/AKR20261106170700003)",
+    "companies": [
+      {
+        "id": "hanwha-solutions",
+        "label": "한화솔루션",
+        "ticker": "009830",
+        "sector": "solar"
+      },
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "oci-holdings",
+        "label": "OCI홀딩스",
+        "ticker": "010060",
+        "sector": "solar"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "미국 중간선거 이후 K배터리·태양광 지원 확대 기대와 변수",
@@ -15905,8 +15752,57 @@
       "solar",
       "us-policy"
     ],
-    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
-    "companies": []
+    "description": "- 연합뉴스 임성호 기자의 2026년 11월 8일 05시 31분 송고 기사다. 동명 수집 메타데이터는 01-raw/articles/2026-11-08-k.metadata.json에 보관했다. [연합뉴스 원문](https://www.yna.co.kr/view/AKR20261106170700003)",
+    "companies": [
+      {
+        "id": "hanwha-solutions",
+        "label": "한화솔루션",
+        "ticker": "009830",
+        "sector": "solar"
+      },
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "oci-holdings",
+        "label": "OCI홀딩스",
+        "ticker": "010060",
+        "sector": "solar"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "미국 중간선거 이후 K배터리·태양광 지원 확대 기대와 변수",
@@ -15923,8 +15819,57 @@
       "solar",
       "us-policy"
     ],
-    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
-    "companies": []
+    "description": "- 연합뉴스 임성호 기자의 2026년 11월 8일 05시 31분 송고 기사다. 동명 수집 메타데이터는 01-raw/articles/2026-11-08-k.metadata.json에 보관했다. [연합뉴스 원문](https://www.yna.co.kr/view/AKR20261106170700003)",
+    "companies": [
+      {
+        "id": "hanwha-solutions",
+        "label": "한화솔루션",
+        "ticker": "009830",
+        "sector": "solar"
+      },
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "oci-holdings",
+        "label": "OCI홀딩스",
+        "ticker": "010060",
+        "sector": "solar"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "미국 중간선거 이후 K배터리·태양광 지원 확대 기대와 변수",
@@ -15941,8 +15886,57 @@
       "solar",
       "us-policy"
     ],
-    "description": "미국 중간선거 이후 북미 ESS·태양광 지원 확대 기대와 입법, 세액공제 적격성, 데이터센터 전력비 규제 변수.",
-    "companies": []
+    "description": "- 연합뉴스 임성호 기자의 2026년 11월 8일 05시 31분 송고 기사다. 동명 수집 메타데이터는 01-raw/articles/2026-11-08-k.metadata.json에 보관했다. [연합뉴스 원문](https://www.yna.co.kr/view/AKR20261106170700003)",
+    "companies": [
+      {
+        "id": "hanwha-solutions",
+        "label": "한화솔루션",
+        "ticker": "009830",
+        "sector": "solar"
+      },
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "oci-holdings",
+        "label": "OCI홀딩스",
+        "ticker": "010060",
+        "sector": "solar"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
   },
   {
     "title": "미국 ESS 출하와 K-배터리 2026년 3분기 실적 전망",
@@ -18443,6 +18437,12 @@
     "description": "- 2026-11-07 수집한 더구루 홍성환 기자의 기사 발췌다. 전재본의 입력 시각은 2026-11-06 08:41이다. [더구루 원문](https://theguru.co.kr/mobile/article.html?no=109344) · [기사 전재본](https://kr.investing.com/news/stock-market-news/article-2163060)",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "gs-engineering-construction",
         "label": "GS건설",
         "ticker": "006360",
@@ -18473,6 +18473,12 @@
     ],
     "description": "- 2026-11-07 수집한 더구루 홍성환 기자의 기사 발췌다. 전재본의 입력 시각은 2026-11-06 08:41이다. [더구루 원문](https://theguru.co.kr/mobile/article.html?no=109344) · [기사 전재본](https://kr.investing.com/news/stock-market-news/article-2163060)",
     "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
       {
         "id": "gs-engineering-construction",
         "label": "GS건설",
@@ -18505,6 +18511,49 @@
     "description": "- 2026-11-07 수집한 더구루 홍성환 기자의 기사 발췌다. 전재본의 입력 시각은 2026-11-06 08:41이다. [더구루 원문](https://theguru.co.kr/mobile/article.html?no=109344) · [기사 전재본](https://kr.investing.com/news/stock-market-news/article-2163060)",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "gs-engineering-construction",
+        "label": "GS건설",
+        "ticker": "006360",
+        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
+      },
+      {
+        "id": "samsung-heavy-industries",
+        "label": "삼성중공업",
+        "ticker": "010140",
+        "sector": "shipbuilding"
+      }
+    ]
+  },
+  {
+    "title": "솔트포스의 미국 부유식 SMR 사전 협의와 삼성중공업·GS건설의 역할",
+    "url": "https://www.saltfoss.com/news",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-07-smr",
+    "tags": [
+      "smr",
+      "nuclear-power",
+      "shipbuilding",
+      "samsung-heavy-industries",
+      "gs-engineering-construction"
+    ],
+    "description": "- 2026-11-07 수집한 더구루 홍성환 기자의 기사 발췌다. 전재본의 입력 시각은 2026-11-06 08:41이다. [더구루 원문](https://theguru.co.kr/mobile/article.html?no=109344) · [기사 전재본](https://kr.investing.com/news/stock-market-news/article-2163060)",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "gs-engineering-construction",
         "label": "GS건설",
         "ticker": "006360",
@@ -18536,6 +18585,12 @@
     "description": "- 2026-11-07 수집한 더구루 홍성환 기자의 기사 발췌다. 전재본의 입력 시각은 2026-11-06 08:41이다. [더구루 원문](https://theguru.co.kr/mobile/article.html?no=109344) · [기사 전재본](https://kr.investing.com/news/stock-market-news/article-2163060)",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "gs-engineering-construction",
         "label": "GS건설",
         "ticker": "006360",
@@ -18566,6 +18621,12 @@
     ],
     "description": "- 2026-11-07 수집한 더구루 홍성환 기자의 기사 발췌다. 전재본의 입력 시각은 2026-11-06 08:41이다. [더구루 원문](https://theguru.co.kr/mobile/article.html?no=109344) · [기사 전재본](https://kr.investing.com/news/stock-market-news/article-2163060)",
     "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
       {
         "id": "gs-engineering-construction",
         "label": "GS건설",
@@ -20508,42 +20569,6 @@
     ]
   },
   {
-    "title": "에코프로비엠의 삼성SDI 경유 독일 전기차 양극재 공급 확대",
-    "url": "https://newsroom.bmwgroup.com/global/bmw-group-localises-supply-chains/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-30-sdi",
-    "tags": [
-      "kr-stocks",
-      "batteries",
-      "cathode",
-      "ev"
-    ],
-    "description": "- 2026-09-30 디일렉의 헝가리 데브레첸 생산라인과 유럽 고객별 양극재 공급 전망 보도다. [디일렉 기사](https://www.thelec.kr/news/articleView.html?idxno=62926) · [수집 메타데이터](../../01-raw/articles/2026-09-30-sdi.metadata.json)",
-    "companies": [
-      {
-        "id": "ecopro-bm",
-        "label": "에코프로비엠",
-        "ticker": "247540",
-        "sector": "battery materials"
-      },
-      {
-        "id": "ecopro",
-        "label": "에코프로",
-        "ticker": "086520",
-        "sector": "holding-company"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
     "title": "에코프로비엠의 CATL 양극재 공급 협상 보도",
     "url": "https://www.roic.ai/quote/KRX-247540/transcripts/2026-year/3-quarter",
     "category": "investing",
@@ -20766,6 +20791,12 @@
     "description": "글로벌이코노믹 신경원 기자가 2026년 11월 5일 OilPrice 보도를 바탕으로 원유와 정제품의 수급 회복 차이를 정리했다. [글로벌이코노믹 기사](https://m.g-enews.com/article/Global-Biz/2026/11/2026110416011918050c8c1c064d_1) · [OilPrice 보도](https://oilprice.com/Energy/Crude-Oil/",
     "companies": [
       {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-innovation",
         "label": "SK이노베이션",
         "ticker": "096770",
@@ -20790,6 +20821,12 @@
     ],
     "description": "글로벌이코노믹 신경원 기자가 2026년 11월 5일 OilPrice 보도를 바탕으로 원유와 정제품의 수급 회복 차이를 정리했다. [글로벌이코노믹 기사](https://m.g-enews.com/article/Global-Biz/2026/11/2026110416011918050c8c1c064d_1) · [OilPrice 보도](https://oilprice.com/Energy/Crude-Oil/",
     "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
       {
         "id": "sk-innovation",
         "label": "SK이노베이션",
@@ -20816,6 +20853,12 @@
     "description": "글로벌이코노믹 신경원 기자가 2026년 11월 5일 OilPrice 보도를 바탕으로 원유와 정제품의 수급 회복 차이를 정리했다. [글로벌이코노믹 기사](https://m.g-enews.com/article/Global-Biz/2026/11/2026110416011918050c8c1c064d_1) · [OilPrice 보도](https://oilprice.com/Energy/Crude-Oil/",
     "companies": [
       {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-innovation",
         "label": "SK이노베이션",
         "ticker": "096770",
@@ -20840,6 +20883,12 @@
     ],
     "description": "글로벌이코노믹 신경원 기자가 2026년 11월 5일 OilPrice 보도를 바탕으로 원유와 정제품의 수급 회복 차이를 정리했다. [글로벌이코노믹 기사](https://m.g-enews.com/article/Global-Biz/2026/11/2026110416011918050c8c1c064d_1) · [OilPrice 보도](https://oilprice.com/Energy/Crude-Oil/",
     "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
       {
         "id": "sk-innovation",
         "label": "SK이노베이션",
@@ -24679,6 +24728,158 @@
     ]
   },
   {
+    "title": "파마리서치 2026년 3분기 수출 성장과 영업이익률 하락",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001686",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-pharma-research-q3-export-growth",
+    "tags": [
+      "kr-stocks",
+      "pharma-research",
+      "cosmetics",
+      "medical-devices",
+      "earnings",
+      "exports"
+    ],
+    "description": "- 매일경제 신유진 기자의 2026년 11월 6일 기사다. 11월 8일 수집본에서 빠진 실적 연도를 기사 발행일과 회사 발표에서 확인했다. [매일경제 원문](https://www.mk.co.kr/news/it/12200625), [파마리서치 실적 발표](https://pharmaresearch.com/sub/press/view.html?idx=484)",
+    "companies": [
+      {
+        "id": "device",
+        "label": "디바이스",
+        "ticker": "187870",
+        "sector": "display-semiconductor-equipment"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      }
+    ]
+  },
+  {
+    "title": "파마리서치 2026년 3분기 수출 성장과 영업이익률 하락",
+    "url": "https://www.mk.co.kr/news/it/12200625",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-pharma-research-q3-export-growth",
+    "tags": [
+      "kr-stocks",
+      "pharma-research",
+      "cosmetics",
+      "medical-devices",
+      "earnings",
+      "exports"
+    ],
+    "description": "- 매일경제 신유진 기자의 2026년 11월 6일 기사다. 11월 8일 수집본에서 빠진 실적 연도를 기사 발행일과 회사 발표에서 확인했다. [매일경제 원문](https://www.mk.co.kr/news/it/12200625), [파마리서치 실적 발표](https://pharmaresearch.com/sub/press/view.html?idx=484)",
+    "companies": [
+      {
+        "id": "device",
+        "label": "디바이스",
+        "ticker": "187870",
+        "sector": "display-semiconductor-equipment"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      }
+    ]
+  },
+  {
+    "title": "파마리서치 2026년 3분기 수출 성장과 영업이익률 하락",
+    "url": "https://pharmaresearch.com/sub/press/view.html?idx=484",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-pharma-research-q3-export-growth",
+    "tags": [
+      "kr-stocks",
+      "pharma-research",
+      "cosmetics",
+      "medical-devices",
+      "earnings",
+      "exports"
+    ],
+    "description": "- 매일경제 신유진 기자의 2026년 11월 6일 기사다. 11월 8일 수집본에서 빠진 실적 연도를 기사 발행일과 회사 발표에서 확인했다. [매일경제 원문](https://www.mk.co.kr/news/it/12200625), [파마리서치 실적 발표](https://pharmaresearch.com/sub/press/view.html?idx=484)",
+    "companies": [
+      {
+        "id": "device",
+        "label": "디바이스",
+        "ticker": "187870",
+        "sector": "display-semiconductor-equipment"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      }
+    ]
+  },
+  {
+    "title": "파마리서치 2026년 3분기 수출 성장과 영업이익률 하락",
+    "url": "https://www.pharmaresearch.com/sub/ir/view.html?curpage=1&idx=59",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-pharma-research-q3-export-growth",
+    "tags": [
+      "kr-stocks",
+      "pharma-research",
+      "cosmetics",
+      "medical-devices",
+      "earnings",
+      "exports"
+    ],
+    "description": "- 매일경제 신유진 기자의 2026년 11월 6일 기사다. 11월 8일 수집본에서 빠진 실적 연도를 기사 발행일과 회사 발표에서 확인했다. [매일경제 원문](https://www.mk.co.kr/news/it/12200625), [파마리서치 실적 발표](https://pharmaresearch.com/sub/press/view.html?idx=484)",
+    "companies": [
+      {
+        "id": "device",
+        "label": "디바이스",
+        "ticker": "187870",
+        "sector": "display-semiconductor-equipment"
+      },
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "pharma-research",
+        "label": "파마리서치",
+        "ticker": "214450",
+        "sector": "pharmaceuticals-aesthetics"
+      }
+    ]
+  },
+  {
     "title": "파마리서치 2026년 3분기 화장품 성장과 4분기 의료기기 회복 전망",
     "url": "https://naver.me/xB7Knrfh",
     "category": "investing",
@@ -24790,28 +24991,23 @@
     ]
   },
   {
-    "title": "파마리서치 2026년 3분기 화장품 성장과 4분기 의료기기 회복 전망",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001686",
+    "title": "포스코·GS의 AI 데이터센터 협약과 초기 설계 단계 철강 공급",
+    "url": "https://www.dailian.co.kr/news/view/1713854/%ED%8F%AC%EC%8A%A4%EC%BD%94-GS-AI-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EB%A7%9E%EC%86%90%EC%B2%A0%EA%B0%95-2026",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
     "updated": "2026-12-08",
-    "sourceNote": "2026-11-01-pharma-research-cosmetics-and-medical-devices",
+    "sourceNote": "2026-11-12-gs-ai",
     "tags": [
-      "kr-stocks",
-      "pharma-research",
-      "cosmetics",
-      "medical-devices",
-      "earnings"
+      "posco",
+      "gs-holdings",
+      "gs-engineering-construction",
+      "ai-infrastructure",
+      "data-center",
+      "steel"
     ],
-    "description": "- 2026년 10월 29일 서울경제 ‘Why 바이오’ 기사로 검색 색인에서 발행처와 날짜를 확인했다. 11월 1일 수집본에는 기사 제목과 일부 설명이 남아 있다. 기사 전체 본문은 재열람하지 못했고, 교보증권 리서치센터 공개 요약과 회사 후속 자료를 대조했다. [수집 기사](https://naver.me/xB7Knrfh) · [교보증권 리서치센터](https://t.me/s/KyoboRSC",
+    "description": "- 데일리안 이소영 기자가 2026-11-11 보도했고, 한국시간 2026-11-12에 수집했다. 수집본은 제목과 요약에 한정되어 있어 동일 제목의 데일리안 기사와 양사 발표로 보완했다.",
     "companies": [
-      {
-        "id": "device",
-        "label": "디바이스",
-        "ticker": "187870",
-        "sector": "display-semiconductor-equipment"
-      },
       {
         "id": "goldman-sachs",
         "label": "Goldman Sachs",
@@ -24819,88 +25015,128 @@
         "sector": "global investment banking"
       },
       {
-        "id": "pharma-research",
-        "label": "파마리서치",
-        "ticker": "214450",
-        "sector": "pharmaceuticals-aesthetics"
+        "id": "gs-engineering-construction",
+        "label": "GS건설",
+        "ticker": "006360",
+        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
+      },
+      {
+        "id": "gs-holdings",
+        "label": "㈜GS",
+        "ticker": "078930",
+        "sector": "지주회사, 에너지·발전, 유통"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
   {
-    "title": "파마리서치 2026년 3분기 수출 성장과 영업이익률 하락",
-    "url": "https://www.mk.co.kr/news/it/12200625",
+    "title": "포스코·GS의 AI 데이터센터 협약과 초기 설계 단계 철강 공급",
+    "url": "https://www.gs.co.kr/ko/news/view?bbsSq=930",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
     "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-pharma-research-q3-export-growth",
+    "sourceNote": "2026-11-12-gs-ai",
     "tags": [
-      "kr-stocks",
-      "pharma-research",
-      "cosmetics",
-      "medical-devices",
-      "earnings",
-      "exports"
+      "posco",
+      "gs-holdings",
+      "gs-engineering-construction",
+      "ai-infrastructure",
+      "data-center",
+      "steel"
     ],
-    "description": "- 매일경제 신유진 기자의 2026년 11월 6일 기사다. 11월 8일 수집본에서 빠진 실적 연도를 기사 발행일과 회사 발표에서 확인했다. [매일경제 원문](https://www.mk.co.kr/news/it/12200625), [파마리서치 실적 발표](https://pharmaresearch.com/sub/press/view.html?idx=484)",
+    "description": "- 데일리안 이소영 기자가 2026-11-11 보도했고, 한국시간 2026-11-12에 수집했다. 수집본은 제목과 요약에 한정되어 있어 동일 제목의 데일리안 기사와 양사 발표로 보완했다.",
     "companies": [
       {
-        "id": "pharma-research",
-        "label": "파마리서치",
-        "ticker": "214450",
-        "sector": "pharmaceuticals-aesthetics"
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "gs-engineering-construction",
+        "label": "GS건설",
+        "ticker": "006360",
+        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
+      },
+      {
+        "id": "gs-holdings",
+        "label": "㈜GS",
+        "ticker": "078930",
+        "sector": "지주회사, 에너지·발전, 유통"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
   {
-    "title": "파마리서치 2026년 3분기 수출 성장과 영업이익률 하락",
-    "url": "https://pharmaresearch.com/sub/press/view.html?idx=484",
+    "title": "포스코·GS의 AI 데이터센터 협약과 초기 설계 단계 철강 공급",
+    "url": "https://www.posco.co.kr/homepage/docs/kor7/jsp/prcenter/press/s91c600110v.jsp?%3FonPage=1&idx=3758",
     "category": "investing",
     "categoryLabel": "한국 주식",
     "status": "public",
     "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-pharma-research-q3-export-growth",
+    "sourceNote": "2026-11-12-gs-ai",
     "tags": [
-      "kr-stocks",
-      "pharma-research",
-      "cosmetics",
-      "medical-devices",
-      "earnings",
-      "exports"
+      "posco",
+      "gs-holdings",
+      "gs-engineering-construction",
+      "ai-infrastructure",
+      "data-center",
+      "steel"
     ],
-    "description": "- 매일경제 신유진 기자의 2026년 11월 6일 기사다. 11월 8일 수집본에서 빠진 실적 연도를 기사 발행일과 회사 발표에서 확인했다. [매일경제 원문](https://www.mk.co.kr/news/it/12200625), [파마리서치 실적 발표](https://pharmaresearch.com/sub/press/view.html?idx=484)",
+    "description": "- 데일리안 이소영 기자가 2026-11-11 보도했고, 한국시간 2026-11-12에 수집했다. 수집본은 제목과 요약에 한정되어 있어 동일 제목의 데일리안 기사와 양사 발표로 보완했다.",
     "companies": [
       {
-        "id": "pharma-research",
-        "label": "파마리서치",
-        "ticker": "214450",
-        "sector": "pharmaceuticals-aesthetics"
-      }
-    ]
-  },
-  {
-    "title": "파마리서치 2026년 3분기 수출 성장과 영업이익률 하락",
-    "url": "https://www.pharmaresearch.com/sub/ir/view.html?curpage=1&idx=59",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-08-pharma-research-q3-export-growth",
-    "tags": [
-      "kr-stocks",
-      "pharma-research",
-      "cosmetics",
-      "medical-devices",
-      "earnings",
-      "exports"
-    ],
-    "description": "- 매일경제 신유진 기자의 2026년 11월 6일 기사다. 11월 8일 수집본에서 빠진 실적 연도를 기사 발행일과 회사 발표에서 확인했다. [매일경제 원문](https://www.mk.co.kr/news/it/12200625), [파마리서치 실적 발표](https://pharmaresearch.com/sub/press/view.html?idx=484)",
-    "companies": [
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
       {
-        "id": "pharma-research",
-        "label": "파마리서치",
-        "ticker": "214450",
-        "sector": "pharmaceuticals-aesthetics"
+        "id": "gs-engineering-construction",
+        "label": "GS건설",
+        "ticker": "006360",
+        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
+      },
+      {
+        "id": "gs-holdings",
+        "label": "㈜GS",
+        "ticker": "078930",
+        "sector": "지주회사, 에너지·발전, 유통"
+      },
+      {
+        "id": "posco-holdings",
+        "label": "포스코홀딩스",
+        "ticker": "005490",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -30423,6 +30659,234 @@
     ]
   },
   {
+    "title": "BMW의 Gen6 배터리 공급망 다변화와 삼성SDI·LG에너지솔루션",
+    "url": "https://newsroom.bmwgroup.com/global/bmw-group-localises-supply-chains/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-sdi-bmw-lg",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ev",
+      "bmw",
+      "samsung-sdi",
+      "lg-energy-solution"
+    ],
+    "description": "- 최재원 기자가 2026-11-10 비즈니스포스트에 게재한 기사다. 11월 11일 캡처에는 본문이 누락돼 같은 기사 번호의 모바일 원문을 확인했다. 수집 메타데이터는 01-raw/articles/2026-11-11-sdi-bmw-lg.metadata.json에 보관했다. [비즈니스포스트 모바일 원문](https://m.businesspost.co.kr/BP?command=mobile_vie",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "BMW의 Gen6 배터리 공급망 다변화와 삼성SDI·LG에너지솔루션",
+    "url": "https://news.lgensol.com/company-news/press-releases/5549/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-sdi-bmw-lg",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ev",
+      "bmw",
+      "samsung-sdi",
+      "lg-energy-solution"
+    ],
+    "description": "- 최재원 기자가 2026-11-10 비즈니스포스트에 게재한 기사다. 11월 11일 캡처에는 본문이 누락돼 같은 기사 번호의 모바일 원문을 확인했다. 수집 메타데이터는 01-raw/articles/2026-11-11-sdi-bmw-lg.metadata.json에 보관했다. [비즈니스포스트 모바일 원문](https://m.businesspost.co.kr/BP?command=mobile_vie",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "BMW의 Gen6 배터리 공급망 다변화와 삼성SDI·LG에너지솔루션",
+    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=451639",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-sdi-bmw-lg",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ev",
+      "bmw",
+      "samsung-sdi",
+      "lg-energy-solution"
+    ],
+    "description": "- 최재원 기자가 2026-11-10 비즈니스포스트에 게재한 기사다. 11월 11일 캡처에는 본문이 누락돼 같은 기사 번호의 모바일 원문을 확인했다. 수집 메타데이터는 01-raw/articles/2026-11-11-sdi-bmw-lg.metadata.json에 보관했다. [비즈니스포스트 모바일 원문](https://m.businesspost.co.kr/BP?command=mobile_vie",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "BMW의 Gen6 배터리 공급망 다변화와 삼성SDI·LG에너지솔루션",
+    "url": "https://m.businesspost.co.kr/BP?command=mobile_view&num=451639",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-sdi-bmw-lg",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ev",
+      "bmw",
+      "samsung-sdi",
+      "lg-energy-solution"
+    ],
+    "description": "- 최재원 기자가 2026-11-10 비즈니스포스트에 게재한 기사다. 11월 11일 캡처에는 본문이 누락돼 같은 기사 번호의 모바일 원문을 확인했다. 수집 메타데이터는 01-raw/articles/2026-11-11-sdi-bmw-lg.metadata.json에 보관했다. [비즈니스포스트 모바일 원문](https://m.businesspost.co.kr/BP?command=mobile_vie",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "BMW의 Gen6 배터리 공급망 다변화와 삼성SDI·LG에너지솔루션",
+    "url": "https://www.press.bmwgroup.com/global/article/attachment/T0456164EN/645706#page=20",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-sdi-bmw-lg",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ev",
+      "bmw",
+      "samsung-sdi",
+      "lg-energy-solution"
+    ],
+    "description": "- 최재원 기자가 2026-11-10 비즈니스포스트에 게재한 기사다. 11월 11일 캡처에는 본문이 누락돼 같은 기사 번호의 모바일 원문을 확인했다. 수집 메타데이터는 01-raw/articles/2026-11-11-sdi-bmw-lg.metadata.json에 보관했다. [비즈니스포스트 모바일 원문](https://m.businesspost.co.kr/BP?command=mobile_vie",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "BMW의 Gen6 배터리 공급망 다변화와 삼성SDI·LG에너지솔루션",
+    "url": "https://newsroom.bmwgroup.com/global/statement-dr-milan-nedeljkovic-chairman-of-the-board-of-management-of-bmw-ag-conference-call-quarterly-report-to-30-september-2026/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-sdi-bmw-lg",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ev",
+      "bmw",
+      "samsung-sdi",
+      "lg-energy-solution"
+    ],
+    "description": "- 최재원 기자가 2026-11-10 비즈니스포스트에 게재한 기사다. 11월 11일 캡처에는 본문이 누락돼 같은 기사 번호의 모바일 원문을 확인했다. 수집 메타데이터는 01-raw/articles/2026-11-11-sdi-bmw-lg.metadata.json에 보관했다. [비즈니스포스트 모바일 원문](https://m.businesspost.co.kr/BP?command=mobile_vie",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
     "title": "BOE, 8.6세대 OLED 양산식으로 삼성디스플레이와 경쟁 본격화",
     "url": "https://www.etnews.com/20260603000046",
     "category": "investing",
@@ -31160,6 +31624,117 @@
     ],
     "description": "- 글로벌이코노믹 신경원 기자의 2026-10-18 기사다. 초기 캡처에서 누락된 본문을 발행처의 데스크톱 주소에서 확인했다.",
     "companies": []
+  },
+  {
+    "title": "FMM 없는 OLED 패터닝 경쟁과 대면적 양산 과제",
+    "url": "https://www.hankooki.com/news/articleView.html?idxno=347819",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-fmm-oled-d-lgd",
+    "tags": [
+      "oled",
+      "display",
+      "fmm",
+      "photolithography",
+      "manufacturing"
+    ],
+    "description": "- 데일리한국 이보미 기자의 산업 기사로, 한국디스플레이산업협회 스크랩에 2026-11-06자로 등재됐다. 2026-11-08 수집본과 동명 메타데이터를 사용했다. 기사 본문 재접근은 확인하지 못했다. [데일리한국 기사](https://www.hankooki.com/news/articleView.html?idxno=347819)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "FMM 없는 OLED 패터닝 경쟁과 대면적 양산 과제",
+    "url": "https://www.lgdisplay.com/eng/company/media-center/latest-news?contentId=5569",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-fmm-oled-d-lgd",
+    "tags": [
+      "oled",
+      "display",
+      "fmm",
+      "photolithography",
+      "manufacturing"
+    ],
+    "description": "- 데일리한국 이보미 기자의 산업 기사로, 한국디스플레이산업협회 스크랩에 2026-11-06자로 등재됐다. 2026-11-08 수집본과 동명 메타데이터를 사용했다. 기사 본문 재접근은 확인하지 못했다. [데일리한국 기사](https://www.hankooki.com/news/articleView.html?idxno=347819)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      }
+    ]
+  },
+  {
+    "title": "FMM 없는 OLED 패터닝 경쟁과 대면적 양산 과제",
+    "url": "https://www.visionox.com/en/contents/190/666.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-08-fmm-oled-d-lgd",
+    "tags": [
+      "oled",
+      "display",
+      "fmm",
+      "photolithography",
+      "manufacturing"
+    ],
+    "description": "- 데일리한국 이보미 기자의 산업 기사로, 한국디스플레이산업협회 스크랩에 2026-11-06자로 등재됐다. 2026-11-08 수집본과 동명 메타데이터를 사용했다. 기사 본문 재접근은 확인하지 못했다. [데일리한국 기사](https://www.hankooki.com/news/articleView.html?idxno=347819)",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-display",
+        "label": "LG디스플레이",
+        "ticker": "034220",
+        "sector": "display"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      }
+    ]
   },
   {
     "title": "Goldman Sachs, KOSPI 12개월 목표치 12,000으로 재상향",
@@ -31995,6 +32570,42 @@
         "sector": "pcb"
       }
     ]
+  },
+  {
+    "title": "JP모건의 미국 휴머노이드 생산 전망과 로보티즈 부품 공급 기회",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217376",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-jp",
+    "tags": [
+      "kr-stocks",
+      "robotics",
+      "humanoid",
+      "actuators",
+      "robotis"
+    ],
+    "description": "- AI타임스 기사 수집본이다. 메타데이터의 기사 갱신일은 2026년 11월 13일이다. AI타임스 기사에 재접근하지 못해 11월 12일 Reuters 송고본으로 전망치와 공급사 언급을 대조했다. JP모건 보고서 전문은 확인하지 못했다. [AI타임스 원문](https://www.aitimes.com/news/articleView.html?idxno=217376), [Reuters 송고본](h",
+    "companies": []
+  },
+  {
+    "title": "JP모건의 미국 휴머노이드 생산 전망과 로보티즈 부품 공급 기회",
+    "url": "https://www.investing.com/news/stock-market-news/us-humanoid-robot-production-could-hit-400000-by-2030-as-deployment-ramps-jp-morgan-says-5020778",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-15-jp",
+    "tags": [
+      "kr-stocks",
+      "robotics",
+      "humanoid",
+      "actuators",
+      "robotis"
+    ],
+    "description": "- AI타임스 기사 수집본이다. 메타데이터의 기사 갱신일은 2026년 11월 13일이다. AI타임스 기사에 재접근하지 못해 11월 12일 Reuters 송고본으로 전망치와 공급사 언급을 대조했다. JP모건 보고서 전문은 확인하지 못했다. [AI타임스 원문](https://www.aitimes.com/news/articleView.html?idxno=217376), [Reuters 송고본](h",
+    "companies": []
   },
   {
     "title": "K-배터리, LFP 배터리 시장 확대로 새 성장 기회 모색",
@@ -33551,6 +34162,130 @@
       "nvidia-dsx"
     ],
     "description": "LG에너지솔루션의 LFP 기반 JF2 AC Link가 AI 데이터센터용 AC 연계 BESS 부문에서 NVIDIA DSX Ready 자격을 획득했다. 2026-09-24에 수집한 기사 본문에 재접근할 수 없어, 자격의 범위와 제품을 9월 21일 NVIDIA와 9월 22일 LG의 공식 발표에서 확인했다.",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션 Re.Pulse의 사용 후 배터리 진단과 CES 2027 혁신상",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=65153",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-lg-10-ces-2027",
+    "tags": [
+      "kr-stocks",
+      "lg-energy-solution",
+      "battery-diagnostics",
+      "baas",
+      "ces"
+    ],
+    "description": "- 2026-11-11 수집한 디일렉 국문 기사 요약이다. 국문 원문에 재접근하지 못해 기사 발행일은 미확인으로 두고, 디일렉 영문 기사와 2026-11-10 회사 발표, CTA 수상 목록을 대조했다. 수집 메타데이터는 01-raw/articles/2026-11-11-lg-10-ces-2027.metadata.json에 보관했다. [디일렉 영문 기사](https://www.thelec.net",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션 Re.Pulse의 사용 후 배터리 진단과 CES 2027 혁신상",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=15454",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-lg-10-ces-2027",
+    "tags": [
+      "kr-stocks",
+      "lg-energy-solution",
+      "battery-diagnostics",
+      "baas",
+      "ces"
+    ],
+    "description": "- 2026-11-11 수집한 디일렉 국문 기사 요약이다. 국문 원문에 재접근하지 못해 기사 발행일은 미확인으로 두고, 디일렉 영문 기사와 2026-11-10 회사 발표, CTA 수상 목록을 대조했다. 수집 메타데이터는 01-raw/articles/2026-11-11-lg-10-ces-2027.metadata.json에 보관했다. [디일렉 영문 기사](https://www.thelec.net",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션 Re.Pulse의 사용 후 배터리 진단과 CES 2027 혁신상",
+    "url": "https://www.lg.co.kr/media/release/30762",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-lg-10-ces-2027",
+    "tags": [
+      "kr-stocks",
+      "lg-energy-solution",
+      "battery-diagnostics",
+      "baas",
+      "ces"
+    ],
+    "description": "- 2026-11-11 수집한 디일렉 국문 기사 요약이다. 국문 원문에 재접근하지 못해 기사 발행일은 미확인으로 두고, 디일렉 영문 기사와 2026-11-10 회사 발표, CTA 수상 목록을 대조했다. 수집 메타데이터는 01-raw/articles/2026-11-11-lg-10-ces-2027.metadata.json에 보관했다. [디일렉 영문 기사](https://www.thelec.net",
+    "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "LG에너지솔루션 Re.Pulse의 사용 후 배터리 진단과 CES 2027 혁신상",
+    "url": "https://www.ces.tech/ces-innovation-awards/2027/repulse-second-life-battery-diagnostic-system/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-11-lg-10-ces-2027",
+    "tags": [
+      "kr-stocks",
+      "lg-energy-solution",
+      "battery-diagnostics",
+      "baas",
+      "ces"
+    ],
+    "description": "- 2026-11-11 수집한 디일렉 국문 기사 요약이다. 국문 원문에 재접근하지 못해 기사 발행일은 미확인으로 두고, 디일렉 영문 기사와 2026-11-10 회사 발표, CTA 수상 목록을 대조했다. 수집 메타데이터는 01-raw/articles/2026-11-11-lg-10-ces-2027.metadata.json에 보관했다. [디일렉 영문 기사](https://www.thelec.net",
     "companies": [
       {
         "id": "lg-corp",
@@ -35203,37 +35938,6 @@
     ]
   },
   {
-    "title": "LG에너지솔루션의 북미 리튬 장기 조달과 ESS 생산망",
-    "url": "https://news.lgensol.com/company-news/press-releases/5549/",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-10-25-lg-ess",
-    "tags": [
-      "lg-energy-solution",
-      "lithium",
-      "lfp",
-      "ess",
-      "north-america"
-    ],
-    "description": "- 디지털데일리 기사 수집본이다. 2026-10-25 한국시간에 수집했다. 원문 URL을 다시 열 수 없어 정확한 발행일과 기사 전문은 확인이 필요하다. 수집본과 동명 메타데이터를 보존했다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
     "title": "LG에너지솔루션의 소듐이온 배터리 검증과 중국 증설 억제 보도",
     "url": "https://www.newsis.com/view/NISX20260928_0003805075",
     "category": "investing",
@@ -36103,6 +36807,12 @@
     "description": "- 2026-11-08 박진영 기자가 보도한 산업 기사다. 기사 원문과 LG전자 발표를 대조했다. [아주경제 기사](https://www.ajunews.com/view/20261108095944166)",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-electronics",
         "label": "LG전자",
         "ticker": "066570",
@@ -36126,6 +36836,12 @@
     ],
     "description": "- 2026-11-08 박진영 기자가 보도한 산업 기사다. 기사 원문과 LG전자 발표를 대조했다. [아주경제 기사](https://www.ajunews.com/view/20261108095944166)",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-electronics",
         "label": "LG전자",
@@ -36151,6 +36867,12 @@
     "description": "- 2026-11-08 박진영 기자가 보도한 산업 기사다. 기사 원문과 LG전자 발표를 대조했다. [아주경제 기사](https://www.ajunews.com/view/20261108095944166)",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-electronics",
         "label": "LG전자",
         "ticker": "066570",
@@ -36174,6 +36896,12 @@
     ],
     "description": "- 2026-11-08 박진영 기자가 보도한 산업 기사다. 기사 원문과 LG전자 발표를 대조했다. [아주경제 기사](https://www.ajunews.com/view/20261108095944166)",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-electronics",
         "label": "LG전자",
@@ -38647,6 +39375,12 @@
         "sector": "이차전지 소재·습식 분리막"
       },
       {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-innovation",
         "label": "SK이노베이션",
         "ticker": "096770",
@@ -38676,6 +39410,12 @@
         "label": "SK아이이테크놀로지",
         "ticker": "361610",
         "sector": "이차전지 소재·습식 분리막"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
       },
       {
         "id": "sk-innovation",
@@ -38709,6 +39449,12 @@
         "sector": "이차전지 소재·습식 분리막"
       },
       {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-innovation",
         "label": "SK이노베이션",
         "ticker": "096770",
@@ -38738,6 +39484,12 @@
         "label": "SK아이이테크놀로지",
         "ticker": "361610",
         "sector": "이차전지 소재·습식 분리막"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
       },
       {
         "id": "sk-innovation",
@@ -38771,6 +39523,12 @@
         "sector": "이차전지 소재·습식 분리막"
       },
       {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-innovation",
         "label": "SK이노베이션",
         "ticker": "096770",
@@ -38800,6 +39558,12 @@
         "label": "SK아이이테크놀로지",
         "ticker": "361610",
         "sector": "이차전지 소재·습식 분리막"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
       },
       {
         "id": "sk-innovation",
