@@ -8513,20 +8513,38 @@
     "companies": []
   },
   {
-    "title": "SpaceX 우주 데이터센터 위성 100만기 승인 주장과 남은 과제",
+    "title": "SpaceX Starmind 위성 최대 100만 기의 FCC 조건부 허가",
     "url": "https://m.blog.naver.com/PostView.naver?blogId=ranto28&logNo=224494575952&proxyReferer=https%3A%2F%2Fwww.google.com%2F&trackingCode=external",
     "category": "general",
     "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-11-28",
+    "status": "public",
+    "updated": "2026-12-08",
     "sourceNote": "2026-11-29-spacex-100",
     "tags": [
-      "inbox",
-      "article"
+      "spacex",
+      "starmind",
+      "orbital-data-centers",
+      "fcc"
     ],
-    "description": "제공된 글은 FCC가 SpaceX의 우주 데이터센터 위성 100만기 배치를 조건부 승인했다고 전하며, 구축 일정과 확장 구상, 방열·우주쓰레기 문제를 설명한다. 승인 사실과 세부 조건은 공식 자료로 확인하지 않았다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "- 2026-11-29 한국 시간에 수집한 네이버 블로그 해설이다. 게시물 전문과 발행일은 확인이 필요하다. 허가 범위와 조건은 FCC 결정문 사본에서 확인했다. [네이버 블로그](https://m.blog.naver.com/PostView.naver?blogId=ranto28&logNo=224494575952&proxyReferer=https%3A%2F%2Fwww.google.com%2F&",
+    "companies": []
+  },
+  {
+    "title": "SpaceX Starmind 위성 최대 100만 기의 FCC 조건부 허가",
+    "url": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-spacex-100",
+    "tags": [
+      "spacex",
+      "starmind",
+      "orbital-data-centers",
+      "fcc"
+    ],
+    "description": "- 2026-11-29 한국 시간에 수집한 네이버 블로그 해설이다. 게시물 전문과 발행일은 확인이 필요하다. 허가 범위와 조건은 FCC 결정문 사본에서 확인했다. [네이버 블로그](https://m.blog.naver.com/PostView.naver?blogId=ranto28&logNo=224494575952&proxyReferer=https%3A%2F%2Fwww.google.com%2F&",
+    "companies": []
   },
   {
     "title": "WikiDocs 376847 접근 불가 메모",
