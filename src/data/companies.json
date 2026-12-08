@@ -3774,7 +3774,7 @@
     "label": "아시아나항공",
     "ticker": "020560",
     "sector": "airline",
-    "updated": "2026-11-30",
+    "updated": "2027-02-01",
     "confidence": "medium",
     "dartCorpCode": "00138792",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=020560",
@@ -3782,7 +3782,8 @@
       "2026-04-16-korean-air-asiana-integration",
       "2026-06-27-korean-air-asiana-pmi-risks",
       "2026-07-09-korean-air-asiana-starlink",
-      "2026-08-16-korean-air-asiana-route-mileage-integration"
+      "2026-08-16-korean-air-asiana-route-mileage-integration",
+      "2026-11-29-korean-air-asiana-belly-cargo"
     ],
     "aliases": [
       "asiana-airlines",
@@ -46720,7 +46721,7 @@
     "label": "대한항공",
     "ticker": "003490",
     "sector": "airline",
-    "updated": "2026-12-08",
+    "updated": "2027-02-01",
     "confidence": "medium",
     "dartCorpCode": "00113526",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=003490",
@@ -46740,7 +46741,8 @@
       "2026-07-18-korean-air-ai-cargo-yield-surge",
       "2026-08-16-korean-air-asiana-route-mileage-integration",
       "2026-09-06-mro",
-      "2026-11-29-ai-4-3"
+      "2026-11-29-ai-4-3",
+      "2026-11-29-korean-air-asiana-belly-cargo"
     ],
     "aliases": [
       "korean-air",

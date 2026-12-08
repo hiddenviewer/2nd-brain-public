@@ -41148,18 +41148,20 @@
     ]
   },
   {
-    "title": "대한항공·아시아나항공 통합 앞두고 여객·화물 연계 강화",
+    "title": "대한항공·아시아나항공 통합과 벨리카고 연계 구상",
     "url": "https://www.edaily.co.kr/News/Read?newsId=03260326645649984&mediaCodeNo=257",
-    "category": "travel",
-    "categoryLabel": "여행",
-    "status": "pending",
-    "updated": "2026-11-28",
-    "sourceNote": "2026-11-29-untitled",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2027-02-01",
+    "sourceNote": "2026-11-29-korean-air-asiana-belly-cargo",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "airline",
+      "air-cargo",
+      "merger"
     ],
-    "description": "대한항공이 아시아나항공과의 통합을 앞두고 여객기 벨리카고와 화물기를 연계해 시너지를 높이려는 것으로 소개됐다.",
+    "description": "- 이데일리 김형욱 기자의 2026년 11월 27일 기사다. 수집 당시 빠졌던 본문을 확인했다. 원문에는 2026년 11월 29일 수정 시각이 별도로 표시된다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=03260326645649984&mediaCodeNo=257), [수집 메타데이터](../../01-raw/articles/2026-11-2",
     "companies": [
       {
         "id": "asiana-airlines",
@@ -41173,7 +41175,66 @@
         "ticker": "003490",
         "sector": "airline"
       }
+    ]
+  },
+  {
+    "title": "대한항공·아시아나항공 통합과 벨리카고 연계 구상",
+    "url": "https://kind.krx.co.kr/external/2026/07/28/000782/20260728001710/00591.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2027-02-01",
+    "sourceNote": "2026-11-29-korean-air-asiana-belly-cargo",
+    "tags": [
+      "kr-stocks",
+      "airline",
+      "air-cargo",
+      "merger"
     ],
-    "captureRepair": {}
+    "description": "- 이데일리 김형욱 기자의 2026년 11월 27일 기사다. 수집 당시 빠졌던 본문을 확인했다. 원문에는 2026년 11월 29일 수정 시각이 별도로 표시된다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=03260326645649984&mediaCodeNo=257), [수집 메타데이터](../../01-raw/articles/2026-11-2",
+    "companies": [
+      {
+        "id": "asiana-airlines",
+        "label": "아시아나항공",
+        "ticker": "020560",
+        "sector": "airline"
+      },
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ]
+  },
+  {
+    "title": "대한항공·아시아나항공 통합과 벨리카고 연계 구상",
+    "url": "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2609-rservation-information",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2027-02-01",
+    "sourceNote": "2026-11-29-korean-air-asiana-belly-cargo",
+    "tags": [
+      "kr-stocks",
+      "airline",
+      "air-cargo",
+      "merger"
+    ],
+    "description": "- 이데일리 김형욱 기자의 2026년 11월 27일 기사다. 수집 당시 빠졌던 본문을 확인했다. 원문에는 2026년 11월 29일 수정 시각이 별도로 표시된다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=03260326645649984&mediaCodeNo=257), [수집 메타데이터](../../01-raw/articles/2026-11-2",
+    "companies": [
+      {
+        "id": "asiana-airlines",
+        "label": "아시아나항공",
+        "ticker": "020560",
+        "sector": "airline"
+      },
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ]
   }
 ]
