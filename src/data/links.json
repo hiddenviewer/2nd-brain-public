@@ -13364,22 +13364,6 @@
     ]
   },
   {
-    "title": "대신증권, ‘주가 누르기 방지법’에 저PBR 기업 주주환원 경쟁 전망",
-    "url": "https://www.etoday.co.kr/news/view/2658510",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-12-09",
-    "sourceNote": "2026-12-10-pbr",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "이경연 대신증권 연구원은 상속세 및 증여세법 개정안의 업종 내 PBR 순위 요건이 저PBR 상장기업의 자사주 소각과 배당 확대 경쟁을 촉진할 것으로 전망했다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "대한전선, 구리값 상승 속 원재료 매입용 공모채 추진",
     "url": "https://www.bloter.net/news/articleView.html?idxno=673354",
     "category": "investing",
@@ -23007,6 +22991,104 @@
         "label": "한국거래소",
         "ticker": "",
         "sector": "증권 및 파생상품 거래소"
+      }
+    ]
+  },
+  {
+    "title": "저PBR 상장주식 상속·증여 평가 개편과 지주회사 주주환원 전망",
+    "url": "https://www.etoday.co.kr/news/view/2658510",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-10",
+    "sourceNote": "2026-12-10-pbr",
+    "tags": [
+      "kr-stocks",
+      "pbr",
+      "holding-company",
+      "shareholder-returns",
+      "tax"
+    ],
+    "description": "- 이투데이 유한새 기자가 2026-12-09 이경연 대신증권 연구원의 분석을 보도했다. 기사 전문을 [[01-raw/articles/2026-12-10-pbr.md|수집본]] 및 [[01-raw/articles/2026-12-10-pbr.metadata.json|수집 메타데이터]]와 대조했다. [이투데이 기사](https://www.etoday.co.kr/news/view/2658510) ",
+    "companies": [
+      {
+        "id": "dl-holdings",
+        "label": "DL(디엘)",
+        "ticker": "000210",
+        "sector": "지주회사, 석유화학"
+      },
+      {
+        "id": "gs-holdings",
+        "label": "㈜GS",
+        "ticker": "078930",
+        "sector": "지주회사, 에너지·발전, 유통"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lotte-corporation",
+        "label": "롯데지주",
+        "ticker": "004990",
+        "sector": "지주회사, 식품·유통"
+      },
+      {
+        "id": "seah-steel-holdings",
+        "label": "세아제강지주",
+        "ticker": "003030",
+        "sector": "지주회사, 강관"
+      }
+    ]
+  },
+  {
+    "title": "저PBR 상장주식 상속·증여 평가 개편과 지주회사 주주환원 전망",
+    "url": "https://www.nabo.go.kr/board/file/down.do?fid=33319791#page=3",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-10",
+    "sourceNote": "2026-12-10-pbr",
+    "tags": [
+      "kr-stocks",
+      "pbr",
+      "holding-company",
+      "shareholder-returns",
+      "tax"
+    ],
+    "description": "- 이투데이 유한새 기자가 2026-12-09 이경연 대신증권 연구원의 분석을 보도했다. 기사 전문을 [[01-raw/articles/2026-12-10-pbr.md|수집본]] 및 [[01-raw/articles/2026-12-10-pbr.metadata.json|수집 메타데이터]]와 대조했다. [이투데이 기사](https://www.etoday.co.kr/news/view/2658510) ",
+    "companies": [
+      {
+        "id": "dl-holdings",
+        "label": "DL(디엘)",
+        "ticker": "000210",
+        "sector": "지주회사, 석유화학"
+      },
+      {
+        "id": "gs-holdings",
+        "label": "㈜GS",
+        "ticker": "078930",
+        "sector": "지주회사, 에너지·발전, 유통"
+      },
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
+        "id": "lotte-corporation",
+        "label": "롯데지주",
+        "ticker": "004990",
+        "sector": "지주회사, 식품·유통"
+      },
+      {
+        "id": "seah-steel-holdings",
+        "label": "세아제강지주",
+        "ticker": "003030",
+        "sector": "지주회사, 강관"
       }
     ]
   },
