@@ -203,29 +203,6 @@
     "companies": []
   },
   {
-    "title": "네이버, ‘AI슬롭’ 필터 도입…저품질 게시물 노출 90% 감소 보도",
-    "url": "https://www.chosun.com/economy/tech_it/2026/12/09/WCUBVVDWIJBYJDEWJE7H2PUSJ4/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-12-09",
-    "sourceNote": "2026-12-10-ai-90",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "조선일보에 따르면 네이버는 생성형 AI로 대량 생산된 저품질 게시물의 노출을 줄이고 양질의 콘텐츠를 우선 노출하는 시스템을 도입했다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "라이너 Pencil의 디자인 하네스와 기획·디자인·리뷰 분리",
     "url": "https://liner.com/ko/blog/liner-pencil-design-harness",
     "category": "ai",
@@ -12212,6 +12189,54 @@
         "ticker": "",
         "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
       },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버의 AI 저품질 게시물 필터와 검색 노출 변화",
+    "url": "https://www.chosun.com/economy/tech_it/2026/12/09/WCUBVVDWIJBYJDEWJE7H2PUSJ4/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-10",
+    "sourceNote": "2026-12-10-ai-90",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "search",
+      "content-quality"
+    ],
+    "description": "조선일보는 2026-12-09 네이버가 저품질 게시물의 검색 노출을 줄이는 시스템을 도입했다고 보도했다. 기사 제목에 제시된 90% 감소의 측정 기간과 비교 기준은 확인이 필요하다.",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버의 AI 저품질 게시물 필터와 검색 노출 변화",
+    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002937",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-10",
+    "sourceNote": "2026-12-10-ai-90",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "search",
+      "content-quality"
+    ],
+    "description": "조선일보는 2026-12-09 네이버가 저품질 게시물의 검색 노출을 줄이는 시스템을 도입했다고 보도했다. 기사 제목에 제시된 90% 감소의 측정 기간과 비교 기준은 확인이 필요하다.",
+    "companies": [
       {
         "id": "naver",
         "label": "네이버",

@@ -63769,7 +63769,7 @@
     "label": "네이버",
     "ticker": "035420",
     "sector": "internet-platform",
-    "updated": "2026-12-08",
+    "updated": "2026-12-10",
     "confidence": "medium",
     "dartCorpCode": "00266961",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=035420",
@@ -63800,7 +63800,8 @@
       "2026-11-05-2028-200mw-ai",
       "2026-11-11-naver-membership-rebrand",
       "2026-11-12-naver-financial-dunamu-merger-review",
-      "2026-11-13-google-maps-korea-map-export"
+      "2026-11-13-google-maps-korea-map-export",
+      "2026-12-10-ai-90"
     ],
     "aliases": [
       "naver",
