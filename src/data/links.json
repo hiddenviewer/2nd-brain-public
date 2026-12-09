@@ -203,6 +203,29 @@
     "companies": []
   },
   {
+    "title": "네이버, ‘AI슬롭’ 필터 도입…저품질 게시물 노출 90% 감소 보도",
+    "url": "https://www.chosun.com/economy/tech_it/2026/12/09/WCUBVVDWIJBYJDEWJE7H2PUSJ4/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "pending",
+    "updated": "2026-12-09",
+    "sourceNote": "2026-12-10-ai-90",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "조선일보에 따르면 네이버는 생성형 AI로 대량 생산된 저품질 게시물의 노출을 줄이고 양질의 콘텐츠를 우선 노출하는 시스템을 도입했다.",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ],
+    "captureRepair": {}
+  },
+  {
     "title": "라이너 Pencil의 디자인 하네스와 기획·디자인·리뷰 분리",
     "url": "https://liner.com/ko/blog/liner-pencil-design-harness",
     "category": "ai",
@@ -1418,115 +1441,6 @@
       "human-review"
     ],
     "description": "GeekNews가 2026년 10월 4일 소개한 Shrivu Shankar의 에세이다. 8월 24일 공개된 원문은 조직이 업무 우선순위와 검토 기준을 직접 관리하고, 명세 구현처럼 범위가 정해진 작업에는 외부 도구를 연결하는 방식을 제안한다.",
-    "companies": []
-  },
-  {
-    "title": "Claude의 Skills over MCP와 서버 작업 위임",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217847",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-29-mcp-skills",
-    "tags": [
-      "mcp",
-      "agent-skills",
-      "claude",
-      "tasks",
-      "elicitation"
-    ],
-    "description": "- AI타임스 기사 수집본을 정리했다. 메타데이터에는 2026-11-27 기사 갱신, 2026-11-29 한국 시간 수집으로 기록돼 있다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=217847) - 기사 전문에 직접 접근할 수 없어 제품 출시 단계와 사례는 2026-11-24 Anthropic 공식 발표에서 확인했다. [",
-    "companies": [
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      }
-    ]
-  },
-  {
-    "title": "Claude의 Skills over MCP와 서버 작업 위임",
-    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-29-mcp-skills",
-    "tags": [
-      "mcp",
-      "agent-skills",
-      "claude",
-      "tasks",
-      "elicitation"
-    ],
-    "description": "- AI타임스 기사 수집본을 정리했다. 메타데이터에는 2026-11-27 기사 갱신, 2026-11-29 한국 시간 수집으로 기록돼 있다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=217847) - 기사 전문에 직접 접근할 수 없어 제품 출시 단계와 사례는 2026-11-24 Anthropic 공식 발표에서 확인했다. [",
-    "companies": [
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      }
-    ]
-  },
-  {
-    "title": "Claude의 Skills over MCP와 서버 작업 위임",
-    "url": "https://modelcontextprotocol.io/extensions/skills/overview",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-29-mcp-skills",
-    "tags": [
-      "mcp",
-      "agent-skills",
-      "claude",
-      "tasks",
-      "elicitation"
-    ],
-    "description": "- AI타임스 기사 수집본을 정리했다. 메타데이터에는 2026-11-27 기사 갱신, 2026-11-29 한국 시간 수집으로 기록돼 있다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=217847) - 기사 전문에 직접 접근할 수 없어 제품 출시 단계와 사례는 2026-11-24 Anthropic 공식 발표에서 확인했다. [",
-    "companies": [
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      }
-    ]
-  },
-  {
-    "title": "HyperHarness의 공유 생성기와 사용자별 메모리 하네스",
-    "url": "https://wikidocs.net/blog/@jaehong/38708/",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-29-hyperharness",
-    "tags": [
-      "harness",
-      "memory",
-      "personalization",
-      "evaluation"
-    ],
-    "description": "HyperHarness 연구는 여러 사용자에게 재사용할 생성기를 최적화한 뒤 새 사용자의 기록에서 개인화 검색·답변 가이드 코드를 만드는 방법을 평가한다.",
-    "companies": []
-  },
-  {
-    "title": "HyperHarness의 공유 생성기와 사용자별 메모리 하네스",
-    "url": "https://arxiv.org/html/2611.29062v1",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "public",
-    "updated": "2026-12-08",
-    "sourceNote": "2026-11-29-hyperharness",
-    "tags": [
-      "harness",
-      "memory",
-      "personalization",
-      "evaluation"
-    ],
-    "description": "HyperHarness 연구는 여러 사용자에게 재사용할 생성기를 최적화한 뒤 새 사용자의 기록에서 개인화 검색·답변 가이드 코드를 만드는 방법을 평가한다.",
     "companies": []
   },
   {
@@ -3850,6 +3764,81 @@
     "companies": []
   },
   {
+    "title": "Claude의 Skills over MCP와 서버 작업 위임",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217847",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-mcp-skills",
+    "tags": [
+      "mcp",
+      "agent-skills",
+      "claude",
+      "tasks",
+      "elicitation"
+    ],
+    "description": "- AI타임스 기사 수집본을 정리했다. 메타데이터에는 2026-11-27 기사 갱신, 2026-11-29 한국 시간 수집으로 기록돼 있다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=217847) - 기사 전문에 직접 접근할 수 없어 제품 출시 단계와 사례는 2026-11-24 Anthropic 공식 발표에서 확인했다. [",
+    "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "Claude의 Skills over MCP와 서버 작업 위임",
+    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-mcp-skills",
+    "tags": [
+      "mcp",
+      "agent-skills",
+      "claude",
+      "tasks",
+      "elicitation"
+    ],
+    "description": "- AI타임스 기사 수집본을 정리했다. 메타데이터에는 2026-11-27 기사 갱신, 2026-11-29 한국 시간 수집으로 기록돼 있다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=217847) - 기사 전문에 직접 접근할 수 없어 제품 출시 단계와 사례는 2026-11-24 Anthropic 공식 발표에서 확인했다. [",
+    "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "Claude의 Skills over MCP와 서버 작업 위임",
+    "url": "https://modelcontextprotocol.io/extensions/skills/overview",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-mcp-skills",
+    "tags": [
+      "mcp",
+      "agent-skills",
+      "claude",
+      "tasks",
+      "elicitation"
+    ],
+    "description": "- AI타임스 기사 수집본을 정리했다. 메타데이터에는 2026-11-27 기사 갱신, 2026-11-29 한국 시간 수집으로 기록돼 있다. [AI타임스 기사](https://www.aitimes.com/news/articleView.html?idxno=217847) - 기사 전문에 직접 접근할 수 없어 제품 출시 단계와 사례는 2026-11-24 Anthropic 공식 발표에서 확인했다. [",
+    "companies": [
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
     "title": "CodeBoarding - 코드베이스용 인터랙티브 아키텍처 다이어그램",
     "url": "https://news.hada.io/topic?id=29976",
     "category": "ai",
@@ -4871,6 +4860,40 @@
       "multi-agent"
     ],
     "description": "Hacker News Korea 링크 큐레이션 성격의 2차 메모다. Claude Code용 플러그인이 도메인 설명만으로 에이전트 팀 구조와 스킬 문서를 자동 생성하고, 대표적인 다중 에이전트 아키텍처 패턴을 템플릿처럼 제공한다는 점을 소개한다.",
+    "companies": []
+  },
+  {
+    "title": "HyperHarness의 공유 생성기와 사용자별 메모리 하네스",
+    "url": "https://wikidocs.net/blog/@jaehong/38708/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-hyperharness",
+    "tags": [
+      "harness",
+      "memory",
+      "personalization",
+      "evaluation"
+    ],
+    "description": "HyperHarness 연구는 여러 사용자에게 재사용할 생성기를 최적화한 뒤 새 사용자의 기록에서 개인화 검색·답변 가이드 코드를 만드는 방법을 평가한다.",
+    "companies": []
+  },
+  {
+    "title": "HyperHarness의 공유 생성기와 사용자별 메모리 하네스",
+    "url": "https://arxiv.org/html/2611.29062v1",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-hyperharness",
+    "tags": [
+      "harness",
+      "memory",
+      "personalization",
+      "evaluation"
+    ],
+    "description": "HyperHarness 연구는 여러 사용자에게 재사용할 생성기를 최적화한 뒤 새 사용자의 기록에서 개인화 검색·답변 가이드 코드를 만드는 방법을 평가한다.",
     "companies": []
   },
   {
@@ -9698,78 +9721,6 @@
     ]
   },
   {
-    "title": "2026년 ESS 중앙계약시장 확대와 배터리 공급 경쟁",
-    "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791125",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-23-ess-3",
-    "tags": [
-      "kr-stocks",
-      "ess",
-      "batteries",
-      "power-grid"
-    ],
-    "description": "- 2026년 9월 22일 디일렉은 정부가 1,180MW 규모의 ESS 입찰을 공고했다고 보도했다. 11월 정부가 발표한 우선협상 대상은 14개소 1,194MW였다.",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
-    "title": "2026년 ESS 중앙계약시장 확대와 배터리 공급 경쟁",
-    "url": "https://www.yna.co.kr/view/AKR20261127043500003?section=esg%2Fesgnews",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2026-12-07",
-    "sourceNote": "2026-09-23-ess-3",
-    "tags": [
-      "kr-stocks",
-      "ess",
-      "batteries",
-      "power-grid"
-    ],
-    "description": "- 2026년 9월 22일 디일렉은 정부가 1,180MW 규모의 ESS 입찰을 공고했다고 보도했다. 11월 정부가 발표한 우선협상 대상은 14개소 1,194MW였다.",
-    "companies": [
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ]
-  },
-  {
     "title": "2028년 모니터용 OLED의 TV용 출하량 추월 전망과 국내 패널사 대응",
     "url": "https://www.hankyung.com/article/2026101888391",
     "category": "investing",
@@ -14067,6 +14018,96 @@
     ]
   },
   {
+    "title": "대한항공·아시아나항공 통합과 벨리카고 연계 구상",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=03260326645649984&mediaCodeNo=257",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2027-02-01",
+    "sourceNote": "2026-11-29-korean-air-asiana-belly-cargo",
+    "tags": [
+      "kr-stocks",
+      "airline",
+      "air-cargo",
+      "merger"
+    ],
+    "description": "- 이데일리 김형욱 기자의 2026년 11월 27일 기사다. 수집 당시 빠졌던 본문을 확인했다. 원문에는 2026년 11월 29일 수정 시각이 별도로 표시된다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=03260326645649984&mediaCodeNo=257), [수집 메타데이터](../../01-raw/articles/2026-11-2",
+    "companies": [
+      {
+        "id": "asiana-airlines",
+        "label": "아시아나항공",
+        "ticker": "020560",
+        "sector": "airline"
+      },
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ]
+  },
+  {
+    "title": "대한항공·아시아나항공 통합과 벨리카고 연계 구상",
+    "url": "https://kind.krx.co.kr/external/2026/07/28/000782/20260728001710/00591.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2027-02-01",
+    "sourceNote": "2026-11-29-korean-air-asiana-belly-cargo",
+    "tags": [
+      "kr-stocks",
+      "airline",
+      "air-cargo",
+      "merger"
+    ],
+    "description": "- 이데일리 김형욱 기자의 2026년 11월 27일 기사다. 수집 당시 빠졌던 본문을 확인했다. 원문에는 2026년 11월 29일 수정 시각이 별도로 표시된다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=03260326645649984&mediaCodeNo=257), [수집 메타데이터](../../01-raw/articles/2026-11-2",
+    "companies": [
+      {
+        "id": "asiana-airlines",
+        "label": "아시아나항공",
+        "ticker": "020560",
+        "sector": "airline"
+      },
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ]
+  },
+  {
+    "title": "대한항공·아시아나항공 통합과 벨리카고 연계 구상",
+    "url": "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2609-rservation-information",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2027-02-01",
+    "sourceNote": "2026-11-29-korean-air-asiana-belly-cargo",
+    "tags": [
+      "kr-stocks",
+      "airline",
+      "air-cargo",
+      "merger"
+    ],
+    "description": "- 이데일리 김형욱 기자의 2026년 11월 27일 기사다. 수집 당시 빠졌던 본문을 확인했다. 원문에는 2026년 11월 29일 수정 시각이 별도로 표시된다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=03260326645649984&mediaCodeNo=257), [수집 메타데이터](../../01-raw/articles/2026-11-2",
+    "companies": [
+      {
+        "id": "asiana-airlines",
+        "label": "아시아나항공",
+        "ticker": "020560",
+        "sector": "airline"
+      },
+      {
+        "id": "korean-air",
+        "label": "대한항공",
+        "ticker": "003490",
+        "sector": "airline"
+      }
+    ]
+  },
+  {
     "title": "동해 GS AI 데이터센터 착공 전망과 단계별 구축 계획",
     "url": "https://www.gs.co.kr/ko/news/view?bbsSq=931",
     "category": "investing",
@@ -17095,6 +17136,12 @@
     "description": "조선비즈 황민규 기자가 2026년 11월 20일 삼성전기와 LG이노텍의 1~9월 기판 영업이익과 제품 구성을 비교한 기사다.",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-innotek",
         "label": "LG이노텍",
         "ticker": "011070",
@@ -17125,6 +17172,12 @@
     "description": "조선비즈 황민규 기자가 2026년 11월 20일 삼성전기와 LG이노텍의 1~9월 기판 영업이익과 제품 구성을 비교한 기사다.",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-innotek",
         "label": "LG이노텍",
         "ticker": "011070",
@@ -17154,6 +17207,12 @@
     ],
     "description": "조선비즈 황민규 기자가 2026년 11월 20일 삼성전기와 LG이노텍의 1~9월 기판 영업이익과 제품 구성을 비교한 기사다.",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-innotek",
         "label": "LG이노텍",
@@ -22960,6 +23019,82 @@
   },
   {
     "title": "제3차 ESS 중앙계약시장의 삼성SDI 공급 비중과 SK온 물량 확대",
+    "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791125",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-3-ess-sdi-sk",
+    "tags": [
+      "kr-stocks",
+      "ess",
+      "batteries",
+      "power-grid",
+      "samsung-sdi",
+      "sk-on"
+    ],
+    "description": "- 2026-11-29에 수집한 디지털데일리 배터리레이다의 위클리배터리 기사다. 수집본에는 제목과 도입부가 남아 있다. 원문 전문과 발행일은 확인이 필요하다. 아래 수치는 정부 발표와 별도 보도에서 확인했다. [수집 링크](https://naver.me/FhuOTcWj) · [수집 메타데이터](../../01-raw/articles/2026-11-29-3-ess-sdi-sk.metadata.",
+    "companies": [
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "제3차 ESS 중앙계약시장의 삼성SDI 공급 비중과 SK온 물량 확대",
+    "url": "https://www.yna.co.kr/view/AKR20261127043500003?section=esg%2Fesgnews",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-08",
+    "sourceNote": "2026-11-29-3-ess-sdi-sk",
+    "tags": [
+      "kr-stocks",
+      "ess",
+      "batteries",
+      "power-grid",
+      "samsung-sdi",
+      "sk-on"
+    ],
+    "description": "- 2026-11-29에 수집한 디지털데일리 배터리레이다의 위클리배터리 기사다. 수집본에는 제목과 도입부가 남아 있다. 원문 전문과 발행일은 확인이 필요하다. 아래 수치는 정부 발표와 별도 보도에서 확인했다. [수집 링크](https://naver.me/FhuOTcWj) · [수집 메타데이터](../../01-raw/articles/2026-11-29-3-ess-sdi-sk.metadata.",
+    "companies": [
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "제3차 ESS 중앙계약시장의 삼성SDI 공급 비중과 SK온 물량 확대",
     "url": "https://naver.me/FhuOTcWj",
     "category": "investing",
     "categoryLabel": "한국 주식",
@@ -22981,6 +23116,12 @@
         "label": "삼성SDI",
         "ticker": "006400",
         "sector": "batteries"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
       },
       {
         "id": "sk-on",
@@ -23015,6 +23156,12 @@
         "sector": "batteries"
       },
       {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-on",
         "label": "SK온",
         "ticker": "비상장",
@@ -23047,6 +23194,12 @@
         "sector": "batteries"
       },
       {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
+      },
+      {
         "id": "sk-on",
         "label": "SK온",
         "ticker": "비상장",
@@ -23077,6 +23230,12 @@
         "label": "삼성SDI",
         "ticker": "006400",
         "sector": "batteries"
+      },
+      {
+        "id": "sk-inc",
+        "label": "SK",
+        "ticker": "034730",
+        "sector": "holding-company"
       },
       {
         "id": "sk-on",
@@ -26454,6 +26613,12 @@
     "description": "국민일보의 2026-11-25 보도다. 포스코인터내셔널은 5억 5,000만 달러에 Chord Energy 측의 마셀러스 비운영 지분 전량을 인수했다. 운영은 현지 업체가 맡고 포스코인터내셔널은 지분 몫의 가스를 판매한다.",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "posco-holdings",
         "label": "포스코홀딩스",
         "ticker": "005490",
@@ -26464,6 +26629,12 @@
         "label": "포스코인터내셔널",
         "ticker": "047050",
         "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -26485,6 +26656,12 @@
     "description": "국민일보의 2026-11-25 보도다. 포스코인터내셔널은 5억 5,000만 달러에 Chord Energy 측의 마셀러스 비운영 지분 전량을 인수했다. 운영은 현지 업체가 맡고 포스코인터내셔널은 지분 몫의 가스를 판매한다.",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "posco-holdings",
         "label": "포스코홀딩스",
         "ticker": "005490",
@@ -26495,6 +26672,12 @@
         "label": "포스코인터내셔널",
         "ticker": "047050",
         "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -26516,6 +26699,12 @@
     "description": "국민일보의 2026-11-25 보도다. 포스코인터내셔널은 5억 5,000만 달러에 Chord Energy 측의 마셀러스 비운영 지분 전량을 인수했다. 운영은 현지 업체가 맡고 포스코인터내셔널은 지분 몫의 가스를 판매한다.",
     "companies": [
       {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
         "id": "posco-holdings",
         "label": "포스코홀딩스",
         "ticker": "005490",
@@ -26526,6 +26715,12 @@
         "label": "포스코인터내셔널",
         "ticker": "047050",
         "sector": "상품 중개업 · 종합상사 및 에너지"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
       }
     ]
   },
@@ -35077,6 +35272,12 @@
     "description": "비즈니스포스트 이근호 기자의 2026-11-19 보도다. 미국 라스베이거스 RE+ 2026에서 진행한 Energy-Storage.news의 11월 18일자 인터뷰를 인용했다.",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
         "ticker": "373220",
@@ -35102,6 +35303,12 @@
     "description": "비즈니스포스트 이근호 기자의 2026-11-19 보도다. 미국 라스베이거스 RE+ 2026에서 진행한 Energy-Storage.news의 11월 18일자 인터뷰를 인용했다.",
     "companies": [
       {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
+      {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
         "ticker": "373220",
@@ -35126,6 +35333,12 @@
     ],
     "description": "비즈니스포스트 이근호 기자의 2026-11-19 보도다. 미국 라스베이거스 RE+ 2026에서 진행한 Energy-Storage.news의 11월 18일자 인터뷰를 인용했다.",
     "companies": [
+      {
+        "id": "lg-corp",
+        "label": "LG",
+        "ticker": "003550",
+        "sector": "holding-company"
+      },
       {
         "id": "lg-energy-solution",
         "label": "LG에너지솔루션",
@@ -41144,96 +41357,6 @@
         "label": "포스코",
         "ticker": "비상장",
         "sector": "steel"
-      }
-    ]
-  },
-  {
-    "title": "대한항공·아시아나항공 통합과 벨리카고 연계 구상",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=03260326645649984&mediaCodeNo=257",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2027-02-01",
-    "sourceNote": "2026-11-29-korean-air-asiana-belly-cargo",
-    "tags": [
-      "kr-stocks",
-      "airline",
-      "air-cargo",
-      "merger"
-    ],
-    "description": "- 이데일리 김형욱 기자의 2026년 11월 27일 기사다. 수집 당시 빠졌던 본문을 확인했다. 원문에는 2026년 11월 29일 수정 시각이 별도로 표시된다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=03260326645649984&mediaCodeNo=257), [수집 메타데이터](../../01-raw/articles/2026-11-2",
-    "companies": [
-      {
-        "id": "asiana-airlines",
-        "label": "아시아나항공",
-        "ticker": "020560",
-        "sector": "airline"
-      },
-      {
-        "id": "korean-air",
-        "label": "대한항공",
-        "ticker": "003490",
-        "sector": "airline"
-      }
-    ]
-  },
-  {
-    "title": "대한항공·아시아나항공 통합과 벨리카고 연계 구상",
-    "url": "https://kind.krx.co.kr/external/2026/07/28/000782/20260728001710/00591.htm",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2027-02-01",
-    "sourceNote": "2026-11-29-korean-air-asiana-belly-cargo",
-    "tags": [
-      "kr-stocks",
-      "airline",
-      "air-cargo",
-      "merger"
-    ],
-    "description": "- 이데일리 김형욱 기자의 2026년 11월 27일 기사다. 수집 당시 빠졌던 본문을 확인했다. 원문에는 2026년 11월 29일 수정 시각이 별도로 표시된다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=03260326645649984&mediaCodeNo=257), [수집 메타데이터](../../01-raw/articles/2026-11-2",
-    "companies": [
-      {
-        "id": "asiana-airlines",
-        "label": "아시아나항공",
-        "ticker": "020560",
-        "sector": "airline"
-      },
-      {
-        "id": "korean-air",
-        "label": "대한항공",
-        "ticker": "003490",
-        "sector": "airline"
-      }
-    ]
-  },
-  {
-    "title": "대한항공·아시아나항공 통합과 벨리카고 연계 구상",
-    "url": "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2609-rservation-information",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "public",
-    "updated": "2027-02-01",
-    "sourceNote": "2026-11-29-korean-air-asiana-belly-cargo",
-    "tags": [
-      "kr-stocks",
-      "airline",
-      "air-cargo",
-      "merger"
-    ],
-    "description": "- 이데일리 김형욱 기자의 2026년 11월 27일 기사다. 수집 당시 빠졌던 본문을 확인했다. 원문에는 2026년 11월 29일 수정 시각이 별도로 표시된다. [이데일리 기사](https://www.edaily.co.kr/News/Read?newsId=03260326645649984&mediaCodeNo=257), [수집 메타데이터](../../01-raw/articles/2026-11-2",
-    "companies": [
-      {
-        "id": "asiana-airlines",
-        "label": "아시아나항공",
-        "ticker": "020560",
-        "sector": "airline"
-      },
-      {
-        "id": "korean-air",
-        "label": "대한항공",
-        "ticker": "003490",
-        "sector": "airline"
       }
     ]
   }
