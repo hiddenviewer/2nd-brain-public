@@ -203,6 +203,29 @@
     "companies": []
   },
   {
+    "title": "네이버, 출원 5년 5개월 만에 미국 로봇 엘리베이터 특허 등록",
+    "url": "https://www.creditnews.kr/news/articleView.html?idxno=33517",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "pending",
+    "updated": "2026-12-10",
+    "sourceNote": "2026-12-11-5-5",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "한국신용신문에 따르면 네이버는 여러 로봇의 엘리베이터 호출과 탑승을 조정하는 기술을 미국에서 특허로 등록했다.",
+    "companies": [
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ],
+    "captureRepair": {}
+  },
+  {
     "title": "라이너 Pencil의 디자인 하네스와 기획·디자인·리뷰 분리",
     "url": "https://liner.com/ko/blog/liner-pencil-design-harness",
     "category": "ai",
