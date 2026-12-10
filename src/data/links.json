@@ -203,29 +203,6 @@
     "companies": []
   },
   {
-    "title": "네이버, 출원 5년 5개월 만에 미국 로봇 엘리베이터 특허 등록",
-    "url": "https://www.creditnews.kr/news/articleView.html?idxno=33517",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-12-10",
-    "sourceNote": "2026-12-11-5-5",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "한국신용신문에 따르면 네이버는 여러 로봇의 엘리베이터 호출과 탑승을 조정하는 기술을 미국에서 특허로 등록했다.",
-    "companies": [
-      {
-        "id": "naver",
-        "label": "네이버",
-        "ticker": "035420",
-        "sector": "internet-platform"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "라이너 Pencil의 디자인 하네스와 기획·디자인·리뷰 분리",
     "url": "https://liner.com/ko/blog/liner-pencil-design-harness",
     "category": "ai",
@@ -11668,6 +11645,12 @@
         "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
       },
       {
+        "id": "naver-labs",
+        "label": "네이버랩스",
+        "ticker": "",
+        "sector": "그 외 기타 정보 서비스업"
+      },
+      {
         "id": "naver",
         "label": "네이버",
         "ticker": "035420",
@@ -12211,6 +12194,102 @@
         "label": "네이버클라우드",
         "ticker": "",
         "sector": "자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버의 미국 로봇 엘리베이터 제어 특허와 1784 적용 사례",
+    "url": "https://www.creditnews.kr/news/articleView.html?idxno=33517",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-11",
+    "sourceNote": "2026-12-11-5-5",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "naver-labs",
+      "patents",
+      "robotics",
+      "smart-building"
+    ],
+    "description": "한국신용신문 김형진 기자의 2026년 12월 9일 기사다. 로봇 층간 이동 기술의 미국 특허 등록과 네이버 사옥 1784의 운영 사례를 다룬다. 원문 발췌와 수집 메타데이터는 동명 raw 파일 쌍에 보관했다. [한국신용신문 기사](https://www.creditnews.kr/news/articleView.html?idxno=33517)",
+    "companies": [
+      {
+        "id": "naver-labs",
+        "label": "네이버랩스",
+        "ticker": "",
+        "sector": "그 외 기타 정보 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버의 미국 로봇 엘리베이터 제어 특허와 1784 적용 사례",
+    "url": "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12822850-20261208.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-11",
+    "sourceNote": "2026-12-11-5-5",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "naver-labs",
+      "patents",
+      "robotics",
+      "smart-building"
+    ],
+    "description": "한국신용신문 김형진 기자의 2026년 12월 9일 기사다. 로봇 층간 이동 기술의 미국 특허 등록과 네이버 사옥 1784의 운영 사례를 다룬다. 원문 발췌와 수집 메타데이터는 동명 raw 파일 쌍에 보관했다. [한국신용신문 기사](https://www.creditnews.kr/news/articleView.html?idxno=33517)",
+    "companies": [
+      {
+        "id": "naver-labs",
+        "label": "네이버랩스",
+        "ticker": "",
+        "sector": "그 외 기타 정보 서비스업"
+      },
+      {
+        "id": "naver",
+        "label": "네이버",
+        "ticker": "035420",
+        "sector": "internet-platform"
+      }
+    ]
+  },
+  {
+    "title": "네이버의 미국 로봇 엘리베이터 제어 특허와 1784 적용 사례",
+    "url": "https://naverlabs.com/en/blogDetail?seq=34031",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-11",
+    "sourceNote": "2026-12-11-5-5",
+    "tags": [
+      "kr-stocks",
+      "naver",
+      "naver-labs",
+      "patents",
+      "robotics",
+      "smart-building"
+    ],
+    "description": "한국신용신문 김형진 기자의 2026년 12월 9일 기사다. 로봇 층간 이동 기술의 미국 특허 등록과 네이버 사옥 1784의 운영 사례를 다룬다. 원문 발췌와 수집 메타데이터는 동명 raw 파일 쌍에 보관했다. [한국신용신문 기사](https://www.creditnews.kr/news/articleView.html?idxno=33517)",
+    "companies": [
+      {
+        "id": "naver-labs",
+        "label": "네이버랩스",
+        "ticker": "",
+        "sector": "그 외 기타 정보 서비스업"
       },
       {
         "id": "naver",
