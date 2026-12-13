@@ -1198,22 +1198,6 @@
     "companies": []
   },
   {
-    "title": "코드를 시각화하면 큰 도움이 됨 | GeekNews",
-    "url": "https://news.hada.io/topic?id=38794",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-12-13",
-    "sourceNote": "2026-12-13-geeknews",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Claude Code 플러그인 Atlas는 저장소의 구성 요소와 통신 관계를 한 장의 지도로 보여줘 전체 구조를 빠르게 파악하도록 돕는다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "코딩 말고 일: Repo를 세컨 브레인으로 1년 굴린 이야기",
     "url": "https://yozm.wishket.com/magazine/detail/3828/",
     "category": "ai",
@@ -2859,6 +2843,42 @@
       "harness"
     ],
     "description": "Claude Code 팀이 자동 검증, 위험도별 사람 승인, 점진적 배포를 연결해 PR을 검토하는 내부 운영 사례다. Addy Osmani, Morgan Westlee Lunt, Qing Wang이 2026년 10월 15일 공개했고 GeekNews의 neo가 10월 17일 소개했다.",
+    "companies": []
+  },
+  {
+    "title": "Claude Code 플러그인 Atlas로 살펴본 Pi의 구조와 코드 탐색의 한계",
+    "url": "https://news.hada.io/topic?id=38794",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-14",
+    "sourceNote": "2026-12-13-geeknews",
+    "tags": [
+      "ai-agents",
+      "claude-code",
+      "codebase-analysis",
+      "architecture",
+      "diagrams"
+    ],
+    "description": "GeekNews가 Robi Möller의 Claude Code 플러그인 Atlas 사용기를 소개했다. 저자는 긴 코드 설명을 읽다가 전체 구조를 놓치는 문제를 줄이려고 오픈소스 에이전트 하네스 Pi의 저장소를 시각화했다.",
+    "companies": []
+  },
+  {
+    "title": "Claude Code 플러그인 Atlas로 살펴본 Pi의 구조와 코드 탐색의 한계",
+    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-14",
+    "sourceNote": "2026-12-13-geeknews",
+    "tags": [
+      "ai-agents",
+      "claude-code",
+      "codebase-analysis",
+      "architecture",
+      "diagrams"
+    ],
+    "description": "GeekNews가 Robi Möller의 Claude Code 플러그인 Atlas 사용기를 소개했다. 저자는 긴 코드 설명을 읽다가 전체 구조를 놓치는 문제를 줄이려고 오픈소스 에이전트 하네스 Pi의 저장소를 시각화했다.",
     "companies": []
   },
   {
