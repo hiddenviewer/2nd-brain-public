@@ -4776,35 +4776,6 @@
     "companies": []
   },
   {
-    "title": "GS건설, 자이(Xi) 단일 브랜드로 하이엔드 시장 공략",
-    "url": "https://www.asiae.co.kr/article/2026121015140049283",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-12-13",
-    "sourceNote": "2026-12-13-gs-xi",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "GS건설은 자이(Xi)에 주거 브랜드 역량을 집중하고, 품질 관리와 미래주거 상품을 강화하고 있다. 아시아경제는 성수와 목동의 주요 정비사업 수주를 이 전략의 성과로 소개했다.",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "gs-engineering-construction",
-        "label": "GS건설",
-        "ticker": "006360",
-        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "Harness Engineering",
     "url": "https://youtu.be/5buNm0pA1mg?si=UGge7fBDEYt00iHj",
     "category": "ai",
@@ -33296,6 +33267,30 @@
         "label": "SK하이닉스",
         "ticker": "000660",
         "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "GS건설의 자이 단일 브랜드 전략과 성수·목동 정비사업 수주",
+    "url": "https://www.asiae.co.kr/article/2026121015140049283",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-14",
+    "sourceNote": "2026-12-13-gs-xi",
+    "tags": [
+      "gs-engineering-construction",
+      "housing",
+      "urban-renewal",
+      "quality-control"
+    ],
+    "description": "아시아경제 심성아 기자가 자이의 품질 관리와 미래 주거 상품을 성수·목동 정비사업 수주 사례와 함께 소개했다. 2026-12-11 발행, 2026-12-13 수집.",
+    "companies": [
+      {
+        "id": "gs-engineering-construction",
+        "label": "GS건설",
+        "ticker": "006360",
+        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
       }
     ]
   },
