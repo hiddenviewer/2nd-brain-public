@@ -1182,6 +1182,22 @@
     "companies": []
   },
   {
+    "title": "코드를 시각화하면 큰 도움이 됨 | GeekNews",
+    "url": "https://news.hada.io/topic?id=38794",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "pending",
+    "updated": "2026-12-13",
+    "sourceNote": "2026-12-13-geeknews",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "Claude Code 플러그인 Atlas는 저장소의 구성 요소와 통신 관계를 한 장의 지도로 보여줘 전체 구조를 빠르게 파악하도록 돕는다.",
+    "companies": [],
+    "captureRepair": {}
+  },
+  {
     "title": "코딩 말고 일: Repo를 세컨 브레인으로 1년 굴린 이야기",
     "url": "https://yozm.wishket.com/magazine/detail/3828/",
     "category": "ai",
