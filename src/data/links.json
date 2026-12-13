@@ -1,5 +1,21 @@
 [
   {
+    "title": "[AI리더의 서가] QA를 넘어 개발자도 알아야 할 AI 에이전트 품질 가이드",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218092",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "pending",
+    "updated": "2026-12-13",
+    "sourceNote": "2026-12-13-ai-qa-ai",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "AI타임스는 개발팀과 QA팀이 AI 에이전트의 품질 기준을 개발 초기부터 함께 정하고, 출시 판단에 활용할 평가 근거를 남기는 정상미·김성수의 실무서를 소개한다.",
+    "companies": [],
+    "captureRepair": {}
+  },
+  {
     "title": "2026년 7월 오픈소스 AI 현황",
     "url": "https://news.hada.io/topic?id=31538",
     "category": "ai",
