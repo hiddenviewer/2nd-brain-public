@@ -265,16 +265,17 @@
     "url": "https://evan-moon.github.io/2026/12/11/code-review-when-humans-stop-reading/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-12-13",
-    "sourceNote": "2026-12-14-untitled",
+    "status": "public",
+    "updated": "2026-12-14",
+    "sourceNote": "2026-12-14-code-review-properties",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "code-review",
+      "property-based-testing",
+      "mutation-testing"
     ],
-    "description": "AI가 코드 작성과 결함 탐지에서 사람을 앞서더라도, 사람은 요구사항과 실제 의도의 차이를 검증하고 시스템에 대한 팀의 이해를 유지해야 한다. 필자는 구현을 일일이 읽는 방식에서 코드가 지켜야 할 규칙을 검증하는 방식으로 리뷰의 중심을 옮기자고 제안한다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "Evan Moon은 AI가 구현과 결함 탐지를 맡을 때 사람이 검토할 대상을 정렬 함수로 설명한다. 빈 배열을 돌려줘도 통과하는 테스트를 예로 들어, 리뷰어가 놓친 요구사항을 찾는 방법과 장애 대응에 필요한 팀의 이해를 유지하는 방법을 제안한다.",
+    "companies": []
   },
   {
     "title": "새로운 MCP 로드맵: 집중 개발을 위한 5가지 핵심 영역",
