@@ -277,6 +277,29 @@
     "companies": []
   },
   {
+    "title": "상시 작동 에이전트 구축을 위한 아키텍처",
+    "url": "https://claude.com/resources/articles/building-always-on-agents",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "pending",
+    "updated": "2026-12-13",
+    "sourceNote": "2026-12-14-untitled",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "Anthropic은 이벤트가 발생할 때 짧게 실행되고, 세션 간 상태를 유지하며, 백그라운드에서 작업 결과를 전달하는 에이전트의 설계를 설명한다.",
+    "companies": [
+      {
+        "id": "anthropic",
+        "label": "앤트로픽",
+        "ticker": "ANT",
+        "sector": "생성형 AI 모델 및 서비스"
+      }
+    ],
+    "captureRepair": {}
+  },
+  {
     "title": "새로운 MCP 로드맵: 집중 개발을 위한 5가지 핵심 영역",
     "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports",
     "category": "ai",
