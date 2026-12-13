@@ -277,8 +277,8 @@
     "companies": []
   },
   {
-    "title": "상시 작동 에이전트 구축을 위한 아키텍처",
-    "url": "https://claude.com/resources/articles/building-always-on-agents",
+    "title": "사람이 코드를 읽지 않게 되는 날, 우리는 무엇을 리뷰해야 하는가",
+    "url": "https://evan-moon.github.io/2026/12/11/code-review-when-humans-stop-reading/",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
     "status": "pending",
@@ -288,15 +288,8 @@
       "inbox",
       "article"
     ],
-    "description": "Anthropic은 이벤트가 발생할 때 짧게 실행되고, 세션 간 상태를 유지하며, 백그라운드에서 작업 결과를 전달하는 에이전트의 설계를 설명한다.",
-    "companies": [
-      {
-        "id": "anthropic",
-        "label": "앤트로픽",
-        "ticker": "ANT",
-        "sector": "생성형 AI 모델 및 서비스"
-      }
-    ],
+    "description": "AI가 코드 작성과 결함 탐지에서 사람을 앞서더라도, 사람은 요구사항과 실제 의도의 차이를 검증하고 시스템에 대한 팀의 이해를 유지해야 한다. 필자는 구현을 일일이 읽는 방식에서 코드가 지켜야 할 규칙을 검증하는 방식으로 리뷰의 중심을 옮기자고 제안한다.",
+    "companies": [],
     "captureRepair": {}
   },
   {
