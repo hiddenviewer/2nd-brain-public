@@ -81537,7 +81537,7 @@
     "label": "삼성SDI",
     "ticker": "006400",
     "sector": "batteries",
-    "updated": "2026-12-08",
+    "updated": "2026-12-14",
     "confidence": "medium",
     "dartCorpCode": "00126362",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=006400",
@@ -81570,7 +81570,8 @@
       "2026-11-11-sdi-bmw-lg",
       "2026-11-15-sdi-lg-ai",
       "2026-11-16-sdi-ess-lfp-16gwh",
-      "2026-11-29-3-ess-sdi-sk"
+      "2026-11-29-3-ess-sdi-sk",
+      "2026-12-13-sdi-3-ess"
     ],
     "aliases": [
       "samsung-sdi",
