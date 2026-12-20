@@ -7569,41 +7569,6 @@
     "companies": []
   },
   {
-    "title": "삼성전자, 2027년 TV용 LCD 패널 조달 확대…BOE 비중 15.8% 전망",
-    "url": "https://www.etnews.com/20261218000313",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-12-20",
-    "sourceNote": "2026-12-21-2027-tv-lcd-boe-15-8",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "삼성전자는 2027년 TV용 LCD 패널 구매량을 전년 대비 6.1% 늘린 3800만장으로 확대할 전망이다. 샤프가 최대 공급사 지위를 유지하고 BOE는 협력 관계 회복에 힘입어 주요 공급사 중 가장 높은 물량 증가율을 기록할 것으로 예상된다.",
-    "companies": [
-      {
-        "id": "boe-technology-group",
-        "label": "BOE(징둥팡)",
-        "ticker": "000725",
-        "sector": "디스플레이 패널 및 IoT 솔루션"
-      },
-      {
-        "id": "samsung-display",
-        "label": "삼성디스플레이",
-        "ticker": "비상장",
-        "sector": "display"
-      },
-      {
-        "id": "samsung-electronics",
-        "label": "삼성전자",
-        "ticker": "005930",
-        "sector": "semiconductors"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "수면 시간의 규칙성과 심혈관질환 위험의 연관성",
     "url": "https://naver.me/5kPc1QXw",
     "category": "general",
@@ -17927,6 +17892,44 @@
     ],
     "description": "삼성전자가 Omdia 자료 기준 2026년 1분기 글로벌 TV 시장에서 매출 점유율 31.3%로 1위를 유지했다는 The Elec 기사 요약이다. 기존 삼성전자 페이지에서 메모리 중심으로 추적하던 동인에, TV·프리미엄 가전 부문의 시장 지위와 AI TV 확산 신호를 보조 동인으로 추가할 만한 자료다.",
     "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "삼성전자, 2027년 TV용 LCD 패널 조달 확대…BOE 비중 15.8% 전망",
+    "url": "https://www.etnews.com/20261218000313",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-21",
+    "sourceNote": "2026-12-21-2027-tv-lcd-boe-15-8",
+    "tags": [
+      "kr-stocks",
+      "display",
+      "tv",
+      "lcd",
+      "supply-chain",
+      "boe"
+    ],
+    "description": "전자신문 이호길 기자는 2026년 12월 20일 삼성전자의 2027년 TV용 LCD 패널 구매량을 3,800만 장으로 전망했다. BOE 공급량은 36.4% 늘고, AUO 공급량은 430만 장에서 250만 장으로 줄어들 것으로 예상했다.",
+    "companies": [
+      {
+        "id": "boe-technology-group",
+        "label": "BOE(징둥팡)",
+        "ticker": "000725",
+        "sector": "디스플레이 패널 및 IoT 솔루션"
+      },
+      {
+        "id": "samsung-display",
+        "label": "삼성디스플레이",
+        "ticker": "비상장",
+        "sector": "display"
+      },
       {
         "id": "samsung-electronics",
         "label": "삼성전자",
