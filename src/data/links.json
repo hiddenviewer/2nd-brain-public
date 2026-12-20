@@ -20904,6 +20904,68 @@
     ]
   },
   {
+    "title": "에코프로비엠 데브레첸 공장 환경 위반 지적 일부 취소와 과징금 유지",
+    "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=12060",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-21",
+    "sourceNote": "2026-12-21-ecopro-bm-debrecen-environmental-fine",
+    "tags": [
+      "kr-stocks",
+      "ecopro-bm",
+      "cathode",
+      "hungary",
+      "environmental-compliance"
+    ],
+    "description": "리드경제 김재윤 기자는 2026년 12월 19일 헝가리 환경당국이 에코프로비엠 데브레첸 공장의 헬륨 초과 보관 등 일부 지적을 취소하고 폐기물 관리 미비 등을 이유로 과징금 1,200만 포린트를 유지했다고 보도했다.",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "에코프로비엠 데브레첸 공장 환경 위반 지적 일부 취소와 과징금 유지",
+    "url": "https://dehir.hu/debrecen/masodfoku-hatosagi-dontes-szuletett-az-ecopro-kornyezetvedelmi-ugyeben/2026/12/18/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-21",
+    "sourceNote": "2026-12-21-ecopro-bm-debrecen-environmental-fine",
+    "tags": [
+      "kr-stocks",
+      "ecopro-bm",
+      "cathode",
+      "hungary",
+      "environmental-compliance"
+    ],
+    "description": "리드경제 김재윤 기자는 2026년 12월 19일 헝가리 환경당국이 에코프로비엠 데브레첸 공장의 헬륨 초과 보관 등 일부 지적을 취소하고 폐기물 관리 미비 등을 이유로 과징금 1,200만 포린트를 유지했다고 보도했다.",
+    "companies": [
+      {
+        "id": "ecopro-bm",
+        "label": "에코프로비엠",
+        "ticker": "247540",
+        "sector": "battery materials"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
     "title": "에코프로비엠 유상증자와 BNSI 투자·단기채무 부담",
     "url": "https://www.ecopro.co.kr/sub0401/view/page/1/view/id/1370/sub020104/id/2221",
     "category": "investing",
@@ -21082,35 +21144,6 @@
         "sector": "holding-company"
       }
     ]
-  },
-  {
-    "title": "에코프로비엠 헝가리 공장 환경위반 일부 취소, 과징금 유지",
-    "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=12060",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-12-20",
-    "sourceNote": "2026-12-21-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "헝가리 환경당국은 에코프로비엠 데브레첸 공장의 환경 규정 위반 지적 일부를 2심에서 취소했으나, 1200만 포린트(약 5100만원)의 과징금은 유지했다. 회사는 시정 조치를 모두 완료했다고 밝혔다.",
-    "companies": [
-      {
-        "id": "ecopro-bm",
-        "label": "에코프로비엠",
-        "ticker": "247540",
-        "sector": "battery materials"
-      },
-      {
-        "id": "ecopro",
-        "label": "에코프로",
-        "ticker": "086520",
-        "sector": "holding-company"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "에코프로비엠 헝가리 NCA 제조동 가동정지와 시정 조치",
