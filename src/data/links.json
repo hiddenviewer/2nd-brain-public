@@ -11084,51 +11084,29 @@
     "companies": []
   },
   {
-    "title": "금투협, 종투사 중소형주 리서치 보고서 25% 의무화 추진",
+    "title": "금융투자협회의 종투사 중소형주 보고서 25% 의무화 추진",
     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450509",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-12-20",
-    "sourceNote": "2026-12-21-25",
+    "status": "public",
+    "updated": "2026-12-21",
+    "sourceNote": "2026-12-21-kofia-small-cap-research",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "kosdaq",
+      "small-cap",
+      "research-coverage",
+      "kofia"
     ],
-    "description": "금융투자협회가 국내 10개 종합금융투자사업자를 대상으로 중소형주 리서치 보고서 발간 비율을 25% 이상으로 의무화하는 개정안을 추진한다. 2027년 1월 1일 시행이 목표지만 확정되지는 않았다.",
+    "description": "연합인포맥스 최정우 기자의 2026년 12월 20일 기사다. 금융위원회가 10월에 예시로 제시한 중소형주 보고서 발간 비율을 금융투자협회가 규정에 어떻게 반영하려는지 다뤘다.",
     "companies": [
       {
-        "id": "hyundai-capital",
-        "label": "현대캐피탈",
-        "ticker": "비상장",
-        "sector": "finance-leasing"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      },
-      {
-        "id": "samsung-display",
-        "label": "삼성디스플레이",
-        "ticker": "비상장",
-        "sector": "display"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      },
-      {
-        "id": "tmap-mobility",
-        "label": "티맵모빌리티",
-        "ticker": "비상장",
-        "sector": "mobility"
+        "id": "korea-financial-investment-association",
+        "label": "한국금융투자협회",
+        "ticker": "",
+        "sector": "금융투자업 자율규제"
       }
-    ],
-    "captureRepair": {}
+    ]
   },
   {
     "title": "기아의 유럽 판매 전기차 현지생산 확대 검토와 EU 산업가속화법",
