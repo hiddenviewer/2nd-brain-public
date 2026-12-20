@@ -695,22 +695,6 @@
     ]
   },
   {
-    "title": "업무자동화를 위한 Claude 기반 문서 정리 시스템 구축하기",
-    "url": "https://wikidocs.net/519168",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-12-20",
-    "sourceNote": "2026-12-21-claude",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "Claude를 활용해 비정형 텍스트와 회의록을 정해진 기준에 따라 분류하고 표로 요약하는 실습 가이드다. 가상 데이터로 연습하고 반복 작업에 사용할 정리 규칙을 만드는 방법을 소개한다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "에르메스 에이전트(Hermes Agent)로 AI 업무 자동화와 나만의 AI 팀 운영을 다루는 실전 가이드",
     "url": "https://wikidocs.net/book/19686",
     "category": "ai",
@@ -3825,6 +3809,23 @@
       "harness"
     ],
     "description": "2026-08-05에 수집한 기사 캡처다. Claude Code 프로젝트 지침의 품질을 평가하고 세션에서 얻은 지식을 변경안으로 정리하는 플러그인을 다룬다.",
+    "companies": []
+  },
+  {
+    "title": "Claude로 문서를 분류하고 회의록을 표로 정리하는 실습",
+    "url": "https://wikidocs.net/519168",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-21",
+    "sourceNote": "2026-12-21-claude",
+    "tags": [
+      "ai-agents",
+      "claude",
+      "document-classification",
+      "meeting-notes"
+    ],
+    "description": "Claude 웹과 스프레드시트로 가상 문서를 분류하고 회의록을 표로 옮기는 WikiDocs 실습이다. 결과표의 오류를 검토하고 반복해서 쓸 정리 규칙을 만드는 과정을 다룬다.",
     "companies": []
   },
   {
