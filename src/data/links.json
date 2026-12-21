@@ -20904,35 +20904,6 @@
     ]
   },
   {
-    "title": "에코프로, 반도체 환경설비로 사업 다변화…마이크론 수주 1134억원",
-    "url": "https://www.kbmaeil.com/article/20261219500077",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-12-21",
-    "sourceNote": "2026-12-22-1134",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "에코프로에이치엔이 마이크론의 싱가포르·미국 반도체 공장에 총 1134억원 규모의 환경설비를 공급한다. 에코프로 그룹은 이차전지 소재 중심의 사업 구조를 다변화하며 성장 기반을 넓히고 있다.",
-    "companies": [
-      {
-        "id": "ecopro-hn",
-        "label": "에코프로에이치엔",
-        "ticker": "383310",
-        "sector": "environmental-materials-and-semiconductor-emissions-equipment"
-      },
-      {
-        "id": "ecopro",
-        "label": "에코프로",
-        "ticker": "086520",
-        "sector": "holding-company"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "에코프로비엠 데브레첸 공장 환경 위반 지적 일부 취소와 과징금 유지",
     "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=12060",
     "category": "investing",
@@ -21667,6 +21638,134 @@
       "orders"
     ],
     "description": "2026-09-14 매일신문 박승혁 기자의 기사다. 9월 11일 서울 여의도 기업설명회에서 공개한 수주 현황과 중장기 사업 방향을 9월 14일 회사 발표에 대조했다.",
+    "companies": [
+      {
+        "id": "ecopro-hn",
+        "label": "에코프로에이치엔",
+        "ticker": "383310",
+        "sector": "environmental-materials-and-semiconductor-emissions-equipment"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "에코프로에이치엔의 마이크론 환경설비 수주 1,134억원과 싱가포르 계약 정정",
+    "url": "https://www.kbmaeil.com/article/20261219500077",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-22",
+    "sourceNote": "2026-12-22-ecopro-hn-micron",
+    "tags": [
+      "kr-stocks",
+      "ecopro-hn",
+      "ecopro",
+      "micron",
+      "semiconductor-equipment",
+      "emissions"
+    ],
+    "description": "경북매일 김민주 기자가 에코프로에이치엔의 마이크론 환경설비 수주와 그룹의 사업 다변화를 다뤘다. 1,134억원은 9월에 공시한 두 계약의 합계다. 12월 정정으로 싱가포르 현장 시공사가 계약에 참여했다. 2026년 12월 19일 온라인에 등록됐고 12월 21일 지면에 실렸다.",
+    "companies": [
+      {
+        "id": "ecopro-hn",
+        "label": "에코프로에이치엔",
+        "ticker": "383310",
+        "sector": "environmental-materials-and-semiconductor-emissions-equipment"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "에코프로에이치엔의 마이크론 환경설비 수주 1,134억원과 싱가포르 계약 정정",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901670",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-22",
+    "sourceNote": "2026-12-22-ecopro-hn-micron",
+    "tags": [
+      "kr-stocks",
+      "ecopro-hn",
+      "ecopro",
+      "micron",
+      "semiconductor-equipment",
+      "emissions"
+    ],
+    "description": "경북매일 김민주 기자가 에코프로에이치엔의 마이크론 환경설비 수주와 그룹의 사업 다변화를 다뤘다. 1,134억원은 9월에 공시한 두 계약의 합계다. 12월 정정으로 싱가포르 현장 시공사가 계약에 참여했다. 2026년 12월 19일 온라인에 등록됐고 12월 21일 지면에 실렸다.",
+    "companies": [
+      {
+        "id": "ecopro-hn",
+        "label": "에코프로에이치엔",
+        "ticker": "383310",
+        "sector": "environmental-materials-and-semiconductor-emissions-equipment"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "에코프로에이치엔의 마이크론 환경설비 수주 1,134억원과 싱가포르 계약 정정",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260911900215",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-22",
+    "sourceNote": "2026-12-22-ecopro-hn-micron",
+    "tags": [
+      "kr-stocks",
+      "ecopro-hn",
+      "ecopro",
+      "micron",
+      "semiconductor-equipment",
+      "emissions"
+    ],
+    "description": "경북매일 김민주 기자가 에코프로에이치엔의 마이크론 환경설비 수주와 그룹의 사업 다변화를 다뤘다. 1,134억원은 9월에 공시한 두 계약의 합계다. 12월 정정으로 싱가포르 현장 시공사가 계약에 참여했다. 2026년 12월 19일 온라인에 등록됐고 12월 21일 지면에 실렸다.",
+    "companies": [
+      {
+        "id": "ecopro-hn",
+        "label": "에코프로에이치엔",
+        "ticker": "383310",
+        "sector": "environmental-materials-and-semiconductor-emissions-equipment"
+      },
+      {
+        "id": "ecopro",
+        "label": "에코프로",
+        "ticker": "086520",
+        "sector": "holding-company"
+      }
+    ]
+  },
+  {
+    "title": "에코프로에이치엔의 마이크론 환경설비 수주 1,134억원과 싱가포르 계약 정정",
+    "url": "https://www.thebell.co.kr/front/newsview.asp?key=202611051602395760105335",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-22",
+    "sourceNote": "2026-12-22-ecopro-hn-micron",
+    "tags": [
+      "kr-stocks",
+      "ecopro-hn",
+      "ecopro",
+      "micron",
+      "semiconductor-equipment",
+      "emissions"
+    ],
+    "description": "경북매일 김민주 기자가 에코프로에이치엔의 마이크론 환경설비 수주와 그룹의 사업 다변화를 다뤘다. 1,134억원은 9월에 공시한 두 계약의 합계다. 12월 정정으로 싱가포르 현장 시공사가 계약에 참여했다. 2026년 12월 19일 온라인에 등록됐고 12월 21일 지면에 실렸다.",
     "companies": [
       {
         "id": "ecopro-hn",
