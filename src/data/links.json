@@ -15447,35 +15447,6 @@
     ]
   },
   {
-    "title": "르노, 베르코르 생산 지연에 LG에너지솔루션 배터리 대체 투입",
-    "url": "https://www.theguru.co.kr/mobile/article.html?no=111340",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-12-23",
-    "sourceNote": "2026-12-24-lg",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "르노그룹이 프랑스 베르코르(Verkor)의 배터리 생산 지연으로 세닉과 알핀 A390에 LG에너지솔루션 배터리를 적용했다. 유럽 배터리 업체들의 양산 차질로 LG에너지솔루션의 시장 입지가 강화될 전망이다.",
-    "companies": [
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "마이크론 HBM 투자 확대와 국내 후공정 장비 수요 기대",
     "url": "https://naver.me/xVRPBpvi",
     "category": "investing",
@@ -17088,6 +17059,131 @@
         "label": "두산에너빌리티",
         "ticker": "034020",
         "sector": "발전설비, 원전, 해상풍력 터빈"
+      }
+    ]
+  },
+  {
+    "title": "베르코르 양산 지연과 LG에너지솔루션의 르노 세닉·알핀 A390 배터리 대체 공급",
+    "url": "https://www.theguru.co.kr/mobile/article.html?no=111340",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-24",
+    "sourceNote": "2026-12-24-lg",
+    "tags": [
+      "lg-energy-solution",
+      "renault",
+      "verkor",
+      "ev",
+      "batteries"
+    ],
+    "description": "더구루 나신혜 기자는 2026-12-22 르노가 베르코르의 생산 지연에 대응해 LG에너지솔루션에서 배터리 셀을 조달하고 있다고 보도했다. 대체 공급의 지속 기간은 베르코르의 양산 일정에 달려 있다.",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "베르코르 양산 지연과 LG에너지솔루션의 르노 세닉·알핀 A390 배터리 대체 공급",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-gigafactory-de-verkor-a-dunkerque-livre-enfin-ses-premieres-batteries-a-renault_6822541_3234.html",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-24",
+    "sourceNote": "2026-12-24-lg",
+    "tags": [
+      "lg-energy-solution",
+      "renault",
+      "verkor",
+      "ev",
+      "batteries"
+    ],
+    "description": "더구루 나신혜 기자는 2026-12-22 르노가 베르코르의 생산 지연에 대응해 LG에너지솔루션에서 배터리 셀을 조달하고 있다고 보도했다. 대체 공급의 지속 기간은 베르코르의 양산 일정에 달려 있다.",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "베르코르 양산 지연과 LG에너지솔루션의 르노 세닉·알핀 A390 배터리 대체 공급",
+    "url": "https://media.renault.com/scenic-e-tech-electric-upgraded-for-improved-comfort-connectivity-and-electric-performance?lang=eng",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-24",
+    "sourceNote": "2026-12-24-lg",
+    "tags": [
+      "lg-energy-solution",
+      "renault",
+      "verkor",
+      "ev",
+      "batteries"
+    ],
+    "description": "더구루 나신혜 기자는 2026-12-22 르노가 베르코르의 생산 지연에 대응해 LG에너지솔루션에서 배터리 셀을 조달하고 있다고 보도했다. 대체 공급의 지속 기간은 베르코르의 양산 일정에 달려 있다.",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "베르코르 양산 지연과 LG에너지솔루션의 르노 세닉·알핀 A390 배터리 대체 공급",
+    "url": "https://media.alpinecars.com/alpine-a390-gts-test-drive-the-embodiement-of-a-sport-fastback-by-alpine/?lang=eng",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-24",
+    "sourceNote": "2026-12-24-lg",
+    "tags": [
+      "lg-energy-solution",
+      "renault",
+      "verkor",
+      "ev",
+      "batteries"
+    ],
+    "description": "더구루 나신혜 기자는 2026-12-22 르노가 베르코르의 생산 지연에 대응해 LG에너지솔루션에서 배터리 셀을 조달하고 있다고 보도했다. 대체 공급의 지속 기간은 베르코르의 양산 일정에 달려 있다.",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "베르코르 양산 지연과 LG에너지솔루션의 르노 세닉·알핀 A390 배터리 대체 공급",
+    "url": "https://verkor.com/en/verkor-reaches-a-decisive-milestone-and-opens-its-first-gigafactory/",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-24",
+    "sourceNote": "2026-12-24-lg",
+    "tags": [
+      "lg-energy-solution",
+      "renault",
+      "verkor",
+      "ev",
+      "batteries"
+    ],
+    "description": "더구루 나신혜 기자는 2026-12-22 르노가 베르코르의 생산 지연에 대응해 LG에너지솔루션에서 배터리 셀을 조달하고 있다고 보도했다. 대체 공급의 지속 기간은 베르코르의 양산 일정에 달려 있다.",
+    "companies": [
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
       }
     ]
   },
