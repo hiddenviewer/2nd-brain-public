@@ -8324,43 +8324,20 @@
     "companies": []
   },
   {
-    "title": "Investing.com 기사 원문 확인 실패",
+    "title": "Investing.com 주식시장 기사 2217821 원문 확인 보류",
     "url": "https://kr.investing.com/news/stock-market-news/article-2217821",
     "category": "general",
     "categoryLabel": "기타",
     "status": "review",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "sourceNote": "2026-12-24-investing-com",
     "tags": [
-      "inbox",
       "article",
+      "investing-com",
       "inaccessible"
     ],
-    "description": "기사 원문에 접근할 수 없어 내용을 검증하거나 요약하지 못했습니다.",
-    "companies": [],
-    "captureRepair": {
-      "status": "manual_review",
-      "reason": "http_403",
-      "retry_attempted": true,
-      "retry_method": "fetch-alt",
-      "retry_result": "failed",
-      "last_attempt_at": "2026-12-23T20:19:54.368421+00:00",
-      "operator_note": "원문 사전 조회 HTTP 403",
-      "attempts": [
-        {
-          "method": "fetch",
-          "ok": false,
-          "reason": "http_403",
-          "detail": "원문 사전 조회 HTTP 403"
-        },
-        {
-          "method": "fetch-alt",
-          "ok": false,
-          "reason": "http_403",
-          "detail": "원문 사전 조회 HTTP 403"
-        }
-      ]
-    }
+    "description": "Investing.com 한국어판의 주식시장 뉴스 링크다. 2026-12-24 05:19(KST)에 수집을 시도했으며 기사 발행일과 작성자는 확인되지 않았다.",
+    "companies": []
   },
   {
     "title": "LCD 버리고 OLED 탑재, Apple 10월 8세대 iPad mini 조기 출시 전망",
