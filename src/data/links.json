@@ -8324,6 +8324,47 @@
     "companies": []
   },
   {
+    "title": "GS건설·포스코이앤씨, 필리핀 라구나호 도로사업 5719억 원 수주",
+    "url": "https://www.donga.com/news/Economy/article/all/20261222/135244517/1",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "pending",
+    "updated": "2026-12-23",
+    "sourceNote": "2026-12-24-gs-5719",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "GS건설과 포스코이앤씨가 한국의 정책금융을 바탕으로 중국 건설사들이 선점한 필리핀 라구나호 도로 건설사업에 참여한다.",
+    "companies": [
+      {
+        "id": "goldman-sachs",
+        "label": "Goldman Sachs",
+        "ticker": "GS",
+        "sector": "global investment banking"
+      },
+      {
+        "id": "gs-engineering-construction",
+        "label": "GS건설",
+        "ticker": "006360",
+        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
+      },
+      {
+        "id": "posco-enc",
+        "label": "포스코이앤씨",
+        "ticker": "",
+        "sector": "종합건설 및 엔지니어링"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ],
+    "captureRepair": {}
+  },
+  {
     "title": "Investing.com 기사 원문 확인 실패",
     "url": "https://kr.investing.com/news/stock-market-news/article-2217821",
     "category": "general",
@@ -8799,6 +8840,22 @@
     ],
     "description": "YouTube 커뮤니티 게시물 링크다. 게시일과 주제는 확인되지 않았다.",
     "companies": []
+  },
+  {
+    "title": "[GAII 2026] 찰리 리드 PAG 대표 “재생에너지가 AI 데이터센터 해법…한국 투자 검토”",
+    "url": "https://www.mk.co.kr/news/stock/12240563",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "pending",
+    "updated": "2026-12-23",
+    "sourceNote": "2026-12-24-gaii-2026-pag-ai",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "찰리 리드 PAG 글로벌 인프라 대표는 AI 데이터센터의 전력 수요 증가에 대응할 핵심 해법으로 재생에너지를 제시하고 한국 내 투자 기회를 검토하고 있다고 밝혔다.",
+    "companies": [],
+    "captureRepair": {}
   },
   {
     "title": "1400조 메가프로젝트 수주전과 건설사 경쟁 본격화 전망",
