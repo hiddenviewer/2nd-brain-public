@@ -8842,22 +8842,6 @@
     "companies": []
   },
   {
-    "title": "[GAII 2026] 찰리 리드 PAG 대표 “재생에너지가 AI 데이터센터 해법…한국 투자 검토”",
-    "url": "https://www.mk.co.kr/news/stock/12240563",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-12-23",
-    "sourceNote": "2026-12-24-gaii-2026-pag-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "찰리 리드 PAG 글로벌 인프라 대표는 AI 데이터센터의 전력 수요 증가에 대응할 핵심 해법으로 재생에너지를 제시하고 한국 내 투자 기회를 검토하고 있다고 밝혔다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "1400조 메가프로젝트 수주전과 건설사 경쟁 본격화 전망",
     "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/07/12/KEPMXI4OWRHB7AW4VS4G7UZSWM/",
     "category": "investing",
@@ -40057,6 +40041,32 @@
     ],
     "description": "- 서울경제 김남명 기자가 2026-09-23에 발행한 기사다. 원문과 OECD 중간 전망을 대조했다. [서울경제 기사](https://v.daum.net/v/20260923190250982) · [OECD 9월 중간 전망](https://www.oecd.org/en/publications/oecd-economic-outlook-interim-report-september-2026_f751d",
     "companies": []
+  },
+  {
+    "title": "PAG의 한국 태양광 투자 검토와 AI 데이터센터 입지 조건",
+    "url": "https://www.mk.co.kr/news/stock/12240563",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-24",
+    "sourceNote": "2026-12-24-gaii-2026-pag-ai",
+    "tags": [
+      "kr-stocks",
+      "pag",
+      "ai-infrastructure",
+      "solar",
+      "power-grid",
+      "ess"
+    ],
+    "description": "매일경제 오귀환 기자가 2026-12-22 보도한 GAII 2026 서면 인터뷰다. 찰리 리드 PAG 글로벌 인프라 대표가 한국의 태양광 투자 검토 현황과 수도권·호남의 데이터센터 입지 여건을 설명했다.",
+    "companies": [
+      {
+        "id": "pag",
+        "label": "피에이지(PAG)",
+        "ticker": "",
+        "sector": "대체투자 자산운용"
+      }
+    ]
   },
   {
     "title": "POSCO홀딩스 2026년 3분기 철강 수익성 전망과 실제 실적",
