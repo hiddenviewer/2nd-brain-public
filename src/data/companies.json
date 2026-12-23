@@ -22775,7 +22775,7 @@
     "label": "GS건설",
     "ticker": "006360",
     "sector": "건설, 플랜트, 인프라, 하이테크 시공",
-    "updated": "2026-12-14",
+    "updated": "2026-12-24",
     "confidence": "medium",
     "dartCorpCode": "00120030",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=006360",
@@ -22789,7 +22789,8 @@
       "2026-10-06-gs-100mw-ai",
       "2026-11-07-smr",
       "2026-11-12-gs-ai",
-      "2026-12-13-gs-xi"
+      "2026-12-13-gs-xi",
+      "2026-12-24-gs-5719"
     ],
     "aliases": [
       "gs-engineering-construction",
@@ -70842,12 +70843,13 @@
     "label": "포스코이앤씨",
     "ticker": "",
     "sector": "종합건설 및 엔지니어링",
-    "updated": "2026-12-08",
+    "updated": "2026-12-24",
     "confidence": "high",
     "dartCorpCode": "00100814",
     "naverFinanceUrl": "",
     "sources": [
-      "2026-10-18-utah-city"
+      "2026-10-18-utah-city",
+      "2026-12-24-gs-5719"
     ],
     "aliases": [
       "posco-enc",

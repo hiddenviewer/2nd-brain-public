@@ -8324,47 +8324,6 @@
     "companies": []
   },
   {
-    "title": "GS건설·포스코이앤씨, 필리핀 라구나호 도로사업 5719억 원 수주",
-    "url": "https://www.donga.com/news/Economy/article/all/20261222/135244517/1",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-12-23",
-    "sourceNote": "2026-12-24-gs-5719",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "GS건설과 포스코이앤씨가 한국의 정책금융을 바탕으로 중국 건설사들이 선점한 필리핀 라구나호 도로 건설사업에 참여한다.",
-    "companies": [
-      {
-        "id": "goldman-sachs",
-        "label": "Goldman Sachs",
-        "ticker": "GS",
-        "sector": "global investment banking"
-      },
-      {
-        "id": "gs-engineering-construction",
-        "label": "GS건설",
-        "ticker": "006360",
-        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
-      },
-      {
-        "id": "posco-enc",
-        "label": "포스코이앤씨",
-        "ticker": "",
-        "sector": "종합건설 및 엔지니어링"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "Investing.com 기사 원문 확인 실패",
     "url": "https://kr.investing.com/news/stock-market-news/article-2217821",
     "category": "general",
@@ -33680,6 +33639,37 @@
         "label": "SK하이닉스",
         "ticker": "000660",
         "sector": "semiconductors"
+      }
+    ]
+  },
+  {
+    "title": "GS건설·포스코이앤씨의 필리핀 라구나호 호반도로 1단계 CP1B 공동 수주",
+    "url": "https://www.donga.com/news/Economy/article/all/20261222/135244517/1",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-24",
+    "sourceNote": "2026-12-24-gs-5719",
+    "tags": [
+      "gs-engineering-construction",
+      "posco-enc",
+      "philippines",
+      "infrastructure",
+      "edcf"
+    ],
+    "description": "동아일보 황소영 기자가 2026-12-22 보도한 필리핀 도로 공사 수주 기사다. 한국수출입은행이 운용하는 대외경제협력기금(EDCF)이 이 공구의 재원이다.",
+    "companies": [
+      {
+        "id": "gs-engineering-construction",
+        "label": "GS건설",
+        "ticker": "006360",
+        "sector": "건설, 플랜트, 인프라, 하이테크 시공"
+      },
+      {
+        "id": "posco-enc",
+        "label": "포스코이앤씨",
+        "ticker": "",
+        "sector": "종합건설 및 엔지니어링"
       }
     ]
   },
