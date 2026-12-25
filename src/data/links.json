@@ -1371,29 +1371,6 @@
     "companies": []
   },
   {
-    "title": "포스코, 최고급 방향성 전기강판 HGO 양산 개발 완료",
-    "url": "https://www.snmnews.com/news/articleView.html?idxno=579162",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-12-25",
-    "sourceNote": "2026-12-25-hgo",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "포스코가 최고급 방향성 전기강판 HGO의 양산 개발을 완료하고 미국·유럽 변압기 시장 공략에 나섰다. ESS와 AI 데이터센터 분야에서도 신규 수요를 확보해 2030년까지 AX 산업향 철강재 공급량을 100만 톤으로 확대할 계획이다.",
-    "companies": [
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "하네스 엔지니어링 백과사전 02 목차",
     "url": "https://wikidocs.net/346094",
     "category": "ai",
@@ -27302,6 +27279,33 @@
         "ticker": "005490",
         "sector": "steel"
       },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ]
+  },
+  {
+    "title": "포스코의 변압기용 HGO 양산 개발과 고효율 전기강판 공급 실적",
+    "url": "https://www.snmnews.com/news/articleView.html?idxno=579162",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-26",
+    "sourceNote": "2026-12-25-hgo",
+    "tags": [
+      "posco",
+      "steel",
+      "electrical-steel",
+      "hgo",
+      "transformers",
+      "ess",
+      "data-center"
+    ],
+    "description": "철강금속신문 이형원 기자는 2026년 12월 24일 포스코의 HGO 양산 개발 완료와 2027년 미국·유럽용 저소음·저철손 전기강판 공급 계획을 보도했다. 2030년 공급 목표 100만 톤에는 ESS와 AI 데이터센터용 강재도 포함된다.",
+    "companies": [
       {
         "id": "posco",
         "label": "포스코",
