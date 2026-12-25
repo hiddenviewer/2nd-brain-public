@@ -5247,29 +5247,6 @@
     "companies": []
   },
   {
-    "title": "LS머트리얼즈, AI 데이터센터 전력 문제 해결을 위한 부품 공급 확대",
-    "url": "https://www.mk.co.kr/news/society/12241433",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-12-25",
-    "sourceNote": "2026-12-25-ls-ai",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "LS머트리얼즈는 미국 블룸에너지와 대규모 울트라커패시터 공급 계약을 체결하고 AI 데이터센터 전력 안정화 기술 개발을 확대하고 있다.",
-    "companies": [
-      {
-        "id": "ls-materials",
-        "label": "LS머트리얼즈",
-        "ticker": "417200",
-        "sector": "전자 축전기 제조업"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "Martin Fowler의 LLM 문체와 글쓰기 위임의 경계",
     "url": "https://news.hada.io/topic?id=36244",
     "category": "ai",
@@ -39667,6 +39644,38 @@
     ],
     "description": "전기신문의 2026년 10월 13일 보도다. LS머트리얼즈는 싱가포르 유통사를 통해 미국 수소연료전지 제조기업의 AI 데이터센터용 울트라커패시터를 공급한다. 발주액은 688억 8,024만원이며 공급 일정은 2027년 4월~2028년 3월이다.",
     "companies": [
+      {
+        "id": "ls-materials",
+        "label": "LS머트리얼즈",
+        "ticker": "417200",
+        "sector": "전자 축전기 제조업"
+      }
+    ]
+  },
+  {
+    "title": "LS머트리얼즈의 블룸에너지용 UC 수주 750억원과 E-스탯콤 공동 개발",
+    "url": "https://www.mk.co.kr/news/society/12241433",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-26",
+    "sourceNote": "2026-12-25-ls-ai",
+    "tags": [
+      "ls-materials",
+      "ls-electric",
+      "ultracapacitors",
+      "ai-data-center",
+      "fuel-cell",
+      "e-statcom"
+    ],
+    "description": "매일경제 이진한 기자가 2026년 12월 23일 보도한 홍영호 LS머트리얼즈 대표 인터뷰다. 블룸에너지용 UC 수주액 약 750억원은 7월 초도 계약과 10월 본계약의 합계다. 홍 대표는 베트남 생산라인 증설과 LS일렉트릭과의 E-스탯콤 공동 개발 계획도 설명했다.",
+    "companies": [
+      {
+        "id": "ls-electric",
+        "label": "LS일렉트릭",
+        "ticker": "010120",
+        "sector": "전기회로 개폐·보호장치 제조업"
+      },
       {
         "id": "ls-materials",
         "label": "LS머트리얼즈",
