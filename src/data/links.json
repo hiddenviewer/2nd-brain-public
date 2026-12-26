@@ -7570,6 +7570,29 @@
     "companies": []
   },
   {
+    "title": "삼성전자, 2027년 2월 에스앤에스텍 EUV 블랭크마스크 재평가",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=67390",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "pending",
+    "updated": "2026-12-26",
+    "sourceNote": "2026-12-26-2027-2-euv",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "삼성전자가 EUV 블랭크마스크 국산화를 위해 2027년 2월 4나노 파운드리 양산 공정에서 에스앤에스텍 제품을 재평가할 예정이다.",
+    "companies": [
+      {
+        "id": "samsung-electronics",
+        "label": "삼성전자",
+        "ticker": "005930",
+        "sector": "semiconductors"
+      }
+    ],
+    "captureRepair": {}
+  },
+  {
     "title": "수면 시간의 규칙성과 심혈관질환 위험의 연관성",
     "url": "https://naver.me/5kPc1QXw",
     "category": "general",
