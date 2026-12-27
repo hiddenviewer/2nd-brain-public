@@ -1,21 +1,5 @@
 [
   {
-    "title": "11-4. 영상·드라마 제작과 자막 자동화 - AI 300% 활용법",
-    "url": "https://wikidocs.net/526148",
-    "category": "ai",
-    "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-12-27",
-    "sourceNote": "2026-12-28-11-4-ai-300",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "장면별 관리표를 기반으로 FFmpeg를 활용해 영상 연결, 자막 삽입, 음량 조정을 자동화하는 방법을 소개한다. Whisper를 이용한 자동 자막 생성 절차도 설명한다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "2026년 7월 오픈소스 AI 현황",
     "url": "https://news.hada.io/topic?id=31538",
     "category": "ai",
@@ -4124,6 +4108,24 @@
     "description": "Example Domain은 별도 허가 없이 문서 예시에 사용할 수 있는 도메인이다.",
     "companies": [],
     "captureRepair": {}
+  },
+  {
+    "title": "FFmpeg로 장면을 연결하고 Whisper로 자막을 만드는 방법",
+    "url": "https://wikidocs.net/526148",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-28",
+    "sourceNote": "2026-12-28-11-4-ai-300",
+    "tags": [
+      "ai-agents",
+      "video-editing",
+      "ffmpeg",
+      "whisper",
+      "subtitles"
+    ],
+    "description": "WikiDocs 『AI 300% 활용법』에서 장면별 관리표와 FFmpeg로 가상 영상을 조립하는 실습을 다룬다. Whisper로 자막을 생성하고 사람이 교정하는 절차는 저자가 직접 실행하지 않은 제안이다.",
+    "companies": []
   },
   {
     "title": "Figma 디자인 에이전트 공개",
