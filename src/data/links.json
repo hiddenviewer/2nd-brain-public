@@ -8763,6 +8763,22 @@
     "companies": []
   },
   {
+    "title": "X 게시물 내용 확인 불가",
+    "url": "https://x.com/addyosmani/status/2136723307953262903?P7=_3wGKNHVO2rJkRQB--M&s=46",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "pending",
+    "updated": "2026-12-27",
+    "sourceNote": "2026-12-27-x",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "제공된 발췌문에 제목만 있어 게시물의 내용을 확인할 수 없습니다.",
+    "companies": [],
+    "captureRepair": {}
+  },
+  {
     "title": "YouTube 게시물 본문 확인 불가",
     "url": "http://youtube.com/post/UgkxDp4CTOCMzC3vR8mmBT9FsyQdZ2r5zuJe?si=Wun4bzGkhKEvlYdW",
     "category": "general",
