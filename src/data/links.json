@@ -1454,6 +1454,60 @@
     "companies": []
   },
   {
+    "title": "Addy Osmani가 Claude Code에 큰 작업을 맡기는 방법",
+    "url": "https://x.com/addyosmani/status/2136723307953262903?P7=_3wGKNHVO2rJkRQB--M&s=46",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-28",
+    "sourceNote": "2026-12-27-x",
+    "tags": [
+      "ai-agents",
+      "claude-code",
+      "delegation",
+      "verification",
+      "regression-testing"
+    ],
+    "description": "Addy Osmani가 2026-12-26 X에 올린 「How to hand Claude Code bigger work」는 목표 설정부터 변경 검토까지 12가지 실무 팁을 소개한다. 수집 당시 본문이 누락돼 같은 게시물을 인용한 영문 재게시본과 번역본을 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "Addy Osmani가 Claude Code에 큰 작업을 맡기는 방법",
+    "url": "https://zetaknow.com/post/x-2137015191292543281",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-28",
+    "sourceNote": "2026-12-27-x",
+    "tags": [
+      "ai-agents",
+      "claude-code",
+      "delegation",
+      "verification",
+      "regression-testing"
+    ],
+    "description": "Addy Osmani가 2026-12-26 X에 올린 「How to hand Claude Code bigger work」는 목표 설정부터 변경 검토까지 12가지 실무 팁을 소개한다. 수집 당시 본문이 누락돼 같은 게시물을 인용한 영문 재게시본과 번역본을 대조했다.",
+    "companies": []
+  },
+  {
+    "title": "Addy Osmani가 Claude Code에 큰 작업을 맡기는 방법",
+    "url": "https://www.52nlp.cn/ainlp-815714c0ea4c0ee723ec",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-28",
+    "sourceNote": "2026-12-27-x",
+    "tags": [
+      "ai-agents",
+      "claude-code",
+      "delegation",
+      "verification",
+      "regression-testing"
+    ],
+    "description": "Addy Osmani가 2026-12-26 X에 올린 「How to hand Claude Code bigger work」는 목표 설정부터 변경 검토까지 12가지 실무 팁을 소개한다. 수집 당시 본문이 누락돼 같은 게시물을 인용한 영문 재게시본과 번역본을 대조했다.",
+    "companies": []
+  },
+  {
     "title": "Agent Learning Hub: AI 에이전트 빌더를 위한 단계별 학습 로드맵",
     "url": "https://discuss.pytorch.kr/t/agent-learning-hub-ai/10326",
     "category": "ai",
@@ -8777,22 +8831,6 @@
     ],
     "description": "WikiDocs book 페이지 링크를 저장하려 했지만, 현재 확보된 내용은 실제 문서 본문이 아니라 접근 제한 또는 브라우저 검증 대기 화면으로 보이는 수집 실패 메모다. 추출된 원문 맥락은 Just a moment...뿐이므로 책의 실제 제목, 목차, 저자, 핵심 주제를 확인할 수 없다.",
     "companies": []
-  },
-  {
-    "title": "X 게시물 내용 확인 불가",
-    "url": "https://x.com/addyosmani/status/2136723307953262903?P7=_3wGKNHVO2rJkRQB--M&s=46",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-12-27",
-    "sourceNote": "2026-12-27-x",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "제공된 발췌문에 제목만 있어 게시물의 내용을 확인할 수 없습니다.",
-    "companies": [],
-    "captureRepair": {}
   },
   {
     "title": "YouTube 게시물 본문 확인 불가",
