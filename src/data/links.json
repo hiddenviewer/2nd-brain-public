@@ -34664,20 +34664,28 @@
     ]
   },
   {
-    "title": "JP모간의 2027년 시장 전망과 투자전략",
+    "title": "JP모간자산운용의 2027년 AI 설비투자 전망과 한국 시장의 위험 요인",
     "url": "https://www.hankyung.com/article/202612251936i",
     "category": "investing",
     "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-12-27",
+    "status": "public",
+    "updated": "2026-12-28",
     "sourceNote": "2026-12-27-jp-2027",
     "tags": [
-      "inbox",
-      "article"
+      "kr-stocks",
+      "jpmorgan-asset-management",
+      "ai-capex",
+      "asset-allocation"
     ],
-    "description": "JP모간자산운용은 2027년 AI 설비투자의 수익성 검증이 본격화될 것으로 전망하며, 자산 분산을 위한 'BID' 전략을 권고했다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "한국경제 조재길 기자가 2026-12-27 JP모간자산운용의 2027년 전망을 소개했다. 미국 빅테크의 AI 투자 수익성이 한국 시장에 미칠 영향과 자산 편중을 줄이는 BID 전략을 다뤘다.",
+    "companies": [
+      {
+        "id": "jpmorgan-asset-management",
+        "label": "JP모간자산운용",
+        "ticker": "",
+        "sector": "자산운용"
+      }
+    ]
   },
   {
     "title": "JP모건, 코스닥 소부장 4개사 지분 5% 이상 확보",

@@ -39470,6 +39470,78 @@
     }
   },
   {
+    "id": "jpmorgan-asset-management",
+    "label": "JP모간자산운용",
+    "ticker": "",
+    "sector": "자산운용",
+    "updated": "2026-12-28",
+    "confidence": "medium",
+    "dartCorpCode": "",
+    "naverFinanceUrl": "",
+    "sources": [
+      "2026-12-27-jp-2027"
+    ],
+    "aliases": [
+      "jpmorgan-asset-management",
+      "JP모간자산운용",
+      "JP모건자산운용",
+      "제이피모간자산운용",
+      "J.P. Morgan Asset Management"
+    ],
+    "companyInfo": [
+      "영문명은 J.P. Morgan Asset Management다. 운용사 공식 안내에서 브랜드의 적용 범위를 확인했다.",
+      "2026-12-28 DART에서 국문·영문 명칭으로 해당 전망의 발행 주체와 일치하는 국내 법인 고유번호나 종목코드를 확인하지 못했다. 모회사나 국내 증권 계열사의 공시 수치는 합산하지 않는다."
+    ],
+    "annualFinancials": {
+      "headers": [
+        "연도",
+        "매출",
+        "영업이익",
+        "순이익",
+        "영업이익율",
+        "순이익율",
+        "영업비용",
+        "ROE"
+      ],
+      "rows": [
+        [
+          "확인 필요",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "확인 필요"
+        ]
+      ]
+    },
+    "quarterlyFinancials": {
+      "headers": [
+        "기간",
+        "매출",
+        "영업이익",
+        "순이익",
+        "영업이익율",
+        "순이익율",
+        "영업비용",
+        "ROE"
+      ],
+      "rows": [
+        [
+          "확인 필요",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "확인 필요"
+        ]
+      ]
+    }
+  },
+  {
     "id": "kakao",
     "label": "카카오",
     "ticker": "035720",
