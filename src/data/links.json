@@ -186,6 +186,42 @@
     "companies": []
   },
   {
+    "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+    "url": "https://news.hada.io/topic?id=39829",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-29",
+    "sourceNote": "2026-12-29-2026-ai-70",
+    "tags": [
+      "ai-agents",
+      "google",
+      "gemini",
+      "chrome",
+      "google-sheets"
+    ],
+    "description": "GeekNews의 neo가 2026-12-28에 Google의 AI 활용법 70가지를 문서 작성과 회의, 코딩, 학습, 여행, 사진 편집 등 9개 주제로 소개했다. 이 중 Chrome에서 같은 질문으로 여러 탭을 비교하는 방법과 Sheets에서 조사 결과의 출처를 셀별로 확인하는 방법을 정리했다.",
+    "companies": []
+  },
+  {
+    "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "public",
+    "updated": "2026-12-29",
+    "sourceNote": "2026-12-29-2026-ai-70",
+    "tags": [
+      "ai-agents",
+      "google",
+      "gemini",
+      "chrome",
+      "google-sheets"
+    ],
+    "description": "GeekNews의 neo가 2026-12-28에 Google의 AI 활용법 70가지를 문서 작성과 회의, 코딩, 학습, 여행, 사진 편집 등 9개 주제로 소개했다. 이 중 Chrome에서 같은 질문으로 여러 탭을 비교하는 방법과 Sheets에서 조사 결과의 출처를 셀별로 확인하는 방법을 정리했다.",
+    "companies": []
+  },
+  {
     "title": "기획 하네스로 상세기획 워크플로우 자동화하기",
     "url": "https://news.hada.io/topic?id=30870",
     "category": "ai",
@@ -42437,28 +42473,5 @@
         "sector": "steel"
       }
     ]
-  },
-  {
-    "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
-    "url": "https://news.hada.io/topic?id=39829",
-    "category": "travel",
-    "categoryLabel": "여행",
-    "status": "pending",
-    "updated": "2026-12-28",
-    "sourceNote": "2026-12-29-2026-ai-70",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "구글이 2026년 소개한 AI 활용 팁과 프롬프트 70가지를 문서 작성, 회의, 코딩, 학습, 여행, 사진 편집 등 9개 주제로 정리한 글이다.",
-    "companies": [
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      }
-    ],
-    "captureRepair": {}
   }
 ]
