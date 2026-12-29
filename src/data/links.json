@@ -17171,6 +17171,266 @@
     ]
   },
   {
+    "title": "배터리 3사의 ESS용 LFP 생산 계획과 로봇용 삼원계·전고체 공급 단계",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2035849",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-30",
+    "sourceNote": "2026-12-30-k-ncm-lfp",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "lfp",
+      "ncm",
+      "robotics",
+      "solid-state-battery",
+      "sodium-ion"
+    ],
+    "description": "매일일보 김채은 기자는 2026-12-28 국내 배터리 3사의 ESS용 LFP 생산 확대와 로봇용 삼원계 배터리 공급 동향을 보도했다. 삼성SDI의 전고체 상용화 목표와 LG에너지솔루션의 소듐이온 시험 제품 출하 계획도 다뤘다.",
+    "companies": [
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "배터리 3사의 ESS용 LFP 생산 계획과 로봇용 삼원계·전고체 공급 단계",
+    "url": "https://www.lgensol.com/mobile/kr/company/newsroom-detail?seq=8718",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-30",
+    "sourceNote": "2026-12-30-k-ncm-lfp",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "lfp",
+      "ncm",
+      "robotics",
+      "solid-state-battery",
+      "sodium-ion"
+    ],
+    "description": "매일일보 김채은 기자는 2026-12-28 국내 배터리 3사의 ESS용 LFP 생산 확대와 로봇용 삼원계 배터리 공급 동향을 보도했다. 삼성SDI의 전고체 상용화 목표와 LG에너지솔루션의 소듐이온 시험 제품 출하 계획도 다뤘다.",
+    "companies": [
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "배터리 3사의 ESS용 LFP 생산 계획과 로봇용 삼원계·전고체 공급 단계",
+    "url": "https://alphasquare.co.kr/home/stock-issue?code=066970&type=news",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-30",
+    "sourceNote": "2026-12-30-k-ncm-lfp",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "lfp",
+      "ncm",
+      "robotics",
+      "solid-state-battery",
+      "sodium-ion"
+    ],
+    "description": "매일일보 김채은 기자는 2026-12-28 국내 배터리 3사의 ESS용 LFP 생산 확대와 로봇용 삼원계 배터리 공급 동향을 보도했다. 삼성SDI의 전고체 상용화 목표와 LG에너지솔루션의 소듐이온 시험 제품 출하 계획도 다뤘다.",
+    "companies": [
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "배터리 3사의 ESS용 LFP 생산 계획과 로봇용 삼원계·전고체 공급 단계",
+    "url": "https://www.poscofuturem.com/pr/view.do?num=1063",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-30",
+    "sourceNote": "2026-12-30-k-ncm-lfp",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "lfp",
+      "ncm",
+      "robotics",
+      "solid-state-battery",
+      "sodium-ion"
+    ],
+    "description": "매일일보 김채은 기자는 2026-12-28 국내 배터리 3사의 ESS용 LFP 생산 확대와 로봇용 삼원계 배터리 공급 동향을 보도했다. 삼성SDI의 전고체 상용화 목표와 LG에너지솔루션의 소듐이온 시험 제품 출하 계획도 다뤘다.",
+    "companies": [
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
+    "title": "배터리 3사의 ESS용 LFP 생산 계획과 로봇용 삼원계·전고체 공급 단계",
+    "url": "https://www.hankyung.com/article/2026102787761",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2026-12-30",
+    "sourceNote": "2026-12-30-k-ncm-lfp",
+    "tags": [
+      "kr-stocks",
+      "batteries",
+      "ess",
+      "lfp",
+      "ncm",
+      "robotics",
+      "solid-state-battery",
+      "sodium-ion"
+    ],
+    "description": "매일일보 김채은 기자는 2026-12-28 국내 배터리 3사의 ESS용 LFP 생산 확대와 로봇용 삼원계 배터리 공급 동향을 보도했다. 삼성SDI의 전고체 상용화 목표와 LG에너지솔루션의 소듐이온 시험 제품 출하 계획도 다뤘다.",
+    "companies": [
+      {
+        "id": "l-and-f",
+        "label": "엘앤에프",
+        "ticker": "066970",
+        "sector": "이차전지 양극활물질 제조"
+      },
+      {
+        "id": "lg-energy-solution",
+        "label": "LG에너지솔루션",
+        "ticker": "373220",
+        "sector": "batteries"
+      },
+      {
+        "id": "posco-future-m",
+        "label": "포스코퓨처엠",
+        "ticker": "003670",
+        "sector": "이차전지 양·음극재 및 내화물 제조"
+      },
+      {
+        "id": "samsung-sdi",
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "sector": "batteries"
+      },
+      {
+        "id": "sk-on",
+        "label": "SK온",
+        "ticker": "비상장",
+        "sector": "batteries"
+      }
+    ]
+  },
+  {
     "title": "베르코르 양산 지연과 LG에너지솔루션의 르노 세닉·알핀 A390 배터리 대체 공급",
     "url": "https://www.theguru.co.kr/mobile/article.html?no=111340",
     "category": "investing",
@@ -34984,77 +35244,6 @@
         "sector": "robotics-components"
       }
     ]
-  },
-  {
-    "title": "K-배터리, 내년 기술 각축전 예고…NCM·LFP부터 전고체·소듐이온까지",
-    "url": "https://www.m-i.kr/news/articleView.html?idxno=2035849",
-    "category": "investing",
-    "categoryLabel": "한국 주식",
-    "status": "pending",
-    "updated": "2026-12-29",
-    "sourceNote": "2026-12-30-k-ncm-lfp",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "국내 배터리 3사(LG에너지솔루션·삼성SDI·SK온)가 AI 산업 성장과 전력 저장 수요 확대에 대응해 ESS용 LFP 배터리 생산과 국내 소재 공급망 구축을 가속화하는 한편, 로봇용 삼원계 배터리와 전고체·소듐이온 등 차세대 배터리 상용화 경쟁에 본격 돌입할 전망이다.",
-    "companies": [
-      {
-        "id": "hyundai-motor",
-        "label": "현대차",
-        "ticker": "005380",
-        "sector": "automotive"
-      },
-      {
-        "id": "l-and-f",
-        "label": "엘앤에프",
-        "ticker": "066970",
-        "sector": "이차전지 양극활물질 제조"
-      },
-      {
-        "id": "lg-corp",
-        "label": "LG",
-        "ticker": "003550",
-        "sector": "holding-company"
-      },
-      {
-        "id": "lg-energy-solution",
-        "label": "LG에너지솔루션",
-        "ticker": "373220",
-        "sector": "batteries"
-      },
-      {
-        "id": "posco-future-m",
-        "label": "포스코퓨처엠",
-        "ticker": "003670",
-        "sector": "이차전지 양·음극재 및 내화물 제조"
-      },
-      {
-        "id": "posco",
-        "label": "포스코",
-        "ticker": "비상장",
-        "sector": "steel"
-      },
-      {
-        "id": "samsung-sdi",
-        "label": "삼성SDI",
-        "ticker": "006400",
-        "sector": "batteries"
-      },
-      {
-        "id": "sk-inc",
-        "label": "SK",
-        "ticker": "034730",
-        "sector": "holding-company"
-      },
-      {
-        "id": "sk-on",
-        "label": "SK온",
-        "ticker": "비상장",
-        "sector": "batteries"
-      }
-    ],
-    "captureRepair": {}
   },
   {
     "title": "K-배터리, LFP 배터리 시장 확대로 새 성장 기회 모색",
