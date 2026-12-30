@@ -239,6 +239,35 @@
     "companies": []
   },
   {
+    "title": "내수 부진·美 50% 관세 대응, 정부 내년 1분기 첫 ‘철강 5개년 계획’ 발표",
+    "url": "https://www.chosun.com/economy/industry-company/2026/12/30/RMVTHEUM4NBHBN4IDMCIDCKPNI/",
+    "category": "ai",
+    "categoryLabel": "AI 에이전트",
+    "status": "pending",
+    "updated": "2026-12-30",
+    "sourceNote": "2026-12-31-50-1-5",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "산업통상자원부가 건설 경기 침체로 인한 내수 부진과 미국의 50% 고율 관세 등 글로벌 보호무역주의 심화에 대응해, 철강산업법 시행 이후 첫 5개년 법정 계획인 ‘제1차 철강산업 기본계획’을 내년 1분기 중 확정·발표할 예정입니다.",
+    "companies": [
+      {
+        "id": "hyundai-steel",
+        "label": "현대제철",
+        "ticker": "004020",
+        "sector": "steel"
+      },
+      {
+        "id": "posco",
+        "label": "포스코",
+        "ticker": "비상장",
+        "sector": "steel"
+      }
+    ],
+    "captureRepair": {}
+  },
+  {
     "title": "라이너 Pencil의 디자인 하네스와 기획·디자인·리뷰 분리",
     "url": "https://liner.com/ko/blog/liner-pencil-design-harness",
     "category": "ai",
@@ -7480,6 +7509,29 @@
     "companies": []
   },
   {
+    "title": "'보릿고개' 르노코리아에 폴스타 효자 역할…부산산 폴스타4 내년 국내 출시",
+    "url": "https://www.news1.kr/industry/auto-industry/6402181",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "pending",
+    "updated": "2026-12-30",
+    "sourceNote": "2026-12-31-4",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "올해 1~11월 내수 판매가 32.7% 감소하며 신차 공백을 겪고 있는 르노코리아에 스웨덴 전기차 브랜드 폴스타가 효자 역할을 하고 있으며, 부산에서 생산되는 폴스타4가 내년 국내 출시될 예정이라는 뉴스1 기사입니다. 다만 기사 본문이 추출되지 않아 제목과 일부 요약문 내용만 확인되었습니다.",
+    "companies": [
+      {
+        "id": "renault-korea",
+        "label": "르노코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      }
+    ],
+    "captureRepair": {}
+  },
+  {
     "title": "2026년 노트북 사양 선택 가이드: CPU·NPU·RAM 중심 핵심 구매 기준",
     "url": "https://wikidocs.net/blog/@openwiki/26943/",
     "category": "general",
@@ -8033,6 +8085,22 @@
     ],
     "description": "김현정의 고수다 채널이 서울의대 정세희 교수를 초대해 달리기를 다룬 인터뷰다. YouTube oEmbed에서 채널명과 영상 제목을 확인했다. 게시일은 채널 집계 페이지에 표기된 2026년 9월 1일이다. [YouTube 영상](https://www.youtube.com/watch?v=NXvWMePx_HI), [채널 영상 목록](https://dhesy.com/creators/UCn4rmpFq",
     "companies": []
+  },
+  {
+    "title": "좋은 테크 리드의 조건 - 우리 팀은 매달 나에게 덜 의존하고 있는가? | GeekNews",
+    "url": "https://news.hada.io/topic?id=39951",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "pending",
+    "updated": "2026-12-30",
+    "sourceNote": "2026-12-31-geeknews",
+    "tags": [
+      "inbox",
+      "article"
+    ],
+    "description": "GeekNews에 xguru가 게시한 글의 발췌본으로, 좋은 테크 리드의 성과는 개인의 업무 수행보다 팀이 자신에게 매달 덜 의존하는지로 가늠되며, 아키텍처·기술적 의사결정·코드 품질·멘토링을 통해 팀 역량을 높이는 역할임을 제시합니다. 단, 본문 전체가 추출되지 않아 일부 메타데이터와 요약 설명만 확인되었습니다.",
+    "companies": [],
+    "captureRepair": {}
   },
   {
     "title": "직장인으로서 부를 쌓는 방법",
