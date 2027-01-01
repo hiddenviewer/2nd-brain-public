@@ -72447,7 +72447,7 @@
     "label": "포스코홀딩스",
     "ticker": "005490",
     "sector": "steel",
-    "updated": "2026-12-08",
+    "updated": "2027-01-02",
     "confidence": "medium",
     "dartCorpCode": "00155319",
     "naverFinanceUrl": "https://finance.naver.com/item/main.naver?code=005490",
@@ -72469,7 +72469,8 @@
       "2026-11-05-posco-steel-sales-and-lithium-outlook",
       "2026-11-12-gs-ai",
       "2026-11-19-catl-2026-2028",
-      "2026-11-25-7400"
+      "2026-11-25-7400",
+      "2026-12-31-1026"
     ],
     "aliases": [
       "posco-holdings",
