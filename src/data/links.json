@@ -8102,20 +8102,38 @@
     "companies": []
   },
   {
-    "title": "좋은 테크 리드의 조건 - 우리 팀은 매달 나에게 덜 의존하고 있는가? | GeekNews",
+    "title": "좋은 테크 리드의 조건 - 우리 팀은 매달 나에게 덜 의존하고 있는가?",
     "url": "https://news.hada.io/topic?id=39951",
     "category": "general",
     "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-12-30",
-    "sourceNote": "2026-12-31-geeknews",
+    "status": "public",
+    "updated": "2027-01-02",
+    "sourceNote": "2026-12-31-tech-lead-team-autonomy",
     "tags": [
-      "inbox",
-      "article"
+      "engineering-leadership",
+      "decision-making",
+      "team-autonomy",
+      "mentoring"
     ],
-    "description": "GeekNews에 xguru가 게시한 글의 발췌본으로, 좋은 테크 리드의 성과는 개인의 업무 수행보다 팀이 자신에게 매달 덜 의존하는지로 가늠되며, 아키텍처·기술적 의사결정·코드 품질·멘토링을 통해 팀 역량을 높이는 역할임을 제시합니다. 단, 본문 전체가 추출되지 않아 일부 메타데이터와 요약 설명만 확인되었습니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "João Alves가 엔지니어링 매니저와 테크 리드의 책임을 구분하고, 설계 논의와 업무 범위 조정 과정에서 팀원의 기술적 판단력을 키우는 방법을 설명한다.",
+    "companies": []
+  },
+  {
+    "title": "좋은 테크 리드의 조건 - 우리 팀은 매달 나에게 덜 의존하고 있는가?",
+    "url": "https://world.hey.com/joaoqalves/traits-of-a-good-tech-lead-b5cac0ae",
+    "category": "general",
+    "categoryLabel": "기타",
+    "status": "public",
+    "updated": "2027-01-02",
+    "sourceNote": "2026-12-31-tech-lead-team-autonomy",
+    "tags": [
+      "engineering-leadership",
+      "decision-making",
+      "team-autonomy",
+      "mentoring"
+    ],
+    "description": "João Alves가 엔지니어링 매니저와 테크 리드의 책임을 구분하고, 설계 논의와 업무 범위 조정 과정에서 팀원의 기술적 판단력을 키우는 방법을 설명한다.",
+    "companies": []
   },
   {
     "title": "직장인으로서 부를 쌓는 방법",
