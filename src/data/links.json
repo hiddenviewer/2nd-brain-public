@@ -17,20 +17,21 @@
     "companies": []
   },
   {
-    "title": "2026년, 개발자들은 AI의 시대를 어떻게 받아들이고 있을까? | GeekNews",
+    "title": "2026년, 개발자들은 AI의 시대를 어떻게 받아들이고 있을까?",
     "url": "https://news.hada.io/article/developers-and-ai-2026",
     "category": "ai",
     "categoryLabel": "AI 에이전트",
-    "status": "pending",
-    "updated": "2026-12-31",
+    "status": "public",
+    "updated": "2027-01-02",
     "sourceNote": "2026-12-31-2026-ai-geeknews",
     "tags": [
-      "inbox",
-      "article"
+      "ai-agents",
+      "agentic-coding",
+      "developer-experience",
+      "delegation"
     ],
-    "description": "2026년 한 해 동안 GeekNews에 공유된 글과 댓글을 바탕으로, AI 시대를 맞은 개발자들의 양가감정, 제작 폭발, 창작의 재미 상실과 피로, 상반된 대응, 그리고 '무엇을 어디까지 직접 만들 것인가'에 대한 질문을 정리한 연말 회고 기사입니다.",
-    "companies": [],
-    "captureRepair": {}
+    "description": "GeekNews가 2026년 한 해 동안 올라온 글과 댓글을 엮은 연말 회고다. AI로 오랜 구상을 실현한 개발자와 구현을 맡기면서 창작의 재미를 잃은 개발자의 경험을 함께 다룬다.",
+    "companies": []
   },
   {
     "title": "게임 개발용 AI 하네스의 상태 재현과 독립 시뮬레이션",
