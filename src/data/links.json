@@ -7526,29 +7526,6 @@
     "companies": []
   },
   {
-    "title": "'보릿고개' 르노코리아에 폴스타 효자 역할…부산산 폴스타4 내년 국내 출시",
-    "url": "https://www.news1.kr/industry/auto-industry/6402181",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-12-30",
-    "sourceNote": "2026-12-31-4",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "올해 1~11월 내수 판매가 32.7% 감소하며 신차 공백을 겪고 있는 르노코리아에 스웨덴 전기차 브랜드 폴스타가 효자 역할을 하고 있으며, 부산에서 생산되는 폴스타4가 내년 국내 출시될 예정이라는 뉴스1 기사입니다. 다만 기사 본문이 추출되지 않아 제목과 일부 요약문 내용만 확인되었습니다.",
-    "companies": [
-      {
-        "id": "renault-korea",
-        "label": "르노코리아",
-        "ticker": "",
-        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
-      }
-    ],
-    "captureRepair": {}
-  },
-  {
     "title": "16년 넘게 실험하며 익힌 생산성 팁 21가지",
     "url": "https://news.hada.io/topic?id=39955",
     "category": "general",
@@ -15702,6 +15679,99 @@
         "label": "뤼튼테크놀로지스",
         "ticker": "",
         "sector": "응용 소프트웨어 개발 및 공급업"
+      }
+    ]
+  },
+  {
+    "title": "르노코리아 수출의 절반을 차지한 폴스타 4와 부산산 SUV 국내 출시 계획",
+    "url": "https://www.news1.kr/industry/auto-industry/6402181",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2027-01-02",
+    "sourceNote": "2026-12-31-renault-korea-polestar-4",
+    "tags": [
+      "kr-stocks",
+      "renault-korea",
+      "polestar",
+      "contract-manufacturing",
+      "electric-vehicles"
+    ],
+    "description": "뉴스1 김성식 기자가 2026년 12월 30일 보도한 기사다. 르노코리아의 후속 신차가 2027년 하반기에 나올 경우, 상반기 국내 출시가 예상되는 폴스타 4 SUV가 부산공장의 생산 공백을 얼마나 줄일 수 있을지 다뤘다.",
+    "companies": [
+      {
+        "id": "polestar-automotive-korea",
+        "label": "폴스타오토모티브코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      },
+      {
+        "id": "renault-korea",
+        "label": "르노코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      }
+    ]
+  },
+  {
+    "title": "르노코리아 수출의 절반을 차지한 폴스타 4와 부산산 SUV 국내 출시 계획",
+    "url": "https://www.hankyung.com/article/202612012357g",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2027-01-02",
+    "sourceNote": "2026-12-31-renault-korea-polestar-4",
+    "tags": [
+      "kr-stocks",
+      "renault-korea",
+      "polestar",
+      "contract-manufacturing",
+      "electric-vehicles"
+    ],
+    "description": "뉴스1 김성식 기자가 2026년 12월 30일 보도한 기사다. 르노코리아의 후속 신차가 2027년 하반기에 나올 경우, 상반기 국내 출시가 예상되는 폴스타 4 SUV가 부산공장의 생산 공백을 얼마나 줄일 수 있을지 다뤘다.",
+    "companies": [
+      {
+        "id": "polestar-automotive-korea",
+        "label": "폴스타오토모티브코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      },
+      {
+        "id": "renault-korea",
+        "label": "르노코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      }
+    ]
+  },
+  {
+    "title": "르노코리아 수출의 절반을 차지한 폴스타 4와 부산산 SUV 국내 출시 계획",
+    "url": "https://www.sec.gov/Archives/edgar/data/1884082/000188408226000006/psny-20251231.htm",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2027-01-02",
+    "sourceNote": "2026-12-31-renault-korea-polestar-4",
+    "tags": [
+      "kr-stocks",
+      "renault-korea",
+      "polestar",
+      "contract-manufacturing",
+      "electric-vehicles"
+    ],
+    "description": "뉴스1 김성식 기자가 2026년 12월 30일 보도한 기사다. 르노코리아의 후속 신차가 2027년 하반기에 나올 경우, 상반기 국내 출시가 예상되는 폴스타 4 SUV가 부산공장의 생산 공백을 얼마나 줄일 수 있을지 다뤘다.",
+    "companies": [
+      {
+        "id": "polestar-automotive-korea",
+        "label": "폴스타오토모티브코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
+      },
+      {
+        "id": "renault-korea",
+        "label": "르노코리아",
+        "ticker": "",
+        "sector": "내연기관 승용차 및 기타 여객용 자동차 제조업"
       }
     ]
   },
