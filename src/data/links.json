@@ -8018,22 +8018,6 @@
     "companies": []
   },
   {
-    "title": "이재명 정부 재생에너지 정책에 외신 평가 긍정적, \"풍력과 태양광 발전 확대\" | 비즈니스포스트",
-    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455582",
-    "category": "general",
-    "categoryLabel": "기타",
-    "status": "pending",
-    "updated": "2026-12-31",
-    "sourceNote": "2026-12-31-untitled",
-    "tags": [
-      "inbox",
-      "article"
-    ],
-    "description": "제공된 비즈니스포스트 기사 제목과 설명에 따르면, 외신이 이재명 정부의 재생에너지 정책에 대해 \"풍력과 태양광 발전 확대\"를 언급하며 긍정적으로 평가했다는 내용이 기재되어 있습니다. 다만 추출된 텍스트에는 실제 기사 본문이 누락되고 저작권 및 고충처리인 안내만 남아 있어 구체적인 외신 출처와 세부 근거는 검증할 수 없습니다.",
-    "companies": [],
-    "captureRepair": {}
-  },
-  {
     "title": "정세희 교수의 달리기 인터뷰와 사망 위험 연구",
     "url": "https://www.youtube.com/watch?v=NXvWMePx_HI",
     "category": "general",
@@ -31553,6 +31537,56 @@
         "label": "현대캐피탈",
         "ticker": "비상장",
         "sector": "finance-leasing"
+      }
+    ]
+  },
+  {
+    "title": "호남권 계통 접속 완화와 풍력·태양광 잠재용량 44% 증가 전망",
+    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455582",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2027-01-02",
+    "sourceNote": "2026-12-31-honam-grid-access",
+    "tags": [
+      "renewable-energy",
+      "power-grid",
+      "energy-policy",
+      "wind-power",
+      "solar"
+    ],
+    "description": "비즈니스포스트 손영호 기자가 2026-12-30 호남권 계통 접속 규제 완화를 긍정적으로 평가한 블룸버그 칼럼을 소개했다. 칼럼이 전망한 풍력·태양광 잠재용량과 정부가 발표한 전력망 수용량의 산정 범위를 비교한다.",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
+      }
+    ]
+  },
+  {
+    "title": "호남권 계통 접속 완화와 풍력·태양광 잠재용량 44% 증가 전망",
+    "url": "https://www.advisorperspectives.com/articles/2026/12/30/good-news-climate-missed-this-year",
+    "category": "investing",
+    "categoryLabel": "한국 주식",
+    "status": "public",
+    "updated": "2027-01-02",
+    "sourceNote": "2026-12-31-honam-grid-access",
+    "tags": [
+      "renewable-energy",
+      "power-grid",
+      "energy-policy",
+      "wind-power",
+      "solar"
+    ],
+    "description": "비즈니스포스트 손영호 기자가 2026-12-30 호남권 계통 접속 규제 완화를 긍정적으로 평가한 블룸버그 칼럼을 소개했다. 칼럼이 전망한 풍력·태양광 잠재용량과 정부가 발표한 전력망 수용량의 산정 범위를 비교한다.",
+    "companies": [
+      {
+        "id": "korea-electric-power-corporation",
+        "label": "한국전력공사",
+        "ticker": "015760",
+        "sector": "전기 판매, 송배전 및 발전"
       }
     ]
   },
